@@ -298,13 +298,13 @@
   "markup_exceptions": [
     {
       "scope": "JON.1.4-10",
-      "original": "<reference osisRef=\"Jonah.8\">Jonah. 8</reference>",
+      "original": "<reference osisRef=\"Jonah.8\">Jonah.   8</reference>",
       "comparison": "Jonah. 8",
       "reader_hash": "b32514bba0758ccec6e0560d365ed79147d38682b82234d96008876502d1f027"
     },
     {
       "scope": "1CH.8.33-40",
-      "original": "<reference osisRef=\"Mic.35\">Micah. 35</reference>",
+      "original": "<reference osisRef=\"Mic.35\">Micah.   35</reference>",
       "comparison": "Micah. 35",
       "reader_hash": "1a3c7b2dd5d8bd27b16a6cc3129d27960c9f2b46bd2263c24508844132c900f6"
     }
