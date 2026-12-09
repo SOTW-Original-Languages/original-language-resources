@@ -13,7 +13,7 @@ assert.ok(r.thresholds[0.2].after<0.2);
 assert.equal(detect({...input,protectedScope:true}).thresholds[0.2].status,'UNCERTAIN');
 assert.equal(detect({...input,osis:'Commentary first '+osis}).thresholds[0.2].status,'UNCERTAIN');
 assert.equal(detect({...input,projectionOverride:true}).thresholds[0.2].status,'UNCERTAIN');
-assert.equal(detect({...input,readerText:quote+' They rejoiced greatly in the presence of the king. '+prose}).thresholds[0.2].end>quote.length,true); // repeat risk remains for review, never acceptance
+assert.equal(detect({...input,readerText:quote+' They rejoiced greatly in the presence of the king. '+prose}).thresholds[0.2].status,'UNCERTAIN');
 assert.ok(similarity(['shewed','great'],['showed','great'])>0.5);
 assert.ok(similarity(['a','b','c'],['c','b','a'])<1);
 assert.equal(sentences('I. This is the exposition. More follows.').length,2);
