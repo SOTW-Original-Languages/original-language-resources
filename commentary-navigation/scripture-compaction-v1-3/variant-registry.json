@@ -1,0 +1,312 @@
+{
+  "schema_version": "0.2.0-pilot",
+  "status": "ISOLATED_CANDIDATE_TEST_ONLY",
+  "author": "matthew-henry",
+  "source_registry_sha256": "249811dea79d13475a16de439941ff74300d08cd05ded9a90d35a4e8d3067213",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "reference_commit": "bba00aeebafa96b9c02d2c8ddeb92c231ddec8e4",
+  "policy": "Directional exact token alternatives in complete numbered verses, not a source correction or release approval. New occurrences logged for review. No fuzzy acceptance.",
+  "variants": [
+    {
+      "id": "show_shew",
+      "henry": "show",
+      "kjv": "shew",
+      "category": "spelling",
+      "evidence_scopes": [
+        "1PE.2.4-12",
+        "DAN.10.10-21",
+        "PSA.9.1-10",
+        "PSA.16.8-11",
+        "COL.2.16-23",
+        "COL.2.13-15"
+      ]
+    },
+    {
+      "id": "showed_shewed",
+      "henry": "showed",
+      "kjv": "shewed",
+      "category": "spelling",
+      "evidence_scopes": [
+        "JHN.20.19-25",
+        "JDG.4.10-16"
+      ]
+    },
+    {
+      "id": "showest_shewest",
+      "henry": "showest",
+      "kjv": "shewest",
+      "category": "spelling",
+      "evidence_scopes": [
+        "2CH.6.12-42"
+      ]
+    },
+    {
+      "id": "heretic_heretick",
+      "henry": "heretic",
+      "kjv": "heretick",
+      "category": "spelling",
+      "evidence_scopes": [
+        "TIT.3.9-15"
+      ]
+    },
+    {
+      "id": "caterpillar_caterpiller",
+      "henry": "caterpillar",
+      "kjv": "caterpiller",
+      "category": "spelling",
+      "evidence_scopes": [
+        "JOL.1.1-7"
+      ]
+    },
+    {
+      "id": "caterpillars_caterpillers",
+      "henry": "caterpillars",
+      "kjv": "caterpillers",
+      "category": "spelling",
+      "evidence_scopes": [
+        "2CH.6.12-42"
+      ]
+    },
+    {
+      "id": "borne_born",
+      "henry": "borne",
+      "kjv": "born",
+      "category": "spelling",
+      "evidence_scopes": [
+        "GEN.21.9-13"
+      ]
+    },
+    {
+      "id": "first_begotten",
+      "henry": "first-begotten",
+      "kjv": "firstbegotten",
+      "category": "hyphenation",
+      "evidence_scopes": [
+        "HEB.1.4-14"
+      ]
+    },
+    {
+      "id": "ship_master",
+      "henry": "ship-master",
+      "kjv": "shipmaster",
+      "category": "hyphenation",
+      "evidence_scopes": [
+        "JON.1.4-10"
+      ]
+    },
+    {
+      "id": "like_minded",
+      "henry": "like-minded",
+      "kjv": "likeminded",
+      "category": "hyphenation",
+      "evidence_scopes": [
+        "ROM.15.5-6"
+      ]
+    },
+    {
+      "id": "ishbosheth",
+      "henry": "Ishbosheth",
+      "kjv": "Ish-bosheth",
+      "category": "proper_name_hyphenation",
+      "evidence_scopes": [
+        "2SA.3.7-21"
+      ]
+    },
+    {
+      "id": "bathsheba",
+      "henry": "Bathsheba",
+      "kjv": "Bath-sheba",
+      "category": "proper_name_hyphenation",
+      "evidence_scopes": [
+        "2SA.11.1-5"
+      ]
+    },
+    {
+      "id": "abiezer",
+      "henry": "Abiezer",
+      "kjv": "Abi-ezer",
+      "category": "proper_name_hyphenation",
+      "evidence_scopes": [
+        "1CH.27.1-15"
+      ]
+    },
+    {
+      "id": "malchishua",
+      "henry": "Malchishua",
+      "kjv": "Malchi-shua",
+      "category": "proper_name_hyphenation",
+      "evidence_scopes": [
+        "1CH.8.33-40"
+      ]
+    },
+    {
+      "id": "palmer_worm",
+      "henry": "palmer-worm",
+      "kjv": "palmerworm",
+      "category": "hyphenation",
+      "evidence_scopes": [
+        "JOL.1.1-7"
+      ]
+    },
+    {
+      "id": "canker_worm",
+      "henry": "canker-worm",
+      "kjv": "cankerworm",
+      "category": "hyphenation",
+      "evidence_scopes": [
+        "JOL.1.1-7"
+      ]
+    },
+    {
+      "id": "well_favoured",
+      "henry": "well-favoured",
+      "kjv": "wellfavoured",
+      "category": "hyphenation",
+      "evidence_scopes": [
+        "NAM.3.1-7"
+      ]
+    },
+    {
+      "id": "gazing_stock",
+      "henry": "gazing-stock",
+      "kjv": "gazingstock",
+      "category": "hyphenation",
+      "evidence_scopes": [
+        "NAM.3.1-7"
+      ]
+    },
+    {
+      "id": "stumbling_block",
+      "henry": "stumbling block",
+      "kjv": "stumblingblock",
+      "category": "word_spacing",
+      "evidence_scopes": [
+        "ISA.57.13-16"
+      ]
+    },
+    {
+      "id": "cannot",
+      "henry": "cannot",
+      "kjv": "can not",
+      "category": "word_spacing",
+      "evidence_scopes": [
+        "2TI.2.8-13"
+      ]
+    },
+    {
+      "id": "wherein",
+      "henry": "Wherein",
+      "kjv": "Where in",
+      "category": "word_spacing",
+      "evidence_scopes": [
+        "2TI.2.8-13"
+      ]
+    },
+    {
+      "id": "article_a_an",
+      "henry": "a",
+      "kjv": "an",
+      "category": "article_context_required",
+      "evidence_scopes": [
+        "JDG.9.22-49",
+        "1PE.2.4-12",
+        "JON.1.4-10",
+        "DAN.10.10-21",
+        "JOS.24.15-28",
+        "MIC.1.1-7",
+        "ECC.6.1-6",
+        "TIT.3.9-15",
+        "PSA.102.1-11",
+        "JOB.31.9-15",
+        "COL.2.16-23",
+        "1CH.8.33-40"
+      ]
+    },
+    {
+      "id": "lord_caps",
+      "henry": "Lord",
+      "kjv": "LORD",
+      "category": "divine_name_case_context_required",
+      "evidence_scopes": [
+        "2CH.6.12-42",
+        "ISA.63.15-19",
+        "PSA.9.1-10"
+      ]
+    },
+    {
+      "id": "mount_caps",
+      "henry": "Mount",
+      "kjv": "mount",
+      "category": "capitalization_context_required",
+      "evidence_scopes": [
+        "EXO.31.12-18"
+      ]
+    },
+    {
+      "id": "lords_spacing",
+      "henry": "LORD 's",
+      "kjv": "LORD's",
+      "category": "apostrophe_spacing_after_existing_small_caps_normalization",
+      "evidence_scopes": [
+        "PSA.22.22-31",
+        "OBA.1.17-21",
+        "DEU.10.12-22",
+        "HAG.1.12-15"
+      ]
+    },
+    {
+      "id": "but_brackets",
+      "henry": "(but)",
+      "kjv": "[but]",
+      "category": "supplied_word_punctuation_context_required",
+      "evidence_scopes": [
+        "1JN.2.20-27"
+      ]
+    }
+  ],
+  "article_following_words": [
+    "hold",
+    "holy",
+    "Hebrew",
+    "hand",
+    "heap",
+    "harlot",
+    "hundred",
+    "hearth",
+    "heinous",
+    "holyday",
+    "heretic"
+  ],
+  "range_exceptions": [
+    {
+      "scope": "JER.46.13-28",
+      "observed": [
+        12,
+        28
+      ],
+      "reader_hash": "0a5fdc6f39dbd6a3aa24c68e86732b04c7e35ba843f375012818f9e42072a547"
+    },
+    {
+      "scope": "JUD.1.8-15",
+      "observed": [
+        8,
+        14
+      ],
+      "reader_hash": "5fd2f9878c322bcde7ea4891949578d99e8cdb06fe5922bb1fcca626abe6d378"
+    }
+  ],
+  "markup_exceptions": [
+    {
+      "scope": "JON.1.4-10",
+      "original": "<reference osisRef=\"Jonah.8\">Jonah. 8</reference>",
+      "comparison": "Jonah. 8",
+      "reader_hash": "b32514bba0758ccec6e0560d365ed79147d38682b82234d96008876502d1f027"
+    },
+    {
+      "scope": "1CH.8.33-40",
+      "original": "<reference osisRef=\"Mic.35\">Micah. 35</reference>",
+      "comparison": "Micah. 35",
+      "reader_hash": "1a3c7b2dd5d8bd27b16a6cc3129d27960c9f2b46bd2263c24508844132c900f6"
+    }
+  ]
+}

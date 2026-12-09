@@ -1,11 +1,11 @@
-name: Henry Scripture compaction v1.2 final-verse pilot (isolated)
+name: Henry Scripture compaction v1.3 variant and long-entry pilot (isolated)
 on:
   workflow_dispatch:
 permissions:
   contents: read
 jobs:
   pilot:
-    if: github.ref == 'refs/heads/commentary-scripture-compaction-v1-2-pilot-2026-12-09'
+    if: github.ref == 'refs/heads/commentary-scripture-compaction-v1-3-pilot-2026-12-09'
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
@@ -15,10 +15,11 @@ jobs:
       - name: Verify package and tests
         run: |
           set -euo pipefail
-          cd commentary-navigation/scripture-compaction-v1-2/
+          cd commentary-navigation/scripture-compaction-v1-3/
           sha256sum -c SHA256SUMS.txt
-          node --check opening-scripture-v1-2.mjs
+          node --check opening-scripture-v1-3.mjs
           node --check run-pilot.mjs
+          (cd ../scripture-compaction-v1-2 && sha256sum -c SHA256SUMS.txt && node test-pilot.mjs)
           node test-pilot.mjs
       - name: Checkout pinned historical Henry and verse routes
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
@@ -48,8 +49,8 @@ jobs:
       - name: Larger pilot and restart
         run: |
           set -euo pipefail
-          SCRIPT=commentary-navigation/scripture-compaction-v1-2/run-pilot.mjs
-          OUT="$RUNNER_TEMP/henry-opening-scripture-v1-2.json"
+          SCRIPT=commentary-navigation/scripture-compaction-v1-3/run-pilot.mjs
+          OUT="$RUNNER_TEMP/henry-opening-scripture-v1-3.json"
           node "$SCRIPT" _pilot_inputs/historical _pilot_inputs/kjv "$OUT"
           sha256sum "$OUT"
           node "$SCRIPT" _pilot_inputs/historical _pilot_inputs/kjv "$OUT"

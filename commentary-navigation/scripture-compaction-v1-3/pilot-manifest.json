@@ -1,0 +1,4299 @@
+{
+  "version": 4,
+  "prior_run": 48343363203,
+  "prior_payload_sha256": "168d2b3aaa3be841a6087516396a77c0de658666a0f2d0e6e80c4cb807403d03",
+  "prior_selection_sha256": "715d219c57668b5ea7683bd4f4e742cebfd1038d0ac21af57c7d7e4845102d1d",
+  "cases": [
+    {
+      "id": "sword:mhc:EST.9.1-19:17:177897:15930",
+      "book": "EST",
+      "chapter": 9,
+      "path": "api/v3/snapshots/structured-esther-2026-11-06/authors/matthew-henry/EST/9.json",
+      "reader_hash": "0eab3593ea9059a52c67b4298a6f5b02fd169cfb4a145fbc41a8df0d1a00968f",
+      "sample": "frozen_v1_2",
+      "previous_sample": "v1_regression",
+      "owner_fixture": false,
+      "band": null,
+      "testament": null,
+      "signals": null,
+      "source_blob": "f70e0d30b8910b33398f68b0bd9892c469c48759",
+      "reference_blob": "427ae51fec4961ecc03a3fb7075d36ce8b2c4b3a",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 3078,
+        "slice_sha256": "0a649aefcfc975113bed1c43c5ccf21b151c1559a366531c883126a76493690e"
+      }
+    },
+    {
+      "id": "sword:mhc:EST.9.20-32:17:193827:16242",
+      "book": "EST",
+      "chapter": 9,
+      "path": "api/v3/snapshots/structured-esther-2026-11-06/authors/matthew-henry/EST/9.json",
+      "reader_hash": "4c0786909e8bef24dfaa92bc076ad6be7b31478a662680449b2492f7c4e7fa23",
+      "sample": "frozen_v1_2",
+      "previous_sample": "v1_regression",
+      "owner_fixture": false,
+      "band": null,
+      "testament": null,
+      "signals": null,
+      "source_blob": "f70e0d30b8910b33398f68b0bd9892c469c48759",
+      "reference_blob": "427ae51fec4961ecc03a3fb7075d36ce8b2c4b3a",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 34,
+        "end": 2392,
+        "slice_sha256": "7808572310798a6050b909ee0ac3463f1fb57a98b5c86c6c316ed8435aa3f479"
+      }
+    },
+    {
+      "id": "sword:mhc:2SA.14.21-27:10:467550:7138",
+      "book": "2SA",
+      "chapter": 14,
+      "path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/14.json",
+      "reader_hash": "07508da99cd24ef607fd57f322b6f95446f9c0b373a91fe038b6044fa675e020",
+      "sample": "frozen_v1_2",
+      "previous_sample": "v1_regression",
+      "owner_fixture": false,
+      "band": null,
+      "testament": null,
+      "signals": null,
+      "source_blob": "6fadaf0222b4c9e3607963833144b6c42ba15102",
+      "reference_blob": "d66756f9c14ae757f611044fef5212a01bb3dc31",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 1098,
+        "slice_sha256": "b20bd5ede736905df1c633e9f31b74f27dd22a6f96f0215d8d0beed14c7cfe21"
+      }
+    },
+    {
+      "id": "sword:mhc:ACT.12.1-4:5:1022010:12792",
+      "book": "ACT",
+      "chapter": 12,
+      "path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/12.json",
+      "reader_hash": "07aae9b35523326ddd3f5c71dbd62e046ac6eb026aa0fcb0a1fee51a6223f579",
+      "sample": "frozen_v1_2",
+      "previous_sample": "v1_regression",
+      "owner_fixture": false,
+      "band": null,
+      "testament": null,
+      "signals": null,
+      "source_blob": "33a9e4df53253293ae537a8d80b4b439dbf5f4eb",
+      "reference_blob": "9477302c0b3f3a607e76362f044640d0f15ea38d",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 452,
+        "slice_sha256": "c42d7b9b01d701751b2491802e1b0cfca1ac872cfa3a8a0b1e13bd2712d3c00e"
+      }
+    },
+    {
+      "id": "sword:mhc:ISA.25.6-8:23:977065:9101",
+      "book": "ISA",
+      "chapter": 25,
+      "path": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/matthew-henry/ISA/25.json",
+      "reader_hash": "c950ff59e1fe099e4e4ce15c2bf7e99bc849bb4177389302e8151c06df0444ab",
+      "sample": "frozen_v1_2",
+      "previous_sample": "v1_regression",
+      "owner_fixture": false,
+      "band": null,
+      "testament": null,
+      "signals": null,
+      "source_blob": "9c9079866dbf44d27c9d0ec9750400eb7749994d",
+      "reference_blob": "c027486a19adda8d45101ebf839359e0885c424d",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 43,
+        "end": 558,
+        "slice_sha256": "43da7271a4935748596e04b5e59a94aef0e4482a1dfb3230b3bd5b58c98463e0"
+      }
+    },
+    {
+      "id": "sword:mhc:JOB.31.9-15:18:1201369:10007",
+      "book": "JOB",
+      "chapter": 31,
+      "path": "api/v3/snapshots/structured-job-2026-11-06/authors/matthew-henry/JOB/31.json",
+      "reader_hash": "549a28432d372ad915534c95589053e78b8e6b1732c620d01a92f4ae1a4871ab",
+      "sample": "frozen_v1_2",
+      "previous_sample": "v1_regression",
+      "owner_fixture": false,
+      "band": null,
+      "testament": null,
+      "signals": null,
+      "source_blob": "a33f9a7f3e942061c2f52050daa79ca1527bb052",
+      "reference_blob": "cf9a2ee303afcf386be2fb0df5da00e283de6763",
+      "prior_classification": "UNCERTAIN",
+      "expected": null
+    },
+    {
+      "id": "sword:mhc:NUM.31.48-54:4:980697:5905",
+      "book": "NUM",
+      "chapter": 31,
+      "path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/31.json",
+      "reader_hash": "949a544e8e88df1838a3123c4242e723fcfccb784a7b8da0ab73bed57ffaefa8",
+      "sample": "frozen_v1_2",
+      "previous_sample": "v1_regression",
+      "owner_fixture": false,
+      "band": null,
+      "testament": null,
+      "signals": null,
+      "source_blob": "014b216709fae716717bc0dab5036ad4dd489519",
+      "reference_blob": "68e3f2f197939ccef1f376dfb0aed6a9273dec76",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 1034,
+        "slice_sha256": "2063968ca7a06209307fde0fa6e30a5c5c735a5090834b4a633bc839431e2798"
+      }
+    },
+    {
+      "id": "sword:mhc:PRO.15.12-12:20:619433:1251",
+      "book": "PRO",
+      "chapter": 15,
+      "path": "api/v3/snapshots/structured-proverbs-2026-11-07/authors/matthew-henry/PRO/15.json",
+      "reader_hash": "1a578b845938d5215ac9fc2f4746948cd0818cc2d82f087f887b1c1dfe5e27d7",
+      "sample": "frozen_v1_2",
+      "previous_sample": "v1_regression",
+      "owner_fixture": false,
+      "band": null,
+      "testament": null,
+      "signals": null,
+      "source_blob": "5c5db45ac0f187f9cbb8c74305475c83a1dda937",
+      "reference_blob": "f11e0d2271f846ba447a23e4a657f044b568a525",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 81,
+        "slice_sha256": "f0cac481ee1f01c855bf2b4d7247380c29184df72ee56a5756573c2be9fda1d5"
+      }
+    },
+    {
+      "id": "sword:mhc:PRO.19.21-21:20:799975:1860",
+      "book": "PRO",
+      "chapter": 19,
+      "path": "api/v3/snapshots/structured-proverbs-2026-11-07/authors/matthew-henry/PRO/19.json",
+      "reader_hash": "076fc1bcbb4eedafa240ed100521c81dd1fd1e29937907e61383a573166eebf2",
+      "sample": "frozen_v1_2",
+      "previous_sample": "v1_regression",
+      "owner_fixture": false,
+      "band": null,
+      "testament": null,
+      "signals": null,
+      "source_blob": "f39098de9cdb882d746aaa74124a7caeb204b80d",
+      "reference_blob": "49a72b62d994803f14c696660a74964590a7f25d",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 100,
+        "slice_sha256": "9249344c1c832824637105bc87a7f51a2e705d7ce0ecc3bba5f08e8dbd0ec0dd"
+      }
+    },
+    {
+      "id": "sword:mhc:PRO.22.6-6:20:908510:1940",
+      "book": "PRO",
+      "chapter": 22,
+      "path": "api/v3/snapshots/structured-proverbs-2026-11-07/authors/matthew-henry/PRO/22.json",
+      "reader_hash": "10facbc5ec5214b931dde1eb427cf2bb816000aae6473f13693a9e220943c9d5",
+      "sample": "frozen_v1_2",
+      "previous_sample": "v1_regression",
+      "owner_fixture": false,
+      "band": null,
+      "testament": null,
+      "signals": null,
+      "source_blob": "de19d48bdec428d4d6af0c457b59b9dfe7567419",
+      "reference_blob": "32b1b9ef39674221ad28d7dbc7efa4b080c1b852",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 91,
+        "slice_sha256": "b821bec300f989329093e1a80eb602307c156611f906e64a2a9e551e54a9808c"
+      }
+    },
+    {
+      "id": "sword:mhc:PRO.27.2-2:20:1119323:1071",
+      "book": "PRO",
+      "chapter": 27,
+      "path": "api/v3/snapshots/structured-proverbs-2026-11-07/authors/matthew-henry/PRO/27.json",
+      "reader_hash": "4782d0c3b70b4794258392d4b8f1c25ccf83505fa345f0ed7eaa4ab31e9614d2",
+      "sample": "frozen_v1_2",
+      "previous_sample": "v1_regression",
+      "owner_fixture": false,
+      "band": null,
+      "testament": null,
+      "signals": null,
+      "source_blob": "f8e6d392292c2d5a563e12dd251e0d112b4bc017",
+      "reference_blob": "1bfc0ab5f409ff6778776454a7d1cd2b9af5269e",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 91,
+        "slice_sha256": "b71f88c374d753428fda772a0a9303df0a18660b901731057ad1eb32aad8f39a"
+      }
+    },
+    {
+      "id": "sword:mhc:ZEC.3.8-10:38:103965:11673",
+      "book": "ZEC",
+      "chapter": 3,
+      "path": "api/v3/snapshots/structured-zechariah-2026-11-11/authors/matthew-henry/ZEC/3.json",
+      "reader_hash": "8d43d384512a87b5ec264654de6312cc979bee251069eb882a37082b373825cb",
+      "sample": "frozen_v1_2",
+      "previous_sample": "v1_regression",
+      "owner_fixture": false,
+      "band": null,
+      "testament": null,
+      "signals": null,
+      "source_blob": "08b75bf3201561e74f5d60d84907b1c17bee8235",
+      "reference_blob": "442b5b2822cdf557cd7db9836f747fd218743aab",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 73,
+        "end": 573,
+        "slice_sha256": "3f2115ad07c834b0b8ccee002e341235cacc14d70fbc4ba0749ad34dcaceb91e"
+      }
+    },
+    {
+      "id": "sword:mhc:GEN.38.1-11:1:1506846:6225",
+      "book": "GEN",
+      "chapter": 38,
+      "path": "api/v3/snapshots/structured-genesis-2026-11-03/authors/matthew-henry/GEN/38.json",
+      "reader_hash": "63cc5d3c830aad7d69fe11e4144c19a7144fe374b3987d99bb570e157550c518",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": false
+      },
+      "source_blob": "9b0c7d652bf42639014512d7c251940cf1142bbc",
+      "reference_blob": "2801724683c1e0017f000145092d870460b5cdaf",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 37,
+        "end": 1310,
+        "slice_sha256": "266bf8e4700076c26f9b1ed72d0a9ead48543c7d45da21d9a1b7546c66533740"
+      }
+    },
+    {
+      "id": "sword:mhc:EXO.8.16-19:2:224033:4286",
+      "book": "EXO",
+      "chapter": 8,
+      "path": "api/v3/snapshots/structured-exodus-2026-11-03/authors/matthew-henry/EXO/8.json",
+      "reader_hash": "823b5441c9fe9320146dafeb1069d8ab83c6249e977a0d174e5487933c5c18e4",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": false
+      },
+      "source_blob": "a860c20cd997b8d8e56802b20d68198ba164d3b8",
+      "reference_blob": "9d2746a38a69e7bfaa4c43021d05f17d8fd364bf",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 665,
+        "slice_sha256": "97d105be4814ca3e37b51e5534d07affff734170bbfa6517c54c955995fd3813"
+      }
+    },
+    {
+      "id": "sword:mhc:LEV.10.12-20:3:238349:10900",
+      "book": "LEV",
+      "chapter": 10,
+      "path": "api/v3/snapshots/structured-leviticus-2026-11-03/authors/matthew-henry/LEV/10.json",
+      "reader_hash": "9e4135b7bc09dfe78fd7659ac8f4c1cb8671da17ed7a6d25aa7f101ae3c44caf",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": false
+      },
+      "source_blob": "a4f9e635dae51d6c2e5ad14985045a4f39eb1c6d",
+      "reference_blob": "dbac3aee6a029da2083b9c0c6778fbf743502b8c",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 55,
+        "end": 1765,
+        "slice_sha256": "8e50e1b0dc4d33bb329fb9c758f88d7db9c0babb534021ec3b2b3290cac98fb6"
+      }
+    },
+    {
+      "id": "sword:mhc:NUM.27.1-11:4:877650:9873",
+      "book": "NUM",
+      "chapter": 27,
+      "path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/27.json",
+      "reader_hash": "d50a5b80359cde65bcffe8a0b17a55bee27317a00483caad82cc04fa55a38e73",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": true
+      },
+      "source_blob": "f5b330ed285a426e21687500d5bb639315af89f8",
+      "reference_blob": "70977fb6734d59d301cfb6c53e0d31e0e258690d",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 1661,
+        "slice_sha256": "bac93e4b5c4f42bb2aec8f892cc9beb45dacd222135c42183c8b489b973fc151"
+      }
+    },
+    {
+      "id": "sword:mhc:DEU.19.1-13:5:517560:12647",
+      "book": "DEU",
+      "chapter": 19,
+      "path": "api/v3/snapshots/structured-deuteronomy-2026-11-04/authors/matthew-henry/DEU/19.json",
+      "reader_hash": "cb36fb535c172dab0a2f27586f2a9df6f1691260094a7a5bf2e3425840087878",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": true
+      },
+      "source_blob": "d08830854903c1aa411761a382ae72170404bcb3",
+      "reference_blob": "339793f0b6dcc538903e56389310e8b283f0ff1b",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 2086,
+        "slice_sha256": "900abd389e933c58f3cfcb2e4e960ee671719aaa0506dd6080de7e2ee951a4c8"
+      }
+    },
+    {
+      "id": "sword:mhc:JOS.17.7-13:6:593158:4022",
+      "book": "JOS",
+      "chapter": 17,
+      "path": "api/v3/snapshots/structured-joshua-2026-11-04/authors/matthew-henry/JOS/17.json",
+      "reader_hash": "e0fc5126ee7bdf0ab617a57e39d18fb67fe37f1fd30de09b6fa20292da03d520",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "fccdb4d87352e8a4f2ed2fd0c5d4fefe2e9344f6",
+      "reference_blob": "bca72dc880a24dff8ffdc7f43fdd0421c8432346",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 1253,
+        "slice_sha256": "49ff37c3d4cbc37a8296501e2ef8032fe359fab0b656ab84e5a63c001594427b"
+      }
+    },
+    {
+      "id": "sword:mhc:JDG.9.22-49:7:398106:26035",
+      "book": "JDG",
+      "chapter": 9,
+      "path": "api/v3/snapshots/structured-judges-2026-11-05/authors/matthew-henry/JDG/9.json",
+      "reader_hash": "085b4b5d61175b2a4c5253a742c91c865bbc1a2742ba3ae7bd780d358f0f83aa",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "cdf48d86bdf1330e06272e91f825b1be6167949d",
+      "reference_blob": "7aa866316ae2b2fb0f578c0545505347a7493c39",
+      "prior_classification": "UNCERTAIN",
+      "expected": null
+    },
+    {
+      "id": "sword:mhc:RUT.2.1-3:8:57101:8342",
+      "book": "RUT",
+      "chapter": 2,
+      "path": "api/v3/snapshots/structured-ruth-2026-11-05/authors/matthew-henry/RUT/2.json",
+      "reader_hash": "d7def4e95d7d1e1c6074db90709f947f57ef3c51ff2bc6b4bc843cfeef3ef152",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "f63c6e0c31930a0962d8cc3bae4a6664d92cab4c",
+      "reference_blob": "38bd4abf0ebb4c5ccc70c396dd556b8d00438d9b",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 42,
+        "end": 514,
+        "slice_sha256": "3b2a5da02adf027798f5b70cad2405569e99ff54a4275b947845bb085c6afe20"
+      }
+    },
+    {
+      "id": "sword:mhc:1SA.18.1-5:9:692607:7025",
+      "book": "1SA",
+      "chapter": 18,
+      "path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/18.json",
+      "reader_hash": "65938c6d41c79d36e764ecd295a4d24952f259222dd91b30cca07174416dbfdc",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": true
+      },
+      "source_blob": "c6017173484d482e16ebac9a55778489d455375b",
+      "reference_blob": "c28b65369bb4663550b9017d55828ee74dcbff3f",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 703,
+        "slice_sha256": "ca196ac756a08761adeff2ea69597e1875944084e87bdfe1b14882e971cee71e"
+      }
+    },
+    {
+      "id": "sword:mhc:2SA.11.1-5:10:323059:8313",
+      "book": "2SA",
+      "chapter": 11,
+      "path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/11.json",
+      "reader_hash": "f955aa72eb7028e34217ae8271cd9f243fd5ed2117179144e8ee4fc1cf17dbda",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": true
+      },
+      "source_blob": "4432e95c14b99b0548cc4cc319d8a76496ff443f",
+      "reference_blob": "471c08540d0b271bf12e39e0c1b32c04934cabcf",
+      "prior_classification": "UNCERTAIN",
+      "expected": null
+    },
+    {
+      "id": "sword:mhc:1KI.6.1-10:11:190693:8980",
+      "book": "1KI",
+      "chapter": 6,
+      "path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/6.json",
+      "reader_hash": "4c0ffff6588d291415de32c2c364f5afd6ebdb14a90b076eace0103e5632199b",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": false
+      },
+      "source_blob": "22c1d30bc6193e772989c57e18e1c42acfd55910",
+      "reference_blob": "f2ceaa838293494c951f0c1b5850b2dfe47ca9b1",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 42,
+        "end": 1764,
+        "slice_sha256": "a0b7d98b370a61ff01309bca7e53f1414b32a7e0cde1b2c5d477188b214f881a"
+      }
+    },
+    {
+      "id": "sword:mhc:2KI.14.8-14:12:468969:7830",
+      "book": "2KI",
+      "chapter": 14,
+      "path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/14.json",
+      "reader_hash": "58c30613e8df0b7c9f22c3f2910d965d309016d4618f234ff6ea86beed2f89b5",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": false
+      },
+      "source_blob": "cdc37c4ca77334b7bc3fc933d37c905afa606d7a",
+      "reference_blob": "fed1dce72c91cc6482feaa7d17a8fb4855f8bed3",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 1313,
+        "slice_sha256": "15d32ec3496f39d60bafc214a64378cfe366f5881971324e0bcb04adf6a47ba5"
+      }
+    },
+    {
+      "id": "sword:mhc:1CH.27.1-15:13:444829:7315",
+      "book": "1CH",
+      "chapter": 27,
+      "path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/27.json",
+      "reader_hash": "7abb0615b885db67441c4a9dbfd4cc4de6eb1342face771eaf7ca12ca255ff39",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "0c2fd4a36f986c6157fe5e84736833b3ba21658d",
+      "reference_blob": "538c7f094e4b30ab820daa2c8bfd5c291085a104",
+      "prior_classification": "UNCERTAIN",
+      "expected": null
+    },
+    {
+      "id": "sword:mhc:2CH.33.1-10:14:662499:5093",
+      "book": "2CH",
+      "chapter": 33,
+      "path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/33.json",
+      "reader_hash": "21ff33da815a4958390cf1266ac72ea0584a6df2780c2323dd46f71fa15be353",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": false
+      },
+      "source_blob": "8c6d756f3bb7d977728bfd5f56e32908e6a98d00",
+      "reference_blob": "41a4c9d1c15147bc961c2c5245410a023fd6ca3c",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 39,
+        "end": 1739,
+        "slice_sha256": "75139cc6f32cb23efa81f663bdf0d1e0bf4447471511275b1954357bcc903508"
+      }
+    },
+    {
+      "id": "sword:mhc:EZR.5.3-17:15:107393:12467",
+      "book": "EZR",
+      "chapter": 5,
+      "path": "api/v3/snapshots/structured-ezra-2026-11-06/authors/matthew-henry/EZR/5.json",
+      "reader_hash": "e5f788b0486802326d0b5f284cf3f9c556b57f5462ef05f1581b13890a28f76d",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "ddfe8e209cbcaf806e9be767733dd0c71509c567",
+      "reference_blob": "e1d52de21dd517a30f99e40d61345368a1cb385b",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 46,
+        "end": 2798,
+        "slice_sha256": "b94406250e0f54624f847b9f37287aa50a8c40ba5036657f752f6f6e7f7730a0"
+      }
+    },
+    {
+      "id": "sword:mhc:NEH.13.10-14:16:325422:7940",
+      "book": "NEH",
+      "chapter": 13,
+      "path": "api/v3/snapshots/structured-nehemiah-2026-11-06/authors/matthew-henry/NEH/13.json",
+      "reader_hash": "af3d18296ed6d6fdd24a5cf0166ef2ebf952a62f72a0230474183604258222d2",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "24d6557e5a966b7a6df74a2b65ca9753c79e0935",
+      "reference_blob": "b933574f34a4b9bf1b1788c1970d2e92377b94f5",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 32,
+        "end": 852,
+        "slice_sha256": "14c76652993733b0a8a97d69c101ca2427dae2f71ad586f8dd76e7e97d9906cb"
+      }
+    },
+    {
+      "id": "sword:mhc:EST.6.4-11:17:120186:8739",
+      "book": "EST",
+      "chapter": 6,
+      "path": "api/v3/snapshots/structured-esther-2026-11-06/authors/matthew-henry/EST/6.json",
+      "reader_hash": "4fe1d65a806182b202cd25d592b0449dbed72b79714c0fbd9be7b79dfd978ff3",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "772ad3b333283f2f54380bea28a98f7e57a8e69c",
+      "reference_blob": "ea2b6d7315dabe4274f1bae33c01e03edc50d0c9",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 48,
+        "end": 1562,
+        "slice_sha256": "2b4dd7b9d82510ccb181f634c90c8b800e6320f168f4687a9fc93592021b2767"
+      }
+    },
+    {
+      "id": "sword:mhc:JOB.18.1-4:18:730707:6700",
+      "book": "JOB",
+      "chapter": 18,
+      "path": "api/v3/snapshots/structured-job-2026-11-06/authors/matthew-henry/JOB/18.json",
+      "reader_hash": "929bd6f9703a1fb9d48e1f072ca60822a10a3460e0df7b7856c43e8a268a90a6",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": true
+      },
+      "source_blob": "049eda9d9511f7e09695e6101e7de0b6f55048f9",
+      "reference_blob": "e5b2f01f06b5ee97d07a3554572f339fff748728",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 323,
+        "slice_sha256": "3035d1e33a9181de39c5e294a4602a3e3e328723794b702c235f8b1729728d7d"
+      }
+    },
+    {
+      "id": "sword:mhc:PSA.29.1-11:19:721333:18047",
+      "book": "PSA",
+      "chapter": 29,
+      "path": "api/v3/snapshots/structured-psalms-2026-11-07/authors/matthew-henry/PSA/29.json",
+      "reader_hash": "bf75cef8e2bcf9bd6aa825c7d0970dadd6bf0fc655d8508270254ee326b85e3d",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": true
+      },
+      "source_blob": "302e31520f526e6ebea8ef5ca7d8bb3b069b4d85",
+      "reference_blob": "55373605922f2ff283714044c8684d1ce7c04424",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 966,
+        "slice_sha256": "5b9a8d16a4614ea65d25605bd4cf2175e79712b4157db4e754ed6af443a1f59d"
+      }
+    },
+    {
+      "id": "sword:mhc:PRO.25.28-28:20:1075926:1481",
+      "book": "PRO",
+      "chapter": 25,
+      "path": "api/v3/snapshots/structured-proverbs-2026-11-07/authors/matthew-henry/PRO/25.json",
+      "reader_hash": "52137dee2d33a6a6f13751e6c10f4cdbf5559cc5aacca352a1183a0263455213",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "short",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": true,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "156eddd28db11bbbbf99c39afcbb569499dee0cd",
+      "reference_blob": "7382289ec97e6a37dd61e2bc203647cb0c131fa0",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 98,
+        "slice_sha256": "3b990a9094deda31e99c045887e01472f01001ba5eb7c685bfb293a552235987"
+      }
+    },
+    {
+      "id": "sword:mhc:ECC.6.1-6:21:239147:14204",
+      "book": "ECC",
+      "chapter": 6,
+      "path": "api/v3/snapshots/structured-ecclesiastes-2026-11-08/authors/matthew-henry/ECC/6.json",
+      "reader_hash": "a9ad2855f3fd391d3f896ca7b562ba21296926aaa22fa67f217316fd8a64633b",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "6f33efe52596523df37813993b7a5a9046f8be29",
+      "reference_blob": "e93121fb9ddea1ca70f361632be19a7a474ae7d6",
+      "prior_classification": "UNCERTAIN",
+      "expected": null
+    },
+    {
+      "id": "sword:mhc:SNG.8.5-7:22:331608:13367",
+      "book": "SNG",
+      "chapter": 8,
+      "path": "api/v3/snapshots/structured-song-of-solomon-2026-11-08/authors/matthew-henry/SNG/8.json",
+      "reader_hash": "c07843ca787e556081e9dad540513cfd5f9cba1475caa866c92b6d0ab5240f15",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "a012000934028757861b81e6cab8d7a585968490",
+      "reference_blob": "55ddccf524931229fe7bde0098527f5190a2dfc3",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 69,
+        "end": 619,
+        "slice_sha256": "940971fc5b152a5c602c4be0b63c5cc9e412b31b57bf4bd09ba1801bc037c65b"
+      }
+    },
+    {
+      "id": "sword:mhc:ISA.24.13-15:23:943422:5860",
+      "book": "ISA",
+      "chapter": 24,
+      "path": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/matthew-henry/ISA/24.json",
+      "reader_hash": "954bdab4cc83ed459da2f02be3712e61cd4060816dbcaff1ac30901463574e37",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": false
+      },
+      "source_blob": "0264efde086f8a1ac0bc87941a8a242f06f00847",
+      "reference_blob": "b00bcf7a86bf71b8b327862810ca0185136a2aec",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 31,
+        "end": 427,
+        "slice_sha256": "440fe4f363733522075c1145cd171bd5be396c06d75d7906d0cb5881aaea91ae"
+      }
+    },
+    {
+      "id": "sword:mhc:JER.4.19-31:24:222251:24379",
+      "book": "JER",
+      "chapter": 4,
+      "path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/4.json",
+      "reader_hash": "527a47f0f8da1c1a0223558a713b0beddb25ca669c7a8faeba495fac358fd460",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": false
+      },
+      "source_blob": "08f0cad641c913f81d57591bb53016374b1643ba",
+      "reference_blob": "5cf379b42fa2cfa51b559b937708ad9e39578526",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 36,
+        "end": 2041,
+        "slice_sha256": "9f2e23e089611630e3b5e74b8f391c3c490e099c1f779bf5ce2c5180aeceba72"
+      }
+    },
+    {
+      "id": "sword:mhc:LAM.4.13-20:25:198476:13567",
+      "book": "LAM",
+      "chapter": 4,
+      "path": "api/v3/snapshots/structured-lamentations-2026-11-10/authors/matthew-henry/LAM/4.json",
+      "reader_hash": "240671a9ef14c5f15d18296fb35a8c4fff711035def5a6eea07f769f6c770f68",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": false
+      },
+      "source_blob": "6853e8c393decb0fe552e5b399c5a4bdeb64a368",
+      "reference_blob": "6b224e75319a861b24d4c6ed392d69385b3aa5f5",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 44,
+        "end": 1165,
+        "slice_sha256": "2006b0e8c50d93d927ff4f2ec56778d7f6a24823ca62605af7d3621aa842cad6"
+      }
+    },
+    {
+      "id": "sword:mhc:EZK.39.23-29:26:1632376:9121",
+      "book": "EZK",
+      "chapter": 39,
+      "path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/39.json",
+      "reader_hash": "0ecb3755ac0f74bb23097d37b9cb4cb362f4e33480a4f5e42a17ba28251c3cf6",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": false
+      },
+      "source_blob": "868903b4519fad449df36711c5081db5ee527206",
+      "reference_blob": "f89931ba46d763ca968ebd52e341fc10974352ec",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 40,
+        "end": 1238,
+        "slice_sha256": "be7e32141c5bfac4a46c3996b11ac958b021ffcd9c77828f563bf7c4b30d6901"
+      }
+    },
+    {
+      "id": "sword:mhc:DAN.4.28-33:27:230832:8685",
+      "book": "DAN",
+      "chapter": 4,
+      "path": "api/v3/snapshots/structured-daniel-2026-11-11/authors/matthew-henry/DAN/4.json",
+      "reader_hash": "2104e84e7f816a5ebcbbe37017181ed9d00f4458cc2b67810e8ffee58ce9cada",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "85cd1a2849e734136652825e812781712b97bc89",
+      "reference_blob": "5765bede0a2dd2defdb5a367127c3880b10d9a36",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 50,
+        "end": 1026,
+        "slice_sha256": "8ff9c4cd4ca986dc709f322c27a7dc68e0328476580194a1681a39ee44ba9473"
+      }
+    },
+    {
+      "id": "sword:mhc:HOS.10.1-8:28:418279:17102",
+      "book": "HOS",
+      "chapter": 10,
+      "path": "api/v3/snapshots/structured-hosea-2026-11-11/authors/matthew-henry/HOS/10.json",
+      "reader_hash": "c87a127f3d81ab9fa6d0953ea079504321132ee2718b977222546eee6d16d997",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": false
+      },
+      "source_blob": "c082640e9b55928805166866627edf09904e1a63",
+      "reference_blob": "5a9537d85bb9ec51763ff1644bd3fada0550024e",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 62,
+        "end": 1264,
+        "slice_sha256": "c2f281f3d0718e6cf45a37cbe751b9b2ecc6dd18d942449759ddd8265cbed7c9"
+      }
+    },
+    {
+      "id": "sword:mhc:JOL.1.1-7:29:230:14011",
+      "book": "JOL",
+      "chapter": 1,
+      "path": "api/v3/snapshots/structured-joel-2026-11-11/authors/matthew-henry/JOL/1.json",
+      "reader_hash": "f00b1bd2aa622a61c95bdb3ff335eab5129aab56132e54663c762524e1999db4",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": true
+      },
+      "source_blob": "3c641eae2ac67a71ed17c5d3f262cbde923a3ad4",
+      "reference_blob": "81e90ed28cc3488207bec84ea4c81a237a8116c1",
+      "prior_classification": "UNCERTAIN",
+      "expected": null
+    },
+    {
+      "id": "sword:mhc:AMO.9.1-10:30:287388:22388",
+      "book": "AMO",
+      "chapter": 9,
+      "path": "api/v3/snapshots/structured-amos-2026-11-11/authors/matthew-henry/AMO/9.json",
+      "reader_hash": "d2c45c049b662e39e871213374df1c6585e66c63da12dd50b1562a24fff74928",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": false
+      },
+      "source_blob": "5d72c2cecdfe539699432f4beff10219a33f64a6",
+      "reference_blob": "2dc93d72f3a0fad64df80406d452770323e83e48",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 50,
+        "end": 1960,
+        "slice_sha256": "90bf1fdf85d5c092b4dcb8ed8d123aaa6c710b3105e2e67505e220dcd040b965"
+      }
+    },
+    {
+      "id": "sword:mhc:OBA.1.17-21:31:39372:15389",
+      "book": "OBA",
+      "chapter": 1,
+      "path": "api/v3/snapshots/structured-obadiah-2026-11-11/authors/matthew-henry/OBA/1.json",
+      "reader_hash": "2fc49c924ce050fb96ac8399423a6f4691f0fb852ec2325347d077af7213590c",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": false
+      },
+      "source_blob": "c340603b7f9f821d0d0da1279d287e9a08335f1c",
+      "reference_blob": "68825471016b787aa8eb02d32f9389002a0da19b",
+      "prior_classification": "UNCERTAIN",
+      "expected": null
+    },
+    {
+      "id": "sword:mhc:JON.1.4-10:32:12751:23455",
+      "book": "JON",
+      "chapter": 1,
+      "path": "api/v3/snapshots/structured-jonah-2026-11-11/authors/matthew-henry/JON/1.json",
+      "reader_hash": "b32514bba0758ccec6e0560d365ed79147d38682b82234d96008876502d1f027",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": false
+      },
+      "source_blob": "4818e811a59a227aa5ad167b7a7ed800be28d6f9",
+      "reference_blob": "acef8d4749cb735e0e0b096759540cdcae54bc77",
+      "prior_classification": "UNCERTAIN",
+      "expected": null
+    },
+    {
+      "id": "sword:mhc:MIC.2.6-11:33:46740:17984",
+      "book": "MIC",
+      "chapter": 2,
+      "path": "api/v3/snapshots/structured-micah-2026-11-11/authors/matthew-henry/MIC/2.json",
+      "reader_hash": "721ded94c33c3bb2d31043dec6966dacb11a03d8129691e111b1349ed621cf9b",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": false
+      },
+      "source_blob": "a6af85276710dd6105034defae87ce4c564cbf4e",
+      "reference_blob": "de677b71e2ae8f3d6187aac485a13faadf4fd9ca",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 91,
+        "end": 929,
+        "slice_sha256": "12b4eddcae673213dbe02784cf8208421d0b12ec3b0e13e370a5b0934a1d0ac6"
+      }
+    },
+    {
+      "id": "sword:mhc:NAM.3.1-7:34:58106:9160",
+      "book": "NAM",
+      "chapter": 3,
+      "path": "api/v3/snapshots/structured-nahum-2026-11-11/authors/matthew-henry/NAM/3.json",
+      "reader_hash": "782a071d55aa1c37a304dfca237904d353ffe5533875b3449bb73c02623c8e28",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": false
+      },
+      "source_blob": "bfb24cdd6c044bcfdb3b5932fb9d1b2c5c9e5f3d",
+      "reference_blob": "be6c4b8464c8a2843e24613986b31d2bb9080fc2",
+      "prior_classification": "UNCERTAIN",
+      "expected": null
+    },
+    {
+      "id": "sword:mhc:HAB.2.5-14:35:59073:20695",
+      "book": "HAB",
+      "chapter": 2,
+      "path": "api/v3/snapshots/structured-habakkuk-2026-11-11/authors/matthew-henry/HAB/2.json",
+      "reader_hash": "f469b46c373a4387b6cbabf69c094a472f7a7a16bcff78edbccf8b146880cdab",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": false
+      },
+      "source_blob": "7273fdc4f56ec242ff8e426d0f928dff5883fd9d",
+      "reference_blob": "c0d0fe06a4e84d4ac948e6e96def8744db42b404",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 67,
+        "end": 1503,
+        "slice_sha256": "ef487c360780d0f5fdedf5804ac5fdc7186baaf967d3cba0476fd170f73cd582"
+      }
+    },
+    {
+      "id": "sword:mhc:ZEP.3.1-7:36:72687:12993",
+      "book": "ZEP",
+      "chapter": 3,
+      "path": "api/v3/snapshots/structured-zephaniah-2026-11-11/authors/matthew-henry/ZEP/3.json",
+      "reader_hash": "0810535b313f048a71302e2736dd9b6ffebcfb9177a4363f06dadca6bcef75eb",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": false
+      },
+      "source_blob": "abe71b78286541006df1c0db6de5ac8f899a09f3",
+      "reference_blob": "b0f8f2a023939c02464a96f00e062d9421f43abc",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 42,
+        "end": 1012,
+        "slice_sha256": "e75036160f8816793fe2ff0ad1977628481ba3879d4f33f87989962f47ba8c98"
+      }
+    },
+    {
+      "id": "sword:mhc:HAG.1.12-15:37:28384:8517",
+      "book": "HAG",
+      "chapter": 1,
+      "path": "api/v3/snapshots/structured-haggai-2026-11-11/authors/matthew-henry/HAG/1.json",
+      "reader_hash": "da7233546070daa7dbdccfbecfacdd28a2b25d0b6220a4084d4aaefd46d1abff",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": false
+      },
+      "source_blob": "aa21c21c90db60b191e58d28981ccb90d08608fc",
+      "reference_blob": "710c8e8e0f8ee7a3baee379b52984dfb02bfed5f",
+      "prior_classification": "UNCERTAIN",
+      "expected": null
+    },
+    {
+      "id": "sword:mhc:ZEC.13.7-9:38:468998:9589",
+      "book": "ZEC",
+      "chapter": 13,
+      "path": "api/v3/snapshots/structured-zechariah-2026-11-11/authors/matthew-henry/ZEC/13.json",
+      "reader_hash": "d7c455a6e7ab71dcda79b57fb0a032b9e6dad6f2e239078a589b932d501fcffa",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": false
+      },
+      "source_blob": "76b7e9912f63b52aae78b496ea0bc5ea44855822",
+      "reference_blob": "61eb4aff107e65d61f49f94388bdbbd4b403a2cd",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 46,
+        "end": 649,
+        "slice_sha256": "8d6e333db2bcb1183912f2025b650d27a34788716ee90ce22ae2d68843b194c0"
+      }
+    },
+    {
+      "id": "sword:mhc:MAL.4.1-3:39:184224:19550",
+      "book": "MAL",
+      "chapter": 4,
+      "path": "api/v3/snapshots/structured-malachi-2026-11-11/authors/matthew-henry/MAL/4.json",
+      "reader_hash": "ef8e8fa8ccb1ea5b71b8f7d6c39c11f8640cd073a66778b5a5d16d760e76778c",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": true
+      },
+      "source_blob": "73fb5ae5799fd8215c7c62baab5efe4cf5fbc2b7",
+      "reference_blob": "adb909826795fe05946dcf2cf14609e92a0f2c41",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 550,
+        "slice_sha256": "488e53f7ef819c9065fd61f706ddb7b18614d657a148760d85c266fc37f80f0c"
+      }
+    },
+    {
+      "id": "sword:mhc:MAT.27.1-10:1:2996063:32826",
+      "book": "MAT",
+      "chapter": 27,
+      "path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/27.json",
+      "reader_hash": "285ce8eb72f4107f6de6bedbd7c6541d163a42ad5a809424a802bf6685e056be",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "NT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": true
+      },
+      "source_blob": "b9eb45ad8493c6f89ffac6e79ce1c65793a977ab",
+      "reference_blob": "87cd00d51048eff95659255a503ea74c1e9ee9f5",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 1179,
+        "slice_sha256": "f4439993084208c3fb2852c95e26b0f7be08a5235e7b8494ef9f286383fdbd1c"
+      }
+    },
+    {
+      "id": "sword:mhc:MRK.10.1-12:2:486073:10290",
+      "book": "MRK",
+      "chapter": 10,
+      "path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/10.json",
+      "reader_hash": "471422602e926ce2b07e6c5f1d6882819ab0d35f6f6602f32ca9bb0c13bc7ce8",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "NT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": true
+      },
+      "source_blob": "22ecc93f4590e4088aa5431cc36202d0b95a0f43",
+      "reference_blob": "ee4157bbd8c78d52f512130a7821c168afc56121",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 1120,
+        "slice_sha256": "71a836bc4e7f0f5b7a2e1d5432e484e8dae39c6bc86c2d6dc36b4da0f26eaef1"
+      }
+    },
+    {
+      "id": "sword:mhc:LUK.9.28-36:3:717857:13968",
+      "book": "LUK",
+      "chapter": 9,
+      "path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/9.json",
+      "reader_hash": "c1bae1c63f705f57b06ceb453c95d8cabd66633945331142353292500d5d9fc5",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "NT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "6b9c36911ace9419ec288a674db0331510312c01",
+      "reference_blob": "73cec85dfba9b40802b4dd94feac1d00ee332f83",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 21,
+        "end": 1152,
+        "slice_sha256": "0ebf4a57760eb7c992fc7bc565ec6e912f32eb3c9da5e32b44bb165f0fd2b2b4"
+      }
+    },
+    {
+      "id": "sword:mhc:JHN.20.19-25:4:2683339:31905",
+      "book": "JHN",
+      "chapter": 20,
+      "path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/20.json",
+      "reader_hash": "98a76b517301f84d954cd15b675682dbb0443b3f90232964ace6ca6730e9512d",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "NT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "a38bd8f1ffc4f0f216cd06124d3a57b6e4808a6e",
+      "reference_blob": "0017577a045eefff8f9f8d275fdd80b3a8583fba",
+      "prior_classification": "UNCERTAIN",
+      "expected": null
+    },
+    {
+      "id": "sword:mhc:ACT.11.19-26:5:982559:25528",
+      "book": "ACT",
+      "chapter": 11,
+      "path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/11.json",
+      "reader_hash": "efd9bf325f7efc5c1ee8db958977079cad7f282768368e6c891f5df190eaecda",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "NT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "828d062474c7c2826de3ac97b280e6087457cb32",
+      "reference_blob": "5d092f7fcb0da9d16c9f6b87659307f70ba2a767",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 87,
+        "end": 1205,
+        "slice_sha256": "a22c30b1e2f3a2a01df23ece237da161767b4b25ff9ab8d29b7bab9334cc6606"
+      }
+    },
+    {
+      "id": "sword:mhc:ROM.5.1-5:6:225522:12216",
+      "book": "ROM",
+      "chapter": 5,
+      "path": "api/v3/snapshots/structured-romans-2026-11-12/authors/matthew-henry/ROM/5.json",
+      "reader_hash": "618e61d48b9dffa59301c14604647ffad470f4cb77ae60098298049fb024533b",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "NT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": true
+      },
+      "source_blob": "55bf0d3044b3ac5656e53639e44220a72ea6f45f",
+      "reference_blob": "bdc7cdbf654e90425016022f3f30da5830aa6d85",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 478,
+        "slice_sha256": "2688c7c19e5e370ef3e9a506370361e09557d06f976cd449f8b0ff3f587c9e5b"
+      }
+    },
+    {
+      "id": "sword:mhc:1CO.5.9-13:7:168885:6232",
+      "book": "1CO",
+      "chapter": 5,
+      "path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/5.json",
+      "reader_hash": "0a706844e0080c631a748ab8a22e62d3cf3917557fb8cd0a3ccf36ad6460d9ea",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "NT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "1f5197ed76a65abf2adc964ba0ba1dd677b3e14d",
+      "reference_blob": "28365faebb86c11395c71a98329b3bef68b43bcc",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 51,
+        "end": 696,
+        "slice_sha256": "272dd0ea21a6033fdf6979744a7e9997184ee05353876bfb8993a41da1c91a98"
+      }
+    },
+    {
+      "id": "sword:mhc:2CO.12.11-21:8:253253:8622",
+      "book": "2CO",
+      "chapter": 12,
+      "path": "api/v3/snapshots/structured-second-corinthians-2026-11-12/authors/matthew-henry/2CO/12.json",
+      "reader_hash": "ee407c9f56fcec8b706dd23b102d498670e01b6edf5a1a0d08519f070441d1da",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "NT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "c2ca5920239242258e1acdff450d9673fe856b67",
+      "reference_blob": "91c1d434c29db6895938d3472d81f89e70644460",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 36,
+        "end": 1683,
+        "slice_sha256": "4f567d750b143e7058c3dae19091aac0b10c9c3f06c30aa54e79b5a88cbe7145"
+      }
+    },
+    {
+      "id": "sword:mhc:GAL.6.1-10:9:204096:25080",
+      "book": "GAL",
+      "chapter": 6,
+      "path": "api/v3/snapshots/structured-galatians-2026-11-12/authors/matthew-henry/GAL/6.json",
+      "reader_hash": "8b5bee60f2e270ce1b09c6838e94270f6539a030591be2ce859992192cba5ad8",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "NT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "da7ddb690133a66132fef6d33f60f4dc8a74fc24",
+      "reference_blob": "bf472922247bb165bf6ea4ff0d590eb6e7869846",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 94,
+        "end": 1109,
+        "slice_sha256": "a5980910acb943544e495edf3d2ba1daa0afe0bf739285964f5fb8e77331f371"
+      }
+    },
+    {
+      "id": "sword:mhc:EPH.4.17-32:10:135017:24069",
+      "book": "EPH",
+      "chapter": 4,
+      "path": "api/v3/snapshots/structured-ephesians-2026-11-13/authors/matthew-henry/EPH/4.json",
+      "reader_hash": "57f4bf3819c30803f4499414a84763a5e9437a8d4574aace2dcaa95eaeb30ce9",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "NT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "2bb6b76541130f578b0e4d36be79188815f9a2cf",
+      "reference_blob": "16ab433dab202451c2e1e14b0de526e568fab855",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 100,
+        "end": 1745,
+        "slice_sha256": "6b8eac66bafa0ed1db1ecf61aba35d2ac77b6e37eb95db9937d9c58538402d07"
+      }
+    },
+    {
+      "id": "sword:mhc:PHP.1.1-2:11:233:10048",
+      "book": "PHP",
+      "chapter": 1,
+      "path": "api/v3/snapshots/structured-philippians-2026-11-13/authors/matthew-henry/PHP/1.json",
+      "reader_hash": "18175520a3c0686a8fa8ba0bba498a723422104f0a90aa020a37de7b98cfba63",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "NT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": true
+      },
+      "source_blob": "a0462971262c917ab58c55e7ed8cf5ebf33e6a4c",
+      "reference_blob": "2106e62eaada2b8338e9cf958c185899660725be",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 36,
+        "end": 259,
+        "slice_sha256": "2c5236aa2ef33971173ce9b692490109c29bf58ae7c092e5f88153c094152456"
+      }
+    },
+    {
+      "id": "sword:mhc:COL.2.16-23:12:81825:9064",
+      "book": "COL",
+      "chapter": 2,
+      "path": "api/v3/snapshots/structured-colossians-2026-11-14/authors/matthew-henry/COL/2.json",
+      "reader_hash": "453362c9fe77e5389ee9437f29f82c8f7e4cef6fa0375415e34ae75a3fbe84bb",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "NT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "aba3deb483bf5459632c8182667e24a0b5bd48bf",
+      "reference_blob": "1a6f02da6e8670ef151a65afb0505db5d350c3e2",
+      "prior_classification": "UNCERTAIN",
+      "expected": null
+    },
+    {
+      "id": "sword:mhc:1TH.4.9-12:13:89210:6069",
+      "book": "1TH",
+      "chapter": 4,
+      "path": "api/v3/snapshots/structured-first-thessalonians-2026-11-14/authors/matthew-henry/1TH/4.json",
+      "reader_hash": "6c4170af9e768df1c2a8f31ca335602b4e339f5f31759696a1e4e1886ce36156",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "NT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "aa277c2b970c58aaca985506c2fd2369d59b4e78",
+      "reference_blob": "9a24f9f406bf0f5ed3eb05a0ae3b564f91cdbd90",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 29,
+        "end": 504,
+        "slice_sha256": "4bcd568694b2a35edb1a084dc760b3547db5bf493d7f0ce8dd107a722910a907"
+      }
+    },
+    {
+      "id": "sword:mhc:2TH.1.5-10:14:8113:12116",
+      "book": "2TH",
+      "chapter": 1,
+      "path": "api/v3/snapshots/structured-second-thessalonians-2026-11-14/authors/matthew-henry/2TH/1.json",
+      "reader_hash": "784f92ab772cb6bf75370453811b1524fc3782b3576e47ef5e3dceadedc0bfe6",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "NT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "9ef2f24c2786d6d95206299d335f8943185f44da",
+      "reference_blob": "0c5af2cba43de040038327c6e285395c2290d7fc",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 44,
+        "end": 786,
+        "slice_sha256": "7efa663334a258cbc57ffac54223cc59bfabe25421e9cc12376de5e67e2ad17a"
+      }
+    },
+    {
+      "id": "sword:mhc:1TI.6.1-5:15:140688:9272",
+      "book": "1TI",
+      "chapter": 6,
+      "path": "api/v3/snapshots/structured-first-timothy-2026-11-14/authors/matthew-henry/1TI/6.json",
+      "reader_hash": "b8887042e82ebd2f30ba8016c0d211d26413624750ac630079e3f821dfcaf38c",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "NT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "e992e20622f0ffcdf5755772a02d8f16008a7279",
+      "reference_blob": "b1110e2ab4762272f2141e4d86e6ef358e8213bd",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 35,
+        "end": 834,
+        "slice_sha256": "e266d243506de919de0c96cebb362dcfa0bb0e98f1b7a34aa3963b700cd97db0"
+      }
+    },
+    {
+      "id": "sword:mhc:2TI.2.8-13:16:42917:8089",
+      "book": "2TI",
+      "chapter": 2,
+      "path": "api/v3/snapshots/structured-second-timothy-2026-11-14/authors/matthew-henry/2TI/2.json",
+      "reader_hash": "7c9fe9b71b26ee1e38fd1f4f4ee1b9467862126cfb03985777064d30c08e19c4",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "NT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "2864b938f03ca5db96f30193ca8722885789eea0",
+      "reference_blob": "d31dce852edff7c74089a867d9a4632d4a0ff8c1",
+      "prior_classification": "UNCERTAIN",
+      "expected": null
+    },
+    {
+      "id": "sword:mhc:TIT.3.9-15:17:159235:12614",
+      "book": "TIT",
+      "chapter": 3,
+      "path": "api/v3/snapshots/structured-titus-2026-11-14/authors/matthew-henry/TIT/3.json",
+      "reader_hash": "f6994082b8c25df6bd2eb914c4a5684319fb68e4b266435c50b02a6e5579a867",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "NT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "f129bd94d277724d3463a3bac13f9d26fa631d0f",
+      "reference_blob": "c4b41c928f46f073fddf99a906a86393215400ff",
+      "prior_classification": "UNCERTAIN",
+      "expected": null
+    },
+    {
+      "id": "sword:mhc:PHM.1.8-25:18:24413:42780",
+      "book": "PHM",
+      "chapter": 1,
+      "path": "api/v3/snapshots/structured-philemon-2026-11-14/authors/matthew-henry/PHM/1.json",
+      "reader_hash": "29e5065105437396b5aba7e0f5d888da2384b65c714fb87aee41507e362d9931",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "NT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "49eb6a4953d32a369755b3a0f67dccd3ce9862f9",
+      "reference_blob": "cf52cf8065590de9356d7aed1251e87c53321508",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 58,
+        "end": 1751,
+        "slice_sha256": "951d34b76c9a85e6e8db24011929ee107d3e6057f267327f2ba0d5a97062efc7"
+      }
+    },
+    {
+      "id": "sword:mhc:HEB.1.4-14:19:15462:23301",
+      "book": "HEB",
+      "chapter": 1,
+      "path": "api/v3/snapshots/structured-hebrews-2026-11-14/authors/matthew-henry/HEB/1.json",
+      "reader_hash": "09cc78ff8f77f08c9ab29e7411477a9ab495dcd76e8908093e4b00fd98efdbfd",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "NT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "24a8aa21ce3cc94f08c1f162cba3ee6d6ec4da01",
+      "reference_blob": "aca1baff117a0059b45f5afb87311ed18d7b1aa9",
+      "prior_classification": "UNCERTAIN",
+      "expected": null
+    },
+    {
+      "id": "sword:mhc:JAS.1.1-1:20:223:8968",
+      "book": "JAS",
+      "chapter": 1,
+      "path": "api/v3/snapshots/structured-james-2026-11-15/authors/matthew-henry/JAS/1.json",
+      "reader_hash": "c3d55fc5aaf826dcbb836de0a3fef01a0d0a69bc6e3fdd583df4b36632009aad",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "NT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": true,
+        "small_caps": false,
+        "front_matter": true
+      },
+      "source_blob": "8acbb7e64c50a54196bc3f8d63f41e458ea3b086",
+      "reference_blob": "7c5cca5278c272db0eae4c395ce6b07b2e122bd8",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 25,
+        "end": 139,
+        "slice_sha256": "abb1f379d1772fdbc8ce069a5e0a6781925f2ddd841521ad2dab9bfa8cc667f4"
+      }
+    },
+    {
+      "id": "sword:mhc:1PE.2.4-12:21:88531:23171",
+      "book": "1PE",
+      "chapter": 2,
+      "path": "api/v3/snapshots/structured-first-peter-2026-11-15/authors/matthew-henry/1PE/2.json",
+      "reader_hash": "efb99ce8cbc7d9a9256e8cb9931f679c1b059439092e3b61bcb36ccdfbebd0e7",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "NT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "5cf3d5e8d01e29b761c0054023033e86282f0d89",
+      "reference_blob": "e8582f4e9ae4d23117144eb92418b33ba11901ba",
+      "prior_classification": "UNCERTAIN",
+      "expected": null
+    },
+    {
+      "id": "sword:mhc:2PE.1.1-4:22:234:14862",
+      "book": "2PE",
+      "chapter": 1,
+      "path": "api/v3/snapshots/structured-second-peter-2026-11-15/authors/matthew-henry/2PE/1.json",
+      "reader_hash": "fa8771ce427362cf0e704d4ceaeffb46dfaf4842e480cae3a273919504cb750b",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "NT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "fbecb78189b9e733d326bb95d689c0b42d9b5649",
+      "reference_blob": "32026060fcf67230ca77c6bb326372421340a019",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 41,
+        "end": 669,
+        "slice_sha256": "a52732b3f729ca9e4e84cb8c2bd5b2137f54ca8fa1f8f6206eadbb7e4cd53aaf"
+      }
+    },
+    {
+      "id": "sword:mhc:1JN.1.8-10:23:28866:4727",
+      "book": "1JN",
+      "chapter": 1,
+      "path": "api/v3/snapshots/structured-first-john-2026-11-15/authors/matthew-henry/1JN/1.json",
+      "reader_hash": "11186ab45bf689e7a5dbb7083f128c849c7eaa55257cae01fc68cf54b6aee5f2",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "NT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "d31c75d2a330431a6b8754a7645789f95c918740",
+      "reference_blob": "2eca0bbf8443915498d61b0f3a7b3b7e8600804d",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 41,
+        "end": 326,
+        "slice_sha256": "651b85dc324725f5aeebe064b446a08db1ab58dee2ac47a6f122c745caaad49c"
+      }
+    },
+    {
+      "id": "sword:mhc:2JN.1.12-13:24:26645:2281",
+      "book": "2JN",
+      "chapter": 1,
+      "path": "api/v3/snapshots/structured-second-john-2026-11-15/authors/matthew-henry/2JN/1.json",
+      "reader_hash": "84f83fc965e16e1f28e47b41b72e97ce6797c3940e0a8be1d0d7d56cd6721aca",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "medium",
+      "testament": "NT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "1d1881a58aa0c0259f1b3af26a1111737927948c",
+      "reference_blob": "b63e4db13775d01661857ce287f6d85c1d6eabcf",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 40,
+        "end": 252,
+        "slice_sha256": "020cbbbd19b70e19394d48ded22bb928c4eaf6b0be2dfd76ab41e99cf0fd20c1"
+      }
+    },
+    {
+      "id": "sword:mhc:3JN.1.12-14:25:19413:3741",
+      "book": "3JN",
+      "chapter": 1,
+      "path": "api/v3/snapshots/structured-third-john-2026-11-15/authors/matthew-henry/3JN/1.json",
+      "reader_hash": "5b570fe3edccaf4d20d87af5217525f28610c38c158e61f185d853b12ffc7af4",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "medium",
+      "testament": "NT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "9a19a8c8c91f69a481a407b2554d277f97a68858",
+      "reference_blob": "694ec75bc9bbec240a02c57e898fdf37de71bd1f",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 68,
+        "end": 425,
+        "slice_sha256": "cbfde650ec808630e6deafa0741a88ea4f1eb23a7979549f9786a30efd74ccb5"
+      }
+    },
+    {
+      "id": "sword:mhc:JUD.1.8-15:26:37307:21844",
+      "book": "JUD",
+      "chapter": 1,
+      "path": "api/v3/snapshots/structured-jude-2026-11-15/authors/matthew-henry/JUD/1.json",
+      "reader_hash": "5fd2f9878c322bcde7ea4891949578d99e8cdb06fe5922bb1fcca626abe6d378",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "NT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "ee86c80e29fa3fa4f509e76891d325b9f6da3ac9",
+      "reference_blob": "4165c8ac89aa18e0797d4382536a118a42451f4c",
+      "prior_classification": "UNCERTAIN",
+      "expected": null
+    },
+    {
+      "id": "sword:mhc:REV.18.1-8:27:365017:5113",
+      "book": "REV",
+      "chapter": 18,
+      "path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/18.json",
+      "reader_hash": "475341f720bd52f972bb0c23f50bb8b6745ab76f3f49bddb88c0c1be3e970590",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "NT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "b7f8a4786a7e451d10026e73a04aac12379d602a",
+      "reference_blob": "c8f3ff824414228a2efd197a4537f481e8951419",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 34,
+        "end": 1334,
+        "slice_sha256": "36e89585dc2b7441d33dec6a919b6eaa289e3011e2a06a9f05ad163c1637f236"
+      }
+    },
+    {
+      "id": "sword:mhc:PRO.17.6-6:20:704072:1555",
+      "book": "PRO",
+      "chapter": 17,
+      "path": "api/v3/snapshots/structured-proverbs-2026-11-07/authors/matthew-henry/PRO/17.json",
+      "reader_hash": "9f1daf73bdeef9a962dc4d82a4b33334aa192a3bf72fceb5d4650046aa0bea7e",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "short",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": true,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "2c433a45ad210ee1659ac78dc99d76fcfcfbd407",
+      "reference_blob": "74c92d441d46a9b7d13424e5afc06a4cf78c5923",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 15,
+        "end": 107,
+        "slice_sha256": "e8b4f809c4155a19413fef02095b48fb2d9917a03c45eba9c5536d1746f5460b"
+      }
+    },
+    {
+      "id": "sword:mhc:PRO.16.17-17:20:673538:1249",
+      "book": "PRO",
+      "chapter": 16,
+      "path": "api/v3/snapshots/structured-proverbs-2026-11-07/authors/matthew-henry/PRO/16.json",
+      "reader_hash": "54776440a4c8bb41c12b4026da6b100b1d43fea14b7909f3ed949c51da7bd493",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "short",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": true,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "5f9aa512e401b98654e463a5d7d33dd487c2f87b",
+      "reference_blob": "5a30d6614a97218b43f18be72df7f76c97c855a9",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 98,
+        "slice_sha256": "d785b9afdad023b3a76f417a8ba870be45832e5ff1816e8f58f8d2d6b2c8caeb"
+      }
+    },
+    {
+      "id": "sword:mhc:PRO.19.25-25:20:806178:1423",
+      "book": "PRO",
+      "chapter": 19,
+      "path": "api/v3/snapshots/structured-proverbs-2026-11-07/authors/matthew-henry/PRO/19.json",
+      "reader_hash": "562d6bc1352410daa92c0f61297d4570b9b8602b96b916758d6aba312719eea3",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "short",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": true,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "f39098de9cdb882d746aaa74124a7caeb204b80d",
+      "reference_blob": "49a72b62d994803f14c696660a74964590a7f25d",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 122,
+        "slice_sha256": "95237bd8cb41d5e1e3bbdbd6bbb2230f0417d228f0c68fd7272db49f92e8d149"
+      }
+    },
+    {
+      "id": "sword:mhc:PRO.13.2-2:20:517948:1266",
+      "book": "PRO",
+      "chapter": 13,
+      "path": "api/v3/snapshots/structured-proverbs-2026-11-07/authors/matthew-henry/PRO/13.json",
+      "reader_hash": "18c8cef3048c4aaeae95e1932d9dbe3b0aa6c6c7287740101718202ba245dab5",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "short",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": true,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "8384b6b017a08e8330fe60a392cc9f25ea9b3707",
+      "reference_blob": "0a0b979d638199581e6821c154da6fcc2e6878b1",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 103,
+        "slice_sha256": "0103b929d53119ba7dc12b7a78e82adb2b6215b879d13fe6a41b6794c777026e"
+      }
+    },
+    {
+      "id": "sword:mhc:PRO.19.8-8:20:780487:1416",
+      "book": "PRO",
+      "chapter": 19,
+      "path": "api/v3/snapshots/structured-proverbs-2026-11-07/authors/matthew-henry/PRO/19.json",
+      "reader_hash": "dfcf809ea40b5218b157c4e107001d72f2042a7ed00b9103f5def193b3d6bee0",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "short",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": true,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "f39098de9cdb882d746aaa74124a7caeb204b80d",
+      "reference_blob": "49a72b62d994803f14c696660a74964590a7f25d",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 21,
+        "end": 113,
+        "slice_sha256": "50bda792dc7e069a9d034d136ffcb2984c61509ddf78040324c64104ac5e7d93"
+      }
+    },
+    {
+      "id": "sword:mhc:PRO.19.24-24:20:804957:1221",
+      "book": "PRO",
+      "chapter": 19,
+      "path": "api/v3/snapshots/structured-proverbs-2026-11-07/authors/matthew-henry/PRO/19.json",
+      "reader_hash": "f66006c61432c8e68f5bbee9288522f034d76a73b30f94cf549ab9ea5c4e8a70",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "short",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": true,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "f39098de9cdb882d746aaa74124a7caeb204b80d",
+      "reference_blob": "49a72b62d994803f14c696660a74964590a7f25d",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 100,
+        "slice_sha256": "410f7eba96277801d0f2b22a976372f5939622c48fe16ad255c754a3e5d6b223"
+      }
+    },
+    {
+      "id": "sword:mhc:PSA.119.113-113:19:3438335:1572",
+      "book": "PSA",
+      "chapter": 119,
+      "path": "api/v3/snapshots/structured-psalms-2026-11-07/authors/matthew-henry/PSA/119.json",
+      "reader_hash": "01faa7c6092177ff9c11afbb1b2422fda90acdac04c0a8675a1d0c2cbb6fd6cb",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "short",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": true,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "2741fb8ab1310ca5ccc5ad4a709711a55ccbb5f6",
+      "reference_blob": "a2fc17ddcb9c900a975ed873dfdb0290b95df7c1",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 12,
+        "end": 60,
+        "slice_sha256": "d8c9bf64744592bb8019ef360225968a6ad41a3f29a769edb285c490f0032e34"
+      }
+    },
+    {
+      "id": "sword:mhc:PRO.11.27-27:20:468993:1175",
+      "book": "PRO",
+      "chapter": 11,
+      "path": "api/v3/snapshots/structured-proverbs-2026-11-07/authors/matthew-henry/PRO/11.json",
+      "reader_hash": "0e4296b18731702e8ee88ff2c24c9b92ed45928cf770c2ba4fdbcd53db16bff9",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "short",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": true,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "2f30eae8860fe6422dfe4906f7da540bbcdb6218",
+      "reference_blob": "207a8d9523cdc12d40a543c1a545379d901d7615",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 33,
+        "end": 139,
+        "slice_sha256": "1e532668da8fe7bf1aedb9c065de4a312f5fb4164c387474ae437fbb7b262360"
+      }
+    },
+    {
+      "id": "sword:mhc:1CH.8.33-40:13:143519:3818",
+      "book": "1CH",
+      "chapter": 8,
+      "path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/8.json",
+      "reader_hash": "1a3c7b2dd5d8bd27b16a6cc3129d27960c9f2b46bd2263c24508844132c900f6",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "medium",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "a37dbc6a2c45d8f09262bdb07b66fab6fca6c228",
+      "reference_blob": "7c493aeeea9a1f7a9790d53e6cdd920c359bfba8",
+      "prior_classification": "UNCERTAIN",
+      "expected": null
+    },
+    {
+      "id": "sword:mhc:PSA.119.26-27:19:3311577:2720",
+      "book": "PSA",
+      "chapter": 119,
+      "path": "api/v3/snapshots/structured-psalms-2026-11-07/authors/matthew-henry/PSA/119.json",
+      "reader_hash": "22bc20d84de9c69b741ea0ea2682eb960967541660c37e984c1cf244ba6c71f8",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "medium",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "2741fb8ab1310ca5ccc5ad4a709711a55ccbb5f6",
+      "reference_blob": "a2fc17ddcb9c900a975ed873dfdb0290b95df7c1",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 161,
+        "slice_sha256": "a9b91b1023e974400b832d87720aa46fa2bd50d8966896cd45e814f180ffe225"
+      }
+    },
+    {
+      "id": "sword:mhc:DEU.15.19-23:5:428742:3983",
+      "book": "DEU",
+      "chapter": 15,
+      "path": "api/v3/snapshots/structured-deuteronomy-2026-11-04/authors/matthew-henry/DEU/15.json",
+      "reader_hash": "afd91df219f0ce7a2dd2c92b68cf884db65bdb05bfcaa78339a8a71500289e79",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "medium",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": false
+      },
+      "source_blob": "56465df9b1c3eab58eb3a3d4fd52668f4da59e8b",
+      "reference_blob": "05197af87e5d5fc9d099244684986750f91eb7f8",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 687,
+        "slice_sha256": "64ee7efeef0f97db6c695c09e710714dc248af69145ff32a294dfeba104a84c6"
+      }
+    },
+    {
+      "id": "sword:mhc:GEN.3.9-10:1:215395:3432",
+      "book": "GEN",
+      "chapter": 3,
+      "path": "api/v3/snapshots/structured-genesis-2026-11-03/authors/matthew-henry/GEN/3.json",
+      "reader_hash": "c34c4eb3556f8349a4f993fb47dadfb68f66130e02a6126fb2b5a83c099296b5",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "medium",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": false
+      },
+      "source_blob": "73c9eae0e330e84831c6ab907d6937f95fe7ae80",
+      "reference_blob": "e169ca748553e64503def7237d2a1ba87433fc4d",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 177,
+        "slice_sha256": "f332b135daab62f787cf36e990ee67a73ba5e93cc9dcc40e6979b8d5b78c6601"
+      }
+    },
+    {
+      "id": "sword:mhc:PRO.17.27-28:20:733532:2508",
+      "book": "PRO",
+      "chapter": 17,
+      "path": "api/v3/snapshots/structured-proverbs-2026-11-07/authors/matthew-henry/PRO/17.json",
+      "reader_hash": "f64cb9c7d8a6619e08d8a0e777e17ffc5415e2a7e5afd3c4934d67b97755eff7",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "medium",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "2c433a45ad210ee1659ac78dc99d76fcfcfbd407",
+      "reference_blob": "74c92d441d46a9b7d13424e5afc06a4cf78c5923",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 224,
+        "slice_sha256": "2225c7e1417a8d81d965b764cd15e4ddb7f6249bce5b1f7e41cdd5c6e9a23169"
+      }
+    },
+    {
+      "id": "sword:mhc:EZK.42.15-20:26:1710886:3141",
+      "book": "EZK",
+      "chapter": 42,
+      "path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/42.json",
+      "reader_hash": "5f7c605406b25e5b04e63780cb1323c8deddeae80844ac41201a4000f008bd40",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "medium",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "9745861990511f5b5f24eb3ecee58e916936bcf7",
+      "reference_blob": "b7b259e8d48f1b2ae60f66e327db6bc6767eea90",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 40,
+        "end": 748,
+        "slice_sha256": "63520ab9b0be6fffc02773d9db2f4fd8203a19722441f01da426cd443452005e"
+      }
+    },
+    {
+      "id": "sword:mhc:DAN.5.30-31:27:298775:2565",
+      "book": "DAN",
+      "chapter": 5,
+      "path": "api/v3/snapshots/structured-daniel-2026-11-11/authors/matthew-henry/DAN/5.json",
+      "reader_hash": "05a6cbdb92462c85dc54e951db4ca46d673595607a9a32c79543f054ac756a8b",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "medium",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "957fd002858d9596d3f6cdc671dcabe280c4fb72",
+      "reference_blob": "2e6b4c523fc630ee9d832f5a1b46bbd1afdbbfa2",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 93,
+        "end": 242,
+        "slice_sha256": "bf8487bf1128ac36b585aaef18d5ca174c7487473be8c50d15cc56b0bfbf33e4"
+      }
+    },
+    {
+      "id": "sword:mhc:PSA.119.28-29:19:3314297:3465",
+      "book": "PSA",
+      "chapter": 119,
+      "path": "api/v3/snapshots/structured-psalms-2026-11-07/authors/matthew-henry/PSA/119.json",
+      "reader_hash": "23fe4c709870cc33de2d521ef47d2070832b403e7afe53ac2ed501e1cd05b5af",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "medium",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "2741fb8ab1310ca5ccc5ad4a709711a55ccbb5f6",
+      "reference_blob": "a2fc17ddcb9c900a975ed873dfdb0290b95df7c1",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 146,
+        "slice_sha256": "91122417d317b0a1a1a28d5979f6530347a769858e785fb89a96785c5993fa7a"
+      }
+    },
+    {
+      "id": "sword:mhc:PRO.6.1-5:20:221649:7831",
+      "book": "PRO",
+      "chapter": 6,
+      "path": "api/v3/snapshots/structured-proverbs-2026-11-07/authors/matthew-henry/PRO/6.json",
+      "reader_hash": "42bb9ed8f50052cb14263585006733945259fb2160b8ca3fa50c2f111750f16f",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": true
+      },
+      "source_blob": "743bc4a47907e8fd856d6202a3e15cc4c8083d1f",
+      "reference_blob": "9bfa101235e92c1a40459e9934569283f35477ad",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 481,
+        "slice_sha256": "0394c201daf8e4dea187a206b4db873c8190161e5b4058ea8a1f4a48ad0e0f61"
+      }
+    },
+    {
+      "id": "sword:mhc:1CH.9.1-13:13:148388:6232",
+      "book": "1CH",
+      "chapter": 9,
+      "path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/9.json",
+      "reader_hash": "f327453ce01a48bad396fdf1080278a06acacb7eae7541ff53c51282d9fb49c8",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "5703245e904afe3a9dc87a9790349b2d6d3bc1bf",
+      "reference_blob": "9e3cd6542ea8ab15865e55ad0d5fee4996e4d470",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 29,
+        "end": 1718,
+        "slice_sha256": "dcfee3106dbf3f58ed6dc081a69e9f43f7c00855aaa2f4d10ec2d75649ea901b"
+      }
+    },
+    {
+      "id": "sword:mhc:GEN.21.9-13:1:938460:7773",
+      "book": "GEN",
+      "chapter": 21,
+      "path": "api/v3/snapshots/structured-genesis-2026-11-03/authors/matthew-henry/GEN/21.json",
+      "reader_hash": "2565d395f764ef7cd88f255ec069e5bcc3e4972d10244e38661b51342b5ed25e",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "21fa770467df1841eca2a653517c77e9700facd6",
+      "reference_blob": "f6e6cfc5fcb0380686b0ecc9e3e7ee2468aa070b",
+      "prior_classification": "UNCERTAIN",
+      "expected": null
+    },
+    {
+      "id": "sword:mhc:PSA.32.7-11:19:811904:8510",
+      "book": "PSA",
+      "chapter": 32,
+      "path": "api/v3/snapshots/structured-psalms-2026-11-07/authors/matthew-henry/PSA/32.json",
+      "reader_hash": "f0703d0ce860574846ba59f6bbf29094352875140ca04cdbc31e58d1faf69ab5",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": false
+      },
+      "source_blob": "48ea10fe24dc68e68ffb5acc3aa7019cc09d8959",
+      "reference_blob": "efb55de7d97476a5a269019bb87fc3403e30460c",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 19,
+        "end": 610,
+        "slice_sha256": "855e24fe0f41a650f798cfd745286f05631355da000a60fe63e5dc051d98f485"
+      }
+    },
+    {
+      "id": "sword:mhc:NUM.15.37-41:4:486111:4977",
+      "book": "NUM",
+      "chapter": 15,
+      "path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/15.json",
+      "reader_hash": "e6e374f23b9cf8c866835a146b250d7accfff096f9a650dfcb07f4cd765bcc72",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": false
+      },
+      "source_blob": "ec34a96bc542843af0ef8b1073cf446a300eb091",
+      "reference_blob": "b927c2ec94f2d0d3bc8df2c3f737b06dedb0ab0c",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 45,
+        "end": 713,
+        "slice_sha256": "171121fa2a808be7e5ad7609aa1c65f8bacfcd4cd760135edcff2717355aeb86"
+      }
+    },
+    {
+      "id": "sword:mhc:NUM.12.4-9:4:342527:9564",
+      "book": "NUM",
+      "chapter": 12,
+      "path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/12.json",
+      "reader_hash": "d7abdfdf2817c9c517a66872d30a561d50de45a2ffca0f99519d6744033bfc32",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": false
+      },
+      "source_blob": "6191cd9f5bc3d6be2db6afdcff459ba33cb31f31",
+      "reference_blob": "cde76f283272417319295b6cec4f49dfc3f02c27",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 802,
+        "slice_sha256": "0d89ba38498ad8720fa772f8187d623d20393c21ede186a60fd78312a7d8303e"
+      }
+    },
+    {
+      "id": "sword:mhc:GEN.19.30-38:1:895808:9399",
+      "book": "GEN",
+      "chapter": 19,
+      "path": "api/v3/snapshots/structured-genesis-2026-11-03/authors/matthew-henry/GEN/19.json",
+      "reader_hash": "d41697d1316166e4ed182fec9500970c30e9d83846da0d53ca2f4e0243317adb",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "dcef946b42f625a7bf14ed2c8ff32be52604ce13",
+      "reference_blob": "9015427255728186aacbc7aba556f895e8cfb6d8",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 33,
+        "end": 1348,
+        "slice_sha256": "e974409b4922017b900d6b3b0d9959b43807fe8550618bcd6273715faded2756"
+      }
+    },
+    {
+      "id": "sword:mhc:ISA.28.23-29:23:1123557:9457",
+      "book": "ISA",
+      "chapter": 28,
+      "path": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/matthew-henry/ISA/28.json",
+      "reader_hash": "5af65923ea3d8aba6c077c911a30ddde76e728e031a0a11a5d1de513bb7daa8d",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": false
+      },
+      "source_blob": "82cc7e9a715e71a92da50d66ee129f063c79f5bf",
+      "reference_blob": "e92ee594119acb4bc6a6ece7a297f996f55952db",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 38,
+        "end": 889,
+        "slice_sha256": "b649a8791d0d8fa011498154a9c67273c599f7adab51febd2a03bdd6d3bdb6ce"
+      }
+    },
+    {
+      "id": "sword:mhc:2CH.6.12-42:14:86620:18205",
+      "book": "2CH",
+      "chapter": 6,
+      "path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/6.json",
+      "reader_hash": "584ff0c9a13b1c30f561154b9c1f8db9f108bba4f8c2c41861450bc5beca3913",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": false
+      },
+      "source_blob": "5b6ba85373a2ca224096b1b743411e1cda9a672e",
+      "reference_blob": "2779f56dda49790ed348dfbaaec73d27df3c9e41",
+      "prior_classification": "UNCERTAIN",
+      "expected": null
+    },
+    {
+      "id": "sword:mhc:JER.46.13-28:24:1877451:19363",
+      "book": "JER",
+      "chapter": 46,
+      "path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/46.json",
+      "reader_hash": "0a5fdc6f39dbd6a3aa24c68e86732b04c7e35ba843f375012818f9e42072a547",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": false
+      },
+      "source_blob": "7535c79546b69c319600ba86a8816773d2538e05",
+      "reference_blob": "75c15a301c6478e9197250e38039216e10a6c8b8",
+      "prior_classification": "UNCERTAIN",
+      "expected": null
+    },
+    {
+      "id": "sword:mhc:2SA.3.7-21:10:81264:14084",
+      "book": "2SA",
+      "chapter": 3,
+      "path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/3.json",
+      "reader_hash": "992da69ed90f02d8bb917d6e5ebbe191066a6b718b7710f23bef7ad8a4a674c3",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": true
+      },
+      "source_blob": "25b60b96987df9a68ff596de24670c2baff70d81",
+      "reference_blob": "3cfd2223569fbb1b8c5c2fd68ede6b38e2c120cf",
+      "prior_classification": "UNCERTAIN",
+      "expected": null
+    },
+    {
+      "id": "sword:mhc:JOS.24.15-28:6:783352:21613",
+      "book": "JOS",
+      "chapter": 24,
+      "path": "api/v3/snapshots/structured-joshua-2026-11-04/authors/matthew-henry/JOS/24.json",
+      "reader_hash": "6455cbfaa83c042369a415fdaa01c93e28be618df7edb718c24bb0da50c194ad",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": false
+      },
+      "source_blob": "8f13b88a4a18cdd7938cb8629f9a501447fb70ad",
+      "reference_blob": "22448939533b8073af023e54c940e2aee9e90394",
+      "prior_classification": "UNCERTAIN",
+      "expected": null
+    },
+    {
+      "id": "sword:mhc:PSA.9.1-10:19:229389:13700",
+      "book": "PSA",
+      "chapter": 9,
+      "path": "api/v3/snapshots/structured-psalms-2026-11-07/authors/matthew-henry/PSA/9.json",
+      "reader_hash": "9dfaadcc49258eae92484e78dd2fd707c54cd554c04e397dc9a72713c7f5a8f7",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": true
+      },
+      "source_blob": "b665dc7d317e2ade66a0a61a01729f57f061485e",
+      "reference_blob": "20d70decc0a20366af9edf18e2ae103f10b77737",
+      "prior_classification": "UNCERTAIN",
+      "expected": null
+    },
+    {
+      "id": "sword:mhc:DEU.10.12-22:5:283365:14757",
+      "book": "DEU",
+      "chapter": 10,
+      "path": "api/v3/snapshots/structured-deuteronomy-2026-11-04/authors/matthew-henry/DEU/10.json",
+      "reader_hash": "5d5a35677785b6657b453e8afc078595470a04c356f91d6951a217219603ddb1",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": true
+      },
+      "source_blob": "0fd40043b1d5882e3d79b939025d4f00e73abb4b",
+      "reference_blob": "694a12d612177522ab4ca0c1ebbbc5e824b32a32",
+      "prior_classification": "UNCERTAIN",
+      "expected": null
+    },
+    {
+      "id": "sword:mhc:NUM.20.1-13:4:633183:21597",
+      "book": "NUM",
+      "chapter": 20,
+      "path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/20.json",
+      "reader_hash": "6212b08ff1e9ecb2196740e21d436852504c2e49d00e1f7cd100d23aa0562a01",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": true
+      },
+      "source_blob": "68eba7774acbb67af82c7e5e00ee0734655f7ef2",
+      "reference_blob": "780886ddd7c14979ecc6e675bee0d0a493e7f3fe",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 1982,
+        "slice_sha256": "5a51930eaf22b31a05a0ab3eb6be9133fdcd9ecbf55f8a5b291dadf6971a972d"
+      }
+    },
+    {
+      "id": "sword:mhc:PSA.16.8-11:19:381529:12276",
+      "book": "PSA",
+      "chapter": 16,
+      "path": "api/v3/snapshots/structured-psalms-2026-11-07/authors/matthew-henry/PSA/16.json",
+      "reader_hash": "016c1df26c8a878d24e83411b7bb53c5b35b0b1bb222089370fccfba20019c1d",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": false
+      },
+      "source_blob": "f8b49167eed7c174fc13a8c030fcdd646f7b72de",
+      "reference_blob": "1b50883f858c58763c0908e62dd7b645052a3ac9",
+      "prior_classification": "UNCERTAIN",
+      "expected": null
+    },
+    {
+      "id": "sword:mhc:1CO.1.14-16:7:27659:2919",
+      "book": "1CO",
+      "chapter": 1,
+      "path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/1.json",
+      "reader_hash": "fd8632790ba37df168a30fde04a7cd723a1044e691e798c219f157f611ab10ae",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "medium",
+      "testament": "NT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "6ef7659198e7a70527608b961d3680dc63207e3a",
+      "reference_blob": "53680c54e2cbdffebbcb6331aef452a2b8fd98a8",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 36,
+        "end": 264,
+        "slice_sha256": "b997528ded3bb9cdd0e5723cd15b96f897fd6e8aca602990f2fde339bceb5ff3"
+      }
+    },
+    {
+      "id": "sword:mhc:COL.4.5-6:12:139133:3186",
+      "book": "COL",
+      "chapter": 4,
+      "path": "api/v3/snapshots/structured-colossians-2026-11-14/authors/matthew-henry/COL/4.json",
+      "reader_hash": "ee06982718eb8c874b9d303f012ad0145fe02c924551d83f3a36e12381c4b6ef",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "medium",
+      "testament": "NT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "2c1a4c35a69417bf642347001835f2db849e51db",
+      "reference_blob": "a8c4419164083fe07a8e5cb787e1257ae71e7436",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 37,
+        "end": 213,
+        "slice_sha256": "1e7cd7bd3960017e0bf42d57478859c3ed710a63a243cdfe2a7e1c5f276274bb"
+      }
+    },
+    {
+      "id": "sword:mhc:2JN.1.10-11:24:23878:2767",
+      "book": "2JN",
+      "chapter": 1,
+      "path": "api/v3/snapshots/structured-second-john-2026-11-15/authors/matthew-henry/2JN/1.json",
+      "reader_hash": "1a2347c0ea29ca4c8adf895f4028529d1c23956a5464a4a5d6e8a5e6072058d7",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "medium",
+      "testament": "NT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "1d1881a58aa0c0259f1b3af26a1111737927948c",
+      "reference_blob": "b63e4db13775d01661857ce287f6d85c1d6eabcf",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 39,
+        "end": 226,
+        "slice_sha256": "7bbc540a44dbf98f97482d699b8b8e9d68b3dbbf812efb5687b41bd564cd1eca"
+      }
+    },
+    {
+      "id": "sword:mhc:COL.4.1-1:12:132643:2127",
+      "book": "COL",
+      "chapter": 4,
+      "path": "api/v3/snapshots/structured-colossians-2026-11-14/authors/matthew-henry/COL/4.json",
+      "reader_hash": "681890ee90308de1f16d953e485ca0854eec4c4f195596b8331def3b7662961b",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "medium",
+      "testament": "NT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": true,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "2c1a4c35a69417bf642347001835f2db849e51db",
+      "reference_blob": "a8c4419164083fe07a8e5cb787e1257ae71e7436",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 30,
+        "end": 140,
+        "slice_sha256": "bf73451659710dc34b421a20a8460e3c5dcd8833189d2fed90c70df4f09716ed"
+      }
+    },
+    {
+      "id": "sword:mhc:REV.15.1-4:27:322735:3156",
+      "book": "REV",
+      "chapter": 15,
+      "path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/15.json",
+      "reader_hash": "9c623376a590b3f16f374f332d753f4d3ad4b98c8dad41a57e3324e8c8c85415",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "medium",
+      "testament": "NT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "0ca7b682adf56ebc9174e5fd5c7f98ebc57fca9b",
+      "reference_blob": "38a6347a6ab2af327636dd2e5403f028e3f8cec6",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 30,
+        "end": 770,
+        "slice_sha256": "3458b653a87bb4f320b2f06cfd7bf304afa865a5bc837129c2b5381b3d13e84b"
+      }
+    },
+    {
+      "id": "sword:mhc:REV.17.7-13:27:356484:3577",
+      "book": "REV",
+      "chapter": 17,
+      "path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/17.json",
+      "reader_hash": "599963d4faaf7e4e3a76cb7977ba939bee2086be1b9759e6e1d65ab1f364368c",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "medium",
+      "testament": "NT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "5eda111c4f9c7392df0a430f16b48d11535ba94d",
+      "reference_blob": "1f714d180ba1a49b89f213c449a8a627b2a3c084",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 34,
+        "end": 1100,
+        "slice_sha256": "2d81bd18482055fc06f83563ee9a5c0c250fc097c702870d6f0d102c7aedca6b"
+      }
+    },
+    {
+      "id": "sword:mhc:2CO.2.1-4:8:29705:2992",
+      "book": "2CO",
+      "chapter": 2,
+      "path": "api/v3/snapshots/structured-second-corinthians-2026-11-12/authors/matthew-henry/2CO/2.json",
+      "reader_hash": "079d6c97df1c3dee6b358bcf6c1494fd166dc20a356fc24c74b6bdbff2a56e6e",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "medium",
+      "testament": "NT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "27d933556c4ad0147f7ce2c7d0cce5ea9ffae2d6",
+      "reference_blob": "2f9ed2728431d5c9d434f3366fd4bd581272897d",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 43,
+        "end": 594,
+        "slice_sha256": "2e6aee66bcf68121735f4ccb9b1e52ee5335e25007fa38914960ad0acff99fc7"
+      }
+    },
+    {
+      "id": "sword:mhc:PHP.3.15-16:11:128747:2375",
+      "book": "PHP",
+      "chapter": 3,
+      "path": "api/v3/snapshots/structured-philippians-2026-11-13/authors/matthew-henry/PHP/3.json",
+      "reader_hash": "8a7248933535830118bfc3b16a68df4f43710d270bd43c2eefd8871a40cbdc90",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "medium",
+      "testament": "NT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "1a3d9f4a5aefb6606a8f105c3ae9fa00c4fab1f9",
+      "reference_blob": "e064bd02e387be7f9ed4d0ef98139b35cef34a2e",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 40,
+        "end": 289,
+        "slice_sha256": "b9948a4e114bfc94e07c327c68233c57ae13300d9db55860bb3e56410d93ff8a"
+      }
+    },
+    {
+      "id": "sword:mhc:1CO.8.4-6:7:267940:5899",
+      "book": "1CO",
+      "chapter": 8,
+      "path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/8.json",
+      "reader_hash": "6b77f7e7b32a383d315181cde6d6fc347bc2c59343c678989b759d5e876379d3",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "NT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "b412bd508ec006b32741b31827eadad2487c5a26",
+      "reference_blob": "1933d1da4ec17d33b9788cf1069d0e088540009c",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 48,
+        "end": 497,
+        "slice_sha256": "087d6ebeaa0b62e83bc2240398996ab69c188a84fb69c46a16ebeae655d50717"
+      }
+    },
+    {
+      "id": "sword:mhc:ACT.4.1-4:5:300706:7162",
+      "book": "ACT",
+      "chapter": 4,
+      "path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/4.json",
+      "reader_hash": "0a23677ecb73288bd0e27b8e35f92187c307acb5f844c4354dc3e03943b8b34d",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "NT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": true
+      },
+      "source_blob": "20be3dc6c9553541bdcdd5f4d454c472b8504451",
+      "reference_blob": "c459057befbb1272027fc508813cdf13a6da3b52",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 420,
+        "slice_sha256": "4295820817b6d234e5f28662ae35d3ebc5eec80fb094b69764896f24400b6025"
+      }
+    },
+    {
+      "id": "sword:mhc:REV.8.7-13:27:210951:8388",
+      "book": "REV",
+      "chapter": 8,
+      "path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/8.json",
+      "reader_hash": "0f2d70df60062125a8f59c723bf68475e5c0761586284e5b3db9bd136290ac14",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "NT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "906456ce2f04aa730bc346fae631963dfdb34cf3",
+      "reference_blob": "08f7e0e88511b2eb6039672ef64db521418795f5",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 33,
+        "end": 1332,
+        "slice_sha256": "95a5537eddb409fcff4cdfa47e798ed3e3c5d326be9528e76606081c3fbbf913"
+      }
+    },
+    {
+      "id": "sword:mhc:1CO.11.17-22:7:381485:7569",
+      "book": "1CO",
+      "chapter": 11,
+      "path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/11.json",
+      "reader_hash": "550498817f52266cd7627fb59be0eb84761a81b15501c318cce35e8a8f8bb593",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "NT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "c27f96421cdb9e7846c1a65917980c11fed4d334",
+      "reference_blob": "9dcee59965a6f42948b115bb0abf9d77eb81ffd7",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 47,
+        "end": 777,
+        "slice_sha256": "994dc4c9c55295e0b3cd0e98eabb750a855ac8f27c0c89d2d51af5607866e2fb"
+      }
+    },
+    {
+      "id": "sword:mhc:1CO.2.1-5:7:48136:6086",
+      "book": "1CO",
+      "chapter": 2,
+      "path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/2.json",
+      "reader_hash": "ae07d94738cda6b849e2e2b5dd870a5562e041ef4cc13b817dd207bfcaf70e8b",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "NT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": true
+      },
+      "source_blob": "8c9df7da172dce0fd3805bc8d976af8f02ca93f1",
+      "reference_blob": "f1496952d17feee0d3d280842cdfdcc762f2960d",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 497,
+        "slice_sha256": "74570ec140439fc9d1eaee65bf5dc5fcfc129892367bfc638764491bf2be9629"
+      }
+    },
+    {
+      "id": "sword:mhc:COL.2.13-15:12:74157:7668",
+      "book": "COL",
+      "chapter": 2,
+      "path": "api/v3/snapshots/structured-colossians-2026-11-14/authors/matthew-henry/COL/2.json",
+      "reader_hash": "32565b0f82639b3549cd63c77c603b1591f7c92c690df16ff32bf79170b8c3ae",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "NT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "aba3deb483bf5459632c8182667e24a0b5bd48bf",
+      "reference_blob": "1a6f02da6e8670ef151a65afb0505db5d350c3e2",
+      "prior_classification": "UNCERTAIN",
+      "expected": null
+    },
+    {
+      "id": "sword:mhc:REV.16.17-21:27:347384:4422",
+      "book": "REV",
+      "chapter": 16,
+      "path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/16.json",
+      "reader_hash": "e4c7bbc8e3982c23057e5d1e018fb9c4398eec5dd13acea76f85816ecc370b89",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "NT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "4eb1025cdcdbd53743cc0202a480f288de3c15e0",
+      "reference_blob": "a2d28976fea45ddf03128382466a2b0ce7f9f65e",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 30,
+        "end": 830,
+        "slice_sha256": "a6e0ebfb8a0cbeab5eb2f68055f8eff9934da6b813b88d165fa98d943b8cf278"
+      }
+    },
+    {
+      "id": "sword:mhc:ROM.15.5-6:6:838807:6718",
+      "book": "ROM",
+      "chapter": 15,
+      "path": "api/v3/snapshots/structured-romans-2026-11-12/authors/matthew-henry/ROM/15.json",
+      "reader_hash": "4fa11c901454efb36b5af492c126a89b25aa799bb1fa8bcbcb926a89a76566df",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "NT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "d7145e9bbd35c8499d4ced43a38e56675755aeec",
+      "reference_blob": "0c4caa8d2570270f72cc24ed8891343f1af66fe1",
+      "prior_classification": "UNCERTAIN",
+      "expected": null
+    },
+    {
+      "id": "sword:mhc:LUK.18.18-30:3:1503242:12810",
+      "book": "LUK",
+      "chapter": 18,
+      "path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/18.json",
+      "reader_hash": "9b4e2584c93fbb9b708435014898ad9718845bcd188376fd1c67a5a822a09073",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "NT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "0c8b08af5047ec4bc4ff5230d2d12d82d7483eca",
+      "reference_blob": "d6457582ee5e1d207136b2da6bebc15e86926f9b",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 30,
+        "end": 1401,
+        "slice_sha256": "2dae966d3d7cec80ed2fd193d8729e88e2d98850d721b2826f92e3428eafa7d2"
+      }
+    },
+    {
+      "id": "sword:mhc:MAT.20.20-28:1:2101750:32145",
+      "book": "MAT",
+      "chapter": 20,
+      "path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/20.json",
+      "reader_hash": "5d5f39432e7b95ea94cde0a28138e9bf4302dd568501256b588fc9e3721ba121",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "NT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "75ed23312b192e620df8b1cf6a1474f226af763a",
+      "reference_blob": "dc33dd34d5dd4a4070a5ddd85ba65bc9b37fb6bf",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 20,
+        "end": 1309,
+        "slice_sha256": "0a60da93624f51369c44679dcac60ce6616d75f406025b83b69a7067351b5e12"
+      }
+    },
+    {
+      "id": "sword:mhc:MAT.18.1-6:1:1850123:17564",
+      "book": "MAT",
+      "chapter": 18,
+      "path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/18.json",
+      "reader_hash": "18f7143c53f8d47636bc3be3b0b1063f51137015872c3c7efb78c089d8abd0ff",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "NT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": true
+      },
+      "source_blob": "484a8d3311f82c702173151d709cd8b254bcce10",
+      "reference_blob": "d368ea8eb1bbc3b64934b82804a5ffa8594eae2c",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 692,
+        "slice_sha256": "d8bc8d20632d2f6f07c0a3d51c114e4002f8d1c27cbfd9100d6401fa0d7afda6"
+      }
+    },
+    {
+      "id": "sword:mhc:JHN.19.1-15:4:2491466:47780",
+      "book": "JHN",
+      "chapter": 19,
+      "path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/19.json",
+      "reader_hash": "af78441680521a433323bfd2610c3c5cf4a422a1665d621f11b5cdd3b5539d1e",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "NT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": true
+      },
+      "source_blob": "03deb226147bd7fe7cd416bd4717593a232ba812",
+      "reference_blob": "f3976944496f97724a73bcfd255f253313a3513c",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 1933,
+        "slice_sha256": "3e7bcb80768b79f6b640d6a924912f6320f1b2908464612a334d2421af3db654"
+      }
+    },
+    {
+      "id": "sword:mhc:JHN.8.1-11:4:998564:35010",
+      "book": "JHN",
+      "chapter": 8,
+      "path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/8.json",
+      "reader_hash": "eeee12e38655adb9b24c961ee71b702522e240105927e2354ea9ed9fc6206d00",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "NT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": true
+      },
+      "source_blob": "061370244395b0d4a9daa657d10d0dd7c54a6caf",
+      "reference_blob": "28982be89d2a0e85278209dc89a3c17a4e6a65ad",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 1258,
+        "slice_sha256": "3ebd62a4c2ea1299b0e6ef20ac79867373da96b33e6b9be0a04f45d101883c11"
+      }
+    },
+    {
+      "id": "sword:mhc:MAT.9.18-26:1:919538:23325",
+      "book": "MAT",
+      "chapter": 9,
+      "path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/9.json",
+      "reader_hash": "12ba957966dffa79c0b9e0113726a8523aba37722684bddac224b9c7d50c899d",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "NT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "906c235e9fb7adcd5dfaad086fd641add677881c",
+      "reference_blob": "41943a2ad947d69ed6d2f7069df6825eb389ab16",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 29,
+        "end": 1025,
+        "slice_sha256": "837c69319b2d7795cf15872e83a2f11b30deef5297a5a20e8bb864d99b2fac31"
+      }
+    },
+    {
+      "id": "sword:mhc:1JN.2.20-27:23:79315:14822",
+      "book": "1JN",
+      "chapter": 2,
+      "path": "api/v3/snapshots/structured-first-john-2026-11-15/authors/matthew-henry/1JN/2.json",
+      "reader_hash": "4d5d7a41fde0785c83ddaab3a88a4a733a28a1dd7a4ae3513a0ae269adb40ab0",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "NT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "7a0051e163e3a03412a5314f98f22822e8dda5c4",
+      "reference_blob": "dd4763d2a65034184a30b5c2a639030670cb3b2c",
+      "prior_classification": "UNCERTAIN",
+      "expected": null
+    },
+    {
+      "id": "sword:mhc:LUK.10.1-16:3:781467:26380",
+      "book": "LUK",
+      "chapter": 10,
+      "path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/10.json",
+      "reader_hash": "a3c590a74700a4acc5712de012c1c34d839b702b4b91149d16667f0bd1579664",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "NT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": true
+      },
+      "source_blob": "13982402e6f1fed0adc1321f4b62d0eb53f5fc26",
+      "reference_blob": "b23d1a558bcaf448e5c518b701d858b46c1a75aa",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 1890,
+        "slice_sha256": "39a32aad6352c6eade1b1dc86eb2f95d8214d54c08e055cc213dac072359670e"
+      }
+    },
+    {
+      "id": "sword:mhc:PRO.20.21-21:20:842084:1226",
+      "book": "PRO",
+      "chapter": 20,
+      "path": "api/v3/snapshots/structured-proverbs-2026-11-07/authors/matthew-henry/PRO/20.json",
+      "reader_hash": "d58160343dd9ed9b1fba5c070c7cb360db18d9c0a8d431d79d793adfdd9ece04",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "short",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": true,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "1e12a22284a40d6d4128ab920c829c614ba398b5",
+      "reference_blob": "0d85cc433604d7fdeac275ecd28e1b0fc12304ca",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 99,
+        "slice_sha256": "93cc9df9829c1abc563259cda9d236f154116cb7c05493473c8c6d5dfdd5453e"
+      }
+    },
+    {
+      "id": "sword:mhc:PSA.119.50-50:19:3346312:1144",
+      "book": "PSA",
+      "chapter": 119,
+      "path": "api/v3/snapshots/structured-psalms-2026-11-07/authors/matthew-henry/PSA/119.json",
+      "reader_hash": "93774e4ad372297a279a8f0f27fa4b28c15f7264b99880cf913a4eb0d1515a11",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "short",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": true,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "2741fb8ab1310ca5ccc5ad4a709711a55ccbb5f6",
+      "reference_blob": "a2fc17ddcb9c900a975ed873dfdb0290b95df7c1",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 71,
+        "slice_sha256": "efaa96ffeb0b25f78d4f1f5dfe133eb8d1a6fd17c5ebee36a84817cea01b87f1"
+      }
+    },
+    {
+      "id": "sword:mhc:PRO.17.21-21:20:725339:1650",
+      "book": "PRO",
+      "chapter": 17,
+      "path": "api/v3/snapshots/structured-proverbs-2026-11-07/authors/matthew-henry/PRO/17.json",
+      "reader_hash": "84706aa2e08bbdd3dc3d9439fb73cd89e394702214f0cc1d13d12967533b9347",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "short",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": true,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "2c433a45ad210ee1659ac78dc99d76fcfcfbd407",
+      "reference_blob": "74c92d441d46a9b7d13424e5afc06a4cf78c5923",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 89,
+        "slice_sha256": "4ce3a9031e5adfa51cad7c47301d12f444dbd1912570285225e91cef6b7c70cf"
+      }
+    },
+    {
+      "id": "sword:mhc:PRO.10.11-11:20:399023:1455",
+      "book": "PRO",
+      "chapter": 10,
+      "path": "api/v3/snapshots/structured-proverbs-2026-11-07/authors/matthew-henry/PRO/10.json",
+      "reader_hash": "9b3ee906037bb0e7d7208a05802da5b4659ac6eeb740e2c95f9b28fd02cc2cc2",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "short",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": true,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "b08c00c5bc9315b6d346a4a0b4b3731c4ec2328a",
+      "reference_blob": "fa5ca1f97017796b3e02634c0258a41c34080398",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 97,
+        "slice_sha256": "2ddec626a06ee112461a90cb91b8f63d033933a6011d687d5af1cf398e104605"
+      }
+    },
+    {
+      "id": "sword:mhc:PSA.119.123-123:19:3452747:1313",
+      "book": "PSA",
+      "chapter": 119,
+      "path": "api/v3/snapshots/structured-psalms-2026-11-07/authors/matthew-henry/PSA/119.json",
+      "reader_hash": "fb280dfc46858e8bf98c04b72add60f9acab6ed1dcec37532529e5187cbcfac7",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "short",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": true,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "2741fb8ab1310ca5ccc5ad4a709711a55ccbb5f6",
+      "reference_blob": "a2fc17ddcb9c900a975ed873dfdb0290b95df7c1",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 76,
+        "slice_sha256": "c17b256943453a4ea0842d07d9e29d15df72e7316499eaf7e04dc9fa5c902219"
+      }
+    },
+    {
+      "id": "sword:mhc:PSA.119.68-68:19:3372985:1548",
+      "book": "PSA",
+      "chapter": 119,
+      "path": "api/v3/snapshots/structured-psalms-2026-11-07/authors/matthew-henry/PSA/119.json",
+      "reader_hash": "2c4d923c1eb02f77b1f7f0cbdd9340329d6f6966f8be4af2e7da366b71d0b5c4",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "short",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": true,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "2741fb8ab1310ca5ccc5ad4a709711a55ccbb5f6",
+      "reference_blob": "a2fc17ddcb9c900a975ed873dfdb0290b95df7c1",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 56,
+        "slice_sha256": "4a453d927b2abbbffdb2115f863cbea21c215fe6fbc3876877aa46afaa97e559"
+      }
+    },
+    {
+      "id": "sword:mhc:LEV.15.19-33:3:367313:8964",
+      "book": "LEV",
+      "chapter": 15,
+      "path": "api/v3/snapshots/structured-leviticus-2026-11-03/authors/matthew-henry/LEV/15.json",
+      "reader_hash": "95c05eefb47ccd56df85e2c5f101aadf06f3fdfc371672e5c9c3876877093a2c",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": false
+      },
+      "source_blob": "59eb789f8feaee8f9e7635d9c8c1e43117085611",
+      "reference_blob": "5cad43dfa7ef2bb48a5401362fd1d4b12c0d20ce",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 2309,
+        "slice_sha256": "53de1dd74962d8f323e147b71e98540485f67fdfe32cb356cf7fd9cf2cf2f52d"
+      }
+    },
+    {
+      "id": "sword:mhc:LEV.6.1-7:3:102879:6972",
+      "book": "LEV",
+      "chapter": 6,
+      "path": "api/v3/snapshots/structured-leviticus-2026-11-03/authors/matthew-henry/LEV/6.json",
+      "reader_hash": "a1b9d4d8571a2c1621977f9196792bae5569c12daa243d8934f8256ac4b4542a",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": true
+      },
+      "source_blob": "de4e4e2bb0782f0fb9797d7248a49fb6296c68c2",
+      "reference_blob": "c4cf5395c8169698fcbfa47cd4b6e0ff8e4a7373",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 1170,
+        "slice_sha256": "0cbd9586dac9827207897956a37c33c07568dce291450386e845a991b23f2eff"
+      }
+    },
+    {
+      "id": "sword:mhc:DEU.12.1-4:5:328164:5732",
+      "book": "DEU",
+      "chapter": 12,
+      "path": "api/v3/snapshots/structured-deuteronomy-2026-11-04/authors/matthew-henry/DEU/12.json",
+      "reader_hash": "2163bda2cefd2e8cf0443690e5c3b005512f2b631d7de467a7aa9789cd3f1e28",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": true
+      },
+      "source_blob": "e928be32c0dcb2112a47e26250310e5c155d65f7",
+      "reference_blob": "5c306e99d101b65e2ece02ce6a53c53169d6127b",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 608,
+        "slice_sha256": "8d1c58e4935e0df42dff738b900286f98e86cead5d103b318e27660787780163"
+      }
+    },
+    {
+      "id": "sword:mhc:1SA.15.24-31:9:584439:9775",
+      "book": "1SA",
+      "chapter": 15,
+      "path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/15.json",
+      "reader_hash": "117a424f1536838f06f5c95d7fa6c1c6c0a020b913d2c138faf8e5f46958ec32",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": true
+      },
+      "source_blob": "14ed6229dfa198884d53802eed7716e13ffeeecd",
+      "reference_blob": "f292f468ddff728808f539c34b17a73c09ec6254",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 1038,
+        "slice_sha256": "2357d62df022cc0bb149d172d895015e6b8ec0070f0dc5b361b728f2ac377736"
+      }
+    },
+    {
+      "id": "sword:mhc:GEN.19.24-25:1:879169:9809",
+      "book": "GEN",
+      "chapter": 19,
+      "path": "api/v3/snapshots/structured-genesis-2026-11-03/authors/matthew-henry/GEN/19.json",
+      "reader_hash": "0c77585f7e0ee12204336dc8a3ffac039961f8fd1bb52a3ac9e90401987621a3",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": false
+      },
+      "source_blob": "dcef946b42f625a7bf14ed2c8ff32be52604ce13",
+      "reference_blob": "9015427255728186aacbc7aba556f895e8cfb6d8",
+      "prior_classification": "INTERWOVEN_OR_LATER",
+      "expected": null
+    },
+    {
+      "id": "sword:mhc:PSA.134.1-3:19:3703457:5767",
+      "book": "PSA",
+      "chapter": 134,
+      "path": "api/v3/snapshots/structured-psalms-2026-11-07/authors/matthew-henry/PSA/134.json",
+      "reader_hash": "e31e061372cbcebae20d0d252b05d7fc3a06d844c22d92e719527d6a8ec4ac1d",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": true
+      },
+      "source_blob": "743b080bc941d4e46213712df22e6fafd5f35a89",
+      "reference_blob": "5ce0f43c1ae4ced09d71c9702332711b95e651f6",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 229,
+        "slice_sha256": "619cbfc04325face1d81b46706cbb559792a258e4693c660b1c29f39fdb67c3b"
+      }
+    },
+    {
+      "id": "sword:mhc:2SA.14.28-33:10:474688:6566",
+      "book": "2SA",
+      "chapter": 14,
+      "path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/14.json",
+      "reader_hash": "518e1f8a58d9f159f4fa44db60f4895a267cae1516b9fc5dc3b38d3c91000c78",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": true
+      },
+      "source_blob": "6fadaf0222b4c9e3607963833144b6c42ba15102",
+      "reference_blob": "d66756f9c14ae757f611044fef5212a01bb3dc31",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 1011,
+        "slice_sha256": "59db6288d72a43f084dd3430817213f454c0de7d3c421032db9be479dddb0457"
+      }
+    },
+    {
+      "id": "sword:mhc:2SA.13.30-39:10:435102:6904",
+      "book": "2SA",
+      "chapter": 13,
+      "path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/13.json",
+      "reader_hash": "e5f766411f85f678bc22af0029386825c7615c03b9010b3f9be5df46b5f28511",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": true
+      },
+      "source_blob": "eff2d2d1a7999fb1fbc640814d5ecb2a09c29cab",
+      "reference_blob": "6d9cac517bba28c28f775053bbca10982e59a803",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 1470,
+        "slice_sha256": "898cd2d9d0457a54eb36ec205960ab769e02614db9bbb2adb7f523f027b937e5"
+      }
+    },
+    {
+      "id": "sword:mhc:2SA.20.14-22:10:704771:9170",
+      "book": "2SA",
+      "chapter": 20,
+      "path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/20.json",
+      "reader_hash": "58ae3593a212229dd1f628e90c5a84bb95edd36c775aea33dc0003599ce568a0",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": true
+      },
+      "source_blob": "2f3de07f44036826cf6f5cf8e2823a2bb6ea42fa",
+      "reference_blob": "757819bc8f9aee96b1a39817198ec6f5b382ad92",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 1633,
+        "slice_sha256": "e8424a2651b62feaf4d7d1e98590787375a210a570635ba433da09863fc73871"
+      }
+    },
+    {
+      "id": "sword:mhc:PSA.102.1-11:19:2756933:10960",
+      "book": "PSA",
+      "chapter": 102,
+      "path": "api/v3/snapshots/structured-psalms-2026-11-07/authors/matthew-henry/PSA/102.json",
+      "reader_hash": "a30c1d0c27ee322cd4f67a64284d4378db218a6282de3949b49640bb4aada99f",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": true
+      },
+      "source_blob": "d80d8f5368c4350d67dadf5bd0b0bada5e784719",
+      "reference_blob": "8a65a01e9c20965980fe6423b4eae358278c5596",
+      "prior_classification": "UNCERTAIN",
+      "expected": null
+    },
+    {
+      "id": "sword:mhc:PSA.114.1-8:19:3148929:10336",
+      "book": "PSA",
+      "chapter": 114,
+      "path": "api/v3/snapshots/structured-psalms-2026-11-07/authors/matthew-henry/PSA/114.json",
+      "reader_hash": "2e4b3ed2b744a90bd193d8596bc85c8f19435a06bc14ab5020bca4337dd4f97c",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": true
+      },
+      "source_blob": "ae00720d7388c4d5e4defebc5f40baac939a2ac3",
+      "reference_blob": "6a857fec41afc2c67cf47163d3f2da8fe384b8cf",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 599,
+        "slice_sha256": "c0affb8e78a78c8e65b71c0b1011f6af5a0a16ec162e41ce82a5ad690eeb827e"
+      }
+    },
+    {
+      "id": "sword:mhc:MIC.1.1-7:33:227:21559",
+      "book": "MIC",
+      "chapter": 1,
+      "path": "api/v3/snapshots/structured-micah-2026-11-11/authors/matthew-henry/MIC/1.json",
+      "reader_hash": "d7eae2a92d0f510fe6eda82e98a30ca05ccae8d87fabb0802d8ff70d1da45760",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": true
+      },
+      "source_blob": "07322838f8d191f0d761f7b864e5e0cffe3db387",
+      "reference_blob": "1ecd6768ca728d7b8c08cf29ee0a6172361db00e",
+      "prior_classification": "UNCERTAIN",
+      "expected": null
+    },
+    {
+      "id": "sword:mhc:DEU.30.15-20:5:873334:7996",
+      "book": "DEU",
+      "chapter": 30,
+      "path": "api/v3/snapshots/structured-deuteronomy-2026-11-04/authors/matthew-henry/DEU/30.json",
+      "reader_hash": "172dddad50433f1f817c34662e7e48440d68477c2cd8fbd74de4af469f46f507",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": false
+      },
+      "source_blob": "a630b7fe537f0c73583867dcb67fae81210b85f5",
+      "reference_blob": "50827146ac1adc9792511c2fbf5fba97daf17226",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 1113,
+        "slice_sha256": "c6a5d4b1e0cf76ec36f667365fc4321feb4d4c1c77744a713d81c9170ab1c75c"
+      }
+    },
+    {
+      "id": "sword:mhc:ISA.57.13-16:23:2328355:12326",
+      "book": "ISA",
+      "chapter": 57,
+      "path": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/matthew-henry/ISA/57.json",
+      "reader_hash": "7d09f9150b1964e39baecc23b3df4351dc1746cd9dd0b8ec8d8367531d35f45f",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "68896fe9a2c3a1f4a9c544ab5d10137d2cbeb2e2",
+      "reference_blob": "76a7e4f847a9ded24965a6b325daeaec85080a81",
+      "prior_classification": "UNCERTAIN",
+      "expected": null
+    },
+    {
+      "id": "sword:mhc:JOB.30.15-31:18:1165799:18243",
+      "book": "JOB",
+      "chapter": 30,
+      "path": "api/v3/snapshots/structured-job-2026-11-06/authors/matthew-henry/JOB/30.json",
+      "reader_hash": "0ddbc89ab260e15d4b998c459ff1a7120822d9eeb143b08e5783f19ceb2261be",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "db39c2e3b5e0ce3f09f454eee32e94bd306faf11",
+      "reference_blob": "ab3bfc3749825d3c32d7cc7c5b1b39f400725068",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 48,
+        "end": 1497,
+        "slice_sha256": "1be1ee7e2bf3aea4701bddbbaee31b7e02659d4203c592633b60b202d6429280"
+      }
+    },
+    {
+      "id": "sword:mhc:EZK.44.4-9:26:1749063:9441",
+      "book": "EZK",
+      "chapter": 44,
+      "path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/44.json",
+      "reader_hash": "a29250f83a04c50a0201002682016809b2df89a522356bb09c568dd6e76692a4",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": false
+      },
+      "source_blob": "1ade13b6032d7b8b03fe307ecdff6ae8388c475e",
+      "reference_blob": "59993abaf8292743c0d0a1f117b624dd81ad6166",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 39,
+        "end": 1244,
+        "slice_sha256": "a868a5371961bc79ebc5121fdd45cf839c03b20e4c189ac9d7a582d441402bcb"
+      }
+    },
+    {
+      "id": "sword:mhc:PSA.22.22-31:19:553432:18340",
+      "book": "PSA",
+      "chapter": 22,
+      "path": "api/v3/snapshots/structured-psalms-2026-11-07/authors/matthew-henry/PSA/22.json",
+      "reader_hash": "9113e5145372ced7eea40cbdde27fadd528acb92069d1b762226768a8b137c83",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": false
+      },
+      "source_blob": "b809a7bef2b2f2b23daec0b5c1dff6c7c1c4e0d9",
+      "reference_blob": "ceddfa988cfafce34a1762c0a4af8d58efbbedb5",
+      "prior_classification": "UNCERTAIN",
+      "expected": null
+    },
+    {
+      "id": "sword:mhc:ISA.65.8-10:23:2693724:5774",
+      "book": "ISA",
+      "chapter": 65,
+      "path": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/matthew-henry/ISA/65.json",
+      "reader_hash": "62aead7ea5ab2ab74dc462d5ad4c372cb986ad2cc720ef5bba4b58f5e4bae686",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": false
+      },
+      "source_blob": "afbc57b772c248a62f5aa568885020ca03f9d22e",
+      "reference_blob": "0b7f618f141b9200ed8eaf86f3984bc5ba836da6",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 33,
+        "end": 522,
+        "slice_sha256": "02337b07752f8c3eaa7acf76883180be678cd5db3c0bef7f84e2355db0c538b6"
+      }
+    },
+    {
+      "id": "sword:mhc:PSA.82.6-8:19:2277861:6785",
+      "book": "PSA",
+      "chapter": 82,
+      "path": "api/v3/snapshots/structured-psalms-2026-11-07/authors/matthew-henry/PSA/82.json",
+      "reader_hash": "78b49f0afbb561f123932fc5751f8d00c2d8e4802898753e813be6baab14fd7c",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "e2e850761be7b16428d7a2cc819ef40dc4a38953",
+      "reference_blob": "658b3a7f8151889c3040411ddfca1b1ea65d3f81",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 25,
+        "end": 230,
+        "slice_sha256": "938a8f8fb2f68da63e51f66a01888171c8a3f02def072c4037a82536d6343ef3"
+      }
+    },
+    {
+      "id": "sword:mhc:ISA.8.9-15:23:411091:12959",
+      "book": "ISA",
+      "chapter": 8,
+      "path": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/matthew-henry/ISA/8.json",
+      "reader_hash": "dbc8373f3bf4ffe5d6fb45baaf70c9099cb84a7c15a9b044dd0e45f2f5d8b0a9",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": false
+      },
+      "source_blob": "ea8d209eabe84c9a77c84facf163ff8f34614487",
+      "reference_blob": "480131f8198fb460409224c6283d0250b8dd4e6c",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 37,
+        "end": 987,
+        "slice_sha256": "e646675d22918f7b2b70a0848b01425e1cbd7f90dd84a88ce9f5f503a19408d4"
+      }
+    },
+    {
+      "id": "sword:mhc:ISA.63.15-19:23:2619097:17148",
+      "book": "ISA",
+      "chapter": 63,
+      "path": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/matthew-henry/ISA/63.json",
+      "reader_hash": "a11ef3d38106fb6d78f29223896996c96641654e54dd4454492ce38820b0cd97",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "31e30653dcfcd42c74e3b28f289647436798039d",
+      "reference_blob": "632a60899ac63852d1592b58eba9e65fbe42eadb",
+      "prior_classification": "UNCERTAIN",
+      "expected": null
+    },
+    {
+      "id": "sword:mhc:GEN.7.13-16:1:446011:5651",
+      "book": "GEN",
+      "chapter": 7,
+      "path": "api/v3/snapshots/structured-genesis-2026-11-03/authors/matthew-henry/GEN/7.json",
+      "reader_hash": "36dedb21817c6e7aabcf733c8558b83f975b6908b4609c949da0ffc4a0ee610e",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": false
+      },
+      "source_blob": "c7b3fed4153f591c02f845bbc6ea50b730e2f451",
+      "reference_blob": "1c2e17ef75271c6da9fb88d1979d844907fa1522",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 582,
+        "slice_sha256": "34f6a35a01bde078903d2f80a55ad6437cbcd6c410b9d211a93c13c16a0c122b"
+      }
+    },
+    {
+      "id": "sword:mhc:EXO.31.12-18:2:925342:10896",
+      "book": "EXO",
+      "chapter": 31,
+      "path": "api/v3/snapshots/structured-exodus-2026-11-03/authors/matthew-henry/EXO/31.json",
+      "reader_hash": "780f07712b202adfb2aee9e9a5519c8a7e1fdfb8cee773f98a949299dd635f72",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": false
+      },
+      "source_blob": "02a95eb3bf2be66cda9b2d1180c0a120180b18cc",
+      "reference_blob": "36fd358183de8573e73d72831fa841950ff0a206",
+      "prior_classification": "UNCERTAIN",
+      "expected": null
+    },
+    {
+      "id": "sword:mhc:NUM.33.1-49:4:1014652:12047",
+      "book": "NUM",
+      "chapter": 33,
+      "path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/33.json",
+      "reader_hash": "b666aefc6018f471b82cdb0667f46abb7afe7708579f7273e788d6291963587a",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": true
+      },
+      "source_blob": "d8949590e96051e3fd4172eb02806063f51a8fde",
+      "reference_blob": "241293f73bfe154daac71b049407da4d7b012dae",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 4306,
+        "slice_sha256": "827024b0a618c104c85fc7d5f5aafe28da23485c5fb667e6d01d573e31d2c2a3"
+      }
+    },
+    {
+      "id": "sword:mhc:GEN.1.6-8:1:66672:5317",
+      "book": "GEN",
+      "chapter": 1,
+      "path": "api/v3/snapshots/structured-genesis-2026-11-03/authors/matthew-henry/GEN/1.json",
+      "reader_hash": "829ad0c6c84b0824232f6aa9993b8b9354c71bd27850c5848f6afab910ff4d72",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "469cbf0b258cf5149125af200cf96bee609daaa1",
+      "reference_blob": "a5a641ad915dd49333ff3a9b68113a9032278210",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 31,
+        "end": 384,
+        "slice_sha256": "ed8db0129b16918fad5f160d74f6f96e55132cb69f66f60208a58e7a3089532f"
+      }
+    },
+    {
+      "id": "sword:mhc:1SA.19.8-10:9:734574:4851",
+      "book": "1SA",
+      "chapter": 19,
+      "path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/19.json",
+      "reader_hash": "2e3baaa8e8da67f4efc08c9577ea2ec00ee6c691f449443dc0a06f9045ce0b88",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": true
+      },
+      "source_blob": "9155533109481f563904e1ad01bb83b6324b1fbe",
+      "reference_blob": "79cb9ef724ce80e070b9933c70cb7d6ba96e0854",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 470,
+        "slice_sha256": "ae6151c6ab8a47c42561807bd0b3361ff441a5f22c7f955b1f3f20c490e7493d"
+      }
+    },
+    {
+      "id": "sword:mhc:1CH.6.1-30:13:90977:7029",
+      "book": "1CH",
+      "chapter": 6,
+      "path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/6.json",
+      "reader_hash": "4492f7bf515231c1b45c0878a01914f696a163f11108185919a2f52a26853c6a",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": false
+      },
+      "source_blob": "95b249e726837fca7e6ff393653ab8ca0e44ce1f",
+      "reference_blob": "1470f4a4f8e7e86e96cd7879d0ea2f2f77aa56c0",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 30,
+        "end": 2037,
+        "slice_sha256": "410fa86c28030a1e402f193d964ae7389432eaa2309abd1453740bca5ace59ad"
+      }
+    },
+    {
+      "id": "sword:mhc:JDG.4.10-16:7:139920:9170",
+      "book": "JDG",
+      "chapter": 4,
+      "path": "api/v3/snapshots/structured-judges-2026-11-05/authors/matthew-henry/JDG/4.json",
+      "reader_hash": "fcbba4ebfa7eae0a290f44cc17134805add31f2a51514b9add116c3de91abc85",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": false
+      },
+      "source_blob": "ce61644601c0e8a59d887424f9220165ff2a2a50",
+      "reference_blob": "d6bf368ef7a82c99c4491725d04b2daf9a1041f2",
+      "prior_classification": "UNCERTAIN",
+      "expected": null
+    },
+    {
+      "id": "sword:mhc:DAN.10.10-21:27:554883:24011",
+      "book": "DAN",
+      "chapter": 10,
+      "path": "api/v3/snapshots/structured-daniel-2026-11-11/authors/matthew-henry/DAN/10.json",
+      "reader_hash": "7fbc2a7bc7daf29ba6aaa33d9d7589d3ae24ba9ad16b207cc8ca7c3cc47de3b6",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": false,
+        "front_matter": false
+      },
+      "source_blob": "c29691983863848fd714f5e3abc1decac94b7ec7",
+      "reference_blob": "dcacca05c2eb9afd34ae30fe96a40519d937e5d8",
+      "prior_classification": "UNCERTAIN",
+      "expected": null
+    },
+    {
+      "id": "sword:mhc:EXO.36.1-7:2:1126272:7926",
+      "book": "EXO",
+      "chapter": 36,
+      "path": "api/v3/snapshots/structured-exodus-2026-11-03/authors/matthew-henry/EXO/36.json",
+      "reader_hash": "f3473962af1960bf1e4bc50fe2d7317d3b8163cc19658811d07ec1c60092639d",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": false
+      },
+      "source_blob": "c6fae94e358b463b1cb82a7f24291c894a077f56",
+      "reference_blob": "a88649eb5c6f97ae94c77b4b1eadc53aa7d5a411",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 54,
+        "end": 1235,
+        "slice_sha256": "2626be4d14e61d7a11ed29faaf42c8f8ade4870f6ef207f34928bd854f4f4498"
+      }
+    },
+    {
+      "id": "sword:mhc:1KI.13.1-10:11:456269:13087",
+      "book": "1KI",
+      "chapter": 13,
+      "path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/13.json",
+      "reader_hash": "2c90c496cb51b1e67fda8844c9872e5cc7733a88e80da6bc9064770831f9b76d",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "very_long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": false
+      },
+      "source_blob": "5c3b38c83d0c4ae32d95eb8bcfe5cc74dd700582",
+      "reference_blob": "8d229b21e3147ea29294bc84836a4685bfda3778",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 75,
+        "end": 1897,
+        "slice_sha256": "b961c09572fc37b34f654e0b1fed677178c035ddb9dfef916bd355202f9d6984"
+      }
+    },
+    {
+      "id": "sword:mhc:PSA.107.17-22:19:2988752:5786",
+      "book": "PSA",
+      "chapter": 107,
+      "path": "api/v3/snapshots/structured-psalms-2026-11-07/authors/matthew-henry/PSA/107.json",
+      "reader_hash": "16661c9f3c0271681f79e1bb87a087bb571f2edefd4f0eb36ee478b4b2f6c0c8",
+      "sample": "frozen_v1_2",
+      "previous_sample": "fresh_stratified",
+      "owner_fixture": false,
+      "band": "long",
+      "testament": "OT",
+      "signals": {
+        "no_marker": false,
+        "single_verse": false,
+        "small_caps": true,
+        "front_matter": false
+      },
+      "source_blob": "5a9b959f4a1f4dc53ee2b469833982416674ff9f",
+      "reference_blob": "6cbc2e6f8bd7d08e16f82d85d571b134ceea6bf9",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 43,
+        "end": 597,
+        "slice_sha256": "e140034ed6bac0771a30cba000f6a86b5a8bd9d3027c8421a72bb99d9c80b028"
+      }
+    },
+    {
+      "id": "sword:mhc:ROM.13.1-6:6:717252:20146",
+      "book": "ROM",
+      "chapter": 13,
+      "path": "api/v3/snapshots/structured-romans-2026-11-12/authors/matthew-henry/ROM/13.json",
+      "reader_hash": "28684a6d6a1755d0ffea81bef95c5685f1303045b2e1da29e338745373eb8358",
+      "sample": "frozen_v1_2",
+      "previous_sample": "owner_fixture",
+      "owner_fixture": true,
+      "band": null,
+      "testament": null,
+      "signals": null,
+      "source_blob": "d3cc7b6c55e16978ee395538c0bd8100b69622d7",
+      "reference_blob": "1051ed97aa245ff2fc4fa6a0bafcc6af9418edbb",
+      "prior_classification": "OPENING_SCRIPTURE",
+      "expected": {
+        "start": 0,
+        "end": 851,
+        "slice_sha256": "87f69a0495462b596575dbf283c90ecaccad428c35bc1c3ffc978ab2e264096d"
+      }
+    }
+  ],
+  "sample_policy": {
+    "seed": "henry-v1.3-new-long-holdout-2026-12-09",
+    "targets": {
+      "medium": 40,
+      "long": 70,
+      "very_long": 90
+    },
+    "fresh_target": 200,
+    "design": "Disjoint frozen cases; each band selects available OT/NT representation then fixed SHA rank fill before classification."
+  }
+}
