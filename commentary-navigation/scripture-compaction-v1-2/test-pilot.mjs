@@ -58,4 +58,13 @@ test('interwoven prose with correct last verse rejected',()=>no({osis:osis.repla
 test('final verse cannot be found later in exposition',()=>no({osis:osis.replace('A second verse.','Other text.')+' <hi type="super">2</hi> A second verse.',readerText:readerText.replace('A second verse.','Other text.')+' 2 A second verse.'}));
 test('final verse punctuation mapped, not first period',()=>{const r=good({osis:osis.replace('A second verse.','A second sentence. A final sentence.'),readerText:readerText.replace('A second verse.','A second sentence. A final sentence.'),bible:{...bible,verses:[bible.verses[0],verse(2,'A second sentence. A final sentence.')]}});assert.equal(r.range.final_verse.end,r.range.end);});
 test('paragraph break inside exact opening block allowed',()=>good({osis:osis.replace('<hi type="super">2</hi>','<div eID="p0" type="x-p"/> <div sID="p1" type="x-p"/> <hi type="super">2</hi>')}));
+test('separated chapter heading requires exact prefix proof',()=>{
+ const title='<title>Original title.</title>',fragment='<div eID="prior" type="introduction"/> '+title,raw=fragment+' '+osis,id='chapter';
+ const e={entry_id:id,content_osis:raw,front_matter_separated:true,reader_source_character_span:[fragment.length,raw.length],separate_navigation_section_ids:['h']};
+ const section={section_id:'h',source_entry_id:id,role:'chapter_heading',section_display_policy:'separate_from_verse_commentary',source_character_span:[0,fragment.length],source_fragment_sha256:sha256(fragment)};
+ const proof=proveSeparatedTitle({navigation_sections:[section]},e,raw);assert.ok(proof);good({osis:raw,separatedTitleProof:proof});
+ const altered='Exposition. '+fragment,changed=altered+' '+osis;
+ const bad={...e,content_osis:changed,reader_source_character_span:[altered.length,changed.length]},badSection={...section,source_character_span:[0,altered.length],source_fragment_sha256:sha256(altered)};
+ assert.equal(proveSeparatedTitle({navigation_sections:[badSection]},bad,changed),null);
+});
 console.log(passed+'/'+passed+' synthetic checks passed. No semantic acceptance claimed.');

@@ -69,14 +69,21 @@ export function classify({author,entryId,readerText,osis,book,chapter,from,to,bi
 
 // Prove the exact original title fragment was separately extracted; never infer title omission from a flag alone.
 export function proveSeparatedTitle(data,e,osis) {
-  if(e.front_matter_separated!==true||typeof e.content_osis!=='string'||!Array.isArray(e.reader_source_character_spans)||!Array.isArray(e.separate_navigation_section_ids))return null;
-  const spans=e.reader_source_character_spans,raw=e.content_osis;
-  if(spans.length!==2||spans.some(x=>!Array.isArray(x)||x.length!==2||!x.every(Number.isInteger)))return null;
-  const [[a,b],[c,d]]=spans;
-  if(a!==0||b<=a||c<=b||d!==raw.length)return null;
-  const fragment=raw.slice(b,c),title=fragment.match(/^<title\b[^>]*>[\s\S]*?<\/title>$/);
-  if(!title)return null;
-  const n=(data.navigation_sections??[]).filter(x=>e.separate_navigation_section_ids.includes(x.section_id)&&x.source_entry_id===e.entry_id&&x.role==='passage_heading'&&x.section_display_policy==='separate_from_verse_commentary'&&JSON.stringify(x.source_character_span)===JSON.stringify([b,c])&&x.source_fragment_sha256===sha256(fragment));
+  if(e.front_matter_separated!==true||typeof e.content_osis!=='string'||!Array.isArray(e.separate_navigation_section_ids))return null;
+  const raw=e.content_osis,spans=e.reader_source_character_spans;
+  let b,c,role;
+  if(Array.isArray(spans)&&spans.length===2&&spans.every(x=>Array.isArray(x)&&x.length===2&&x.every(Number.isInteger))){
+    const [[a,end],[start,d]]=spans;
+    if(a!==0||end<=a||start<=end||d!==raw.length)return null;
+    b=end;c=start;role='passage_heading';
+  }else if(Array.isArray(e.reader_source_character_span)&&e.reader_source_character_span.length===2&&e.reader_source_character_span.every(Number.isInteger)){
+    const [start,end]=e.reader_source_character_span;
+    if(start<=0||end!==raw.length)return null;
+    b=0;c=start;role='chapter_heading';
+  }else return null;
+  const fragment=raw.slice(b,c),titles=[...fragment.matchAll(/<title\b[^>]*>[\s\S]*?<\/title>/g)];
+  if(titles.length!==1||fragment.replace(titles[0][0],'').replace(/<(?:div|chapter)\b[^>]*\/>/g,'').trim())return null;
+  const n=(data.navigation_sections??[]).filter(x=>e.separate_navigation_section_ids.includes(x.section_id)&&x.source_entry_id===e.entry_id&&x.role===role&&x.section_display_policy==='separate_from_verse_commentary'&&JSON.stringify(x.source_character_span)===JSON.stringify([b,c])&&x.source_fragment_sha256===sha256(fragment));
   if(n.length!==1||!osis.includes(fragment))return null;
-  return {section_id:n[0].section_id,source_character_span:[b,c],title_sha256:sha256(fragment)};
+  return {section_id:n[0].section_id,source_character_span:[b,c],title_sha256:sha256(titles[0][0]),source_fragment_sha256:sha256(fragment)};
 }
