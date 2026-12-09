@@ -1,0 +1,32 @@
+import assert from 'node:assert/strict';
+import {classify,sha256} from './opening-scripture-v1.mjs';
+const verse=(n,text)=>({id:`TST.1.${n}`,verse:n,spans:[{text}]});
+const bible={edition_id:'KJV1769',book_code:'TST',chapter:1,verses:[verse(1,'A king’s word.'),verse(2,'A second verse.')]};
+const mark=(n,t)=>`<hi type="super">${n}</hi> ${t}`;
+const osis=mark(1,"A king's word.")+' '+mark(2,'A second verse.')+' <div eID="p1" type="x-p"/> <div sID="p2" type="x-p"/> Exposition.';
+const readerText="1 A king's word. 2 A second verse. Exposition.";
+const input={author:'matthew-henry',entryId:'synthetic',readerText,osis,book:'TST',chapter:1,from:1,to:2,bible,sourceHash:sha256(osis)};
+let passed=0;const test=(name,fn)=>{fn();console.log('PASS '+name);passed++};
+function good(o={}){const r=classify({...input,...o});assert.equal(r.classification,'OPENING_SCRIPTURE');const s=o.readerText??readerText;assert.equal(r.range.slice_sha256,sha256(s.slice(r.range.start,r.range.end)));assert.equal(s.slice(0,r.range.start)+s.slice(r.range.start,r.range.end)+s.slice(r.range.end),s);assert.deepEqual(r,classify({...input,...o}));return r;}
+function no(o){assert.equal(classify({...input,...o}).collapse_candidate,false)}
+test('numbered opening + exact boundary',()=>{const r=good();assert.equal(r.range.start,0);assert.equal(readerText.slice(r.range.end),' Exposition.');});
+test('title preserved',()=>{const t='Original title. ';const r=good({readerText:t+readerText,osis:'<title>Original title.</title> '+osis});assert.equal(r.range.start,t.length)});
+test('typography and UTF-16 offsets',()=>{const t='Original 😀 title. ';const r=good({readerText:t+readerText.replace("king's",'king’s').replace(' 2 ','\n\n2 '),osis:'<title>Original 😀 title.</title> '+osis});assert.equal(r.range.start,t.length)});
+test('mixed prose rejected',()=>no({osis:osis.replace('A second verse.','A second verse. Author explains this.'),readerText:readerText.replace('A second verse.','A second verse. Author explains this.')}));
+test('later quotation rejected',()=>no({osis:'Author preface. '+osis,readerText:'Author preface. '+readerText}));
+test('different punctuation rejected',()=>no({osis:osis.replace('word.','word!')}));
+test('wrong edition rejected',()=>no({bible:{...bible,edition_id:'ASV1901'}}));
+test('wrong book rejected',()=>no({bible:{...bible,book_code:'OTHER'}}));
+test('wrong verse identity rejected',()=>no({bible:{...bible,verses:[{...bible.verses[0],id:'OTHER.1.1'},bible.verses[1]]}}));
+test('missing verse rejected',()=>no({bible:{...bible,verses:bible.verses.slice(0,1)}}));
+test('duplicate or out of order marker rejected',()=>no({osis:osis.replace('>2</hi>','>1</hi>')}));
+test('unverified boundary rejected',()=>no({osis:osis.replace(/<div eID="p1" type="x-p"\/>/,'')}));
+test('note inside Scripture rejected',()=>no({osis:osis.replace('word.','word.<note>Note</note>')}));
+test('reader variant rejected',()=>no({readerText:readerText.replace('word.','Word.')}));
+test('protected scope rejected',()=>no({protectedScope:true}));
+test('projection override rejected',()=>no({projectionOverride:true}));
+test('uncalibrated author rejected',()=>no({author:'john-gill'}));
+test('immediate exposition provisional',()=>{const r=classify({...input,osis:'Author explains the text.',readerText:'Author explains the text.'});assert.equal(r.classification,'IMMEDIATE_COMMENTARY');assert.equal(r.range,null)});
+test('missing exposition suffix rejected',()=>no({readerText:readerText.replace(' Exposition.','')}));
+test('stale source reader hash rejected',()=>assert.throws(()=>classify({...input,readerHash:'0'.repeat(64)}),/reader hash mismatch/));
+console.log(`${passed}/${passed} synthetic checks passed. No semantic acceptance claimed.`);
