@@ -79,7 +79,8 @@ export function detect({readerText,osis,from,to,verses,protectedScope=false,proj
   if(!best){results[floor]={status:'UNCERTAIN',reason:'no qualifying adjacent-sentence contrast'};continue;}
   const support=paragraphSupport(osis,readerText.slice(0,best.end));
   const detail={...best,source_first_paragraph_word_match:support,runner_up:runner??null};
-  const reason=opening!==from?'opening number not independently corroborated':ref.length<5&&(!support||best.locator<0.7)?'short fingerprint':runner&&best.rank-runner.rank<0.10?'competing anchors':null;
+  const earlier=candidates.find(c=>c.end<best.end&&c.anchor>=Math.max(floor,best.anchor-0.10)&&c.locator>=Math.max(floor,best.locator-0.15));
+  const reason=opening!==from?'opening number not independently corroborated':ref.length<5&&(!support||best.locator<0.7)?'short fingerprint':earlier&&!support?'earlier comparable verse anchor; possible commentary repetition':runner&&best.rank-runner.rank<0.10?'competing anchors':null;
   results[floor]={status:reason?'UNCERTAIN':'SEAM_CANDIDATE',reason:reason??'ordered final sentence followed by lower similarity; review required',...detail};
  }
  return {reason:'experimental diagnostics only',opening_number:opening,reference_words:ref.length,full_verse_words:full.length,search_limit_utf16:limit,reference_sentence_terminal:refSent.terminal,ranked_anchors:candidates.slice(0,5),thresholds:results};
