@@ -1,0 +1,21 @@
+import assert from 'node:assert/strict';
+import {detect,similarity,sentences} from './sentence-boundary.mjs';
+const verse='The people went unto the city. They rejoiced greatly in the presence of the king.';
+const quote='1 The people went unto the city. They rejoiced greatly in the presence of the king.';
+const prose=' This history reveals an unexpected reversal of fortune.';
+const osis='<hi type="super">1</hi> '+quote.slice(2)+' <div eID="p" type="x-p"/>'+prose;
+const input={readerText:quote+prose,osis,from:1,to:1,verses:[verse]};
+const r=detect(input);
+assert.equal(r.thresholds[0.2].status,'SEAM_CANDIDATE');
+assert.equal(r.thresholds[0.5].end,quote.length);
+assert.equal(r.thresholds[0.5].source_first_paragraph_word_match,true);
+assert.ok(r.thresholds[0.2].after<0.2);
+assert.equal(detect({...input,protectedScope:true}).thresholds[0.2].status,'UNCERTAIN');
+assert.equal(detect({...input,osis:'Commentary first '+osis}).thresholds[0.2].status,'UNCERTAIN');
+assert.equal(detect({...input,projectionOverride:true}).thresholds[0.2].status,'UNCERTAIN');
+assert.equal(detect({...input,readerText:quote+' They rejoiced greatly in the presence of the king. '+prose}).thresholds[0.2].end>quote.length,true); // repeat risk remains for review, never acceptance
+assert.ok(similarity(['shewed','great'],['showed','great'])>0.5);
+assert.ok(similarity(['a','b','c'],['c','b','a'])<1);
+assert.equal(sentences('I. This is the exposition. More follows.').length,2);
+assert.equal(JSON.stringify(detect(input)),JSON.stringify(detect(input)));
+console.log('12 synthetic checks passed; not a source boundary audit');
