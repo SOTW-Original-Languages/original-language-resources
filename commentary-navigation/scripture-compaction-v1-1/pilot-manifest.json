@@ -1,0 +1,152 @@
+{
+  "version": 2,
+  "cases": [
+    {
+      "id": "sword:mhc:EST.9.1-19:17:177897:15930",
+      "book": "EST",
+      "chapter": 9,
+      "slug": "esther",
+      "path": "api/v3/snapshots/structured-esther-2026-11-06/authors/matthew-henry/EST/9.json",
+      "reader_hash": "0eab3593ea9059a52c67b4298a6f5b02fd169cfb4a145fbc41a8df0d1a00968f",
+      "sample": "v1_regression",
+      "source_blob": "f70e0d30b8910b33398f68b0bd9892c469c48759",
+      "reference_blob": "427ae51fec4961ecc03a3fb7075d36ce8b2c4b3a",
+      "expected": {
+        "start": 0,
+        "end": 3078,
+        "slice_sha256": "0a649aefcfc975113bed1c43c5ccf21b151c1559a366531c883126a76493690e"
+      }
+    },
+    {
+      "id": "sword:mhc:EST.9.20-32:17:193827:16242",
+      "book": "EST",
+      "chapter": 9,
+      "slug": "esther",
+      "path": "api/v3/snapshots/structured-esther-2026-11-06/authors/matthew-henry/EST/9.json",
+      "reader_hash": "4c0786909e8bef24dfaa92bc076ad6be7b31478a662680449b2492f7c4e7fa23",
+      "sample": "v1_regression",
+      "source_blob": "f70e0d30b8910b33398f68b0bd9892c469c48759",
+      "reference_blob": "427ae51fec4961ecc03a3fb7075d36ce8b2c4b3a",
+      "expected": {
+        "start": 34,
+        "end": 2392,
+        "slice_sha256": "7808572310798a6050b909ee0ac3463f1fb57a98b5c86c6c316ed8435aa3f479"
+      }
+    },
+    {
+      "id": "sword:mhc:2SA.14.21-27:10:467550:7138",
+      "book": "2SA",
+      "chapter": 14,
+      "slug": "second-samuel",
+      "path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/14.json",
+      "reader_hash": "07508da99cd24ef607fd57f322b6f95446f9c0b373a91fe038b6044fa675e020",
+      "sample": "v1_regression"
+    },
+    {
+      "id": "sword:mhc:ACT.12.1-4:5:1022010:12792",
+      "book": "ACT",
+      "chapter": 12,
+      "slug": "acts",
+      "path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/12.json",
+      "reader_hash": "07aae9b35523326ddd3f5c71dbd62e046ac6eb026aa0fcb0a1fee51a6223f579",
+      "sample": "v1_regression",
+      "expected": {
+        "start": 0,
+        "end": 452,
+        "slice_sha256": "c42d7b9b01d701751b2491802e1b0cfca1ac872cfa3a8a0b1e13bd2712d3c00e"
+      }
+    },
+    {
+      "id": "sword:mhc:ISA.25.6-8:23:977065:9101",
+      "book": "ISA",
+      "chapter": 25,
+      "slug": "isaiah",
+      "path": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/matthew-henry/ISA/25.json",
+      "reader_hash": "c950ff59e1fe099e4e4ce15c2bf7e99bc849bb4177389302e8151c06df0444ab",
+      "sample": "v1_regression"
+    },
+    {
+      "id": "sword:mhc:JOB.31.9-15:18:1201369:10007",
+      "book": "JOB",
+      "chapter": 31,
+      "slug": "job",
+      "path": "api/v3/snapshots/structured-job-2026-11-06/authors/matthew-henry/JOB/31.json",
+      "reader_hash": "549a28432d372ad915534c95589053e78b8e6b1732c620d01a92f4ae1a4871ab",
+      "sample": "v1_regression"
+    },
+    {
+      "id": "sword:mhc:NUM.31.48-54:4:980697:5905",
+      "book": "NUM",
+      "chapter": 31,
+      "slug": "numbers",
+      "path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/31.json",
+      "reader_hash": "949a544e8e88df1838a3123c4242e723fcfccb784a7b8da0ab73bed57ffaefa8",
+      "sample": "v1_regression"
+    },
+    {
+      "id": "sword:mhc:PRO.15.12-12:20:619433:1251",
+      "book": "PRO",
+      "chapter": 15,
+      "slug": "proverbs",
+      "path": "api/v3/snapshots/structured-proverbs-2026-11-07/authors/matthew-henry/PRO/15.json",
+      "reader_hash": "1a578b845938d5215ac9fc2f4746948cd0818cc2d82f087f887b1c1dfe5e27d7",
+      "sample": "v1_regression",
+      "expected": {
+        "start": 0,
+        "end": 81,
+        "slice_sha256": "f0cac481ee1f01c855bf2b4d7247380c29184df72ee56a5756573c2be9fda1d5"
+      }
+    },
+    {
+      "id": "sword:mhc:PRO.19.21-21:20:799975:1860",
+      "book": "PRO",
+      "chapter": 19,
+      "slug": "proverbs",
+      "path": "api/v3/snapshots/structured-proverbs-2026-11-07/authors/matthew-henry/PRO/19.json",
+      "reader_hash": "076fc1bcbb4eedafa240ed100521c81dd1fd1e29937907e61383a573166eebf2",
+      "sample": "v1_regression"
+    },
+    {
+      "id": "sword:mhc:PRO.22.6-6:20:908510:1940",
+      "book": "PRO",
+      "chapter": 22,
+      "slug": "proverbs",
+      "path": "api/v3/snapshots/structured-proverbs-2026-11-07/authors/matthew-henry/PRO/22.json",
+      "reader_hash": "10facbc5ec5214b931dde1eb427cf2bb816000aae6473f13693a9e220943c9d5",
+      "sample": "v1_regression",
+      "expected": {
+        "start": 0,
+        "end": 91,
+        "slice_sha256": "b821bec300f989329093e1a80eb602307c156611f906e64a2a9e551e54a9808c"
+      }
+    },
+    {
+      "id": "sword:mhc:PRO.27.2-2:20:1119323:1071",
+      "book": "PRO",
+      "chapter": 27,
+      "slug": "proverbs",
+      "path": "api/v3/snapshots/structured-proverbs-2026-11-07/authors/matthew-henry/PRO/27.json",
+      "reader_hash": "4782d0c3b70b4794258392d4b8f1c25ccf83505fa345f0ed7eaa4ab31e9614d2",
+      "sample": "v1_regression",
+      "expected": {
+        "start": 0,
+        "end": 91,
+        "slice_sha256": "b71f88c374d753428fda772a0a9303df0a18660b901731057ad1eb32aad8f39a"
+      }
+    },
+    {
+      "id": "sword:mhc:ZEC.3.8-10:38:103965:11673",
+      "book": "ZEC",
+      "chapter": 3,
+      "slug": "zechariah",
+      "path": "api/v3/snapshots/structured-zechariah-2026-11-11/authors/matthew-henry/ZEC/3.json",
+      "reader_hash": "8d43d384512a87b5ec264654de6312cc979bee251069eb882a37082b373825cb",
+      "sample": "v1_regression"
+    }
+  ],
+  "sample_policy": {
+    "fresh_target": 160,
+    "seed": "henry-opening-scripture-heldout-v1.1-2026-12-09",
+    "design": "One per available book, eight additional per testament/reader-length band, six additional per structural challenge signal, fill to 160 by SHA rank; exclusions prior 12; frozen before classification; no population accuracy inference."
+  }
+}

@@ -1,29 +1,26 @@
-name: Opening Scripture compaction pilot (isolated)
+name: Henry Scripture compaction v1.1 larger pilot (isolated)
 on:
   workflow_dispatch:
 permissions:
   contents: read
 jobs:
   pilot:
-    if: github.ref == 'refs/heads/commentary-scripture-compaction-pilot-2026-12-08'
+    if: github.ref == 'refs/heads/commentary-scripture-compaction-v1-1-pilot-2026-12-09'
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
-      - name: Checkout isolated execution branch
-        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
-      - name: Verify package and synthetic tests
-        shell: bash
+      - name: Verify package and tests
         run: |
           set -euo pipefail
-          cd commentary-navigation/scripture-compaction-v1
+          cd commentary-navigation/scripture-compaction-v1-1/
           sha256sum -c SHA256SUMS.txt
-          node --version
-          node --check opening-scripture-v1.mjs
+          node --check opening-scripture-v1-1.mjs
           node --check run-pilot.mjs
           node test-pilot.mjs
-      - name: Checkout pinned historical sources (read only)
+      - name: Checkout pinned historical Henry and verse routes
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           repository: SOTW-Historical-Commentaries/historical-commentary-resources
@@ -35,26 +32,11 @@ jobs:
           sparse-checkout: |
             /mobile-bible-beta/index.html
             /mobile-bible-sotw/index.html
-            /api/v3/snapshots/structured-esther-2026-11-06/authors/matthew-henry/EST/9.json
-            /api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/14.json
-            /api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/12.json
-            /api/v3/snapshots/structured-isaiah-2026-11-09/authors/matthew-henry/ISA/25.json
-            /api/v3/snapshots/structured-job-2026-11-06/authors/matthew-henry/JOB/31.json
-            /api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/31.json
-            /api/v3/snapshots/structured-proverbs-2026-11-07/authors/matthew-henry/PRO/15.json
-            /api/v3/snapshots/structured-proverbs-2026-11-07/authors/matthew-henry/PRO/19.json
-            /api/v3/snapshots/structured-proverbs-2026-11-07/authors/matthew-henry/PRO/22.json
-            /api/v3/snapshots/structured-proverbs-2026-11-07/authors/matthew-henry/PRO/27.json
-            /api/v3/snapshots/structured-zechariah-2026-11-11/authors/matthew-henry/ZEC/3.json
-            /api/v3/navigation-coverage/v1/intro-projection/v1/EST.json
-            /api/v3/navigation-coverage/v1/intro-projection/v1/2SA.json
-            /api/v3/navigation-coverage/v1/intro-projection/v1/ACT.json
-            /api/v3/navigation-coverage/v1/intro-projection/v1/ISA.json
-            /api/v3/navigation-coverage/v1/intro-projection/v1/JOB.json
-            /api/v3/navigation-coverage/v1/intro-projection/v1/NUM.json
-            /api/v3/navigation-coverage/v1/intro-projection/v1/PRO.json
-            /api/v3/navigation-coverage/v1/intro-projection/v1/ZEC.json
-      - name: Checkout pinned KJV1769 references (read only)
+            /api/v3/navigation-coverage/v1/manifest.json
+            /api/v3/navigation-coverage/v1/intro-projection/v1/**
+            /api/v3/snapshots/*/authors/matthew-henry/**
+            /api/v3/snapshots/*/index/**
+      - name: Checkout pinned KJV reference
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           repository: SOTW-KJV-1769/kjv-1769-resources
@@ -62,34 +44,16 @@ jobs:
           path: _pilot_inputs/kjv
           persist-credentials: false
           fetch-depth: 1
-          sparse-checkout-cone-mode: false
-          sparse-checkout: |
-            /data/kjv1769/esther/chapters/09.json
-            /data/kjv1769/second-samuel/chapters/14.json
-            /data/kjv1769/acts/chapters/12.json
-            /data/kjv1769/isaiah/chapters/25.json
-            /data/kjv1769/job/chapters/31.json
-            /data/kjv1769/numbers/chapters/31.json
-            /data/kjv1769/proverbs/chapters/15.json
-            /data/kjv1769/proverbs/chapters/19.json
-            /data/kjv1769/proverbs/chapters/22.json
-            /data/kjv1769/proverbs/chapters/27.json
-            /data/kjv1769/zechariah/chapters/03.json
-      - name: Execute pilot and restart verification
-        shell: bash
+          sparse-checkout: data/kjv1769
+      - name: Larger pilot and restart
         run: |
           set -euo pipefail
-          SCRIPT=commentary-navigation/scripture-compaction-v1/run-pilot.mjs
-          OUT="$RUNNER_TEMP/opening-scripture-pilot.json"
+          SCRIPT=commentary-navigation/scripture-compaction-v1-1/run-pilot.mjs
+          OUT="$RUNNER_TEMP/henry-opening-scripture-v1-1.json"
           node "$SCRIPT" _pilot_inputs/historical _pilot_inputs/kjv "$OUT"
           sha256sum "$OUT"
           node "$SCRIPT" _pilot_inputs/historical _pilot_inputs/kjv "$OUT"
           sha256sum "$OUT"
-          echo 'BEGIN_PILOT_METADATA'
+          echo BEGIN_PILOT_METADATA
           cat "$OUT"
-          echo 'END_PILOT_METADATA'
-          {
-            echo '## Opening Scripture compaction pilot'
-            echo 'Candidate metadata only; no editorial acceptance or reader integration.'
-            echo 'Full metadata and SHA-256 are in the execution log.'
-          } >> "$GITHUB_STEP_SUMMARY"
+          echo END_PILOT_METADATA
