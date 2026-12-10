@@ -10,12 +10,17 @@ function recover(input){
  const t=letters(input.readerText),s=t.map(x=>x.ch).join(''),vs=input.verses.map(v=>letters(v).map(x=>x.ch).join(''));
  const edge=i=>i===0||i===t.length||t[i].end!==t[i-1].end+1;
  const opening=[];for(let k=0;k<vs.length;k++){const v=vs[k];if(v.length<10)continue;const i=s.indexOf(v);if(i>=0&&i<=100&&edge(i))opening.push({i,k,score:1});}
- if(!opening.length)return {status:'NO_EXACT_OPENING',diagnostic:false};
- opening.sort((a,b)=>a.i-b.i||vs[b.k].length-vs[a.k].length);const start=opening[0],v=vs.slice(start.k).join('');
+ if(!opening.length){for(let k=Math.max(0,input.indexed_from-input.from-2);k<=Math.min(vs.length-1,input.indexed_from-input.from+2);k++){const v=vs[k];if(v.length<20)continue;for(let i=0;i<=Math.min(100,s.length-v.length);i++){if(!edge(i))continue;const score=1-distance(v,s.slice(i,i+v.length))/v.length;if(score>=.85)opening.push({i,k,score});}}}
+ if(!opening.length)return {status:'NO_OPENING_MATCH',diagnostic:false};
+ opening.sort((a,b)=>b.score-a.score||a.i-b.i);const start=opening[0],v=vs.slice(start.k).join('');
  let common=0;while(common<v.length&&start.i+common<s.length&&v[common]===s[start.i+common])common++;
  const candidates=[];let base=0;for(let k=start.k;k<vs.length&&base<common;k++){const verse=vs[k];const n=Math.min(verse.length,common-base);if(n>=Math.min(20,verse.length)){let len=n;while(len>=Math.min(20,verse.length)&&!edge(start.i+base+len))len--;if(len>=Math.min(20,verse.length))candidates.push({k,n:len,i:start.i+base+len});}base+=verse.length;}
  // Only the longest three aligned endpoints; no exhaustive fuzzy scan.
  for(const c of candidates.reverse().slice(0,3)){const tail=vs[c.k].slice(0,c.n);if(c.i+c.n>s.length)continue;const after=1-distance(tail,s.slice(c.i,c.i+c.n))/c.n,drop=1-after;if(drop+1e-12<.7)continue;let end=t[c.i-1].end;end+=input.readerText.slice(end).match(/^[.,;:!?—–”’"')\]]*/u)[0].length;return {status:'REVIEW_ONLY',opening:start,best:{start:t[start.i].end-1,end,detected_from:input.from+start.k,verse:input.from+c.k,letters:c.n,full_verse:c.n===vs[c.k].length,score:1,after,drop,prefix:1},alternatives:[],diagnostic:!input.protectedScope&&!input.projectionOverride};}
+ const ends=new Set([input.indexed_to-input.from-1,input.indexed_to-input.from,input.indexed_to-input.from+1]);base=0;const hits=[];
+ for(let k=start.k;k<vs.length;k++){const verse=vs[k],offset=base;base+=verse.length;if(!ends.has(k)&&!(offset<=common&&common<=base))continue;if(verse.length<20||base>s.length-start.i+12)continue;
+ const n=verse.length,expected=start.i+base;for(let i=Math.max(start.i+1,expected-8);i<=Math.min(s.length-n,expected+8);i++){if(!edge(i))continue;let score=0;for(let delta=-2;delta<=2;delta++){const j=i-n+delta;if(j<start.i)continue;score=Math.max(score,1-distance(verse,s.slice(j,i))/n);}if(score<.7)continue;const after=1-distance(verse,s.slice(i,i+n))/n,drop=score-after;if(drop+1e-12<.7)continue;const ref=v.slice(0,base),obs=s.slice(start.i,i);let prefix;if(ref.length<=512){prefix=1-distance(ref,obs)/Math.max(ref.length,obs.length);}else{let matched=0,total=0;for(let j=0;j+12<=ref.length;j+=24){total++;const at=obs.indexOf(ref.slice(j,j+12),Math.max(0,j-8));if(at>=0&&at<=j+8)matched++;}prefix=matched/total;}if(prefix<.75)continue;hits.push({i,k,n,score,after,drop,prefix});}}
+ hits.sort((a,b)=>b.prefix-a.prefix||b.score-a.score||b.i-a.i);const c=hits[0];if(c){let end=t[c.i-1].end;end+=input.readerText.slice(end).match(/^[.,;:!?—–”’"')\]]*/u)[0].length;return {status:'FUZZY_REVIEW_ONLY',opening:start,best:{start:t[start.i].end-1,end,detected_from:input.from+start.k,verse:input.from+c.k,letters:c.n,full_verse:true,score:c.score,after:c.after,drop:c.drop,prefix:c.prefix},alternatives:[],diagnostic:!input.protectedScope&&!input.projectionOverride};}
  return {status:'NO_QUALIFYING_DROP',opening:start,diagnostic:false};
 }
 const sha256=x=>createHash('sha256').update(x).digest('hex');
