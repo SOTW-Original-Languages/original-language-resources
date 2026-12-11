@@ -1,0 +1,2441 @@
+{
+  "schema_version": "1.0.0",
+  "book": "1CH",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "reference_commit": "bba00aeebafa96b9c02d2c8ddeb92c231ddec8e4",
+  "algorithm": "v2.7",
+  "offsets": "UTF-16, end exclusive, trimmed projected reader text",
+  "rows": [
+    {
+      "id": "sword:mhc:1CH.1.1-27:13:244:15350",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/1.json",
+      "source_blob": "92fc7ffcc2bde117c851d94deaffc0a228ab3c4a",
+      "source_record_sha256": "e909b11c97274255f7b34e7b7dda561d57c3466418b927ae73cd77e82a95cbf4",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "624e6e457406f75abbdd83acf35d65ef84505af1",
+      "indexed_from": 1,
+      "indexed_to": 27,
+      "reader_sha256": "08d91bb48ee9004be5df81d6e3add9f0ada6d17c067e3633a7a045e66961baa4",
+      "reader_length": 6025,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1584,
+        "detected_from": 1,
+        "verse": 27,
+        "letters": 21,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1428571428571429,
+        "drop": 0.8571428571428571,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "3df6799a205e5d267fdc7afb6cea0be1fe8c37895ca85a5e0ecbfc0525d4f12f"
+      },
+      "headings": [
+        "First Chronicles",
+        "Genealogies. ( b. c. 4004.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1CH.1.28-54:13:15594:8920",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/1.json",
+      "source_blob": "92fc7ffcc2bde117c851d94deaffc0a228ab3c4a",
+      "source_record_sha256": "7674866e0715c04526fb32bf1b911a0731a7c8a254d35d3116cf25e9a5388ed1",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "624e6e457406f75abbdd83acf35d65ef84505af1",
+      "indexed_from": 28,
+      "indexed_to": 54,
+      "reader_sha256": "a9608af50bfc0a798c25c56d9b110da3dd99b96e080fc98f5777d107f53c2a29",
+      "reader_length": 6776,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 30,
+        "end": 2447,
+        "detected_from": 28,
+        "verse": 54,
+        "letters": 41,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14634146341463417,
+        "drop": 0.8536585365853658,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2a1299555980049f39dea6b149c3be57f547abcd97bf5aa8e767f6be1aff2768"
+      },
+      "headings": [
+        "Genealogies. ( b. c. 1896.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 20,
+          "text": "Genealogies. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CH.2.1-17:13:26563:5206",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/2.json",
+      "source_blob": "7f7ef3340f487eef52b21a2430b07a95049650f0",
+      "source_record_sha256": "00a09984c2dbd8270f342026010d5087bff7f2c3d37e1027f7f4d23203ade915",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "a27bbb0bb129f4d0062a848f5c699e1d1e943f64",
+      "indexed_from": 1,
+      "indexed_to": 17,
+      "reader_sha256": "dd703cb9194b8d2a6ca341f0d3e9966fd41910316dafeba7de5de9b8f8c20097",
+      "reader_length": 3948,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 30,
+        "end": 1361,
+        "detected_from": 1,
+        "verse": 17,
+        "letters": 60,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16666666666666663,
+        "drop": 0.8333333333333334,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "69ab0bc6dc50009d99b2134329025488bae0e06bd82aad6b92963baaf628281a"
+      },
+      "headings": [
+        "Genealogies. ( b. c. 1751.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 20,
+          "text": "Genealogies. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CH.2.18-55:13:31769:9871",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/2.json",
+      "source_blob": "7f7ef3340f487eef52b21a2430b07a95049650f0",
+      "source_record_sha256": "1df41d08f6e41a359cdec0106c4620195e055bef6a1d1688e620b8a28751f827",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "a27bbb0bb129f4d0062a848f5c699e1d1e943f64",
+      "indexed_from": 18,
+      "indexed_to": 55,
+      "reader_sha256": "d124efabf10178a19146946c794f2843086899860194f3c1a71e92f99139074d",
+      "reader_length": 7590,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 30,
+        "end": 3665,
+        "detected_from": 18,
+        "verse": 55,
+        "letters": 146,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20547945205479456,
+        "drop": 0.7945205479452054,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ef68d39b63b6075c27fac341b666a2f775876cd55a54129d40a4180286a0b09a"
+      },
+      "headings": [
+        "Genealogies. ( b. c. 1450.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 20,
+          "text": "Genealogies. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CH.3.1-9:13:42445:3098",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/3.json",
+      "source_blob": "0bab302079dd0386f6fcbd81654c080c51d9f37d",
+      "source_record_sha256": "7276b014478a65dde6176e7d2871d0573590130d56279c2959ccc7a8e1dbdfa6",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "393d16db44b6fda8538e649f3f7faae8ca87a6df",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "d37bd27ad728bc4575a49995c0001c08602b1527dae480b166a18bf87ab17b92",
+      "reader_length": 2307,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 38,
+        "end": 899,
+        "detected_from": 1,
+        "verse": 9,
+        "letters": 73,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2191780821917808,
+        "drop": 0.7808219178082192,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "fd151c43ba7615f5f8e757b5360dfaa81214671ee1fda82a7a92ed56e6b7ea77"
+      },
+      "headings": [
+        "The Family of David. ( b. c. 1055.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "The Family of David. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CH.3.10-24:13:45543:5109",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/3.json",
+      "source_blob": "0bab302079dd0386f6fcbd81654c080c51d9f37d",
+      "source_record_sha256": "29b349d00ba785536e7e0359943871b0e66e753ae716fde7c207f9e658feb661",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "393d16db44b6fda8538e649f3f7faae8ca87a6df",
+      "indexed_from": 10,
+      "indexed_to": 24,
+      "reader_sha256": "32183b7166abcb1d03964cab68e2205c16bebbf38a3fdece042840e265ab8526",
+      "reader_length": 4025,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1267,
+        "detected_from": 10,
+        "verse": 24,
+        "letters": 93,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.13978494623655913,
+        "drop": 0.8602150537634409,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c279346a9bc05251c92dd541b3302ce54c0772de22e1dcb00612bcecf5e39170"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1CH.4.1-10:13:51641:10247",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/4.json",
+      "source_blob": "41bfa2c257858d4ee5e84262ecd9cb7a484e2f1a",
+      "source_record_sha256": "1233c43a24a2dfed20902184f6db0faa4a5d1ed9dc1de06c4cef4541103eaf56",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "eeea2732cf836d24af913588bf724a1149ffa268",
+      "indexed_from": 1,
+      "indexed_to": 10,
+      "reader_sha256": "fcc0261f173fafc678b55f861ea46327f4e704f6f08b21d832fc27466fc28f55",
+      "reader_length": 8397,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 57,
+        "end": 1213,
+        "detected_from": 1,
+        "verse": 10,
+        "letters": 202,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18316831683168322,
+        "drop": 0.8168316831683168,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7296f37da17463c4be95f6688257519d45e6cf8fbafb65c0ef9fba8f37ef61d2"
+      },
+      "headings": [
+        "The Sons of Judah; The Prayer of Jabez. ( b. c. 1720.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 47,
+          "text": "The Sons of Judah; The Prayer of Jabez. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CH.4.11-23:13:61888:5318",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/4.json",
+      "source_blob": "41bfa2c257858d4ee5e84262ecd9cb7a484e2f1a",
+      "source_record_sha256": "26f90a590a4486d71deb1de16dbfb6990e8aea12f4de7f3c70c34b2adb486db6",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "eeea2732cf836d24af913588bf724a1149ffa268",
+      "indexed_from": 11,
+      "indexed_to": 23,
+      "reader_sha256": "4ee3ee3ea4a63486c4e59cb6cafc45454a76a544bc1ecfaa22109e2418b3475b",
+      "reader_length": 4168,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 30,
+        "end": 1623,
+        "detected_from": 11,
+        "verse": 23,
+        "letters": 91,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17582417582417587,
+        "drop": 0.8241758241758241,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "69cda96ce56977f551fe208ff8b926d98f2001985f70a588a1bfa9d231a68b48"
+      },
+      "headings": [
+        "Genealogies. ( b. c. 1420.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 20,
+          "text": "Genealogies. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CH.4.24-43:13:67206:6429",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/4.json",
+      "source_blob": "41bfa2c257858d4ee5e84262ecd9cb7a484e2f1a",
+      "source_record_sha256": "63ea9ef03b4bb6bbf53389b79e9d62044429601248f0fe721fedddd50740d277",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "eeea2732cf836d24af913588bf724a1149ffa268",
+      "indexed_from": 24,
+      "indexed_to": 43,
+      "reader_sha256": "07da99b4ac6a0109d7e46b37e09a3a58ed3a749ea1e48cb3a1352af58e3551f5",
+      "reader_length": 4877,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 29,
+        "end": 2128,
+        "detected_from": 24,
+        "verse": 43,
+        "letters": 73,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.23287671232876717,
+        "drop": 0.7671232876712328,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "1eafadb927e314864418bb31b6d11ae1f6015a7bfe50e11ce508142bcee9cb5f"
+      },
+      "headings": [
+        "Genealogies. ( b. c. 715.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 20,
+          "text": "Genealogies. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CH.5.1-17:13:74534:7584",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/5.json",
+      "source_blob": "18923abf4a5183c85a2b42b66374077283cc81a8",
+      "source_record_sha256": "364a9812b804998d586d97ccc87c5f0dd0d352c853fbd119dbd7d5bec1e107f9",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "3b67f611df43e3e930421023f12fed9a7f0063c6",
+      "indexed_from": 1,
+      "indexed_to": 17,
+      "reader_sha256": "58ee7f6cb12233369a1e308dd8041728b7cb151093bca723fa968b79424c3033",
+      "reader_length": 5799,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 29,
+        "end": 2052,
+        "detected_from": 1,
+        "verse": 17,
+        "letters": 95,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2947368421052632,
+        "drop": 0.7052631578947368,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7c1ba8a437923ac3c11c7bb4bec3f49abbb79751f5c949df94e64997212646b0"
+      },
+      "headings": [
+        "Genealogies. ( b. c. 715.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 20,
+          "text": "Genealogies. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CH.5.18-26:13:82118:7623",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/5.json",
+      "source_blob": "18923abf4a5183c85a2b42b66374077283cc81a8",
+      "source_record_sha256": "c1e99c666e163c5a9c89f59cad796961621b5deba5a5f6b4fb3186fd905d3381",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "3b67f611df43e3e930421023f12fed9a7f0063c6",
+      "indexed_from": 18,
+      "indexed_to": 26,
+      "reader_sha256": "ddc253582946d02577bba809ef62e85bc5be9e246f0681630f9d90db66e5b39a",
+      "reader_length": 5987,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 45,
+        "end": 747,
+        "detected_from": 18,
+        "verse": 21,
+        "letters": 118,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.19491525423728817,
+        "drop": 0.8050847457627118,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "57be03d60d087fa22defc2e382100530b8fe4e906dbec9c4165645f87377fecd"
+      },
+      "headings": [
+        "The Defeat of the Hagarites. ( b. c. 750.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 36,
+          "text": "The Defeat of the Hagarites. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CH.6.1-30:13:90977:7029",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/6.json",
+      "source_blob": "95b249e726837fca7e6ff393653ab8ca0e44ce1f",
+      "source_record_sha256": "f9fa71ce98ee6679971d46782f5a228e909fd3afc51840de2aa24db3235afbc0",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "1470f4a4f8e7e86e96cd7879d0ea2f2f77aa56c0",
+      "indexed_from": 1,
+      "indexed_to": 30,
+      "reader_sha256": "4492f7bf515231c1b45c0878a01914f696a163f11108185919a2f52a26853c6a",
+      "reader_length": 5499,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 30,
+        "end": 2037,
+        "detected_from": 1,
+        "verse": 30,
+        "letters": 37,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1351351351351351,
+        "drop": 0.8648648648648649,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "410fa86c28030a1e402f193d964ae7389432eaa2309abd1453740bca5ace59ad"
+      },
+      "headings": [
+        "Genealogies. ( b. c. 1450.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 20,
+          "text": "Genealogies. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CH.6.31-53:13:98006:10315",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/6.json",
+      "source_blob": "95b249e726837fca7e6ff393653ab8ca0e44ce1f",
+      "source_record_sha256": "8970940e2122a7fb076485b7aa18119d69a1291beeb16b15271729d8ea086334",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "1470f4a4f8e7e86e96cd7879d0ea2f2f77aa56c0",
+      "indexed_from": 31,
+      "indexed_to": 53,
+      "reader_sha256": "684fa4d3a7a0c62425fb525014b0f9b7b45a1a81817eae0cacdd474ae9759361",
+      "reader_length": 8232,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 30,
+        "end": 2176,
+        "detected_from": 31,
+        "verse": 53,
+        "letters": 24,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.125,
+        "drop": 0.875,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "89cc42ab5d9157afff483e79a5c4a1676ecd5dd3dec764eeb7be82fbb8db3937"
+      },
+      "headings": [
+        "Genealogies. ( b. c. 1015.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 20,
+          "text": "Genealogies. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CH.6.54-81:13:108321:7259",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/6.json",
+      "source_blob": "95b249e726837fca7e6ff393653ab8ca0e44ce1f",
+      "source_record_sha256": "1676f7cf8960636eff3928dfddce0bc6b3e7eca20fb27bcc586699b6a2cb341c",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "1470f4a4f8e7e86e96cd7879d0ea2f2f77aa56c0",
+      "indexed_from": 54,
+      "indexed_to": 81,
+      "reader_sha256": "8d74b6844b57f6d8f9c880928e3d55e5fd262f4ac59ec4220c9062862aa3baf1",
+      "reader_length": 5358,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 44,
+        "end": 3392,
+        "detected_from": 54,
+        "verse": 81,
+        "letters": 46,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.08695652173913049,
+        "drop": 0.9130434782608695,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "936f31cd837a551935e6cf51f65f2ba67b514e35ccd14056eb12969c1f902c4d"
+      },
+      "headings": [
+        "The Cities of the Levites. ( b. c. 1444.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "The Cities of the Levites. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CH.7.1-19:13:116656:8323",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/7.json",
+      "source_blob": "e136fd324b48effad9068403c348c79d6e8b3ce2",
+      "source_record_sha256": "cb810b6235d8e192b709853109d9f4656d1b9bd34604c0434457faa5429011bf",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "b94a13d2fa3a4774d6e7d0b034c985c05b29f1f0",
+      "indexed_from": 1,
+      "indexed_to": 19,
+      "reader_sha256": "d7e05cc2dd3ee9593e3d9e0847858dad14ec752c2eb3dff5ac04efe95ca42509",
+      "reader_length": 5785,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 30,
+        "end": 2617,
+        "detected_from": 1,
+        "verse": 19,
+        "letters": 54,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.12962962962962965,
+        "drop": 0.8703703703703703,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "8aae0e9f5d4c192c7136242f74248254e4d8318d7e1bae59cf7086e260fd6f84"
+      },
+      "headings": [
+        "Genealogies. ( b. c. 1689.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 20,
+          "text": "Genealogies. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CH.7.20-40:13:124979:9630",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/7.json",
+      "source_blob": "e136fd324b48effad9068403c348c79d6e8b3ce2",
+      "source_record_sha256": "d59a2379751ab180dbd743c732a807bbaed2e14a1a3913b803d818f127944816",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "b94a13d2fa3a4774d6e7d0b034c985c05b29f1f0",
+      "indexed_from": 20,
+      "indexed_to": 40,
+      "reader_sha256": "87f05aa9dcf9b081c0f5c05b0e436b0ee48565bbe5e7ccf3e16a0d51095d2efa",
+      "reader_length": 7634,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 30,
+        "end": 2201,
+        "detected_from": 20,
+        "verse": 40,
+        "letters": 193,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20207253886010368,
+        "drop": 0.7979274611398963,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "83f261a3e1f329fcb4011d2539c68f587fb287f2b3cb0dff854948d3ef99a6a5"
+      },
+      "headings": [
+        "Genealogies. ( b. c. 1630.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 20,
+          "text": "Genealogies. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CH.8.1-32:13:135552:7967",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/8.json",
+      "source_blob": "a37dbc6a2c45d8f09262bdb07b66fab6fca6c228",
+      "source_record_sha256": "b62e55b3e53e353bfc8c0bea60e16a14eea8eba0f9207ea2897b39348dfa345e",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "7c493aeeea9a1f7a9790d53e6cdd920c359bfba8",
+      "indexed_from": 1,
+      "indexed_to": 32,
+      "reader_sha256": "00a37ea1a9703b02df635c71d9deea9323dbf3b837e448b53cab81ecdefd1ec7",
+      "reader_length": 6132,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 30,
+        "end": 2094,
+        "detected_from": 1,
+        "verse": 32,
+        "letters": 82,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19512195121951215,
+        "drop": 0.8048780487804879,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b381d6335350ffa0fe35ebad5f34127e1054959e71a436d7c507c51737a35bd4"
+      },
+      "headings": [
+        "Genealogies. ( b. c. 1660.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 20,
+          "text": "Genealogies. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CH.8.33-40:13:143519:3818",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/8.json",
+      "source_blob": "a37dbc6a2c45d8f09262bdb07b66fab6fca6c228",
+      "source_record_sha256": "3399ae5ed72014a7daa616341eb35a78d58cfdc3e1b8df9c585034a7e1c0989b",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "7c493aeeea9a1f7a9790d53e6cdd920c359bfba8",
+      "indexed_from": 33,
+      "indexed_to": 40,
+      "reader_sha256": "1a3c7b2dd5d8bd27b16a6cc3129d27960c9f2b46bd2263c24508844132c900f6",
+      "reader_length": 2800,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 29,
+        "end": 817,
+        "detected_from": 33,
+        "verse": 40,
+        "letters": 70,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.17142857142857137,
+        "drop": 0.8285714285714286,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f8ead20b64cf594fa8d4e12911e9ed78811d5dcb6ed6181c6c2c011374f102e4"
+      },
+      "headings": [
+        "Genealogies. ( b. c. 700.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 20,
+          "text": "Genealogies. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CH.9.1-13:13:148388:6232",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/9.json",
+      "source_blob": "5703245e904afe3a9dc87a9790349b2d6d3bc1bf",
+      "source_record_sha256": "e34fb76c49f14dc9a7043600345585898ac00ff00b1b045ee77cb841e85c82db",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "9e3cd6542ea8ab15865e55ad0d5fee4996e4d470",
+      "indexed_from": 1,
+      "indexed_to": 13,
+      "reader_sha256": "f327453ce01a48bad396fdf1080278a06acacb7eae7541ff53c51282d9fb49c8",
+      "reader_length": 4995,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 29,
+        "end": 1718,
+        "detected_from": 1,
+        "verse": 13,
+        "letters": 130,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20769230769230773,
+        "drop": 0.7923076923076923,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "dcfee3106dbf3f58ed6dc081a69e9f43f7c00855aaa2f4d10ec2d75649ea901b"
+      },
+      "headings": [
+        "Genealogies. ( b. c. 700.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 20,
+          "text": "Genealogies. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CH.9.14-34:13:154620:10991",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/9.json",
+      "source_blob": "5703245e904afe3a9dc87a9790349b2d6d3bc1bf",
+      "source_record_sha256": "ea3bca9ff1ada6837972ea38dc1e346ee699794ffa781f9f190b0a0f03a98b9b",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "9e3cd6542ea8ab15865e55ad0d5fee4996e4d470",
+      "indexed_from": 14,
+      "indexed_to": 34,
+      "reader_sha256": "e8f14572b2525907b4a9de60d64bc0adcf50998796ef3e8149fc8fe454367d3a",
+      "reader_length": 7889,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 61,
+        "end": 2578,
+        "detected_from": 14,
+        "verse": 32,
+        "letters": 58,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.18965517241379315,
+        "drop": 0.8103448275862069,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "be67ef04fd50e3baabd2190d351f73a4a5aceb5163ac5543ddd5c266d599543b"
+      },
+      "headings": [
+        "Genealogies; the Employment of the Priests. ( b. c. 1400.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 51,
+          "text": "Genealogies; the Employment of the Priests. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CH.9.35-44:13:165611:2764",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/9.json",
+      "source_blob": "5703245e904afe3a9dc87a9790349b2d6d3bc1bf",
+      "source_record_sha256": "bdef44f7409e93c9cb3cca0a8c0b4d11c05d48e6c3013cdfb634285cae9ac303",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "9e3cd6542ea8ab15865e55ad0d5fee4996e4d470",
+      "indexed_from": 35,
+      "indexed_to": 44,
+      "reader_sha256": "aa7043fbcf7c61034282b0a386ed2486de04d5d97bef6f5d52444a76f6ee62e7",
+      "reader_length": 1828,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 30,
+        "end": 938,
+        "detected_from": 35,
+        "verse": 44,
+        "letters": 110,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19090909090909092,
+        "drop": 0.8090909090909091,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "16209316d5c2e5b3ed7fc7f6dac405392f5d0d38b367ae3f0d40b75961da6d94"
+      },
+      "headings": [
+        "Genealogies. ( b. c. 1400.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 20,
+          "text": "Genealogies. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CH.10.1-7:13:169527:4266",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/10.json",
+      "source_blob": "c3207a1fb784ada89e344749ea8d190c583650a0",
+      "source_record_sha256": "8f4acece9552aec555bf840d6bd1bfea05a7327f405408879bdc7342fb3abebe",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "b6515401f6889e721e0bda5dbe8f89c288f25047",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "47963a54cdfcf3f919425fabc588baaef6cc1f4653843435ae2f35108619a6f0",
+      "reader_length": 3527,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 1015,
+        "detected_from": 1,
+        "verse": 7,
+        "letters": 155,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22580645161290325,
+        "drop": 0.7741935483870968,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "3030765156fa4db9307feea2352e217a21c9bdf2687a3ae6d17a8ed7727611fe"
+      },
+      "headings": [
+        "The Death of Saul. ( b. c. 1400.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 26,
+          "text": "The Death of Saul. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CH.10.8-14:13:173793:4308",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/10.json",
+      "source_blob": "c3207a1fb784ada89e344749ea8d190c583650a0",
+      "source_record_sha256": "0f78f430de064aa7ae18c3f5f7ae49dff66361b41bf1ce25819acef1a4ac7252",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "b6515401f6889e721e0bda5dbe8f89c288f25047",
+      "indexed_from": 8,
+      "indexed_to": 14,
+      "reader_sha256": "b217014c7fb0fecda08edd2fcd8effbf449d6ab1e787ac8e8018d917a40e9410",
+      "reader_length": 3284,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1015,
+        "detected_from": 8,
+        "verse": 14,
+        "letters": 82,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14634146341463417,
+        "drop": 0.8536585365853658,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "4aa5ac3fd626f2132c71a30134680f15a6b656024e02057dafa75ff2ff7c1a5e"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1CH.11.1-9:13:178740:4420",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/11.json",
+      "source_blob": "6edbb50a54bf58e848a52c0a279fdc948b4b35b9",
+      "source_record_sha256": "4eabcdd3b41a8f10cafc432747c3b8aa2422f187a8e96b5d6fbc24a9fd89bc56",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "f2f108a84cbcd1d36926892741280489a6051d99",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "1e0ab15a421c85df471c14ee13b5db4bdaccbf808c9c8808b618e9dcea283341",
+      "reader_length": 3293,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 50,
+        "end": 1261,
+        "detected_from": 1,
+        "verse": 9,
+        "letters": 56,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2142857142857143,
+        "drop": 0.7857142857142857,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e4bfbc11f41f2e17b0f5294dbb155cf692dbb892c07acd612bb01aa97e598144"
+      },
+      "headings": [
+        "David's Accession to the Throne. ( b. c. 1055.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 40,
+          "text": "David's Accession to the Throne. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CH.11.10-47:13:183160:12589",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/11.json",
+      "source_blob": "6edbb50a54bf58e848a52c0a279fdc948b4b35b9",
+      "source_record_sha256": "0c585fefe50dded9042f89472416ba4a13ea3d3a3fd8e3a81ec2d95bb4a0cd2e",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "f2f108a84cbcd1d36926892741280489a6051d99",
+      "indexed_from": 10,
+      "indexed_to": 47,
+      "reader_sha256": "064c8943fae41b17e0c67b6cfb29c082d9448f55fb0bc2368a5bb9a169ec19da",
+      "reader_length": 9474,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 37,
+        "end": 316,
+        "detected_from": 10,
+        "verse": 11,
+        "letters": 54,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.2592592592592593,
+        "drop": 0.7407407407407407,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "5c837ad890048d7e55959565e48a23f3b56a144479b3b18ab9de79b53c2eb45d"
+      },
+      "headings": [
+        "David's Mighty Men. ( b. c. 1048.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "David's Mighty Men. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CH.12.1-22:13:196680:16763",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/12.json",
+      "source_blob": "5304ba897c56a67bab4d81f74b526ba1f88c0b4d",
+      "source_record_sha256": "72d5386e81afcec735d9e2eff68277f057d8eb281674b6668c81b2d2a0d66324",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "d8fa0f8490ed749c099a2a0e8867e24b3dfc1920",
+      "indexed_from": 1,
+      "indexed_to": 22,
+      "reader_sha256": "f568fc72573092f7dc7d0307c334c83b882b9c15acba37942bcbcbaa780275f1",
+      "reader_length": 13299,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 31,
+        "end": 1474,
+        "detected_from": 1,
+        "verse": 14,
+        "letters": 61,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.2622950819672131,
+        "drop": 0.7377049180327869,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "021703840e873fa2e921b52040e65f8a65bfb3817edfc96ac5e88ba22745b8d4"
+      },
+      "headings": [
+        "David's Army. ( b. c. 1055.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 21,
+          "text": "David's Army. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CH.12.23-40:13:213443:10837",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/12.json",
+      "source_blob": "5304ba897c56a67bab4d81f74b526ba1f88c0b4d",
+      "source_record_sha256": "185a879d234ec5fd1db97c8a29dcbcd7a35a5fb0059759cae47366d2916df3ac",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "d8fa0f8490ed749c099a2a0e8867e24b3dfc1920",
+      "indexed_from": 23,
+      "indexed_to": 40,
+      "reader_sha256": "0f56d3d00eae101698ecedf1431270a2b25c778345ea45018f6234e972dbe842",
+      "reader_length": 7767,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 31,
+        "end": 1863,
+        "detected_from": 23,
+        "verse": 37,
+        "letters": 124,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.2016129032258065,
+        "drop": 0.7983870967741935,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2c150bebeb735d59fee1aba1b8da412a578386f8660242a208824b03816145bd"
+      },
+      "headings": [
+        "David's Army. ( b. c. 1048.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 21,
+          "text": "David's Army. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CH.13.1-8:13:225145:9815",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/13.json",
+      "source_blob": "6c329e04fe01aff5f377ce95419ff569a36463ed",
+      "source_record_sha256": "383d7f994fbdfab2641ee00e8ef54e909bc9e1c2f2ed3f2e9875631a42ad54dc",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "e97915acd7ddad5fbb2a94fb9a6b83cfa3275b43",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "264973e188ed5f6a862e0d4bedd0fd43657bf774424ad4b7e43ff3566a51e937",
+      "reader_length": 7771,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 41,
+        "end": 1313,
+        "detected_from": 1,
+        "verse": 8,
+        "letters": 139,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14388489208633093,
+        "drop": 0.8561151079136691,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "679d01a7ecc640b1379067ec106313d33e8f0b4a42cd8948dbdb031ad437781c"
+      },
+      "headings": [
+        "The Removal of the Ark. ( b. c. 1048.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 31,
+          "text": "The Removal of the Ark. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CH.13.9-14:13:234960:3664",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/13.json",
+      "source_blob": "6c329e04fe01aff5f377ce95419ff569a36463ed",
+      "source_record_sha256": "86dcfad73ec78ff0056f099035c136ae3e5d873c0d9889e1d4de2a80d02341cd",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "e97915acd7ddad5fbb2a94fb9a6b83cfa3275b43",
+      "indexed_from": 9,
+      "indexed_to": 14,
+      "reader_sha256": "48833bf66643620ab5f71eb03ac9eb26339845a2c6271cefbc94a1f11520f9ce",
+      "reader_length": 2944,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 803,
+        "detected_from": 9,
+        "verse": 14,
+        "letters": 116,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14655172413793105,
+        "drop": 0.853448275862069,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "3d3ab84694bb35f734c70767340c3b0be2e5d66b5d70bcaf42fd32ede008cd10"
+      },
+      "headings": [
+        "The Death of Uzza. ( b. c. 1048.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 26,
+          "text": "The Death of Uzza. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CH.14.1-7:13:239246:2969",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/14.json",
+      "source_blob": "3cfc60f5778a2e1de0566cdbf77da7d1d8293c2e",
+      "source_record_sha256": "8c862786eb59774c2ce0f13f23686403b506ac9aee353ebd03099f2357095c4b",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "0bbde0f8e8cd08c3a75e435ef27ec99e40302bfd",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "2812edfd4e1c3d81e2c9796b34f6a2660d6e09f26fc05511d4dfde763b9126db",
+      "reader_length": 2190,
+      "status": "FUZZY_REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 624,
+        "detected_from": 1,
+        "verse": 7,
+        "letters": 34,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.11764705882352944,
+        "drop": 0.8823529411764706,
+        "prefix": 0.9955056179775281,
+        "reconstruction_ok": true,
+        "slice_sha256": "5fc3c8022ebcac39d80729ce8408ea5276f88c12a6a3007f5b0262be206556f1"
+      },
+      "headings": [
+        "David's Kingdom Established. ( b. c. 1045.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 36,
+          "text": "David's Kingdom Established. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CH.14.8-17:13:242215:4310",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/14.json",
+      "source_blob": "3cfc60f5778a2e1de0566cdbf77da7d1d8293c2e",
+      "source_record_sha256": "79b685c5e271dc77788ee5a6f95bb4c37ccd9e7b37d1826e8f690a75aee577e0",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "0bbde0f8e8cd08c3a75e435ef27ec99e40302bfd",
+      "indexed_from": 8,
+      "indexed_to": 17,
+      "reader_sha256": "b1b010e0c3eed2fb9cb6e4bace3881d6b9551ec57b5188adaef9536d35e324e2",
+      "reader_length": 3587,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 48,
+        "end": 1474,
+        "detected_from": 8,
+        "verse": 17,
+        "letters": 79,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17721518987341767,
+        "drop": 0.8227848101265823,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "1ab9877a2d9ca72337be100a5bb33c3cc59af94604fe778e490c80408fcdf298"
+      },
+      "headings": [
+        "The Defeat of the Philistines. ( b. c. 1045.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 38,
+          "text": "The Defeat of the Philistines. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CH.15.1-24:13:247809:11239",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/15.json",
+      "source_blob": "c5f0037bc8a628474724ba24345a536e63d9406c",
+      "source_record_sha256": "24908cf2bab869f146386e2faba1d95387f4db30f7c4487b3b3f8de5fad4ac5f",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "102fe4581e72dda5ed682d7a80e791830bd2c814",
+      "indexed_from": 1,
+      "indexed_to": 24,
+      "reader_sha256": "eee93b184841c41feed124948878f381f58197a6eef7e66e67ab1441372e6946",
+      "reader_length": 8631,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 41,
+        "end": 976,
+        "detected_from": 1,
+        "verse": 10,
+        "letters": 49,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.12244897959183676,
+        "drop": 0.8775510204081632,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "3425d46db57bf38b73e95bbf8d5edab37a6dcfc7c2279d55b8ddfc14420e68e7"
+      },
+      "headings": [
+        "The Removal of the Ark. ( b. c. 1047.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 31,
+          "text": "The Removal of the Ark. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CH.15.25-29:13:259048:4387",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/15.json",
+      "source_blob": "c5f0037bc8a628474724ba24345a536e63d9406c",
+      "source_record_sha256": "ee7eb9e77359f8435228b5553867f6cf145ad19577106fb800280290828cb7ed",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "102fe4581e72dda5ed682d7a80e791830bd2c814",
+      "indexed_from": 25,
+      "indexed_to": 29,
+      "reader_sha256": "3af1c9ca110b13f1de1c105b5279883295f1f8c6018744d01aab2d40ad33f799",
+      "reader_length": 3477,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 927,
+        "detected_from": 25,
+        "verse": 29,
+        "letters": 167,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.28742514970059885,
+        "drop": 0.7125748502994012,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "60f89a70bc5fc88c003782d1065135f3d90e13c6b5b7d7dac6c9d879ad817ab2"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1CH.16.1-6:13:264176:4478",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/16.json",
+      "source_blob": "2702481cfa2f8cdc11b61e9ba703de9413bc63e1",
+      "source_record_sha256": "de2e415aaf81b2fba985bb0ab26e5b32b5062371b0e7f5c9a830134c90c77914",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "97b0f00a2577f20e318547add9f4b406c170b555",
+      "indexed_from": 1,
+      "indexed_to": 6,
+      "reader_sha256": "680ee32dd9b7d3cdaccc364ebf30292d4328d4d48a191d628078d7d4851428f8",
+      "reader_length": 3592,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 44,
+        "end": 953,
+        "detected_from": 1,
+        "verse": 6,
+        "letters": 85,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18823529411764706,
+        "drop": 0.8117647058823529,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "1ca91e7403d551ac86ff1f6b676df2a5dcd64fa53620c9891b627751d88b9cd1"
+      },
+      "headings": [
+        "The Settlement of the Ark. ( b. c. 1045.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "The Settlement of the Ark. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CH.16.7-36:13:268654:14616",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/16.json",
+      "source_blob": "2702481cfa2f8cdc11b61e9ba703de9413bc63e1",
+      "source_record_sha256": "24af75aa535781fd9dbdcccbdf9fff9ff3871f220295cbec7ca300ccab6c0720",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "97b0f00a2577f20e318547add9f4b406c170b555",
+      "indexed_from": 7,
+      "indexed_to": 36,
+      "reader_sha256": "6c5102cd67effa41b2b383d7b006f9b650921c1be2b211985ef30f1ffce38eb8",
+      "reader_length": 10184,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 42,
+        "end": 2737,
+        "detected_from": 7,
+        "verse": 36,
+        "letters": 81,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19753086419753085,
+        "drop": 0.8024691358024691,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "1a3f54a16e8972169a4896ace4e48779f2e3bec44b753fa8abfabf1dc7c684ed"
+      },
+      "headings": [
+        "David's Psalm of Praise. ( b. c. 1045.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "David's Psalm of Praise. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CH.16.37-43:13:283270:5437",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/16.json",
+      "source_blob": "2702481cfa2f8cdc11b61e9ba703de9413bc63e1",
+      "source_record_sha256": "d57933eabcce1b2c40e47bec216cee2baf9ea6e29c3d76cfd17c2f64a2d1407d",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "97b0f00a2577f20e318547add9f4b406c170b555",
+      "indexed_from": 37,
+      "indexed_to": 43,
+      "reader_sha256": "d91bdcb770fcfb3c81a97cff9e0e724d605413b7d4e25c44ec24ba9a29e1e0c2",
+      "reader_length": 4374,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 41,
+        "end": 1081,
+        "detected_from": 37,
+        "verse": 43,
+        "letters": 72,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16666666666666663,
+        "drop": 0.8333333333333334,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ca43195810f13fa895cc7fefaaedbc0fbcea30eda4c143987c5278beb90566d9"
+      },
+      "headings": [
+        "The Service of the Ark. ( b. c. 1045.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 31,
+          "text": "The Service of the Ark. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CH.17.1-15:13:289453:8723",
+      "chapter": 17,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/17.json",
+      "source_blob": "684feaaddcd95adc3a2ee0f1ac1d8b4eec968b84",
+      "source_record_sha256": "59c54443e22f7a5cc48c83e0e58e009c8bfca5be4b19929bd7b6fb486fe62ad5",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "55f70f64e721ef9083ac09813fe3af2247af86e7",
+      "indexed_from": 1,
+      "indexed_to": 15,
+      "reader_sha256": "3480894b63b74174fb6cf425075d454b3f269a5b070d55f9dd521e9def7e2c9c",
+      "reader_length": 6683,
+      "status": "FUZZY_REVIEW_ONLY",
+      "range": {
+        "start": 31,
+        "end": 229,
+        "detected_from": 1,
+        "verse": 1,
+        "letters": 144,
+        "full_verse": true,
+        "score": 0.9930555555555556,
+        "after": 0.20138888888888884,
+        "drop": 0.7916666666666667,
+        "prefix": 0.9861111111111112,
+        "reconstruction_ok": true,
+        "slice_sha256": "c3e2e383c9269552f35bc64c617f82fe978a9483955d3771024bf3ea9c7e7b17"
+      },
+      "headings": [
+        "God's Promise to David. ( b. c. 1042.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 31,
+          "text": "God's Promise to David. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CH.17.16-27:13:298176:10485",
+      "chapter": 17,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/17.json",
+      "source_blob": "684feaaddcd95adc3a2ee0f1ac1d8b4eec968b84",
+      "source_record_sha256": "20390c697e62416e0dbc578c49b551eef758c27b8a859d44e29ba57650c57763",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "55f70f64e721ef9083ac09813fe3af2247af86e7",
+      "indexed_from": 16,
+      "indexed_to": 27,
+      "reader_sha256": "88bd1c45fd3b9fe7506a7a4c8697d68db9f773286933888b5c14184d34299ce3",
+      "reader_length": 7699,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 50,
+        "end": 1568,
+        "detected_from": 16,
+        "verse": 25,
+        "letters": 52,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.2692307692307693,
+        "drop": 0.7307692307692307,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ff78d28ce731723a64a33c0ac39257e76e608d1601b452782dae89d4c2df15a7"
+      },
+      "headings": [
+        "David's Grateful Acknowledgment. ( b. c. 1042.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 40,
+          "text": "David's Grateful Acknowledgment. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CH.18.1-8:13:309947:4322",
+      "chapter": 18,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/18.json",
+      "source_blob": "303c0dd73868c140959e9e60311cacfd6bbb620f",
+      "source_record_sha256": "e2425e07983e99322532891fa6784966ff4f6cbc74b5b2beec2c01598bd4b697",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "7ee9e8c5bb5001a7a19b674438100cb467594944",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "f7d2bfcb519db2aec34994c7c0140a5df11df211b87d0502dfd806bdf10753f8",
+      "reader_length": 3022,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 553,
+        "detected_from": 1,
+        "verse": 4,
+        "letters": 137,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.1897810218978102,
+        "drop": 0.8102189781021898,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f5320c9222808a5b6530f576974dc8281a636093ef33234acea010820fe2902b"
+      },
+      "headings": [
+        "David's Victories. ( b. c. 1042.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 26,
+          "text": "David's Victories. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CH.18.9-17:13:314269:4204",
+      "chapter": 18,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/18.json",
+      "source_blob": "303c0dd73868c140959e9e60311cacfd6bbb620f",
+      "source_record_sha256": "df578fb2c098977b75a53f57f798cd03c8c24406c6a1ed691511d781d8076fff",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "7ee9e8c5bb5001a7a19b674438100cb467594944",
+      "indexed_from": 9,
+      "indexed_to": 17,
+      "reader_sha256": "8ec7d9e506629c044bbdfd7d30cfb74d6bee96b274b972e7238fa4ad601932da",
+      "reader_length": 3204,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1228,
+        "detected_from": 9,
+        "verse": 17,
+        "letters": 101,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18811881188118806,
+        "drop": 0.8118811881188119,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "5d4b23703f8b0e90aa5e39a3b62788cb86bc00d1ad9ea68eac9d3c5f1e9fbd47"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1CH.19.1-5:13:319654:3377",
+      "chapter": 19,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/19.json",
+      "source_blob": "2b1f2234b42d20fc6e8063a4ac613c12a32c8b42",
+      "source_record_sha256": "6f5e4428fda45d0e51b1456c96102ec16cbe94e0f3f3a374f175ebfb9e1520d3",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "078f9468223e03644c48c2c24fe77644a57d1c41",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "5c89de420a79897d9f77c407cab91d0da3faa8f15fda536e36883f20e18d2830",
+      "reader_length": 2799,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 48,
+        "end": 1028,
+        "detected_from": 1,
+        "verse": 5,
+        "letters": 160,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1875,
+        "drop": 0.8125,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "5fc556cb64856ee89f20b233c1805e9a4b82131cfda08cb12ac130bb2a1c46d0"
+      },
+      "headings": [
+        "Ill Usage of David's Servants. ( b. c. 1037.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 38,
+          "text": "Ill Usage of David's Servants. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CH.19.6-19:13:323031:6785",
+      "chapter": 19,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/19.json",
+      "source_blob": "2b1f2234b42d20fc6e8063a4ac613c12a32c8b42",
+      "source_record_sha256": "79fe636a74b7381a2cd1bfdd657b87b1a53b4c612718b7e6993ca29a4a49873a",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "078f9468223e03644c48c2c24fe77644a57d1c41",
+      "indexed_from": 6,
+      "indexed_to": 19,
+      "reader_sha256": "e98d82bb8db7bbf839a476ac91d72867c7d0a9114ef2ab314bc3e90228481b30",
+      "reader_length": 5550,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 46,
+        "end": 2495,
+        "detected_from": 6,
+        "verse": 19,
+        "letters": 162,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2222222222222222,
+        "drop": 0.7777777777777778,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "3b846ed670b58af6bbcb2c7a58f6f651c264dcec4c2eb380d90b01f85dffedb6"
+      },
+      "headings": [
+        "The Defeat of the Ammonites. ( b. c. 1036.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 36,
+          "text": "The Defeat of the Ammonites. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CH.20.1-3:13:330268:2895",
+      "chapter": 20,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/20.json",
+      "source_blob": "c7a5e55073428cb048cd7205d6ce0bb6190fa26d",
+      "source_record_sha256": "13c790d28d0d371b94973893b9f9fa437f607bda674d36a68cb9c8647639d2b9",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "5d1611e5a51a8d8c8add63bb162a420be24c1fa4",
+      "indexed_from": 1,
+      "indexed_to": 3,
+      "reader_sha256": "7a9bcbdc94bf2e8ec330c4bd4dad1b5a6ba6730cfcca583fe0019c7dbfbbcf04",
+      "reader_length": 2318,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 46,
+        "end": 794,
+        "detected_from": 1,
+        "verse": 3,
+        "letters": 179,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2067039106145251,
+        "drop": 0.7932960893854749,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "5413a53bda41589bbc11f2632676f9a7d082ebf555073ef1b3696b71895e9f3b"
+      },
+      "headings": [
+        "The Defeat of the Ammonites. ( b. c. 1306.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 36,
+          "text": "The Defeat of the Ammonites. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CH.20.4-8:13:333163:3389",
+      "chapter": 20,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/20.json",
+      "source_blob": "c7a5e55073428cb048cd7205d6ce0bb6190fa26d",
+      "source_record_sha256": "522405325a86a5d4b54e1cb735bf21fe06b08608baf90295eebf208614912de3",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "5d1611e5a51a8d8c8add63bb162a420be24c1fa4",
+      "indexed_from": 4,
+      "indexed_to": 8,
+      "reader_sha256": "bafad422d0161c0156ca77d733a6f4b382fc9d16d5df1ef52081bb5ebeccb342",
+      "reader_length": 2699,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 755,
+        "detected_from": 4,
+        "verse": 8,
+        "letters": 83,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19277108433734935,
+        "drop": 0.8072289156626506,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c6d557c48a70ba654fd2dd889a14262ffd093ca1a6b23a0d5a81ee4c6e860349"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1CH.21.1-6:13:338114:6229",
+      "chapter": 21,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/21.json",
+      "source_blob": "b9314475e3d5ef169ff093b813cda1cea3c3e8bf",
+      "source_record_sha256": "6c64c0d2bf7cd0e7347e9beff97f17c9d99c243808c41e3ce972c133c8f80206",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "7551947826cb53f5485e09fbc105f9f780a1e65d",
+      "indexed_from": 1,
+      "indexed_to": 6,
+      "reader_sha256": "f55015b99c37cc4cc7504d8674a31f79c0f87165d1efcc3a6379ef90b990232d",
+      "reader_length": 4919,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 37,
+        "end": 319,
+        "detected_from": 1,
+        "verse": 3,
+        "letters": 36,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.13888888888888884,
+        "drop": 0.8611111111111112,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "0139106564bc32963b9e93043a99dcd1e2a86732aa7a93f49dffa24b00b4e009"
+      },
+      "headings": [
+        "The Giants Subdued. ( b. c. 1017.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "The Giants Subdued. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CH.21.7-17:13:344343:6956",
+      "chapter": 21,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/21.json",
+      "source_blob": "b9314475e3d5ef169ff093b813cda1cea3c3e8bf",
+      "source_record_sha256": "802e622393d99438b74101a40e976736d061d0588f22ab540c3901918971fed0",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "7551947826cb53f5485e09fbc105f9f780a1e65d",
+      "indexed_from": 7,
+      "indexed_to": 17,
+      "reader_sha256": "fe7fa9e759b99c46361a45f481480ffc1f4d3746a913e26ea71cdbbc5e55c30a",
+      "reader_length": 5473,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 47,
+        "end": 2030,
+        "detected_from": 7,
+        "verse": 17,
+        "letters": 231,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19480519480519476,
+        "drop": 0.8051948051948052,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "db06079f724014bb7b3c023a611023fdb03b989dd928d84e26fc4f067b113f5e"
+      },
+      "headings": [
+        "David's Numbering the People. ( b. c. 1017.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 37,
+          "text": "David's Numbering the People. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CH.21.18-30:13:351299:7368",
+      "chapter": 21,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/21.json",
+      "source_blob": "b9314475e3d5ef169ff093b813cda1cea3c3e8bf",
+      "source_record_sha256": "fd7ca25a7cd1bd97afd2f929129e8ee9c6e3ab70f9b4f5c5beb5d3f64000d450",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "7551947826cb53f5485e09fbc105f9f780a1e65d",
+      "indexed_from": 18,
+      "indexed_to": 30,
+      "reader_sha256": "6df7cfdd0691feb89f03b4af9c8180739fd27ae29c5faaabe5196e579e28d1dc",
+      "reader_length": 5789,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 42,
+        "end": 1981,
+        "detected_from": 18,
+        "verse": 30,
+        "letters": 90,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15555555555555556,
+        "drop": 0.8444444444444444,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c2f157b99ddb34de79d6a8caafb2b30dacfbc85d3357f2219de222691afdb68a"
+      },
+      "headings": [
+        "Ornan's Threshing-Floor. ( b. c. 1017.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "Ornan's Threshing-Floor. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CH.22.1-5:13:360318:5929",
+      "chapter": 22,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/22.json",
+      "source_blob": "b3fc941b031ac4f9a77a1083957c98ad3c481def",
+      "source_record_sha256": "d51cd2907c52cf157da55b7e8eb3b7b0782be9d600f6db3f25a5c8d8f2650139",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "2576c90e6bf48564a1eea3c0cdc50c5e52093fd2",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "608682ce7e9816d98ab5cbe749031d9fbf56a406fc9a3b5ddd3216b178b3f712",
+      "reader_length": 4724,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 46,
+        "end": 827,
+        "detected_from": 1,
+        "verse": 5,
+        "letters": 217,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1751152073732719,
+        "drop": 0.8248847926267281,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "85a03035220b36c79f573c444483908a876f7be822dd0ec3082696e52854b909"
+      },
+      "headings": [
+        "Preparations for the Temple. ( b. c. 1017.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 36,
+          "text": "Preparations for the Temple. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CH.22.6-16:13:366247:9498",
+      "chapter": 22,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/22.json",
+      "source_blob": "b3fc941b031ac4f9a77a1083957c98ad3c481def",
+      "source_record_sha256": "25baf59587f8d3885959476dfb233084257c89fb1df2c5221ccd5ae773f49fb9",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "2576c90e6bf48564a1eea3c0cdc50c5e52093fd2",
+      "indexed_from": 6,
+      "indexed_to": 16,
+      "reader_sha256": "e3242b710e343904e428f71eeaa7a27f3104c6bc2183e3d37225d6d4c27cae89",
+      "reader_length": 7298,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 139,
+        "end": 215,
+        "detected_from": 7,
+        "verse": 7,
+        "letters": 54,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.07407407407407407,
+        "drop": 0.9259259259259259,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "4ad112acaee43df810d61f2788847ac8f9800050d6ab5643c969b2b48f487810"
+      },
+      "headings": [
+        "The Charge to Solomon. ( b. c. 1015.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "The Charge to Solomon. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CH.22.17-19:13:375745:2522",
+      "chapter": 22,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/22.json",
+      "source_blob": "b3fc941b031ac4f9a77a1083957c98ad3c481def",
+      "source_record_sha256": "e1c7833e6ffc59304f467bb37bd8a7fae3d098e59393d0aea8b71bb6c4e817f9",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "2576c90e6bf48564a1eea3c0cdc50c5e52093fd2",
+      "indexed_from": 17,
+      "indexed_to": 19,
+      "reader_sha256": "241763b2d61ecc17f9ac95ccee39bf5b75bfdb8977320f63c12f48806baae51d",
+      "reader_length": 1861,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 54,
+        "end": 606,
+        "detected_from": 17,
+        "verse": 19,
+        "letters": 196,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22959183673469385,
+        "drop": 0.7704081632653061,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "cb7f3a4075247d55a6cde38e3bd2414a0970c26616bd7de574450ea2de1f4e8f"
+      },
+      "headings": [
+        "The Charge to the Princes of Israel. ( b. c. 1015.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 44,
+          "text": "The Charge to the Princes of Israel. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CH.23.1-23:13:379714:10864",
+      "chapter": 23,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/23.json",
+      "source_blob": "39bfe0be2f6722c9b99dffbbe775b6696d462ca1",
+      "source_record_sha256": "ec1a930f32bce975f79789bfc5f236dd6ef412e02e5c6e0ecdfa8f390ebbe884",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "d51f24f2b2d839fdcb9a05d57578247dfd159318",
+      "indexed_from": 1,
+      "indexed_to": 23,
+      "reader_sha256": "67bf8736ea01b88b97cb3ef868d9d1723d6c6bc506180078895703ed8119993e",
+      "reader_length": 9030,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 47,
+        "end": 2302,
+        "detected_from": 1,
+        "verse": 23,
+        "letters": 42,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19047619047619047,
+        "drop": 0.8095238095238095,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b19890c3f9416213a7bb6d468461d839ff31a9d2b2ef727be0bee8686259738f"
+      },
+      "headings": [
+        "The Numbering of the Levites. ( b. c. 1015.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 37,
+          "text": "The Numbering of the Levites. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CH.23.24-32:13:390578:8023",
+      "chapter": 23,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/23.json",
+      "source_blob": "39bfe0be2f6722c9b99dffbbe775b6696d462ca1",
+      "source_record_sha256": "d301f62b9b1662848ac651d4b97d0980d42ff2b9bc144e6b1e34d1384643f056",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "d51f24f2b2d839fdcb9a05d57578247dfd159318",
+      "indexed_from": 24,
+      "indexed_to": 32,
+      "reader_sha256": "ea9c8e9c39a66dedd5fe72208a074a495f861622bbc73f9b1d0c5a352e8182d2",
+      "reader_length": 6251,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 44,
+        "end": 852,
+        "detected_from": 24,
+        "verse": 28,
+        "letters": 171,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.23976608187134507,
+        "drop": 0.7602339181286549,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b45a5c4d11b3321abc3fd148996754a3340b3bd274abb144f3919c96605b41d7"
+      },
+      "headings": [
+        "The Office of the Levites. ( b. c. 1015.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "The Office of the Levites. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CH.24.1-19:13:399176:7429",
+      "chapter": 24,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/24.json",
+      "source_blob": "c1b125996822824dbd2638be9a23051181ecc847",
+      "source_record_sha256": "4a5d157f4c42b1227886fc6b033a8d358ced6bbfdcecc6465148f08532ab722b",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "96e38a344b90a820cb966372bb02b59df2c85c46",
+      "indexed_from": 1,
+      "indexed_to": 19,
+      "reader_sha256": "2c4e6f65cf932ecd7eadbd91ebca68203d69d7886772f9283172b236eaeb4539",
+      "reader_length": 5974,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 45,
+        "end": 2069,
+        "detected_from": 1,
+        "verse": 19,
+        "letters": 146,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21232876712328763,
+        "drop": 0.7876712328767124,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "67c92771341c9c04c35ebf9349c19f4922677e06fdcc68bfe32a28f9efc3f79d"
+      },
+      "headings": [
+        "The Courses of the Priests. ( b. c. 1015.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "The Courses of the Priests. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CH.24.20-31:13:406605:3056",
+      "chapter": 24,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/24.json",
+      "source_blob": "c1b125996822824dbd2638be9a23051181ecc847",
+      "source_record_sha256": "d7dc7210e321e07b8220823154c02f4481ef4fe3df2c9da69b13765c8155b587",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "96e38a344b90a820cb966372bb02b59df2c85c46",
+      "indexed_from": 20,
+      "indexed_to": 31,
+      "reader_sha256": "b26df8b1405d2a0a80b11ec5ced1a15911e3c71bd4b97bb5adfeec7eff268837",
+      "reader_length": 2167,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1116,
+        "detected_from": 20,
+        "verse": 31,
+        "letters": 205,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20487804878048776,
+        "drop": 0.7951219512195122,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "57fba8adaa0a1945d09f2f3642001569549c7a888f47fe5aece9e74d96c6e0e2"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1CH.25.1-7:13:410482:9586",
+      "chapter": 25,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/25.json",
+      "source_blob": "714336631928c326020eb91f88f884d84670d06d",
+      "source_record_sha256": "ae31553929cd6e00656c08026509a56645a79f06e77bec268c0671529794918c",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "db4905bb5efb64e765e32c2beff885822335d9ab",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "4ba65a21abd558dfb5bea541628b0e9e1f0a51adf246f63914d7a41303adf43b",
+      "reader_length": 7103,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 45,
+        "end": 1393,
+        "detected_from": 1,
+        "verse": 7,
+        "letters": 123,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1869918699186992,
+        "drop": 0.8130081300813008,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "1154a5e009e1049f63fa2697c8af8e3729cc32eba8a73e93eb1b943713848d52"
+      },
+      "headings": [
+        "The Courses of the Singers. ( b. c. 1015.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "The Courses of the Singers. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CH.25.8-31:13:420068:7078",
+      "chapter": 25,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/25.json",
+      "source_blob": "714336631928c326020eb91f88f884d84670d06d",
+      "source_record_sha256": "81a08509606026a59abe9c39cc8a8238137342326dd5ac96d4d67a68f4b9bfd0",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "db4905bb5efb64e765e32c2beff885822335d9ab",
+      "indexed_from": 8,
+      "indexed_to": 31,
+      "reader_sha256": "96e2e1265ee57b869c165a63402fa9a1388f4345ad49f363c4101042c36f9427",
+      "reader_length": 4794,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1881,
+        "detected_from": 8,
+        "verse": 31,
+        "letters": 65,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2153846153846154,
+        "drop": 0.7846153846153846,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b8b7ef29ca3bbe748a47418e3e2066b640f49781b11270ab0c8e74526771772a"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1CH.26.1-19:13:428151:7670",
+      "chapter": 26,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/26.json",
+      "source_blob": "db7a5416ff9f43d0c278042dd855e10c98d03c87",
+      "source_record_sha256": "754d7a47c9267a9957d63d96d22c4d50de9be5542c4da285e785042b36cdf5d6",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "2d2e699e7120b6c53a60a90fc8e42b9fc57e4e1c",
+      "indexed_from": 1,
+      "indexed_to": 19,
+      "reader_sha256": "7812155c4cc0335abbff3fbf4a3ff414b97d656a3035509d587b09548f967d82",
+      "reader_length": 5440,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 46,
+        "end": 2159,
+        "detected_from": 1,
+        "verse": 19,
+        "letters": 73,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.23287671232876717,
+        "drop": 0.7671232876712328,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "4e5254b30321458495c1a2845660a3511098e176dc40140ce341fb9b1a22045d"
+      },
+      "headings": [
+        "The Officers of the Levites. ( b. c. Date.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 43,
+          "text": "The Officers of the Levites. ( b. c. Date.)"
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CH.26.20-28:13:435821:4411",
+      "chapter": 26,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/26.json",
+      "source_blob": "db7a5416ff9f43d0c278042dd855e10c98d03c87",
+      "source_record_sha256": "800f75b2822a6390229486a7a90b2f75efc9f819c07785692d19c25e0e4f37a3",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "2d2e699e7120b6c53a60a90fc8e42b9fc57e4e1c",
+      "indexed_from": 20,
+      "indexed_to": 28,
+      "reader_sha256": "4a6576892fe29b1cc55bc1916dc99744263da315aa8f9323b9a3960b4406faae",
+      "reader_length": 3275,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1191,
+        "detected_from": 20,
+        "verse": 28,
+        "letters": 171,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17543859649122806,
+        "drop": 0.8245614035087719,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "d539816831a6b7bf336bcc39b46f4277c305bbae6a4d1b8a6898bd30f8c087d9"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1CH.26.29-32:13:440232:4016",
+      "chapter": 26,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/26.json",
+      "source_blob": "db7a5416ff9f43d0c278042dd855e10c98d03c87",
+      "source_record_sha256": "d9d540f29c78f6304ed1509b01f4f735ecfed06a5f7622c462b607fd65a2ff14",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "2d2e699e7120b6c53a60a90fc8e42b9fc57e4e1c",
+      "indexed_from": 29,
+      "indexed_to": 32,
+      "reader_sha256": "074918623b143256cace032132ea3b19ea7c901834b47c98cb4dfc6b1968b25b",
+      "reader_length": 3296,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 839,
+        "detected_from": 29,
+        "verse": 32,
+        "letters": 190,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21052631578947367,
+        "drop": 0.7894736842105263,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "27d08d417a29cceca0ede8d0e36f18b5e9341fda19a1afbe9c5cd5ef6cab4c59"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1CH.27.1-15:13:444829:7315",
+      "chapter": 27,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/27.json",
+      "source_blob": "0c2fd4a36f986c6157fe5e84736833b3ba21658d",
+      "source_record_sha256": "42687bfe4bae1f4449932eadb27ed270eb5df56ca8bee2550030996e6d277d6b",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "538c7f094e4b30ab820daa2c8bfd5c291085a104",
+      "indexed_from": 1,
+      "indexed_to": 15,
+      "reader_sha256": "7abb0615b885db67441c4a9dbfd4cc4de6eb1342face771eaf7ca12ca255ff39",
+      "reader_length": 5411,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 43,
+        "end": 2255,
+        "detected_from": 1,
+        "verse": 15,
+        "letters": 107,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20560747663551404,
+        "drop": 0.794392523364486,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "8301adcd3e69886bf8406451a710d05b14864e7113259d781a374ffeb613f693"
+      },
+      "headings": [
+        "The Officers of the Army. ( b. c. 1015.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "The Officers of the Army. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CH.27.16-34:13:452144:8488",
+      "chapter": 27,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/27.json",
+      "source_blob": "0c2fd4a36f986c6157fe5e84736833b3ba21658d",
+      "source_record_sha256": "2d08efce1195cdb7d27150b5137e3b0896cbb9c3fbb2d99fee0a96c5f77f0324",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "538c7f094e4b30ab820daa2c8bfd5c291085a104",
+      "indexed_from": 16,
+      "indexed_to": 34,
+      "reader_sha256": "0a4adb1d8381a5bf0cbf704f643b36697852ff5822f6404997f705f79e9658e3",
+      "reader_length": 6576,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 37,
+        "end": 1520,
+        "detected_from": 16,
+        "verse": 27,
+        "letters": 106,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2735849056603774,
+        "drop": 0.7264150943396226,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "28df9198689d1059fd14dee5d8d22b958fe486d187c4dc7eb0969ae43ba3ada1"
+      },
+      "headings": [
+        "The Military Force. ( b. c. 1015.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "The Military Force. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CH.28.1-10:13:461836:15227",
+      "chapter": 28,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/28.json",
+      "source_blob": "9c667d19a5672cffd0ed7c1d9083f3b517a33867",
+      "source_record_sha256": "eded8cee9f1b575dd8a5b6aa55502d78771cdc9306ca3cf99cbca9fd3cc6ec5c",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "4ec43f0b1841364033a2d66290442f08238b99c5",
+      "indexed_from": 1,
+      "indexed_to": 10,
+      "reader_sha256": "675e0a3a940276b1c03c412781991bf737024605f642823d6a36bdca0152adcd",
+      "reader_length": 11732,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 47,
+        "end": 574,
+        "detected_from": 1,
+        "verse": 2,
+        "letters": 98,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.20408163265306123,
+        "drop": 0.7959183673469388,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "78aaf35e12cd89119b867d55dfe52ed616c6b8690e423e37c4a35d3bd9d55e21"
+      },
+      "headings": [
+        "David's Charge to the People. ( b. c. 1015.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 37,
+          "text": "David's Charge to the People. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CH.28.11-21:13:477063:9724",
+      "chapter": 28,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/28.json",
+      "source_blob": "9c667d19a5672cffd0ed7c1d9083f3b517a33867",
+      "source_record_sha256": "7af89f711607bbea44531a70ee09e2fe9eb311b6c9004164bbee49edeb83343b",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "4ec43f0b1841364033a2d66290442f08238b99c5",
+      "indexed_from": 11,
+      "indexed_to": 21,
+      "reader_sha256": "f087867788c69eb88e73fbc94e6143934c9051801a72fc6657101e8fb0c869a4",
+      "reader_length": 7731,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 44,
+        "end": 1196,
+        "detected_from": 11,
+        "verse": 16,
+        "letters": 35,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.11428571428571432,
+        "drop": 0.8857142857142857,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e44338cf829ade231a0ce71d9623fab5fd109dff517e285d4fb34bb98d90603f"
+      },
+      "headings": [
+        "David's Charge to Solomon. ( b. c. 1015.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "David's Charge to Solomon. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CH.29.1-9:13:487926:9039",
+      "chapter": 29,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/29.json",
+      "source_blob": "06c92602517ec7719a589bdbaac5e02189f631c6",
+      "source_record_sha256": "0de35b1a56ffbabdb804c0320352e2047832b31873eb26bfe156c546b32dc94f",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "59d9d14f6ff93c912cd02e4c1854a6cef9348a41",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "3b9a9e7eb6aa609ff0b3e34fa8f4b6a26fac8c7dcdfd7bf1bd5c38f14a0ab3a1",
+      "reader_length": 7449,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 42,
+        "end": 1910,
+        "detected_from": 1,
+        "verse": 9,
+        "letters": 139,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18705035971223016,
+        "drop": 0.8129496402877698,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c48abbe34b03acecb047473c159abb452605fa8ea73ec0cde3ff2912194a7cab"
+      },
+      "headings": [
+        "Presents for the Temple. ( b. c. 1015.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "Presents for the Temple. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CH.29.10-22:13:496965:17501",
+      "chapter": 29,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/29.json",
+      "source_blob": "06c92602517ec7719a589bdbaac5e02189f631c6",
+      "source_record_sha256": "b1ee991299084b9652d47e2b77efa0dd2dcd65b55da76c7bca5476c0bfe92ed4",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "59d9d14f6ff93c912cd02e4c1854a6cef9348a41",
+      "indexed_from": 10,
+      "indexed_to": 22,
+      "reader_sha256": "8176beaf8036fc8e8e02a4630a4cece9dfb06146d7edf4d2e7db2804ea91a3a8",
+      "reader_length": 13886,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 60,
+        "end": 1068,
+        "detected_from": 10,
+        "verse": 16,
+        "letters": 53,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.2075471698113207,
+        "drop": 0.7924528301886793,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c12fa7c268cbad5b28351311ca9290d9b275cdfa6630d582f3b403e53092f73d"
+      },
+      "headings": [
+        "David's Prayer to God; Sacrifices Offered. ( b. c. 1015.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 50,
+          "text": "David's Prayer to God; Sacrifices Offered. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CH.29.23-30:13:514466:7376",
+      "chapter": 29,
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/matthew-henry/1CH/29.json",
+      "source_blob": "06c92602517ec7719a589bdbaac5e02189f631c6",
+      "source_record_sha256": "cec838f4b924da0afedd75db6751642f49d1e0389effd9ed3fb5b171a8963c22",
+      "projection_blob": "2ab2323891ce70ed3094b5fb30f6b9d23f4d7c61",
+      "reference_blob": "59d9d14f6ff93c912cd02e4c1854a6cef9348a41",
+      "indexed_from": 23,
+      "indexed_to": 30,
+      "reader_sha256": "f976f0b90f64b81494c9a2befb19923b78e9023daef1172b59fe85213332e8c5",
+      "reader_length": 5511,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 1079,
+        "detected_from": 23,
+        "verse": 30,
+        "letters": 100,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18999999999999995,
+        "drop": 0.81,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "27b89ad6b6fcf8270e3425019e2b90561d9b1b920efd47fd0557eb65b3bbb675"
+      },
+      "headings": [
+        "Solomon Magnified. ( b. c. 1015.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 26,
+          "text": "Solomon Magnified. ( b. c."
+        }
+      ]
+    }
+  ]
+}

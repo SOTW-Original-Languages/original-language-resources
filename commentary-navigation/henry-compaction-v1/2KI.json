@@ -1,0 +1,3031 @@
+{
+  "schema_version": "1.0.0",
+  "book": "2KI",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "reference_commit": "bba00aeebafa96b9c02d2c8ddeb92c231ddec8e4",
+  "algorithm": "v2.7",
+  "offsets": "UTF-16, end exclusive, trimmed projected reader text",
+  "rows": [
+    {
+      "id": "sword:mhc:2KI.1.1-8:12:240:13921",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/1.json",
+      "source_blob": "a087765f0fc6323033c151c33b5a1ec40ee0c278",
+      "source_record_sha256": "f5cad129ef371126dc370f61e111808ceeb22e8ede83f76678b80eb893116502",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "158a1befdcbf2b0c6a1bc56dc389db86743081cd",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "932df0c4d62abfcc458c1cbd101cce82c5873960a4279f9ee594b5ea5c9fbbab",
+      "reader_length": 8048,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 1305,
+        "detected_from": 1,
+        "verse": 8,
+        "letters": 24,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.20833333333333337,
+        "drop": 0.7916666666666666,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "38e5ba8dfe1a20b93eb664caed2b17c6fcd3fa9ebf46a2e9bda705305c44fbc1"
+      },
+      "headings": [
+        "Second Kings",
+        "Ahaziah's Sickness. ( b. c. 896.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "Ahaziah's Sickness. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.1.9-18:12:14161:12228",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/1.json",
+      "source_blob": "a087765f0fc6323033c151c33b5a1ec40ee0c278",
+      "source_record_sha256": "76053b10fa8f97469374660da0d4b08b5bda3e270156198f57a602e5480d4c66",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "158a1befdcbf2b0c6a1bc56dc389db86743081cd",
+      "indexed_from": 9,
+      "indexed_to": 18,
+      "reader_sha256": "312369fcc863d2b553f09e4c8b5612b540b6bf6aa19dc1909aa4003ed8716cf1",
+      "reader_length": 10376,
+      "status": "FUZZY_REVIEW_ONLY",
+      "range": {
+        "start": 42,
+        "end": 2060,
+        "detected_from": 9,
+        "verse": 18,
+        "letters": 97,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22680412371134018,
+        "drop": 0.7731958762886598,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "682bccc769cb57538d9e9b840e32c71839ffa590b8423e4290a87e9fea01d75d"
+      },
+      "headings": [
+        "Fire Called from Heaven by Elijah. ( b. c. 896.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 42,
+          "text": "Fire Called from Heaven by Elijah. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.2.1-8:12:27959:12469",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/2.json",
+      "source_blob": "d4b98765e58b37a5ace99db246b7e956c0c7e152",
+      "source_record_sha256": "9f87563d5db26856964db763d28147107c159ad5747db2a32881bbfa9d207e32",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "11437ceac2bd1e6404d25a6a0355ea72706855c8",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "c06d1d7aadb2a2d6ae1e99f73dc64629ff49ae40c69dcec5d134468981dc7b00",
+      "reader_length": 10278,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 1478,
+        "detected_from": 1,
+        "verse": 8,
+        "letters": 125,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21599999999999997,
+        "drop": 0.784,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "1e3e06ba571750f184e305d489062f562fbdbfc3e42f25cb7c16f7a3e55082d3"
+      },
+      "headings": [
+        "Elijah's Translation. ( b. c. 895.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "Elijah's Translation. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.2.9-12:12:40428:13380",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/2.json",
+      "source_blob": "d4b98765e58b37a5ace99db246b7e956c0c7e152",
+      "source_record_sha256": "fa693ac69d81c3e0b3404f4f2fbe0f48f4c95c272d35cd3ae5f6b96db39574f5",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "11437ceac2bd1e6404d25a6a0355ea72706855c8",
+      "indexed_from": 9,
+      "indexed_to": 12,
+      "reader_sha256": "3bf36e9a7056cf1ab8186d9f6c4071de1b483a584cda88e8b26e6b5217c29f44",
+      "reader_length": 10788,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 780,
+        "detected_from": 9,
+        "verse": 12,
+        "letters": 146,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.23287671232876717,
+        "drop": 0.7671232876712328,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "452071369e3be25fb17c3ff23dfa51c7927a1e07a4a87c6b1a32e8aa368d9533"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2KI.2.13-18:12:53808:10704",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/2.json",
+      "source_blob": "d4b98765e58b37a5ace99db246b7e956c0c7e152",
+      "source_record_sha256": "81c3f4eff8361b77323069d957527b0213a5875fa7805717eeb9c5a1ed34714f",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "11437ceac2bd1e6404d25a6a0355ea72706855c8",
+      "indexed_from": 13,
+      "indexed_to": 18,
+      "reader_sha256": "9fb8ac175167b5638eaadcde0b427a91def1ed57d5cdf87866bd674d8da08f07",
+      "reader_length": 8924,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 41,
+        "end": 1102,
+        "detected_from": 13,
+        "verse": 18,
+        "letters": 82,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19512195121951215,
+        "drop": 0.8048780487804879,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e57b452cf628ce4165dbe7fba807c6e4ca2bb66335b10c9a728ebc10fec2d7fd"
+      },
+      "headings": [
+        "Elijah's Mantle on Elisha. ( b. c. 895.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "Elijah's Mantle on Elisha. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.2.19-25:12:64512:12238",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/2.json",
+      "source_blob": "d4b98765e58b37a5ace99db246b7e956c0c7e152",
+      "source_record_sha256": "dbc53d14522e87dc9c091b89513fc5edf063b07731791430175c3a6571fc89bf",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "11437ceac2bd1e6404d25a6a0355ea72706855c8",
+      "indexed_from": 19,
+      "indexed_to": 25,
+      "reader_sha256": "aa3e28c547683972f306495471d7c42e9177d4bb03191e77145a818981febb59",
+      "reader_length": 10710,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 79,
+        "end": 1106,
+        "detected_from": 19,
+        "verse": 25,
+        "letters": 64,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.125,
+        "drop": 0.875,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e6716427aa4e99505750770836bba32ab7d97124f1b09a6aec0e5f610fbcb433"
+      },
+      "headings": [
+        "The Waters of Jericho Healed; the Death of the Mocking Children. ( b. c. 895.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 72,
+          "text": "The Waters of Jericho Healed; the Death of the Mocking Children. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.3.1-5:12:77963:5603",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/3.json",
+      "source_blob": "d57832734884c3a7e68c133f22ebe217e5ad52b5",
+      "source_record_sha256": "630fe64496f21f61749dfcf827bf16880885a4e27dab138e45f20d25ec6bc128",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "ab6da4fb4a4946f1bf9ec233189dfcc99c0d37b1",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "30ccd52bb0afcf246b4bfa13d724975e869bf91b6b667f725dbeabc694101b08",
+      "reader_length": 4433,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 540,
+        "detected_from": 1,
+        "verse": 4,
+        "letters": 64,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.21875,
+        "drop": 0.78125,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a508af19562fe605f403c18645e934dd02081f7d494904c9956e62fd0b0c7883"
+      },
+      "headings": [
+        "The Reign of Jehoram. ( b. c. 895.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "The Reign of Jehoram. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.3.6-19:12:83566:16557",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/3.json",
+      "source_blob": "d57832734884c3a7e68c133f22ebe217e5ad52b5",
+      "source_record_sha256": "4f8fe93d618c417933ac9d74ac76f8e8c391df589665e7658d81c36da673b26b",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "ab6da4fb4a4946f1bf9ec233189dfcc99c0d37b1",
+      "indexed_from": 6,
+      "indexed_to": 19,
+      "reader_sha256": "515c9c91a3c3bbf2069c8f32d5fa5291a9881e5091fde9233227b6346a6096a1",
+      "reader_length": 13189,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 61,
+        "end": 2339,
+        "detected_from": 6,
+        "verse": 19,
+        "letters": 131,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1984732824427481,
+        "drop": 0.8015267175572519,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "6c052ba7165b406f374ce1f6cb9101e441525d9306404e5f018024bebd132200"
+      },
+      "headings": [
+        "The Expedition against Moab; Elisha Consulted. ( b. c. 895.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 54,
+          "text": "The Expedition against Moab; Elisha Consulted. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.3.20-27:12:100123:8995",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/3.json",
+      "source_blob": "d57832734884c3a7e68c133f22ebe217e5ad52b5",
+      "source_record_sha256": "dc02156fa6220f5b28a9f0263c4376e4e4af68f197b0e7ab9f9599b7f8320a77",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "ab6da4fb4a4946f1bf9ec233189dfcc99c0d37b1",
+      "indexed_from": 20,
+      "indexed_to": 27,
+      "reader_sha256": "044bbeb10010c93e7c90a1736a0caeb3297a14477267c7a0935b44eef3b39af5",
+      "reader_length": 7235,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 42,
+        "end": 1542,
+        "detected_from": 20,
+        "verse": 27,
+        "letters": 181,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22099447513812154,
+        "drop": 0.7790055248618785,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "6808dde8ed1229ad4a0fee9170ff6dfdedac2d2e11b694a81743d3b992ab3892"
+      },
+      "headings": [
+        "The Defeat of the Moabites. ( b. c. 895.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "The Defeat of the Moabites. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.4.1-7:12:110743:12593",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/4.json",
+      "source_blob": "355b67d1341535b31ad6d00a00e01c2495e51170",
+      "source_record_sha256": "b8f6d0fb9637dc57c40f9c56a381639064f9e2ee4b9132d8e6d5457ef9e54142",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "3d545b4dfb0ee3801659ca15a2fc2bb127eef82b",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "4528ea4fd870bc84ceea30a2ca332283af33591288e2f714c95bc2a03d2fe3c5",
+      "reader_length": 10982,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 47,
+        "end": 1177,
+        "detected_from": 1,
+        "verse": 7,
+        "letters": 97,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17525773195876293,
+        "drop": 0.8247422680412371,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "62e8df62ae35284e851b5479136ef6d34ead257b402a5a57d360eade8323901b"
+      },
+      "headings": [
+        "The Increase of the Widow's Oil. ( b. c. 894.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 40,
+          "text": "The Increase of the Widow's Oil. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.4.8-17:12:123336:9802",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/4.json",
+      "source_blob": "355b67d1341535b31ad6d00a00e01c2495e51170",
+      "source_record_sha256": "f092249e74de969658769b4a50ea880675367254bbca641c19a0d3cc4cd98881",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "3d545b4dfb0ee3801659ca15a2fc2bb127eef82b",
+      "indexed_from": 8,
+      "indexed_to": 17,
+      "reader_sha256": "4da976d5a4903f33c77a6693125c79341f182724ace87d3c1fc94e3b8efce475",
+      "reader_length": 8332,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 44,
+        "end": 310,
+        "detected_from": 8,
+        "verse": 9,
+        "letters": 53,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.13207547169811318,
+        "drop": 0.8679245283018868,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7412445694d0ad1f43cc829d43b933637880fcee6fa89b6e6a68842f0ce58d9b"
+      },
+      "headings": [
+        "The Shunammite's Hospitality. ( b. c. 893.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 37,
+          "text": "The Shunammite's Hospitality. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.4.18-37:12:133138:18649",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/4.json",
+      "source_blob": "355b67d1341535b31ad6d00a00e01c2495e51170",
+      "source_record_sha256": "16fdc721a7dfc19cac9b5e71b818544fd48bd48763581f738841f64f1b538dad",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "3d545b4dfb0ee3801659ca15a2fc2bb127eef82b",
+      "indexed_from": 18,
+      "indexed_to": 37,
+      "reader_sha256": "6231e7b13532bf5b1b5c2cca61981e80dc94b91ce12a408c9b0db5612092e34d",
+      "reader_length": 15264,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 80,
+        "end": 2966,
+        "detected_from": 18,
+        "verse": 37,
+        "letters": 80,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21250000000000002,
+        "drop": 0.7875,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "680aaaa0b087087a0df6527bd654e06d8027a8d95a291a47fa05e357925a2717"
+      },
+      "headings": [
+        "The Death of the Shunammite's Son; The Shunammite's Son Restored. ( b. c. 887.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 73,
+          "text": "The Death of the Shunammite's Son; The Shunammite's Son Restored. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.4.38-44:12:151787:8624",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/4.json",
+      "source_blob": "355b67d1341535b31ad6d00a00e01c2495e51170",
+      "source_record_sha256": "43b962550a5a1121d5985411224dcfb110e95e1bc5d5a55904781823b9a36f2e",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "3d545b4dfb0ee3801659ca15a2fc2bb127eef82b",
+      "indexed_from": 38,
+      "indexed_to": 44,
+      "reader_sha256": "ebc026a654d6f102549137d5e76567907a1d657cd012bc8383bcfdcfb9525a87",
+      "reader_length": 7127,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 85,
+        "end": 1376,
+        "detected_from": 38,
+        "verse": 44,
+        "letters": 73,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1643835616438356,
+        "drop": 0.8356164383561644,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a05a05438d2c0ddac9f4ef27c0df368208eb5de2d0a112f6ed8ee831bb8a503c"
+      },
+      "headings": [
+        "The Miracle on the Poisoned Pottage; the Miracle on the Barley Loaves. ( b. c. 887.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 78,
+          "text": "The Miracle on the Poisoned Pottage; the Miracle on the Barley Loaves. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.5.1-8:12:162240:11410",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/5.json",
+      "source_blob": "df38f3a42b9a7149395ad2cee2d6d0f2eb53cd38",
+      "source_record_sha256": "676ba4e56f82b84bc69afdff67de6b7816cfc5e0cb343b92038955418e6e31c5",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "9abb114631c495b153b951e4cf41ebedbc98f785",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "945ebdc9ded0e6ee6bc1cd473d6e2cd8ce02838e208a57cff70ed3ab50810dd3",
+      "reader_length": 9602,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 32,
+        "end": 1581,
+        "detected_from": 1,
+        "verse": 8,
+        "letters": 189,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17989417989417988,
+        "drop": 0.8201058201058201,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "75df479f45662a1188de4e9d041b1d92f2594e572a542546b116a97208601fff"
+      },
+      "headings": [
+        "Naaman's Leprosy. ( b. c. 894.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 25,
+          "text": "Naaman's Leprosy. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.5.9-14:12:173650:12646",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/5.json",
+      "source_blob": "df38f3a42b9a7149395ad2cee2d6d0f2eb53cd38",
+      "source_record_sha256": "8c0241dba0bdbd2d6c6e6845555ca27252cd148dd83a6a040a38382f69ec767c",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "9abb114631c495b153b951e4cf41ebedbc98f785",
+      "indexed_from": 9,
+      "indexed_to": 14,
+      "reader_sha256": "466e406eba40478297e5f99e6907e0ded5891ff0480d390dd7b16e6e775ba6a8",
+      "reader_length": 10862,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 44,
+        "end": 1076,
+        "detected_from": 9,
+        "verse": 14,
+        "letters": 144,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20138888888888884,
+        "drop": 0.7986111111111112,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f0ec5843785fae5a71a9b97a6a206444109902e0c5b8b559c9c9becd844354e7"
+      },
+      "headings": [
+        "The Cure of Naaman's Leprosy. ( b. c. 894.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 37,
+          "text": "The Cure of Naaman's Leprosy. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.5.15-19:12:186296:7450",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/5.json",
+      "source_blob": "df38f3a42b9a7149395ad2cee2d6d0f2eb53cd38",
+      "source_record_sha256": "87f179c49c301f4bf0845eedb39cb1d8c80196fd789e4a0a379c71f4ec83b337",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "9abb114631c495b153b951e4cf41ebedbc98f785",
+      "indexed_from": 15,
+      "indexed_to": 19,
+      "reader_sha256": "4d63d2f42ade64994bf5edb81c615be56c724c764f2a124ce5dd7c34b2a2a155",
+      "reader_length": 6033,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 930,
+        "detected_from": 15,
+        "verse": 19,
+        "letters": 54,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14814814814814814,
+        "drop": 0.8518518518518519,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "629a46353a5039f9b41b4825aafdb58589b2467eb1e79ccf0e42474af1413e3d"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2KI.5.20-27:12:193746:10500",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/5.json",
+      "source_blob": "df38f3a42b9a7149395ad2cee2d6d0f2eb53cd38",
+      "source_record_sha256": "79d36f5b9503dfd3a05a680446ee936827f922ebeeda476b1b01ae4b1aad9b07",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "9abb114631c495b153b951e4cf41ebedbc98f785",
+      "indexed_from": 20,
+      "indexed_to": 27,
+      "reader_sha256": "f9e03369979f9cddaf2e0804029ad873f9cee1c39939970ca03f1232eeab2bb4",
+      "reader_length": 8677,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 1548,
+        "detected_from": 20,
+        "verse": 27,
+        "letters": 113,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17699115044247793,
+        "drop": 0.8230088495575221,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f92afea0df0919fe02271f81d86ba3973542f5a9f7e7985855924f25c83b4f77"
+      },
+      "headings": [
+        "Naaman's Gratitude. ( b. c. 894.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "Naaman's Gratitude. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.6.1-7:12:205278:7795",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/6.json",
+      "source_blob": "c18cab1aef095dbbc5ecdb3ed9add64c6fc7f3b5",
+      "source_record_sha256": "58cab1a626f3bd32c7fa935faa98d293e3223654615e5c4c4fdc5ec1192e8ce7",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "cc21d04dd0cb24e4a89080fc55e7bdf429ba1cea",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "8fd10fcb08e792d97fc3aa84075b20583b70fd2c5d21166295f18cb927012260",
+      "reader_length": 6329,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 33,
+        "end": 646,
+        "detected_from": 1,
+        "verse": 6,
+        "letters": 34,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.1470588235294118,
+        "drop": 0.8529411764705882,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "71900d9141a48df5ee6d4038ab1d53f6936a531279a9b0d6b2a48a16d4b6099b"
+      },
+      "headings": [
+        "Iron Made to Swim. ( b. c. 893.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 26,
+          "text": "Iron Made to Swim. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.6.8-12:12:213073:3922",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/6.json",
+      "source_blob": "c18cab1aef095dbbc5ecdb3ed9add64c6fc7f3b5",
+      "source_record_sha256": "f14c2fa6f17dd1491132006aea9ddba82b92e1532adc112ca1b3d08fd441e89b",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "cc21d04dd0cb24e4a89080fc55e7bdf429ba1cea",
+      "indexed_from": 8,
+      "indexed_to": 12,
+      "reader_sha256": "e5d678fd8132e2460be6c8497824ad5239f92518f4602edf200c8276d7517739",
+      "reader_length": 3234,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 70,
+        "end": 618,
+        "detected_from": 8,
+        "verse": 11,
+        "letters": 106,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.24528301886792447,
+        "drop": 0.7547169811320755,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "13488755bd4c166845b2a747a388362ba81b27af2483a64682fa860d9f6550fd"
+      },
+      "headings": [
+        "The Syrians Ensnared; the Syrians Generously Liberated. ( b. c. 893.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 63,
+          "text": "The Syrians Ensnared; the Syrians Generously Liberated. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.6.13-23:12:216995:15664",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/6.json",
+      "source_blob": "c18cab1aef095dbbc5ecdb3ed9add64c6fc7f3b5",
+      "source_record_sha256": "9a7dae2bce5bcceec261adc617e4aa861f9436b8e873e5a1795a9df4dae8deb6",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "cc21d04dd0cb24e4a89080fc55e7bdf429ba1cea",
+      "indexed_from": 13,
+      "indexed_to": 23,
+      "reader_sha256": "95eeae9199cd7fb813414aaa39f74ca9c864448be711b57afe3dace8b88a59af",
+      "reader_length": 12799,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 332,
+        "detected_from": 13,
+        "verse": 15,
+        "letters": 62,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.14516129032258063,
+        "drop": 0.8548387096774194,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "66f1948b5f66e96d08b4b5a42750e23bc1d7a935bf258debcaaf16e9fad0228a"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2KI.6.24-33:12:232659:11763",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/6.json",
+      "source_blob": "c18cab1aef095dbbc5ecdb3ed9add64c6fc7f3b5",
+      "source_record_sha256": "87d8de6fc254372bedf9b12a87573728d3162b035aa41b529dc9a6d023c729a8",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "cc21d04dd0cb24e4a89080fc55e7bdf429ba1cea",
+      "indexed_from": 24,
+      "indexed_to": 33,
+      "reader_sha256": "d3e049f205a27559a4797df5cc1f03dba101cf5316cf3841d29e4fdeee558f04",
+      "reader_length": 9582,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 1758,
+        "detected_from": 24,
+        "verse": 33,
+        "letters": 128,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1875,
+        "drop": 0.8125,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "127fd0f47c7889e85e00f39ed4ce7018666c72adfc74bf1ac40d55ec0c1c5c36"
+      },
+      "headings": [
+        "The Siege of Samaria. ( b. c. 891.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "The Siege of Samaria. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.7.1-2:12:245738:4128",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/7.json",
+      "source_blob": "e06dc990f960a58a4de7060cad4f5d6a0cb9253d",
+      "source_record_sha256": "ea95e8401ba0494a64406c4ab8754401160c8636f024a1c8a02cafa2c0d11d4f",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "299605fde6623608f8d03860eb489029ad0e2e6a",
+      "indexed_from": 1,
+      "indexed_to": 2,
+      "reader_sha256": "46e7fe8e3f9da0354036184a9c7132e1440f84ff235036e7ec5594af921d4399",
+      "reader_length": 3212,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 54,
+        "end": 502,
+        "detected_from": 1,
+        "verse": 2,
+        "letters": 177,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19774011299435024,
+        "drop": 0.8022598870056498,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "68ce55f62081aefc8721bd61680c99c36dfcc156e9e065ce1e709f3fff32b65c"
+      },
+      "headings": [
+        "Elisha Foretells the Relief of Samaria. ( b. c. 891.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 47,
+          "text": "Elisha Foretells the Relief of Samaria. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.7.3-11:12:249866:9597",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/7.json",
+      "source_blob": "e06dc990f960a58a4de7060cad4f5d6a0cb9253d",
+      "source_record_sha256": "1289c834acd73eccc0c26328a9197084f9763af5e99efbe65c4cd833421c8ca8",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "299605fde6623608f8d03860eb489029ad0e2e6a",
+      "indexed_from": 3,
+      "indexed_to": 11,
+      "reader_sha256": "7f5738a27b5e0dbaa52ed29cc86b57663ef5a9d1fdfd8c5961dcc311fcf08f3f",
+      "reader_length": 7948,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 43,
+        "end": 1892,
+        "detected_from": 3,
+        "verse": 11,
+        "letters": 55,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18181818181818177,
+        "drop": 0.8181818181818182,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "90e80cf988a9271cb6784f7dcc2cf46218d16de47e063846959306614b2733d3"
+      },
+      "headings": [
+        "The Siege of Samaria Raised. ( b. c. 891.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 36,
+          "text": "The Siege of Samaria Raised. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.7.12-20:12:259463:9086",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/7.json",
+      "source_blob": "e06dc990f960a58a4de7060cad4f5d6a0cb9253d",
+      "source_record_sha256": "04098cd54b825639511fcfb7397d4ba6ae75d50eb8efa7029206c52c60733065",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "299605fde6623608f8d03860eb489029ad0e2e6a",
+      "indexed_from": 12,
+      "indexed_to": 20,
+      "reader_sha256": "a22cfe2aebe94775843503b20412f0b9e3e3df31886eb20c1c67667edc608575",
+      "reader_length": 7275,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 44,
+        "end": 118,
+        "detected_from": 12,
+        "verse": 12,
+        "letters": 55,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.1454545454545455,
+        "drop": 0.8545454545454545,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "d4fca2e6b17538c8b5a5f4561dd819a266d53756d2886a2d8ef4d39592aecdff"
+      },
+      "headings": [
+        "Samaria Plentifully Supplied. ( b. c. 891.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 37,
+          "text": "Samaria Plentifully Supplied. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.8.1-6:12:269830:9458",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/8.json",
+      "source_blob": "459c76a91cb519c626480b0aa0df480cde57e56f",
+      "source_record_sha256": "21aeba8942140d36b010deb7b658696a81b125c42bf659828cf6f88589d583d0",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "a0483323bde7bb2fa4926896e53165bbc6cc0c6a",
+      "indexed_from": 1,
+      "indexed_to": 6,
+      "reader_sha256": "a7ab6dd0e760e96b4e4c01c3a6b1aa433662bd6fade368608694d0e3422d03d4",
+      "reader_length": 8157,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 73,
+        "end": 1327,
+        "detected_from": 1,
+        "verse": 6,
+        "letters": 170,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21764705882352942,
+        "drop": 0.7823529411764706,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "fe1789b5d11b756f777ef81a247a48293245f67260d18f4c3dc31e467a1770d1"
+      },
+      "headings": [
+        "A Famine in Israel; the Shunammite's Possessions Restored. ( b. c. 886.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 66,
+          "text": "A Famine in Israel; the Shunammite's Possessions Restored. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.8.7-15:12:279288:12469",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/8.json",
+      "source_blob": "459c76a91cb519c626480b0aa0df480cde57e56f",
+      "source_record_sha256": "d977f542c0813be944fe1409711b5cf6483091b6f02db54e1fffff1219a0a068",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "a0483323bde7bb2fa4926896e53165bbc6cc0c6a",
+      "indexed_from": 7,
+      "indexed_to": 15,
+      "reader_sha256": "7d2187b171bac1c415c1e130ca1d565092ad11f2414600de15580b8930f87a08",
+      "reader_length": 10036,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 44,
+        "end": 694,
+        "detected_from": 7,
+        "verse": 10,
+        "letters": 76,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.11842105263157898,
+        "drop": 0.881578947368421,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "226d08bfe22c25bd45bfba29155f2836e89701c78e795e0396988c60f6ccde4e"
+      },
+      "headings": [
+        "Hazael's Barbarity Predicted. ( b. c. 885.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 37,
+          "text": "Hazael's Barbarity Predicted. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.8.16-24:12:291757:8541",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/8.json",
+      "source_blob": "459c76a91cb519c626480b0aa0df480cde57e56f",
+      "source_record_sha256": "f4a3ed1014d0bc528ca50933d9564527d9e86fad5a342560f15790bce93cc613",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "a0483323bde7bb2fa4926896e53165bbc6cc0c6a",
+      "indexed_from": 16,
+      "indexed_to": 24,
+      "reader_sha256": "c6023209ca4372a5e9f16ea6ba313eb40e00bd1970e64b62e023db0b696bdd57",
+      "reader_length": 6595,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 1265,
+        "detected_from": 16,
+        "verse": 24,
+        "letters": 102,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1568627450980392,
+        "drop": 0.8431372549019608,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f6383ee498ad98e9bb97428f7ce99c69bf475fd178c791a54f378a358a052198"
+      },
+      "headings": [
+        "The Reign of Jehoram. ( b. c. 884.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "The Reign of Jehoram. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.8.25-29:12:300298:3898",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/8.json",
+      "source_blob": "459c76a91cb519c626480b0aa0df480cde57e56f",
+      "source_record_sha256": "449029290e408b4bbe5522f4e426eec8587604120821eeb1e0832dbc6202eaa5",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "a0483323bde7bb2fa4926896e53165bbc6cc0c6a",
+      "indexed_from": 25,
+      "indexed_to": 29,
+      "reader_sha256": "62884387c04719a8575be5f8d437c3e3393249e7d860a107bb588c70cc4b1f55",
+      "reader_length": 3122,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 899,
+        "detected_from": 25,
+        "verse": 29,
+        "letters": 210,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18571428571428572,
+        "drop": 0.8142857142857143,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "4a5285aa70fbb674fe6d89a4cd219b4ede9c084c11f4b15ffb7b3bb6db7d510b"
+      },
+      "headings": [
+        "The Reign of Ahaziah. ( b. c. 884.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "The Reign of Ahaziah. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.9.1-10:12:305660:12496",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/9.json",
+      "source_blob": "656cf57952f56724775210dd7f84763b80dd7b2f",
+      "source_record_sha256": "93d4257c3fc98bfdc55c6f588fc53998c14a108d0fc25725fc36e3260d52886d",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "837b917fe39edd5b449cd6eb90fe09cf8e98a163",
+      "indexed_from": 1,
+      "indexed_to": 10,
+      "reader_sha256": "073db51e29310f911abe69b2cfb6224ae1f67b208e633094bad8d23e98faeaac",
+      "reader_length": 10002,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 1621,
+        "detected_from": 1,
+        "verse": 10,
+        "letters": 99,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.202020202020202,
+        "drop": 0.797979797979798,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "57bf3b2430cbf64eb355cdee5f729ba7365b51af6c664c839d08eb9368ce1058"
+      },
+      "headings": [
+        "Jehu Anointed King. ( b. c. 884.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "Jehu Anointed King. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.9.11-15:12:318156:6337",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/9.json",
+      "source_blob": "656cf57952f56724775210dd7f84763b80dd7b2f",
+      "source_record_sha256": "9d7daea8f9b2e2f710fbf0a155ea0d72be20239218918d91b9ee57016147e771",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "837b917fe39edd5b449cd6eb90fe09cf8e98a163",
+      "indexed_from": 11,
+      "indexed_to": 15,
+      "reader_sha256": "283a7617f5b0d0dd77a6f3372ab0dc5e443edeafaae7aabf00caa5a873d61ce7",
+      "reader_length": 5173,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 917,
+        "detected_from": 11,
+        "verse": 15,
+        "letters": 198,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20707070707070707,
+        "drop": 0.7929292929292929,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f12c3bbdb038942496e0375db7ef58f99c5446345c0ca18001506f2dc70d30b4"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2KI.9.16-29:12:324493:12202",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/9.json",
+      "source_blob": "656cf57952f56724775210dd7f84763b80dd7b2f",
+      "source_record_sha256": "3a1054ed1ac707f12f1cd474e68e7ad7c352ee808351ba42921b3c45e93ecd13",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "837b917fe39edd5b449cd6eb90fe09cf8e98a163",
+      "indexed_from": 16,
+      "indexed_to": 29,
+      "reader_sha256": "24aab7a0e5765ba03a4ff65a85a79c01588b4a4d2fe1e0142cef2822923fa2a5",
+      "reader_length": 10145,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 42,
+        "end": 317,
+        "detected_from": 16,
+        "verse": 17,
+        "letters": 111,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.2072072072072072,
+        "drop": 0.7927927927927928,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "77c23ea60d31717924f0c16c6396b8a97bcf76f1aa3b2d0dccfd879d334c88c6"
+      },
+      "headings": [
+        "Jehu's Approach to Jezreel. ( b. c. 884.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "Jehu's Approach to Jezreel. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.9.30-37:12:336695:11424",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/9.json",
+      "source_blob": "656cf57952f56724775210dd7f84763b80dd7b2f",
+      "source_record_sha256": "df8540c75a7b82b9e4bf4c4e2d289a5f974865170a3ad81e0636383bfa52375f",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "837b917fe39edd5b449cd6eb90fe09cf8e98a163",
+      "indexed_from": 30,
+      "indexed_to": 37,
+      "reader_sha256": "d658af35f9cbf832e312bbd569eaf1eeb6e6aa90067b316a9bf667def78239af",
+      "reader_length": 9188,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 1148,
+        "detected_from": 30,
+        "verse": 37,
+        "letters": 111,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19819819819819817,
+        "drop": 0.8018018018018018,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "798bccae80b541bcccf2a0b124332d397c3a27c335e738e19c7020ce5459d5aa"
+      },
+      "headings": [
+        "Joram and Ahaziah Slain. ( b. c. 884.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "Joram and Ahaziah Slain. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.10.1-14:12:349426:13053",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/10.json",
+      "source_blob": "d4685aee970ddac767b31b4cead7e5fcc4326d7f",
+      "source_record_sha256": "bc62e2c37d2e36df97a6916b24a4b3cbeb6801e129c767784bd25b8faa3a20ba",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "cafe5081d4af2e489302df4c0cb28495561a7a0c",
+      "indexed_from": 1,
+      "indexed_to": 14,
+      "reader_sha256": "57aabbbe1ce88eb71ae5d75a9577ff2eb05c971a929e30db5592552e3a2012ec",
+      "reader_length": 10681,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 69,
+        "end": 2615,
+        "detected_from": 1,
+        "verse": 14,
+        "letters": 119,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17647058823529416,
+        "drop": 0.8235294117647058,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "d720d2136fef046b4fa56680fee188f558225a7e47c018aaa4eb03864bdd98dd"
+      },
+      "headings": [
+        "Death of Ahab's Sons; the Death of Ahaziah's Brethren. ( b. c. 884.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 62,
+          "text": "Death of Ahab's Sons; the Death of Ahaziah's Brethren. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.10.15-28:12:362479:13106",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/10.json",
+      "source_blob": "d4685aee970ddac767b31b4cead7e5fcc4326d7f",
+      "source_record_sha256": "cc212d407431b326c524dd46a0c5791f68eea2e70e984d2ee47d6b5b7e06c5ae",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "cafe5081d4af2e489302df4c0cb28495561a7a0c",
+      "indexed_from": 15,
+      "indexed_to": 28,
+      "reader_sha256": "4311c54a1f04d489c5cf9aa8f685e4326c529e98107b46fd0159113cb31cf272",
+      "reader_length": 10984,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 87,
+        "end": 2558,
+        "detected_from": 15,
+        "verse": 28,
+        "letters": 32,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.09375,
+        "drop": 0.90625,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "5ec806e7813c9bac42cfd98fa1f90b242ec3fe73a777ba37d92970d971962c47"
+      },
+      "headings": [
+        "Interview between Jehu and Jehonadab; the Worshippers of Baal Destroyed. ( b. c. 884.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 80,
+          "text": "Interview between Jehu and Jehonadab; the Worshippers of Baal Destroyed. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.10.29-36:12:375585:8249",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/10.json",
+      "source_blob": "d4685aee970ddac767b31b4cead7e5fcc4326d7f",
+      "source_record_sha256": "a995c49c2444a3580f29317a30f787d3e13add4d7438ceccc8b54b54e9e5e1b9",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "cafe5081d4af2e489302df4c0cb28495561a7a0c",
+      "indexed_from": 29,
+      "indexed_to": 36,
+      "reader_sha256": "f8c4737745358a7723959efc41895ada2c936f5cc1fcc18a1188126a9ede6420",
+      "reader_length": 6725,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 1174,
+        "detected_from": 29,
+        "verse": 35,
+        "letters": 85,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2588235294117647,
+        "drop": 0.7411764705882353,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "0bb68d39fc4e559b3716318f57acc4cf0a1661967d8cf4cf742dfd4c1404f834"
+      },
+      "headings": [
+        "Jehu's Inconsistency. ( b. c. 884.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "Jehu's Inconsistency. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.11.1-3:12:385151:5972",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/11.json",
+      "source_blob": "75da298ffae9a9adc42868b26286715960775e06",
+      "source_record_sha256": "1ef0244285caa3d632f6c2cef35ad03207b45bb18bae778271188eeb7e2ee2b2",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "1e9fda8f51e5f7058955a8e4cc716ae511bcccc7",
+      "indexed_from": 1,
+      "indexed_to": 3,
+      "reader_sha256": "b75abb0aa73e60f16b45107733c1fa1aea47443121359a390a727e740986bbe2",
+      "reader_length": 5044,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 37,
+        "end": 504,
+        "detected_from": 1,
+        "verse": 3,
+        "letters": 75,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22666666666666668,
+        "drop": 0.7733333333333333,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b9361a5a3468fda78b3826734fe36bf411d99cb8e58a6d199493e0febb873867"
+      },
+      "headings": [
+        "The Death of Athaliah. ( b. c. 878.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "The Death of Athaliah. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.11.4-12:12:391123:10969",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/11.json",
+      "source_blob": "75da298ffae9a9adc42868b26286715960775e06",
+      "source_record_sha256": "413d73665df0a249bdbb1aeb8ca9eb1ba1ca6c76d04f20ee705cb1db800d00bc",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "1e9fda8f51e5f7058955a8e4cc716ae511bcccc7",
+      "indexed_from": 4,
+      "indexed_to": 12,
+      "reader_sha256": "a698bee87099f0a0b294ef8c2beda24f28c0d922e661d5d72c437c81cefb9570",
+      "reader_length": 9010,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 247,
+        "detected_from": 4,
+        "verse": 4,
+        "letters": 191,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.25654450261780104,
+        "drop": 0.743455497382199,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "32e0d9badda4c699c0b5ed61adad82d2124ad9d59ff48db67f3a38e86f1a2f54"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2KI.11.13-16:12:402092:3997",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/11.json",
+      "source_blob": "75da298ffae9a9adc42868b26286715960775e06",
+      "source_record_sha256": "b49950965131ffc3c73e9d58ab42ba64fbcd25b679f02a11e11b1d2bd92307c5",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "1e9fda8f51e5f7058955a8e4cc716ae511bcccc7",
+      "indexed_from": 13,
+      "indexed_to": 16,
+      "reader_sha256": "c351ab28599467974c06f32c999011100dd4e52ce43829b0d373fbaa7e67be55",
+      "reader_length": 3463,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 774,
+        "detected_from": 13,
+        "verse": 16,
+        "letters": 98,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.23469387755102045,
+        "drop": 0.7653061224489796,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "eac3648f6259f8164143c4156fa43a5dde0c0f061e34b3e5bc9ab2ce71971130"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2KI.11.17-21:12:406089:5919",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/11.json",
+      "source_blob": "75da298ffae9a9adc42868b26286715960775e06",
+      "source_record_sha256": "53bfe51ee2ff3f31f91576827a6bd020da12d23e40a5741641f7dbe42d3325fc",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "1e9fda8f51e5f7058955a8e4cc716ae511bcccc7",
+      "indexed_from": 17,
+      "indexed_to": 21,
+      "reader_sha256": "dc99328a8a4de880f170e0e0b4191b3891fb452384f45c4da3de4bd1da2ee8d8",
+      "reader_length": 4901,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 873,
+        "detected_from": 17,
+        "verse": 21,
+        "letters": 41,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19512195121951215,
+        "drop": 0.8048780487804879,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "9173ed776a99055861030d0100e5edfe87f1d0d2076d97e45d215781a626e497"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2KI.12.1-3:12:413129:3126",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/12.json",
+      "source_blob": "fe2ee29f370d4e0113dd0f8ad89b7c80f2851c77",
+      "source_record_sha256": "db4589d8845a8690978346c0ab63a84b95cb1137224911b28b965e542e2d9995",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "213fba448de4f713ff1987c01e0f806af2d5c604",
+      "indexed_from": 1,
+      "indexed_to": 3,
+      "reader_sha256": "a0385cdfb219da43f28e958eb5055b002bec7dc7376e65f6c58413ef1cb669d0",
+      "reader_length": 2565,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 49,
+        "end": 421,
+        "detected_from": 1,
+        "verse": 3,
+        "letters": 86,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19767441860465118,
+        "drop": 0.8023255813953488,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ea2b1868f56c5d2e5c4a69b0d68d486ff0dd522075bcecb10a00cd01df168dfb"
+      },
+      "headings": [
+        "The Reign of Joash, King of Judah. ( b. c. 878.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 42,
+          "text": "The Reign of Joash, King of Judah. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.12.4-16:12:416255:12955",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/12.json",
+      "source_blob": "fe2ee29f370d4e0113dd0f8ad89b7c80f2851c77",
+      "source_record_sha256": "2cbf220ccd12d306549496c8ca73a8a669f7696719e7e7a60b43e8607179e001",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "213fba448de4f713ff1987c01e0f806af2d5c604",
+      "indexed_from": 4,
+      "indexed_to": 16,
+      "reader_sha256": "c730547f319753b25366e2d6915f1d36f807e4b1b93e9de01657b515b98a778d",
+      "reader_length": 10244,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 43,
+        "end": 2394,
+        "detected_from": 4,
+        "verse": 16,
+        "letters": 76,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19736842105263153,
+        "drop": 0.8026315789473685,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2b5c0990432e880d5a06d4fdcad1514b39c5a2a88342af77f02c86ebea6d2a05"
+      },
+      "headings": [
+        "The Repairing of the Temple. ( b. c. 853.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 36,
+          "text": "The Repairing of the Temple. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.12.17-21:12:429210:4250",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/12.json",
+      "source_blob": "fe2ee29f370d4e0113dd0f8ad89b7c80f2851c77",
+      "source_record_sha256": "a5c03d2a66d44ef73ef9d93769813165bb3bcff551b0e18e3af376bc256f6ae2",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "213fba448de4f713ff1987c01e0f806af2d5c604",
+      "indexed_from": 17,
+      "indexed_to": 21,
+      "reader_sha256": "cb83cf348a813e652dbda3070d71e16eccc95165fd522691e837d00d89a9a439",
+      "reader_length": 3398,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 45,
+        "end": 970,
+        "detected_from": 17,
+        "verse": 21,
+        "letters": 160,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.23750000000000004,
+        "drop": 0.7625,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2b712ef18c26101e1a34a6609ab751f5960df5742aaf5ffb6956b2d4697be513"
+      },
+      "headings": [
+        "Death of Joash, King of Judah. ( b. c. 840.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 38,
+          "text": "Death of Joash, King of Judah. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.13.1-9:12:435267:7508",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/13.json",
+      "source_blob": "49c8173bc897ce69b34dbfadcf05547e0d08346f",
+      "source_record_sha256": "039b659339914bd843c01f20b3d67cb4cf2ee812935bd2cb5127c00545288c61",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "6d49310057c9e1f86031f001494ec985193ab1b7",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "ecb248f36bf3dfe49f22dfd957d5107bf75242ac9e6a81d37bec2eeae036c826",
+      "reader_length": 5889,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 37,
+        "end": 1484,
+        "detected_from": 1,
+        "verse": 9,
+        "letters": 86,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22093023255813948,
+        "drop": 0.7790697674418605,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "104d2fea854d298f7a9cd3bee230860a41d5ced5233909591773c34a21ee4d65"
+      },
+      "headings": [
+        "The Reign of Jehoahaz. ( b. c. 839.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "The Reign of Jehoahaz. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.13.10-19:12:442775:13602",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/13.json",
+      "source_blob": "49c8173bc897ce69b34dbfadcf05547e0d08346f",
+      "source_record_sha256": "d306fe101635596849fbbeff4340000cfab4efec5a115c4cb98c8b3db996b2d3",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "6d49310057c9e1f86031f001494ec985193ab1b7",
+      "indexed_from": 10,
+      "indexed_to": 19,
+      "reader_sha256": "781d2f2950234316bbb2fc3766e013278053b269aa7681b85a081822c7f49edc",
+      "reader_length": 11388,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 50,
+        "end": 1759,
+        "detected_from": 10,
+        "verse": 19,
+        "letters": 160,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18125000000000002,
+        "drop": 0.81875,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "30577ac285ba3f2076b655d035ffe79f8a95c9ab0a4a9af940fd714917d309c9"
+      },
+      "headings": [
+        "The Reign of Joash, King of Israel. ( b. c. 839.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 43,
+          "text": "The Reign of Joash, King of Israel. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.13.20-25:12:456377:5730",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/13.json",
+      "source_blob": "49c8173bc897ce69b34dbfadcf05547e0d08346f",
+      "source_record_sha256": "5616c9f5c4cc6c0eaaa7430d1fd5ebad91adf937870b7e0b19efb61355c270a0",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "6d49310057c9e1f86031f001494ec985193ab1b7",
+      "indexed_from": 20,
+      "indexed_to": 25,
+      "reader_sha256": "8861d0d18807c95b46255881c6c65ba4eeb6525fe411ffccca3cbe01f246ec08",
+      "reader_length": 4894,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 35,
+        "end": 1009,
+        "detected_from": 20,
+        "verse": 25,
+        "letters": 185,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21081081081081077,
+        "drop": 0.7891891891891892,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b35e6f92aa002c00636649072c3c5c1450ed70698300a659e4e1bc4ed5dbe1bd"
+      },
+      "headings": [
+        "The Death of Elisha. ( b. c. 837.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "The Death of Elisha. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.14.1-7:12:463498:5471",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/14.json",
+      "source_blob": "cdc37c4ca77334b7bc3fc933d37c905afa606d7a",
+      "source_record_sha256": "bbc3bec8771d70fea10d43e082274d4977372aee941e46e8164e2c0fc3349f94",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "fed1dce72c91cc6482feaa7d17a8fb4855f8bed3",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "2ccce845da50b8307cddd43f21b49926559f831ce03282ff461095198f4612db",
+      "reader_length": 4197,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 1143,
+        "detected_from": 1,
+        "verse": 7,
+        "letters": 96,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17708333333333337,
+        "drop": 0.8229166666666666,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ddfab2bfe8397382c11af291ecc36c43d67076eab8829c4b435c7d36f1cf3921"
+      },
+      "headings": [
+        "The Reign of Amaziah. ( b. c. 828.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "The Reign of Amaziah. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.14.8-14:12:468969:7830",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/14.json",
+      "source_blob": "cdc37c4ca77334b7bc3fc933d37c905afa606d7a",
+      "source_record_sha256": "ec29f5ac8cdddc5b1f400833e94c3b00903ec0ab1d55b22137f1e7d37f82a73d",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "fed1dce72c91cc6482feaa7d17a8fb4855f8bed3",
+      "indexed_from": 8,
+      "indexed_to": 14,
+      "reader_sha256": "58c30613e8df0b7c9f22c3f2910d965d309016d4618f234ff6ea86beed2f89b5",
+      "reader_length": 6548,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1313,
+        "detected_from": 8,
+        "verse": 14,
+        "letters": 139,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19424460431654678,
+        "drop": 0.8057553956834532,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "15d32ec3496f39d60bafc214a64378cfe366f5881971324e0bcb04adf6a47ba5"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2KI.14.15-22:12:476799:4105",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/14.json",
+      "source_blob": "cdc37c4ca77334b7bc3fc933d37c905afa606d7a",
+      "source_record_sha256": "78af7e08bb9fbbf8e4f9766a825808ae7ef010d369d728e3711f85df966aa559",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "fed1dce72c91cc6482feaa7d17a8fb4855f8bed3",
+      "indexed_from": 15,
+      "indexed_to": 22,
+      "reader_sha256": "e821cbf7190defe369409999fc5025d629256ced751f79b7635d9fb90a931798",
+      "reader_length": 3133,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 49,
+        "end": 1063,
+        "detected_from": 15,
+        "verse": 22,
+        "letters": 67,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19402985074626866,
+        "drop": 0.8059701492537313,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "0e514107f4a48f97b4b3dffb89c42d4ca099e46e25275f0557cc3b3b4ec087be"
+      },
+      "headings": [
+        "Reign of Jeroboam, King of Israel. ( b. c. 825.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 42,
+          "text": "Reign of Jeroboam, King of Israel. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.14.23-29:12:480904:9571",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/14.json",
+      "source_blob": "cdc37c4ca77334b7bc3fc933d37c905afa606d7a",
+      "source_record_sha256": "3cddbd007d14d997f1f8ce17cb15f6332cadd32f91eabe240d018f3e9af9e5a1",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "fed1dce72c91cc6482feaa7d17a8fb4855f8bed3",
+      "indexed_from": 23,
+      "indexed_to": 29,
+      "reader_sha256": "be7376e47fe272bb73252239ce00c67bdd9454f49cd3271e0e496cd8848ea24e",
+      "reader_length": 7722,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1214,
+        "detected_from": 23,
+        "verse": 29,
+        "letters": 89,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1797752808988764,
+        "drop": 0.8202247191011236,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "80a59dc7d8a0c7205425f0c71afbb00e16be50f5e44c7ae5806b7a0c327354a3"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2KI.15.1-7:12:492247:4620",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/15.json",
+      "source_blob": "dcd2816f14a647cb2a99eae819a12f9c5894eb70",
+      "source_record_sha256": "c4d096a79e5864f585fdb17431e47437038a305b7ac5d4f4d8030ca26b971237",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "6dc59bdaca0df24507b86b850f35632989863a80",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "0816d7093e463e9416e39f29b0899e192eb6e40b6eeaa732b8df54b7d83d2bab",
+      "reader_length": 3668,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 982,
+        "detected_from": 1,
+        "verse": 7,
+        "letters": 106,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19811320754716977,
+        "drop": 0.8018867924528302,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e49991445267bcf97cef71952e39294b2618eeaaca908a1829c0f4a18dc2cf8b"
+      },
+      "headings": [
+        "The Reign of Azariah. ( b. c. 798.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "The Reign of Azariah. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.15.8-31:12:496867:17655",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/15.json",
+      "source_blob": "dcd2816f14a647cb2a99eae819a12f9c5894eb70",
+      "source_record_sha256": "b2cfd7dc18621a6dcf0bc7d927669ebcc0fea98fbf68444aea6cbbcfb277c941",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "6dc59bdaca0df24507b86b850f35632989863a80",
+      "indexed_from": 8,
+      "indexed_to": 31,
+      "reader_sha256": "34c372118bc11e3403008e27a7efd528b69c6913b3650d22ca03cf79996774ee",
+      "reader_length": 14354,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 86,
+        "end": 3904,
+        "detected_from": 8,
+        "verse": 31,
+        "letters": 103,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2038834951456311,
+        "drop": 0.7961165048543689,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "61e3e47ec977fdb1ca45b904f0250fece16b819e4aadb532376d4e61fba2587b"
+      },
+      "headings": [
+        "The Reigns of Zachariah, Shallum, Menahem, Pekahiah, Pekah, and Hoshea. ( b. c. 758.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 79,
+          "text": "The Reigns of Zachariah, Shallum, Menahem, Pekahiah, Pekah, and Hoshea. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.15.32-38:12:514522:4576",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/15.json",
+      "source_blob": "dcd2816f14a647cb2a99eae819a12f9c5894eb70",
+      "source_record_sha256": "2e0b5867fe92108ef349e193255527a2f6105e029bf74ad5f786e6d8b81e48e3",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "6dc59bdaca0df24507b86b850f35632989863a80",
+      "indexed_from": 32,
+      "indexed_to": 38,
+      "reader_sha256": "661ee51403e4b146b11152e32ac0e1805ace4b99ed3138568f8cdcc5befc01da",
+      "reader_length": 3742,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 35,
+        "end": 985,
+        "detected_from": 32,
+        "verse": 38,
+        "letters": 109,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14678899082568808,
+        "drop": 0.8532110091743119,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "1b7ce69977e407e5d3b9cf4c08a99d862c06a29b6f17fbca24c330162b21f409"
+      },
+      "headings": [
+        "The Reign of Jotham. ( b. c. 742.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "The Reign of Jotham. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.16.1-4:12:520151:4336",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/16.json",
+      "source_blob": "f9d62d8cb1dd6e08d9bc6014ce4227d12454a8d5",
+      "source_record_sha256": "c2fcfa8940542b2b4d4232effcd54615cb78ea46fea85df705ad171f4d80b73b",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "eb747d470b2ddbeb2f2001da6382d5877e1842b3",
+      "indexed_from": 1,
+      "indexed_to": 4,
+      "reader_sha256": "b327036bad94f144a7690eaf9ff21416335ebb5783f23b05002f048815f50022",
+      "reader_length": 3572,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 33,
+        "end": 630,
+        "detected_from": 1,
+        "verse": 4,
+        "letters": 80,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1875,
+        "drop": 0.8125,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "68b7bf1a391bf2567059363cbef26536745993f09176d4afdf7cab05872329e1"
+      },
+      "headings": [
+        "The Reign of Ahaz. ( b. c. 726.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 26,
+          "text": "The Reign of Ahaz. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.16.5-9:12:524487:4053",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/16.json",
+      "source_blob": "f9d62d8cb1dd6e08d9bc6014ce4227d12454a8d5",
+      "source_record_sha256": "8c6027dfcec5e22795e5b85013a1b94ff1d78d5809fb55c92d9740bb6ce37456",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "eb747d470b2ddbeb2f2001da6382d5877e1842b3",
+      "indexed_from": 5,
+      "indexed_to": 9,
+      "reader_sha256": "fc922d20d05b414efbafc3efacbb9d622891347864315ae1e212b307f4ec8118",
+      "reader_length": 3380,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 870,
+        "detected_from": 5,
+        "verse": 9,
+        "letters": 131,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2290076335877863,
+        "drop": 0.7709923664122137,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "4bd6a67792d03e18b896ec7b0a2cd0bbc984da13b400a65c346b9fa151a4dced"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2KI.16.10-16:12:528540:9571",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/16.json",
+      "source_blob": "f9d62d8cb1dd6e08d9bc6014ce4227d12454a8d5",
+      "source_record_sha256": "50f2496621b5b2c02fa094e60752f72865fcad2d06e691de47e5a3635dfd8f73",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "eb747d470b2ddbeb2f2001da6382d5877e1842b3",
+      "indexed_from": 10,
+      "indexed_to": 16,
+      "reader_sha256": "add9ba4a8858b91272b4a297175b3ab6f56e6ae54b94bf90a093b2782b2d9367",
+      "reader_length": 8231,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1405,
+        "detected_from": 10,
+        "verse": 16,
+        "letters": 57,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19298245614035092,
+        "drop": 0.8070175438596491,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "80dc4ebbbe54ae03f9c66fac8863e83e6f3815e75bcf05199bc698c31bc19e3e"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2KI.16.17-20:12:538111:3098",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/16.json",
+      "source_blob": "f9d62d8cb1dd6e08d9bc6014ce4227d12454a8d5",
+      "source_record_sha256": "cc185d3b65378658050729c6883494d4a8c0bfd012e6785c8729d31affb1c407",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "eb747d470b2ddbeb2f2001da6382d5877e1842b3",
+      "indexed_from": 17,
+      "indexed_to": 20,
+      "reader_sha256": "54b9ca00b4d8228e417e53ccbaedf05e87027dd5a2c4458ec89e8fb21cc695b3",
+      "reader_length": 2444,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 609,
+        "detected_from": 17,
+        "verse": 20,
+        "letters": 102,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.196078431372549,
+        "drop": 0.803921568627451,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "cdd40e56390510bddcab039f31d72a8c0e22871f73005a4c1d0d7a90bd03e59e"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2KI.17.1-6:12:542082:9974",
+      "chapter": 17,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/17.json",
+      "source_blob": "2b42eeaa15a8de85dae24e82ea0b15ac7d42ee2c",
+      "source_record_sha256": "ff5ad56ef9f6e6ee24378e967612a0e36890c69ab5c907e8649d97bdc58e96b1",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "10fad26b2c8622122c35443cb6e95a959b34f94f",
+      "indexed_from": 1,
+      "indexed_to": 6,
+      "reader_sha256": "b8cdf4a30446ea1b835d1931473190dfaf036ec5d03706599833e8876a15cab7",
+      "reader_length": 8339,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 76,
+        "end": 964,
+        "detected_from": 1,
+        "verse": 6,
+        "letters": 151,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22516556291390732,
+        "drop": 0.7748344370860927,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7a441b4bb54bab3f7c20e42e1f04e83be08cd0b25896d9226d66acf72c64c1c3"
+      },
+      "headings": [
+        "Samaria Besieged by the Assyrians; Israel Subdued by Assyria. ( b. c. 730.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 69,
+          "text": "Samaria Besieged by the Assyrians; Israel Subdued by Assyria. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.17.7-23:12:552056:18471",
+      "chapter": 17,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/17.json",
+      "source_blob": "2b42eeaa15a8de85dae24e82ea0b15ac7d42ee2c",
+      "source_record_sha256": "a57723569b4b24f6f7f40813cc59cf2b8a5adf801e01ee28c136f377d25589d9",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "10fad26b2c8622122c35443cb6e95a959b34f94f",
+      "indexed_from": 7,
+      "indexed_to": 23,
+      "reader_sha256": "6a10939e6ad5034d0620cc098152625c0b97d433ef3f834c94ee119cb66f9822",
+      "reader_length": 14189,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 2956,
+        "detected_from": 7,
+        "verse": 23,
+        "letters": 135,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19999999999999996,
+        "drop": 0.8,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2f1039a0e06eb26f0342faba4e0b6177f66bec067eb58a9f2619fe675166f29e"
+      },
+      "headings": [
+        "The Wickedness of Israel. ( b. c. 730.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "The Wickedness of Israel. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.17.24-41:12:570527:13361",
+      "chapter": 17,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/17.json",
+      "source_blob": "2b42eeaa15a8de85dae24e82ea0b15ac7d42ee2c",
+      "source_record_sha256": "1f0aa779ad7c9c949a27fafd1d7d2e23dccd2a4e8fbaf2bb5085b9d356500f9e",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "10fad26b2c8622122c35443cb6e95a959b34f94f",
+      "indexed_from": 24,
+      "indexed_to": 41,
+      "reader_sha256": "889f83bd2ccb1c520a638f1ddedbb3aad3515e8efc16034ce14660f94d1af807",
+      "reader_length": 10896,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 3028,
+        "detected_from": 24,
+        "verse": 41,
+        "letters": 131,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1984732824427481,
+        "drop": 0.8015267175572519,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "822aebf625f4b0159daaed5d6cc54aaa0b5498311d81af2b946907c7d58cc5b7"
+      },
+      "headings": [
+        "The Samaritans' Idolatry. ( b. c. 720.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "The Samaritans' Idolatry. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.18.1-8:12:585531:11010",
+      "chapter": 18,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/18.json",
+      "source_blob": "fc526607dd8303b3580e64d77292203cd4565582",
+      "source_record_sha256": "edd2aeac440febaba894feb1bf08d668331778052f476effb9edc037d10b0e7d",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "4d0f7363b7b7e557ab428bba4e1cfd22dc6bfb50",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "32cb3387c9f73aee4f31bd69d94c9345220f73ffd797d0914aac58d7c833e1ce",
+      "reader_length": 9216,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 37,
+        "end": 1201,
+        "detected_from": 1,
+        "verse": 8,
+        "letters": 93,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18279569892473113,
+        "drop": 0.8172043010752689,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2a3e113ce09a21b9b934c0595a5ac809ce153e665f5609bd1d7d44d09d956be8"
+      },
+      "headings": [
+        "Hezekiah's Good Reign. ( b. c. 726.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "Hezekiah's Good Reign. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.18.9-16:12:596541:7199",
+      "chapter": 18,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/18.json",
+      "source_blob": "fc526607dd8303b3580e64d77292203cd4565582",
+      "source_record_sha256": "a0c1e664f1f0a4088a090382a21edb3bb51c0fa68bbbdd71e0203524725a0007",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "4d0f7363b7b7e557ab428bba4e1cfd22dc6bfb50",
+      "indexed_from": 9,
+      "indexed_to": 16,
+      "reader_sha256": "5460bec487971edec9c5c9fbc30a87075bbfdea3d4b47d5a853adaf6afb784ad",
+      "reader_length": 5636,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 41,
+        "end": 1457,
+        "detected_from": 9,
+        "verse": 16,
+        "letters": 145,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17931034482758623,
+        "drop": 0.8206896551724138,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c28b4f9f31860350da409fce885d92b50d57f798f82b82cd5255ce41f508f01e"
+      },
+      "headings": [
+        "Sennacherib Invades Judea. ( b. c. 726.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "Sennacherib Invades Judea. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.18.17-37:12:603740:20410",
+      "chapter": 18,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/18.json",
+      "source_blob": "fc526607dd8303b3580e64d77292203cd4565582",
+      "source_record_sha256": "49cdaa93224ed63f9050ce11773bf98cf3db98612cf26a1125f845fb604b9b92",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "4d0f7363b7b7e557ab428bba4e1cfd22dc6bfb50",
+      "indexed_from": 17,
+      "indexed_to": 37,
+      "reader_sha256": "7dc1b5d994df0147a453aec37d4d38a7eeda99f068944860462cbdc58116a9ad",
+      "reader_length": 16875,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 47,
+        "end": 3896,
+        "detected_from": 17,
+        "verse": 37,
+        "letters": 162,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2098765432098766,
+        "drop": 0.7901234567901234,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "433dcbcba627b75f4d83150b40768fc2975dfc40514c9ba1af4271e6bbef52a4"
+      },
+      "headings": [
+        "Rab-Shakeh's Blasphemous Speech. ( b. c. 710.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 40,
+          "text": "Rab-Shakeh's Blasphemous Speech. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.19.1-7:12:625615:10740",
+      "chapter": 19,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/19.json",
+      "source_blob": "7f135f02cd2050fd6ab5ac2cc94181008a77b95a",
+      "source_record_sha256": "de3e9386d8e75cb145fbc5873f7ddcd090df2993b3f94022325cf9d7e69db6ed",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "9178a04102a5bd4c693655af7387dd39619e3fdc",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "77fbbcc59baa41c33b7cf43444298fc8f2f31ba850109e9ea5f803a9a878fa04",
+      "reader_length": 8586,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 42,
+        "end": 1230,
+        "detected_from": 1,
+        "verse": 7,
+        "letters": 119,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16806722689075626,
+        "drop": 0.8319327731092437,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "66c87c06e6c8e7309b8869332c7646be61b7c96c6abdb35eb225db409cb62a7a"
+      },
+      "headings": [
+        "Hezekiah's Sends to Isaiah. ( b. c. 710.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "Hezekiah's Sends to Isaiah. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.19.8-19:12:636355:10187",
+      "chapter": 19,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/19.json",
+      "source_blob": "7f135f02cd2050fd6ab5ac2cc94181008a77b95a",
+      "source_record_sha256": "05294ce1aecda06439af9f035731bd1e325f9cd6e6201bed305807b7c0ffb53e",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "9178a04102a5bd4c693655af7387dd39619e3fdc",
+      "indexed_from": 8,
+      "indexed_to": 19,
+      "reader_sha256": "eed6e807d77387330f27be978a3868a12214a4792005eded066ff686e2fba583",
+      "reader_length": 8022,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 45,
+        "end": 1857,
+        "detected_from": 8,
+        "verse": 19,
+        "letters": 125,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16000000000000003,
+        "drop": 0.84,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "bea00a866ee6855edea3a3fcc0c0492246feddff7eef019f08d126c58fe5983f"
+      },
+      "headings": [
+        "Sennacherib Sends to Hezekiah. ( b. c. 710.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 38,
+          "text": "Sennacherib Sends to Hezekiah. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.19.20-34:12:646542:16825",
+      "chapter": 19,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/19.json",
+      "source_blob": "7f135f02cd2050fd6ab5ac2cc94181008a77b95a",
+      "source_record_sha256": "4cf37da9913d399e4850c2ca27a822d78f16b5828e0b4958a79f34a2958b5326",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "9178a04102a5bd4c693655af7387dd39619e3fdc",
+      "indexed_from": 20,
+      "indexed_to": 34,
+      "reader_sha256": "1f8631ca597f1b3a8c95fb49371051e181c4db8a7ea8f9affa61d366ff20a4d0",
+      "reader_length": 12964,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 44,
+        "end": 2631,
+        "detected_from": 20,
+        "verse": 34,
+        "letters": 69,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14492753623188404,
+        "drop": 0.855072463768116,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "74278fd778a9da7a3b7e29170acd386ea4e7f27b1bd6c0d79edba205cc340ba1"
+      },
+      "headings": [
+        "Sennacherib's Fall Predicted. ( b. c. 710.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 37,
+          "text": "Sennacherib's Fall Predicted. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.19.35-37:12:663367:5809",
+      "chapter": 19,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/19.json",
+      "source_blob": "7f135f02cd2050fd6ab5ac2cc94181008a77b95a",
+      "source_record_sha256": "56e22906eb06ff1abb04bf0dddc57180fb67256d5b73039f90f63a5283799497",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "9178a04102a5bd4c693655af7387dd39619e3fdc",
+      "indexed_from": 35,
+      "indexed_to": 37,
+      "reader_sha256": "d711132c81c8d106c5e631012a27d047e3943f67e1e06bc30c87f50a79dbfd98",
+      "reader_length": 4727,
+      "status": "FUZZY_REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 591,
+        "detected_from": 35,
+        "verse": 37,
+        "letters": 181,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2099447513812155,
+        "drop": 0.7900552486187845,
+        "prefix": 0.9953161592505855,
+        "reconstruction_ok": true,
+        "slice_sha256": "b305a555b1a58c2a8f5b5caf0338c2123cf7347663e6209c304d8dbd1bb0104b"
+      },
+      "headings": [
+        "The Assyrian Army Destroyed. ( b. c. 710.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 36,
+          "text": "The Assyrian Army Destroyed. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.20.1-11:12:669872:19703",
+      "chapter": 20,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/20.json",
+      "source_blob": "a98c1d62daa9bdf19420ad98152a2b44a26b3d0f",
+      "source_record_sha256": "240f347279d5858c2b5bef26320772c94101037a74d8b43a02a799bac5bf0bab",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "0c9628f673d3eb611e8758c889580e30ce62b94f",
+      "indexed_from": 1,
+      "indexed_to": 11,
+      "reader_sha256": "badd9c4c833adcdd9868031f629af9a272f07ca808cb2353a3f9e015b4a84922",
+      "reader_length": 16501,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 48,
+        "end": 1769,
+        "detected_from": 1,
+        "verse": 11,
+        "letters": 109,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.13761467889908252,
+        "drop": 0.8623853211009175,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "d4ec6a934a883b9652460a781d7b5c2c3daddac144772f7c41d49c3660907375"
+      },
+      "headings": [
+        "Hezekiah's Sickness and Recovery. ( b. c. 713.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 41,
+          "text": "Hezekiah's Sickness and Recovery. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.20.12-21:12:689575:12895",
+      "chapter": 20,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/20.json",
+      "source_blob": "a98c1d62daa9bdf19420ad98152a2b44a26b3d0f",
+      "source_record_sha256": "9e7a970076c3c2c4a4eacbd6c865f14032dd8e0b3c2e3822c24125cb4a42dbc0",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "0c9628f673d3eb611e8758c889580e30ce62b94f",
+      "indexed_from": 12,
+      "indexed_to": 21,
+      "reader_sha256": "80522a7861179104814692a21d4757d222dab106c8f4ddc701856d2ef896cc6d",
+      "reader_length": 11042,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 42,
+        "end": 241,
+        "detected_from": 12,
+        "verse": 13,
+        "letters": 31,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.16129032258064513,
+        "drop": 0.8387096774193549,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "59bbd60b2dc245b6295a8ec6ace0a608b1d315f17ae01a52fea257099a45b794"
+      },
+      "headings": [
+        "Hezekiah's Piety and Death. ( b. c. 713.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "Hezekiah's Piety and Death. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.21.1-9:12:703645:12132",
+      "chapter": 21,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/21.json",
+      "source_blob": "f686fae621e1244f12a421b08447d437548ae2fe",
+      "source_record_sha256": "f1eb1c7274ed3bb1475c23bdb8564100943c1caaece1ac7ebcb8e13fbd9d79fb",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "73a82fe91a6a11107b3dc26a653846d77788ab22",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "8e953f5390425e9099cdf8495894be4c3ce804877c76d08c48adb51ab88c725b",
+      "reader_length": 9519,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 1588,
+        "detected_from": 1,
+        "verse": 9,
+        "letters": 115,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15652173913043477,
+        "drop": 0.8434782608695652,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "3886bd207fe8ddd3bf77440b83272870ebaa6eedf723f30b46cfa05be63bb751"
+      },
+      "headings": [
+        "Manasseh's Impious Reign. ( b. c. 698.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "Manasseh's Impious Reign. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.21.10-18:12:715777:8350",
+      "chapter": 21,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/21.json",
+      "source_blob": "f686fae621e1244f12a421b08447d437548ae2fe",
+      "source_record_sha256": "d09ccae6f5e5c545f4bcf1414b79c847420334d7c7205f6aa70a32d2503dd033",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "73a82fe91a6a11107b3dc26a653846d77788ab22",
+      "indexed_from": 10,
+      "indexed_to": 18,
+      "reader_sha256": "6406a712e717c1b4123e768ad08b4842fef406902b6801f5b48f752327b2c1c0",
+      "reader_length": 6629,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 1491,
+        "detected_from": 10,
+        "verse": 18,
+        "letters": 113,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1504424778761062,
+        "drop": 0.8495575221238938,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "9be1406d7bb6bfeecc6aaed4f57c72c0c03b8d9b33008e2ea47bc7340ebff8a5"
+      },
+      "headings": [
+        "Manasseh's Ruin Foretold. ( b. c. 643.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "Manasseh's Ruin Foretold. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.21.19-26:12:724127:4516",
+      "chapter": 21,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/21.json",
+      "source_blob": "f686fae621e1244f12a421b08447d437548ae2fe",
+      "source_record_sha256": "97093fada0ed6c592ee40575926491f47564a2ede2f10068d337d6f2ddc943fb",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "73a82fe91a6a11107b3dc26a653846d77788ab22",
+      "indexed_from": 19,
+      "indexed_to": 26,
+      "reader_sha256": "785f69f4b98c75e2c3d16a354ed37bca184adaa2f90b42525db1a1cd0469efe2",
+      "reader_length": 3579,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 38,
+        "end": 972,
+        "detected_from": 19,
+        "verse": 26,
+        "letters": 77,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19480519480519476,
+        "drop": 0.8051948051948052,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7db5e0cde3ae166b6eab8c566c36eaf8db7a3337044280d5ef704da64a0a1eaf"
+      },
+      "headings": [
+        "Amon's Reign and Death. ( b. c. 643.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 31,
+          "text": "Amon's Reign and Death. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.22.1-10:12:729950:11952",
+      "chapter": 22,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/22.json",
+      "source_blob": "d7f73bc3319a80d8405a59de69a64be866901336",
+      "source_record_sha256": "5661b7daf6af930939eb7a70f102bbac6718cd064f4386f2fa2d41780dde1b5e",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "cdae7a876b2328c2c3bbf94947a16dd8854a6905",
+      "indexed_from": 1,
+      "indexed_to": 10,
+      "reader_sha256": "b13ad07348744131ca7eafc538af9298a7b695017c8e0362254cfdb3523c0f31",
+      "reader_length": 9639,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 62,
+        "end": 1379,
+        "detected_from": 1,
+        "verse": 8,
+        "letters": 132,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21969696969696972,
+        "drop": 0.7803030303030303,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "4bec5004a485f44cf0684dd2951fd4982ef25cd054aae7ebc3af575c217b5b92"
+      },
+      "headings": [
+        "Josiah's Pious Reign; the Book of the Law Read. ( b. c. 623.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 55,
+          "text": "Josiah's Pious Reign; the Book of the Law Read. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.22.11-20:12:741902:12943",
+      "chapter": 22,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/22.json",
+      "source_blob": "d7f73bc3319a80d8405a59de69a64be866901336",
+      "source_record_sha256": "b19a398a8070257b14522189129a2ebb8b7c25aa2d3ad1732e0cfc569ccd7ae4",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "cdae7a876b2328c2c3bbf94947a16dd8854a6905",
+      "indexed_from": 11,
+      "indexed_to": 20,
+      "reader_sha256": "336a0ed7192c2dde953565c7990c810f3658486c94f6984b55982d1fd4bb27cc",
+      "reader_length": 10671,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 70,
+        "end": 2141,
+        "detected_from": 11,
+        "verse": 20,
+        "letters": 176,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19318181818181823,
+        "drop": 0.8068181818181818,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "429746fcba839d6c36f2d6655907b88ee2b6514a7cf415225e93b5cafb29bcf8"
+      },
+      "headings": [
+        "The Ruin of Judah Foretold; the Favour Shown to Josiah. ( b. c. 623.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 63,
+          "text": "The Ruin of Judah Foretold; the Favour Shown to Josiah. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.23.1-3:12:756225:5183",
+      "chapter": 23,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/23.json",
+      "source_blob": "bd13a9c2edf8e8e233e6bfbab72a80106e4ae081",
+      "source_record_sha256": "8ac0606a5f82d2b483b990f029dab92eba20b036ec61be56f1c959da8bcd38fa",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "f9e95cb80db4a44474d944243c60391a077978fb",
+      "indexed_from": 1,
+      "indexed_to": 3,
+      "reader_sha256": "99863507d57d65761d8d59c556a390d46f1b688a6de3104f407c4fd459831675",
+      "reader_length": 4447,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 757,
+        "detected_from": 1,
+        "verse": 3,
+        "letters": 247,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18218623481781382,
+        "drop": 0.8178137651821862,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "bef3faa0d280a626e0167b566430bf0d55dd7efdfab59db076059116c84e34ae"
+      },
+      "headings": [
+        "Josiah Destroys Idolatry. ( b. c. 623.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "Josiah Destroys Idolatry. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.23.4-24:12:761408:29046",
+      "chapter": 23,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/23.json",
+      "source_blob": "bd13a9c2edf8e8e233e6bfbab72a80106e4ae081",
+      "source_record_sha256": "854d5114ebad69512758bc70f2ee598e5e93fb4a66e8e0f9879e0d7ec411c01a",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "f9e95cb80db4a44474d944243c60391a077978fb",
+      "indexed_from": 4,
+      "indexed_to": 24,
+      "reader_sha256": "dfc345dd26e2cbcc9d9bbae60702151656fdee7e3ff2a43ba8083b536d850fbd",
+      "reader_length": 23307,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 4718,
+        "detected_from": 4,
+        "verse": 24,
+        "letters": 256,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.203125,
+        "drop": 0.796875,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "8586676f7332617a15e7a7961fb9e6e0fc12a036d78a3832dbfc55e0225935c5"
+      },
+      "headings": [
+        "Josiah Reforms Judah. ( b. c. 623.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "Josiah Reforms Judah. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.23.25-30:12:790454:7733",
+      "chapter": 23,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/23.json",
+      "source_blob": "bd13a9c2edf8e8e233e6bfbab72a80106e4ae081",
+      "source_record_sha256": "52386963d5afe8abf4a388c74013de757b186e966252cd96ab65a94c1b07ab28",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "f9e95cb80db4a44474d944243c60391a077978fb",
+      "indexed_from": 25,
+      "indexed_to": 30,
+      "reader_sha256": "c7108df01a0e77e9d203f49163c727a3172db1435abb8a11952268fbfa885485",
+      "reader_length": 6392,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 35,
+        "end": 1228,
+        "detected_from": 25,
+        "verse": 30,
+        "letters": 194,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1701030927835051,
+        "drop": 0.8298969072164949,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "12eb5fe034686badaadaf6bf1214e279ee7d58a96f07cfc396d7fd57fd6bfb04"
+      },
+      "headings": [
+        "The Death of Josiah. ( b. c. 610.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "The Death of Josiah. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.23.31-37:12:798187:6939",
+      "chapter": 23,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/23.json",
+      "source_blob": "bd13a9c2edf8e8e233e6bfbab72a80106e4ae081",
+      "source_record_sha256": "e7e33705f667fbbf588fe0da24b560a1b5cfa46d8dfb708812c43eaa91090ece",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "f9e95cb80db4a44474d944243c60391a077978fb",
+      "indexed_from": 31,
+      "indexed_to": 37,
+      "reader_sha256": "8138541c78c3758b8b37fb1ee7e8dc2e7eecffca64d601db7abaf32c61e39f24",
+      "reader_length": 5476,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 48,
+        "end": 477,
+        "detected_from": 31,
+        "verse": 33,
+        "letters": 110,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.23636363636363633,
+        "drop": 0.7636363636363637,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "5fb155503d6f0f6d4a5cb7810265cc19ecfdd299a5a11251612a368224086c45"
+      },
+      "headings": [
+        "Reigns of Jehoahaz and Jehoiakim. ( b. c. 610.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 41,
+          "text": "Reigns of Jehoahaz and Jehoiakim. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.24.1-7:12:806272:7813",
+      "chapter": 24,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/24.json",
+      "source_blob": "472148f4781392142f836d46845ecf67c18667fa",
+      "source_record_sha256": "9141a9104c5979d399a40d315dde349cb3c163c77720349b63d739101a7b1566",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "27e03e3958be4d4f82ae91f7103371f72c3e450e",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "f0e5fd90209e4a85d8b53747f57ad3a95a653d3b4a0d39402fb79605ec535723",
+      "reader_length": 6017,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 51,
+        "end": 1145,
+        "detected_from": 1,
+        "verse": 7,
+        "letters": 147,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2108843537414966,
+        "drop": 0.7891156462585034,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "65a4a76daf645fa15c9bb9ad2ef9bdea4fbc93c6dbac4b9ae6082003722629fe"
+      },
+      "headings": [
+        "Jehoiakim Subdued by Nebuchadnezzar. ( b. c. 599.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 44,
+          "text": "Jehoiakim Subdued by Nebuchadnezzar. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.24.8-20:12:814085:11589",
+      "chapter": 24,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/24.json",
+      "source_blob": "472148f4781392142f836d46845ecf67c18667fa",
+      "source_record_sha256": "6acc4cc5a30321bc11e26692cecadbaa556de7c92eeb377802cde99874e8f7bd",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "27e03e3958be4d4f82ae91f7103371f72c3e450e",
+      "indexed_from": 8,
+      "indexed_to": 20,
+      "reader_sha256": "f90f78a38ff1195cadb9ea23e6baba929803dd68bc794d6dc217cac823ec40c0",
+      "reader_length": 8726,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 53,
+        "end": 2164,
+        "detected_from": 8,
+        "verse": 20,
+        "letters": 137,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1970802919708029,
+        "drop": 0.8029197080291971,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "55eb5ed8f07e6e0f7f45245a31a4343f84b42b20e64402ea26797b38db9f39d3"
+      },
+      "headings": [
+        "Jehoiachin Carried Captive to Babylon. ( b. c. 599.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 46,
+          "text": "Jehoiachin Carried Captive to Babylon. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.25.1-7:12:827845:8305",
+      "chapter": 25,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/25.json",
+      "source_blob": "13322f768d6985787cc98743d7297600e76843f9",
+      "source_record_sha256": "8253e419104ae063b6d3df284e2252e887d57ff91b652e0fe19c820ddf48093d",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "06b1799e6e8cdbd5f8a78e1e76cd7c834b480399",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "754a39b21ce0a3d57a4e4dffa34ddaef577c8cb67c11c6c2f1f952666699cbba",
+      "reader_length": 6394,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 1129,
+        "detected_from": 1,
+        "verse": 7,
+        "letters": 118,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18644067796610164,
+        "drop": 0.8135593220338984,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b276f46f6e3d65c2784d99fb9af8df87d8410d7828e4effd4ab8bdb9acee1b77"
+      },
+      "headings": [
+        "Jerusalem Besieged. ( b. c. 590.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "Jerusalem Besieged. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.25.8-21:12:836150:11362",
+      "chapter": 25,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/25.json",
+      "source_blob": "13322f768d6985787cc98743d7297600e76843f9",
+      "source_record_sha256": "caaa61bcaec8d819e83351fefd82dc33477cde0136e943b318fdfc948a8c75eb",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "06b1799e6e8cdbd5f8a78e1e76cd7c834b480399",
+      "indexed_from": 8,
+      "indexed_to": 21,
+      "reader_sha256": "088054d360d46764fb3810bb54261147ff77fbb770e7da31cd4f6e28fcc806a0",
+      "reader_length": 9100,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 2414,
+        "detected_from": 8,
+        "verse": 21,
+        "letters": 99,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18181818181818177,
+        "drop": 0.8181818181818182,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "feed2d59b27dc03164eadedc070d420eb9d685e4ef4cbb36bc58c0d27d3adf7a"
+      },
+      "headings": [
+        "The Temple Destroyed. ( b. c. 588.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "The Temple Destroyed. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2KI.25.22-30:12:847512:10793",
+      "chapter": 25,
+      "source_path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/matthew-henry/2KI/25.json",
+      "source_blob": "13322f768d6985787cc98743d7297600e76843f9",
+      "source_record_sha256": "09af19f3976765289a187ab8a27b44176e65723ef44b9e5d9907a207f41ec1ea",
+      "projection_blob": "2b31308f51896431fbc487ce45b14d20571d0356",
+      "reference_blob": "06b1799e6e8cdbd5f8a78e1e76cd7c834b480399",
+      "indexed_from": 22,
+      "indexed_to": 30,
+      "reader_sha256": "08c2d551d11cf0d99d50de6849ffe63d7d2aebd3dbbac1087c86d1a70a587fe8",
+      "reader_length": 9043,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 50,
+        "end": 1789,
+        "detected_from": 22,
+        "verse": 30,
+        "letters": 94,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17021276595744683,
+        "drop": 0.8297872340425532,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "fafb2c41f02186297b8637af5e918d4d00520965bedd5bb624e7055d6933572a"
+      },
+      "headings": [
+        "Dispersion of the Remnant of Judah. ( b. c. 552.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 43,
+          "text": "Dispersion of the Remnant of Judah. ( b. c."
+        }
+      ]
+    }
+  ]
+}
