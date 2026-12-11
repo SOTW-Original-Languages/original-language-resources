@@ -1,0 +1,2005 @@
+{
+  "schema_version": "1.0.0",
+  "book": "1SA",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "reference_commit": "bba00aeebafa96b9c02d2c8ddeb92c231ddec8e4",
+  "algorithm": "curve-35-v1",
+  "offsets": "UTF-16, end exclusive, trimmed projected reader text",
+  "rows": [
+    {
+      "id": "sword:mhc:1SA.1.1-8:9:238:21382",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/1.json",
+      "source_blob": "a8157f04bac108fda249b004616bbac498cf5424",
+      "source_record_sha256": "1cc401d897dba3740783557f6411415577816eb8911f97ba520612fddece8fd6",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "055a6cb1d5b86b0bf9408e5618003f6c78988198",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "e0d9cd0afb76dc3ae430afbfae10771f12015e8a8dc99dd69a60a7ba0030c07a",
+      "reader_length": 13879,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "First Samuel",
+        "Parentage of Samuel; Elkanah, Hannah, and Peninnah. ( b. c. 1140.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.1.9-18:9:21620:16107",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/1.json",
+      "source_blob": "a8157f04bac108fda249b004616bbac498cf5424",
+      "source_record_sha256": "aa55af163a3943c9a6520c40c988a939f36d2b005d0cc91a7c8392150e1392d8",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "055a6cb1d5b86b0bf9408e5618003f6c78988198",
+      "indexed_from": 9,
+      "indexed_to": 18,
+      "reader_sha256": "0dbd5d5a3b7e5dc5908457806721114484a0407c1da6069889a5786607c6d84d",
+      "reader_length": 13385,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Hannah's Prayer. ( b. c. 1140.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.1.19-28:9:37727:14871",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/1.json",
+      "source_blob": "a8157f04bac108fda249b004616bbac498cf5424",
+      "source_record_sha256": "54fc4be1f8da52353598467c11f00a8f34c9e3b135095f85fc5841625f566deb",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "055a6cb1d5b86b0bf9408e5618003f6c78988198",
+      "indexed_from": 19,
+      "indexed_to": 28,
+      "reader_sha256": "e8c1e8b0b9e571ad44e414f1f26a61831c8255b97c92eb96cafd944c522d0bb8",
+      "reader_length": 11692,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The Birth of Samuel; Samuel Presented to the Lord. ( b. c. 1137.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.2.1-10:9:53970:28564",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/2.json",
+      "source_blob": "b0a4dee6eb83cdc59b73e9229282cff73ea55a37",
+      "source_record_sha256": "39ef1c03471eae18aa81221562f44f16e53f35021b669e5dfe9ee1a563e5d1c5",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "5b18e7aa24c5064f77a33acdedbc2e08f6e8f5fd",
+      "indexed_from": 1,
+      "indexed_to": 10,
+      "reader_sha256": "74381cc7e28d1e2ea68cae942d1a78f373e6146f71c5bb709b86ef358b7eceb4",
+      "reader_length": 22234,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Hannah's Song. ( b. c. 1137.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.2.11-26:9:82534:23600",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/2.json",
+      "source_blob": "b0a4dee6eb83cdc59b73e9229282cff73ea55a37",
+      "source_record_sha256": "faadb794fb2de1caed59e7bfa50685ba7fdd380a99d984489d995314cd3e2c40",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "5b18e7aa24c5064f77a33acdedbc2e08f6e8f5fd",
+      "indexed_from": 11,
+      "indexed_to": 26,
+      "reader_sha256": "979f365594656d28a793969aab26b9280b34f94a2c17e49a7f7cf4f097a6bea4",
+      "reader_length": 18941,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Samuel in the Sanctuary; The Wickedness of Eli's Sons. ( b. c. 1130.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.2.27-36:9:106134:20288",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/2.json",
+      "source_blob": "b0a4dee6eb83cdc59b73e9229282cff73ea55a37",
+      "source_record_sha256": "82b69ec73fc729735ce0931f1b66a8b59c30079c437538ff244e79bdab0f39bf",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "5b18e7aa24c5064f77a33acdedbc2e08f6e8f5fd",
+      "indexed_from": 27,
+      "indexed_to": 36,
+      "reader_sha256": "d5f9caa8348ca056417fb60b8fddcc66a923eba103b00970149152cb6b9daf42",
+      "reader_length": 16384,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Eli and His House Threatened. ( b. c. 1128.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.3.1-10:9:127469:18060",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/3.json",
+      "source_blob": "eacab6d492e11455ea113d6e78f161f013cbdf2c",
+      "source_record_sha256": "a4e88df653af0029805a4c5080f5cf2ffc7290410022a1116773df07c61d9f78",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "8d4eb31f3b38129ce1958bc8404c82e5af31ab02",
+      "indexed_from": 1,
+      "indexed_to": 10,
+      "reader_sha256": "ab5561fbea183c3304468bdacbece6a68a0656f8aa68bc4c29bff1d803f120de",
+      "reader_length": 14768,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The Call of Samuel. ( b. c. 1128.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.3.11-18:9:145529:14363",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/3.json",
+      "source_blob": "eacab6d492e11455ea113d6e78f161f013cbdf2c",
+      "source_record_sha256": "e0b3fa5440144b1ee94551e9f0d11cc7b384ed64ce684b50e1dc3e7da6b5fa9f",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "8d4eb31f3b38129ce1958bc8404c82e5af31ab02",
+      "indexed_from": 11,
+      "indexed_to": 18,
+      "reader_sha256": "433084824439670c9967545099de0d35f16cad8db1f466032eead4d6a0ef273b",
+      "reader_length": 11929,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Eli and His House Threatened. ( b. c. 1128.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.3.19-21:9:159892:3430",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/3.json",
+      "source_blob": "eacab6d492e11455ea113d6e78f161f013cbdf2c",
+      "source_record_sha256": "603674c48e9d1db5693017c1dbd3f04e48120ba675e2a537bee91bc4bdbe6766",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "8d4eb31f3b38129ce1958bc8404c82e5af31ab02",
+      "indexed_from": 19,
+      "indexed_to": 21,
+      "reader_sha256": "bfdbcb81484ce3570d4c7a370e3b0358cc9a70bcdd4cb8f62e3cd35e0bdd56c2",
+      "reader_length": 2379,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Samuel Honoured as a Prophet. ( b. c. 1128.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.4.1-9:9:164965:13514",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/4.json",
+      "source_blob": "c2bc04864a9b869de169d68b14d6589c93719bf2",
+      "source_record_sha256": "75955058c7fd09ad4fccbc1987918a22a2b97803bb2ca7749d7e30870b161d44",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "ea6093d25660a478a12e32212e3e6351ec22c21b",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "e4331b7c7dce240a010c4cc6f7ed9c6ddeb2824a932c37c9c4d92e8dba55593d",
+      "reader_length": 11417,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The War with the Philistines. ( b. c. 1120.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.4.10-11:9:178479:4997",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/4.json",
+      "source_blob": "c2bc04864a9b869de169d68b14d6589c93719bf2",
+      "source_record_sha256": "3aa78120cfba5540a75d54a5cc99ea1ac439003da41055918b7f34e70aef5878",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "ea6093d25660a478a12e32212e3e6351ec22c21b",
+      "indexed_from": 10,
+      "indexed_to": 11,
+      "reader_sha256": "9598c344f855fa02d3ce04ef43d1003536c6a2a9f46ff34150004935da6c6ca4",
+      "reader_length": 4062,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The Defeat of the Israelites. ( b. c. 1120.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.4.12-18:9:183476:8724",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/4.json",
+      "source_blob": "c2bc04864a9b869de169d68b14d6589c93719bf2",
+      "source_record_sha256": "a2f2511351b932d91890d842a6b7aa4d6606f798972ee311ca0f96aa267978f3",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "ea6093d25660a478a12e32212e3e6351ec22c21b",
+      "indexed_from": 12,
+      "indexed_to": 18,
+      "reader_sha256": "604b95e4bb12a88b6e90f6855a3b73ad8b42656ac1849c6c57f3b2bf09426d72",
+      "reader_length": 7224,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The Death of Eli. ( b. c. 1120.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.4.19-22:9:192200:6916",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/4.json",
+      "source_blob": "c2bc04864a9b869de169d68b14d6589c93719bf2",
+      "source_record_sha256": "fc0b63da831539af455ff7b66bd97433d88f8c0a13e30889f60ee85d47173924",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "ea6093d25660a478a12e32212e3e6351ec22c21b",
+      "indexed_from": 19,
+      "indexed_to": 22,
+      "reader_sha256": "3a7040acae24d124749e55c70a00a0be5abf60cdf84bf7067df596fdbc757bc8",
+      "reader_length": 5520,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The Death of Phinehas' Wife. ( b. c. 1120.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.5.1-5:9:201016:12623",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/5.json",
+      "source_blob": "d8e7c77bc4ecb94263c3d90c63d7e7eb2111a777",
+      "source_record_sha256": "fe1657b4fd26203038eb0a8beceb0168f46eb45f27b9a7c08a2cc5c261b50107",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "82b8785033358c47f58949d1f57ee1fd5e05d46d",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "33f140fc3910607767622ffe714088080aec1efab231f940d08aedf3a3c1839a",
+      "reader_length": 10557,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The Fall of Dagon. ( b. c. 1120.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.5.6-12:9:213639:9769",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/5.json",
+      "source_blob": "d8e7c77bc4ecb94263c3d90c63d7e7eb2111a777",
+      "source_record_sha256": "cac4658eab0a93d9f2d0496fcec2121d175d22a9754a0ad9940e80f377de9671",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "82b8785033358c47f58949d1f57ee1fd5e05d46d",
+      "indexed_from": 6,
+      "indexed_to": 12,
+      "reader_sha256": "03764ef6503e24ae6c4707f89e3f864ea3192bd8838c267dd6ebf822bdd7859f",
+      "reader_length": 7718,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The Distress of the Philistines. ( b. c. 1120.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.6.1-9:9:224554:13038",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/6.json",
+      "source_blob": "59cc311de7effa5b98a6c8860d3bbcf69238f42a",
+      "source_record_sha256": "a54725fdf98e9feb49c9134a42358086fa88e139a1ad140a1588357721efbf61",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "c7b7fc16a883596ba9eca05fcc333c58cbb80a92",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "7c2861e678ba7ad195fb0bd742bf812824908a88bf75c2e934e11d1439c8ea54",
+      "reader_length": 10946,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The Ark Among the Philistines. ( b. c. 1120.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.6.10-18:9:237592:12624",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/6.json",
+      "source_blob": "59cc311de7effa5b98a6c8860d3bbcf69238f42a",
+      "source_record_sha256": "54d5b98243699fa43aeb7398e86f8d848f97df74249bbdbf01d3103baea2a1ad",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "c7b7fc16a883596ba9eca05fcc333c58cbb80a92",
+      "indexed_from": 10,
+      "indexed_to": 18,
+      "reader_sha256": "95a170440a861903ef896b7833efab288beecc803f034abe67823034fdfb6da7",
+      "reader_length": 10235,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The Restoration of the Ark. ( b. c. 1119.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.6.19-21:9:250216:9280",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/6.json",
+      "source_blob": "59cc311de7effa5b98a6c8860d3bbcf69238f42a",
+      "source_record_sha256": "d722cc74d6024be4b7e4ad59ab88a826b5175a8bda642ac2b40dd6eca6e3554b",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "c7b7fc16a883596ba9eca05fcc333c58cbb80a92",
+      "indexed_from": 19,
+      "indexed_to": 21,
+      "reader_sha256": "c5dbadf24eacf690a1e67ab8351d11bfb7e55981976e12bb0a3f0d7b678ddcd0",
+      "reader_length": 7710,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The Ark at Beth-shemesh. ( b. c. 1119.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.7.1-2:9:261272:8851",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/7.json",
+      "source_blob": "aae48f275412b3a0f317760c8e0811f8eb842228",
+      "source_record_sha256": "b5ede5a13bf2c8f0b70a7df260f3bf82df232d08167ae57cb2ee5129fa0b30b4",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "4defda6b8707e227d183d06fccf5ffa515012230",
+      "indexed_from": 1,
+      "indexed_to": 2,
+      "reader_sha256": "6d75c36740d980f26e81bc0d6d3144de0c150988902e9ad5bd1ad5a78df5ca32",
+      "reader_length": 7413,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The Ark at Kirjath-jearim. ( b. c. 1099.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.7.3-6:9:270123:8611",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/7.json",
+      "source_blob": "aae48f275412b3a0f317760c8e0811f8eb842228",
+      "source_record_sha256": "46e87dab782b70f087cd4b69ef00c342dd99b39cc887ff1d1b96e4856e4b2e6f",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "4defda6b8707e227d183d06fccf5ffa515012230",
+      "indexed_from": 3,
+      "indexed_to": 6,
+      "reader_sha256": "99e2d7ffa648afbec8081623754dd8449a2b26b9b1df481cdc72a9d78475d3de",
+      "reader_length": 6629,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 687,
+        "detected_from": 3,
+        "verse": 6,
+        "letters": 168,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1964285714285714,
+        "drop": 0.8035714285714286,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "026927c732e17616b05d424a158fb4348cfbb6a1475da36b45fcb4dd54cd28db"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.7.7-12:9:278734:11898",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/7.json",
+      "source_blob": "aae48f275412b3a0f317760c8e0811f8eb842228",
+      "source_record_sha256": "caef5251c36b0e4425a6e862348cde2a6d2afe9dab06bead157323046150f716",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "4defda6b8707e227d183d06fccf5ffa515012230",
+      "indexed_from": 7,
+      "indexed_to": 12,
+      "reader_sha256": "024efcd9b5330cefb129e12f402ec7a87eb807491aac14f6a7fb3e663a42859b",
+      "reader_length": 9960,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The Israelites Attacked by the Philistines; Samuel's Intercession for Israel. ( b. c. 1099.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.7.13-17:9:290632:6207",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/7.json",
+      "source_blob": "aae48f275412b3a0f317760c8e0811f8eb842228",
+      "source_record_sha256": "fe59c54deb3210549733a52902fd31af44a7e12e814445702000e1a8aa244796",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "4defda6b8707e227d183d06fccf5ffa515012230",
+      "indexed_from": 13,
+      "indexed_to": 17,
+      "reader_sha256": "a9ef0633c21dab85a91d0a35152bf6e3cb70d7bbeaef25e96d8f884f8cbcafde",
+      "reader_length": 5060,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The Defeat of the Philistines. ( b. c. 1092.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.8.1-3:9:298389:5050",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/8.json",
+      "source_blob": "d79600e06fd4e55a64858c7da6c901151fb8a8f6",
+      "source_record_sha256": "894a2efd5bc865fc68b7544db887a9b21e700c82bcf537f45e34906c1e1340f4",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "2f4ceab041a51ea183a79efab03b6cb9a0416063",
+      "indexed_from": 1,
+      "indexed_to": 3,
+      "reader_sha256": "ce90165587f3cf9b10d9c9290cc0a0782c462a79876bfdd4237cfa25aabacb24",
+      "reader_length": 4318,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The Wickedness of Samuel's Sons. ( b. c. 1075.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.8.4-22:9:303439:27161",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/8.json",
+      "source_blob": "d79600e06fd4e55a64858c7da6c901151fb8a8f6",
+      "source_record_sha256": "cdaf74027a88f61b0a6174b8650e523db45279fbaf96c91642d805feea29d181",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "2f4ceab041a51ea183a79efab03b6cb9a0416063",
+      "indexed_from": 4,
+      "indexed_to": 22,
+      "reader_sha256": "1890008bcbca31264f3726951a1c81498966b56f439bc92136b57c8717f249e3",
+      "reader_length": 22515,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The People Desire a King; God's Answer to Israel; The People Insist on Having a King. ( b. c. 1075.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.9.1-2:9:333728:3746",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/9.json",
+      "source_blob": "4bd75359be7e5aeac0c1e9f36db82e08d68a8a2c",
+      "source_record_sha256": "7e2c8ab2d9fb9aecdc00237b756b891de464e4b8ee98d82794a9a9b4c691d4bf",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "15a8969069107f902da5521fd14819f65b45f2e6",
+      "indexed_from": 1,
+      "indexed_to": 2,
+      "reader_sha256": "f503b2c227bd2d129bc9e25b4d3aed9d5f5f6a79078724b7315f270e78b14da0",
+      "reader_length": 2877,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The Parentage of Saul. ( b. c. 1075.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.9.3-10:9:337474:10924",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/9.json",
+      "source_blob": "4bd75359be7e5aeac0c1e9f36db82e08d68a8a2c",
+      "source_record_sha256": "543b79fb17e59c75a7afe09470d7f1f98cd775e6904c229c7b2814edd10a3d19",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "15a8969069107f902da5521fd14819f65b45f2e6",
+      "indexed_from": 3,
+      "indexed_to": 10,
+      "reader_sha256": "f1d5f85744e25640232082bb53530197441240982ab9cce4ed0f4776b1f2fb06",
+      "reader_length": 9066,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Saul Seeks His Father's Asses; Saul Goes to Seek Samuel. ( b. c. 1075.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.9.11-17:9:348398:10573",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/9.json",
+      "source_blob": "4bd75359be7e5aeac0c1e9f36db82e08d68a8a2c",
+      "source_record_sha256": "7a652493883e81033d3719ba0caf70f42cbee85f4e0bc30ae0fa263e5df4b436",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "15a8969069107f902da5521fd14819f65b45f2e6",
+      "indexed_from": 11,
+      "indexed_to": 17,
+      "reader_sha256": "c64867e4683c5ed2b4c02a67cda71dd4304fa13260a2e5fb99c120d142622d4d",
+      "reader_length": 8677,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Saul Introduced to Samuel. ( b. c. 1070.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.9.18-27:9:358971:11226",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/9.json",
+      "source_blob": "4bd75359be7e5aeac0c1e9f36db82e08d68a8a2c",
+      "source_record_sha256": "645981420654077981a080338b43d55aac09c4f706923cbb6d919da4a18465d2",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "15a8969069107f902da5521fd14819f65b45f2e6",
+      "indexed_from": 18,
+      "indexed_to": 27,
+      "reader_sha256": "4c76f188091b739a04391091aef6483e9e22054f78f75dc4a7a95d2441ebe5ef",
+      "reader_length": 8986,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Saul Entertained by Samuel. ( b. c. 1070.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.10.1-8:9:371501:13113",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/10.json",
+      "source_blob": "942b67b476b589ee315e31a3910a8818ff21a528",
+      "source_record_sha256": "9dafc195eb9a3d59a3d21dbd3fe87b4176de2dcec0064e80a982fbc6319ba7cb",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "956c603a3f0140d3d9de7350d393d45d7cae85c6",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "cc947cec95ad0704b2ce0a9a18b531649a6e971f2e3cf0c312d91b5531721709",
+      "reader_length": 11376,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Saul Anointed by Samuel; Samuel's Address to Saul. ( b. c. 1070.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.10.9-16:9:384614:7877",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/10.json",
+      "source_blob": "942b67b476b589ee315e31a3910a8818ff21a528",
+      "source_record_sha256": "f6a603ff500f6a1d040c9bea4ced319ccda3a3efad8fcca902eccdf21c68f262",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "956c603a3f0140d3d9de7350d393d45d7cae85c6",
+      "indexed_from": 9,
+      "indexed_to": 16,
+      "reader_sha256": "cd99630dbe4213a2fc17aee03266eb0fbb922593dc8e55f382140a4ae2b6c9ff",
+      "reader_length": 6384,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Saul Among the Prophets. ( b. c. 1070.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.10.17-27:9:392491:15855",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/10.json",
+      "source_blob": "942b67b476b589ee315e31a3910a8818ff21a528",
+      "source_record_sha256": "48ee14b199310d664b12cdc9c8348316122a15bb43ac1b261962160231bba75e",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "956c603a3f0140d3d9de7350d393d45d7cae85c6",
+      "indexed_from": 17,
+      "indexed_to": 27,
+      "reader_sha256": "916470a3d81e8efa1b0b6f368d52a76c75f869dee4dbfa3466feb22cddcb3318",
+      "reader_length": 12871,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The Election of a King; Saul Introduced to the People. ( b. c. 1070.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.11.1-4:9:409905:5871",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/11.json",
+      "source_blob": "84d0d8e646515d748c36c87bcb1d690b80f9657e",
+      "source_record_sha256": "83ddebd88ea54b0ecbe030187c71f6c1b246031b4984809bb64b64db6b88b06c",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "e85011dc4b5ee53c3c390044811afa34025d8758",
+      "indexed_from": 1,
+      "indexed_to": 4,
+      "reader_sha256": "a40f984d0d3d95a995169a0520cc28030187fb1b40d6573a74438b96d4db59f8",
+      "reader_length": 4723,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Extremity of Jabesh-Gilead. ( b. c. 1069.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.11.5-11:9:415776:13273",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/11.json",
+      "source_blob": "84d0d8e646515d748c36c87bcb1d690b80f9657e",
+      "source_record_sha256": "6100576d21c585aa90a1d3d7b32de9c1554804b9951970ed3600417dc70f8cb4",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "e85011dc4b5ee53c3c390044811afa34025d8758",
+      "indexed_from": 5,
+      "indexed_to": 11,
+      "reader_sha256": "9ea6cdecbd5ac813919145c1e6675c21911e31c73d72daa40155934ba43d53f3",
+      "reader_length": 10976,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The Distress of Jabesh-Gilead; Saul Succours Jabesh-Gilead. ( b. c. 1069.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.11.12-15:9:429049:4841",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/11.json",
+      "source_blob": "84d0d8e646515d748c36c87bcb1d690b80f9657e",
+      "source_record_sha256": "52a088543a7d17f217504344e374d6bb8e098332ff430fe54de52aaeace8f4c4",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "e85011dc4b5ee53c3c390044811afa34025d8758",
+      "indexed_from": 12,
+      "indexed_to": 15,
+      "reader_sha256": "c5448f11bccba3196adcba22e5e49dab8103de013e462c3ba1a60b8ae91c604c",
+      "reader_length": 3857,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Sacrifices Offered to God. ( b. c. 1069.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.12.1-5:9:435104:9265",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/12.json",
+      "source_blob": "cba25bcd24539162df7d845475b88bad2d1e3bd4",
+      "source_record_sha256": "a5a918d5f508df3448089e61b57f055391012665751444815026bd3653820ee7",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "454884d5736983584cb7bcfc8d5f818e9913fbe5",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "3b962acb8de35672db9396164782539902c852333f6d7208806b02b54cee5c64",
+      "reader_length": 7360,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Samuel's Discourse to Israel. ( b. c. 1069.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.12.6-15:9:444369:10289",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/12.json",
+      "source_blob": "cba25bcd24539162df7d845475b88bad2d1e3bd4",
+      "source_record_sha256": "c8c714416bf0d6e73af1cd94b6f9917b4059979792968e70af02128da0eaff4c",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "454884d5736983584cb7bcfc8d5f818e9913fbe5",
+      "indexed_from": 6,
+      "indexed_to": 15,
+      "reader_sha256": "d7c1ccdda2b399869735d313d9715894cf02c5fc2738c0560bee6be4d99ff60c",
+      "reader_length": 8339,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1763,
+        "detected_from": 6,
+        "verse": 15,
+        "letters": 135,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1703703703703704,
+        "drop": 0.8296296296296296,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "fe5aab89f541e1d301f5ab05200ebe76033b60b6e11395c7394ba3db493698c5"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.12.16-25:9:454658:15316",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/12.json",
+      "source_blob": "cba25bcd24539162df7d845475b88bad2d1e3bd4",
+      "source_record_sha256": "c80f711d4c3a3e4eab114fb493dda3dacb812a1693168d0a58567520ae3d3bbe",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "454884d5736983584cb7bcfc8d5f818e9913fbe5",
+      "indexed_from": 16,
+      "indexed_to": 25,
+      "reader_sha256": "644d5e4edfd59a155e42b0934150edaa2254e2867260d37bf7a5500df2a7c44c",
+      "reader_length": 11862,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Samuel Calls for Thunder; Samuel Encourages and Comforts Israel. ( b. c. 1069.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.13.1-7:9:471841:9401",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/13.json",
+      "source_blob": "a6edf11c22778e9ee830244b73a3afa9a9697b70",
+      "source_record_sha256": "0851de5bd19e59397041ea8eeafca422266f52d09857baa1a0610a76ee551a7c",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "b0de528f07295c046654a21e20d5e4b56a10a5e3",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "d6eecd138cf9cd17f5d80494de62da2cd32c40073f3af05162447b2e34253cc2",
+      "reader_length": 7784,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The Philistines War against Israel. ( b. c. 1067.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.13.8-14:9:481242:9934",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/13.json",
+      "source_blob": "a6edf11c22778e9ee830244b73a3afa9a9697b70",
+      "source_record_sha256": "ecf4ded4542a2b2fc49387d85aabbee4c921a4e49295617543703bc5e158d772",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "b0de528f07295c046654a21e20d5e4b56a10a5e3",
+      "indexed_from": 8,
+      "indexed_to": 14,
+      "reader_sha256": "a80a11a1d66f102f0f99c3fa4a3375339355c550f5fb9f61c2b2f9f13e0b2f1d",
+      "reader_length": 8343,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Saul Reproved by Samuel; Sentence Passed upon Saul. ( b. c. 1067.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.13.15-23:9:491176:6329",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/13.json",
+      "source_blob": "a6edf11c22778e9ee830244b73a3afa9a9697b70",
+      "source_record_sha256": "d51ef04d5f621fff59e28731e2756d3d233221fec50a28d733580a1ee4a9290a",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "b0de528f07295c046654a21e20d5e4b56a10a5e3",
+      "indexed_from": 15,
+      "indexed_to": 23,
+      "reader_sha256": "0e2d11181ed834ced9bfd7b6efa37ec8559964ba368a8dde7d74020e009d0461",
+      "reader_length": 5073,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The Israelites' Low Condition. ( b. c. 1067.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.14.1-15:9:499935:17502",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/14.json",
+      "source_blob": "5d9eab99638fafd36e970fb6afc7abed7b7fb264",
+      "source_record_sha256": "dc73e7640cf39ccd91541383cb9a7b1d11cb02384c1eb02cce40c3d89e9a4a4e",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "e178143d53009375617a2c99879f0311d5c00cc2",
+      "indexed_from": 1,
+      "indexed_to": 15,
+      "reader_sha256": "cad13deeb8e5d10315b1749b007d235349daaab7556eaf51c3411e2773da9242",
+      "reader_length": 13971,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Jonathan Smites the Philistines. ( b. c. 1067.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.14.16-23:9:517437:8162",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/14.json",
+      "source_blob": "5d9eab99638fafd36e970fb6afc7abed7b7fb264",
+      "source_record_sha256": "0a0fbd0fa400eab28057106803a7d5f9c94127a270f05ee62e36caa22eb7934e",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "e178143d53009375617a2c99879f0311d5c00cc2",
+      "indexed_from": 16,
+      "indexed_to": 23,
+      "reader_sha256": "6cbb022c4ffe28c039c60161bcb6bf81293c84ebdf6fe3ce38373e118ef79b97",
+      "reader_length": 6347,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The Philistines Destroyed. ( b. c. 1067.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.14.24-35:9:525599:10989",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/14.json",
+      "source_blob": "5d9eab99638fafd36e970fb6afc7abed7b7fb264",
+      "source_record_sha256": "4702587ad12703258a99460aa8d6c3a332e9c65057fee9e7fbebfdcceb694c1a",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "e178143d53009375617a2c99879f0311d5c00cc2",
+      "indexed_from": 24,
+      "indexed_to": 35,
+      "reader_sha256": "0f44ab67997aa3ccde20f1fe0e59fe3cee16755c07f3ba6570ad2d1b097c63cc",
+      "reader_length": 9000,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Saul's Rash Oath. ( b. c. 1067.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.14.36-46:9:536588:12135",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/14.json",
+      "source_blob": "5d9eab99638fafd36e970fb6afc7abed7b7fb264",
+      "source_record_sha256": "61d1cca5578639a660aa4e0aeb8bed45ee15872a2af11128c260df47f71cc230",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "e178143d53009375617a2c99879f0311d5c00cc2",
+      "indexed_from": 36,
+      "indexed_to": 46,
+      "reader_sha256": "3ad30dc0966d3db3ed98c077be4d9a860b19ce8bb08096dbc8c1df4a89a770d9",
+      "reader_length": 9805,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Jonathan Condemned to Die; Jonathan Rescued. ( b. c. 1067.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.14.47-52:9:548723:3354",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/14.json",
+      "source_blob": "5d9eab99638fafd36e970fb6afc7abed7b7fb264",
+      "source_record_sha256": "b5d8015ec14b40a6a85106facf76a9a62d9818ae693a813c42b142664f49a83a",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "e178143d53009375617a2c99879f0311d5c00cc2",
+      "indexed_from": 47,
+      "indexed_to": 52,
+      "reader_sha256": "465121a3d69befd2c4bdf5ebeb73fce095b144413dd7937908bcd3889b0579e7",
+      "reader_length": 2383,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The Amalekites Destroyed. ( b. c. 1067.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.15.1-9:9:553375:12362",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/15.json",
+      "source_blob": "14ed6229dfa198884d53802eed7716e13ffeeecd",
+      "source_record_sha256": "2c45e44e2b21dcc4f0ef87fbedc17e3c361871cb1cc8861e4182c6822a121158",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "f292f468ddff728808f539c34b17a73c09ec6254",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "35e2630bfbaef9cbdb6b1632b3c15cfa85387c65e4d8855f6f12e6c9ae6bb4a8",
+      "reader_length": 9976,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The Amalekites Destroyed. ( b. c. 1065.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.15.10-23:9:565737:18702",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/15.json",
+      "source_blob": "14ed6229dfa198884d53802eed7716e13ffeeecd",
+      "source_record_sha256": "b627ccfc274b7d2889319c32f2e177edb8b68c3714c9b3cb042da417e1e7f170",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "f292f468ddff728808f539c34b17a73c09ec6254",
+      "indexed_from": 10,
+      "indexed_to": 23,
+      "reader_sha256": "893455bda34aea608d88bc073e37260ba3c234ab232ab786f9fd50ac846fd702",
+      "reader_length": 14844,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Samuel Reproves Saul; Saul Rejected of God. ( b. c. 1065.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.15.24-31:9:584439:9775",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/15.json",
+      "source_blob": "14ed6229dfa198884d53802eed7716e13ffeeecd",
+      "source_record_sha256": "372971a0ae097a65c284941d7694fd4d0cb78321942fdb424f18ba8757f815f3",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "f292f468ddff728808f539c34b17a73c09ec6254",
+      "indexed_from": 24,
+      "indexed_to": 31,
+      "reader_sha256": "117a424f1536838f06f5c95d7fa6c1c6c0a020b913d2c138faf8e5f46958ec32",
+      "reader_length": 7660,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Saul's Dethronement Foretold. ( b. c. 1065.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.15.32-35:9:594214:5751",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/15.json",
+      "source_blob": "14ed6229dfa198884d53802eed7716e13ffeeecd",
+      "source_record_sha256": "b3e6577d9720061d1007d074438df36ea9c878511b9a3300c7ba387a40785416",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "f292f468ddff728808f539c34b17a73c09ec6254",
+      "indexed_from": 32,
+      "indexed_to": 35,
+      "reader_sha256": "0d94ec0630ed193511b2acd64af412f1b7de1140490fb8e3b214d31cf4d3071b",
+      "reader_length": 4298,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Agag Slain. ( b. c. 1065.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.16.1-5:9:600976:9763",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/16.json",
+      "source_blob": "1063870d6c8281e8318ab8f82023250f473c0003",
+      "source_record_sha256": "bd2a805f645983ac69d96e316a8a4ac7ada9fd454c6c63111cd6e99775a26903",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "49429db45f3f88c945fb4ebb74cbdeec1013cd44",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "9b8745ab9158fd5a7fbf41879752c6a41f8067525cf22193acaa3bd5ebacc84c",
+      "reader_length": 7901,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Samuel Goes to Bethlehem. ( b. c. 1065.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.16.6-13:9:610739:11605",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/16.json",
+      "source_blob": "1063870d6c8281e8318ab8f82023250f473c0003",
+      "source_record_sha256": "d669b0059b94c79515f8a26c7a92f2f45257f6f94b73fd14262d9d1d3dbb2383",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "49429db45f3f88c945fb4ebb74cbdeec1013cd44",
+      "indexed_from": 6,
+      "indexed_to": 13,
+      "reader_sha256": "ab067b9136d79f044a5d99ab1e3ae75ba14870367b5c47f7866cd9df9b09b44c",
+      "reader_length": 9340,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "David Anointed by Samuel. ( b. c. 1065.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.16.14-23:9:622344:10980",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/16.json",
+      "source_blob": "1063870d6c8281e8318ab8f82023250f473c0003",
+      "source_record_sha256": "4e3bc6cc96b2a900c1938fe038b951dd6db02a8dbdbfaaa172828b4f9ce25785",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "49429db45f3f88c945fb4ebb74cbdeec1013cd44",
+      "indexed_from": 14,
+      "indexed_to": 23,
+      "reader_sha256": "6536bd8ce31bd969e2d707c382eb208459f233e7af90a9cb49d313f76c4a25e4",
+      "reader_length": 9150,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Saul Troubled by an Evil Spirit. ( b. c. 1065.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.17.1-11:9:634955:11470",
+      "chapter": 17,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/17.json",
+      "source_blob": "c637895bd031b05fa330216c59673c649734a96b",
+      "source_record_sha256": "167a486ba22c2f5ea78f654aae597a1073d2910fde22ad99c8de90354f8dd8b0",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "9ac6255d865a3739ea058a3297aed4081c22238e",
+      "indexed_from": 1,
+      "indexed_to": 11,
+      "reader_sha256": "c6fd38f5ec42a23a2bb095d0fbdcf44cbbd1f18a4deab45716e010eee7243971",
+      "reader_length": 9576,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Goliath's Challenge to Israel. ( b. c. 1060.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.17.12-30:9:646425:18592",
+      "chapter": 17,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/17.json",
+      "source_blob": "c637895bd031b05fa330216c59673c649734a96b",
+      "source_record_sha256": "0a590571221cd48adcc938d2fea6d5e88c8e186e3185b4750f909afcda6d3d5f",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "9ac6255d865a3739ea058a3297aed4081c22238e",
+      "indexed_from": 12,
+      "indexed_to": 30,
+      "reader_sha256": "4c59b421d7a37bddec25881133312073a38133b51f4239c35b587d6252d7045a",
+      "reader_length": 15623,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "David Comes to the Camp of Israel. ( b. c. 1060.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.17.31-39:9:665017:10126",
+      "chapter": 17,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/17.json",
+      "source_blob": "c637895bd031b05fa330216c59673c649734a96b",
+      "source_record_sha256": "cb32dd546b11f9aa8a4257470e551936c9d25376b86aeeedacfd69104c741a83",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "9ac6255d865a3739ea058a3297aed4081c22238e",
+      "indexed_from": 31,
+      "indexed_to": 39,
+      "reader_sha256": "80703c05712956bf03c1e2034ebb76e643c957136b212664bb7964b9f3665b11",
+      "reader_length": 8428,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "David Meets Goliath. ( b. c. 1060.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.17.40-47:9:675143:7628",
+      "chapter": 17,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/17.json",
+      "source_blob": "c637895bd031b05fa330216c59673c649734a96b",
+      "source_record_sha256": "17daded7d4d9d2b0eb132880ea416714f270826ce82fd8c9489af5f43c730907",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "9ac6255d865a3739ea058a3297aed4081c22238e",
+      "indexed_from": 40,
+      "indexed_to": 47,
+      "reader_sha256": "5566e25ccce0a832f30e965721a5003d66087096c6ccbe1c4fc1ae81a1cab3ad",
+      "reader_length": 5912,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "David Kills Goliath. ( b. c. 1060.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.17.48-58:9:682771:7966",
+      "chapter": 17,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/17.json",
+      "source_blob": "c637895bd031b05fa330216c59673c649734a96b",
+      "source_record_sha256": "f15ce7d17a093c9a06d8bc9dc44eb236bbaa585ccff59f60900186a204db8516",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "9ac6255d865a3739ea058a3297aed4081c22238e",
+      "indexed_from": 48,
+      "indexed_to": 58,
+      "reader_sha256": "9280ce51b1fdfd7de3a4496132b0bb45f4a44ce9b25184dcb22e73d8a47b9972",
+      "reader_length": 6383,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1742,
+        "detected_from": 48,
+        "verse": 58,
+        "letters": 100,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20999999999999996,
+        "drop": 0.79,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "5b4cdf903a83f2d30879c9272a018837642e2a4c64197d3bc702108b0b25642e"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.18.1-5:9:692607:7025",
+      "chapter": 18,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/18.json",
+      "source_blob": "c6017173484d482e16ebac9a55778489d455375b",
+      "source_record_sha256": "76d7f4026a95a1c8a24bd739bc7c0dcc25e5258ea872f0d45d1a17ecc4eac8a8",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "c28b65369bb4663550b9017d55828ee74dcbff3f",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "65938c6d41c79d36e764ecd295a4d24952f259222dd91b30cca07174416dbfdc",
+      "reader_length": 5852,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Jonathan's Love to David. ( b. c. 1060.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.18.6-11:9:699632:7841",
+      "chapter": 18,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/18.json",
+      "source_blob": "c6017173484d482e16ebac9a55778489d455375b",
+      "source_record_sha256": "73aff8ff50afd6ccb2be9581973258d4bfcad4acd9fb02abc212656b1b1bd701",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "c28b65369bb4663550b9017d55828ee74dcbff3f",
+      "indexed_from": 6,
+      "indexed_to": 11,
+      "reader_sha256": "d47a1f3ff8d93f5ff851f8bd96289f0d64f61cb337b46987b598ade173906a63",
+      "reader_length": 6575,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "David Honoured by the People; Saul Troubled with an Evil Spirit. ( b. c. 1060.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.18.12-30:9:707473:17846",
+      "chapter": 18,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/18.json",
+      "source_blob": "c6017173484d482e16ebac9a55778489d455375b",
+      "source_record_sha256": "1da80543f6154fdaf6dba49b709ab03fe464bd0353e78440719b31113861b6fd",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "c28b65369bb4663550b9017d55828ee74dcbff3f",
+      "indexed_from": 12,
+      "indexed_to": 30,
+      "reader_sha256": "6f08dcac1349b63d6c5fab7bf1044bbc2515294c1cc3314de4f53333553555f2",
+      "reader_length": 14480,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "David Marries Saul's Daughter; Saul's Jealousy of David. ( b. c. 1059.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.19.1-7:9:726363:8211",
+      "chapter": 19,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/19.json",
+      "source_blob": "9155533109481f563904e1ad01bb83b6324b1fbe",
+      "source_record_sha256": "18404347a67c55c07946bda27b1c098e85fd050cd4e09eae5f4abb5bad9641ac",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "79cb9ef724ce80e070b9933c70cb7d6ba96e0854",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "1f1240062cb9f55346a05edd24dd46db123c9771b2b2a90dd6dc38718ed037ba",
+      "reader_length": 6601,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Saul's Jealousy of David; Jonathan's Intercession for David. ( b. c. 1058.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.19.8-10:9:734574:4851",
+      "chapter": 19,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/19.json",
+      "source_blob": "9155533109481f563904e1ad01bb83b6324b1fbe",
+      "source_record_sha256": "58610c5e53324feb259a46d29632bcad81b420699131427a86402c8469bf488f",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "79cb9ef724ce80e070b9933c70cb7d6ba96e0854",
+      "indexed_from": 8,
+      "indexed_to": 10,
+      "reader_sha256": "2e3baaa8e8da67f4efc08c9577ea2ec00ee6c691f449443dc0a06f9045ce0b88",
+      "reader_length": 3829,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "David Escapes from Saul. ( b. c. 1058.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.19.11-17:9:739425:7870",
+      "chapter": 19,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/19.json",
+      "source_blob": "9155533109481f563904e1ad01bb83b6324b1fbe",
+      "source_record_sha256": "14b072218e27ba0cb5e4cf3d9394f51b3bce5e5bef78ddb11a56b8b024497833",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "79cb9ef724ce80e070b9933c70cb7d6ba96e0854",
+      "indexed_from": 11,
+      "indexed_to": 17,
+      "reader_sha256": "c0bdb7fbf7684e71de7989a4fcf6407c6ddecbaf0af59a07ef208610b10ed9f3",
+      "reader_length": 6451,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 909,
+        "detected_from": 11,
+        "verse": 17,
+        "letters": 137,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15328467153284675,
+        "drop": 0.8467153284671532,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "9997aead374b64801dcb7d34ff84602dea277ad3f35cf2abc86aeebc161434ad"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.19.18-24:9:747295:8359",
+      "chapter": 19,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/19.json",
+      "source_blob": "9155533109481f563904e1ad01bb83b6324b1fbe",
+      "source_record_sha256": "65c14e560ede8fd09bc8f7d95086f3be6f7225d3f927fe7e296fa79cff9224cc",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "79cb9ef724ce80e070b9933c70cb7d6ba96e0854",
+      "indexed_from": 18,
+      "indexed_to": 24,
+      "reader_sha256": "1859a952de8d9468d468e1a89798d0509b8922430f46523fe7c83619a58e94da",
+      "reader_length": 6729,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Saul Prophesies before Samuel. ( b. c. 1058.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.20.1-8:9:756997:8801",
+      "chapter": 20,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/20.json",
+      "source_blob": "4726ac5a083f20ff3691c4f56947bc4c8837ce30",
+      "source_record_sha256": "151ddb8cb157cc5d7d49d0c3d2b4737cd3be6a7326f043294703b318d4aa163a",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "1bcc8d5a530db880ac75e0d8810dabccd4af8c43",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "7655695473531bd2c50b2f809828d0c7ffdd6801bcb81e45ddb68fdb81a7bbfe",
+      "reader_length": 7103,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "David Consults Jonathan. ( b. c. 1058.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.20.9-23:9:765798:11084",
+      "chapter": 20,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/20.json",
+      "source_blob": "4726ac5a083f20ff3691c4f56947bc4c8837ce30",
+      "source_record_sha256": "0d5f6d1f8f4ab6ba396896e795a2805b683ee9db5edb23f3356f2681da0379fa",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "1bcc8d5a530db880ac75e0d8810dabccd4af8c43",
+      "indexed_from": 9,
+      "indexed_to": 23,
+      "reader_sha256": "fe3d0bf683166e73ac3935ca7eb58be475b0a2da8a070c24b3bc2c569873adeb",
+      "reader_length": 8224,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Jonathan's Covenant with David. ( b. c. 1058.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.20.24-34:9:776882:11427",
+      "chapter": 20,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/20.json",
+      "source_blob": "4726ac5a083f20ff3691c4f56947bc4c8837ce30",
+      "source_record_sha256": "43ce058270b794e3fe217778c9a8ea97afb656add5f7264b57d70ca02d9b7f24",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "1bcc8d5a530db880ac75e0d8810dabccd4af8c43",
+      "indexed_from": 24,
+      "indexed_to": 34,
+      "reader_sha256": "c1143dfeda2805cccf6b4b6d3e7a1728777f6f4ec35b2ae0a41171349453b556",
+      "reader_length": 9334,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Jonathan Excuses David to Saul. ( b. c. 1058.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.20.35-42:9:788309:4331",
+      "chapter": 20,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/20.json",
+      "source_blob": "4726ac5a083f20ff3691c4f56947bc4c8837ce30",
+      "source_record_sha256": "700c308609f2d368b1dbd6d789d0a0bd5a2137ed91cb9c87c6cebeff75fefffe",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "1bcc8d5a530db880ac75e0d8810dabccd4af8c43",
+      "indexed_from": 35,
+      "indexed_to": 42,
+      "reader_sha256": "08442a8accb813b7f7748b17271415a6bfeac4390032fab65df51a8ac476a03a",
+      "reader_length": 3332,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "David Informed of His Danger. ( b. c. 1058.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.21.1-9:9:794064:15522",
+      "chapter": 21,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/21.json",
+      "source_blob": "27c6a8c15e26b7922780530d7e342f1934772892",
+      "source_record_sha256": "09d808c071660b3db84b17f51b70cea2634a9b72d2c864b3dfd8656e90a4fef9",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "ec03c6cf52cf3a65d5480d67178c7892e24ba51c",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "53501215a2b26e387833bf6277eac107602f3c7816db9a6c6235549aa844440f",
+      "reader_length": 12523,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "David Obtains the Show-Bread; David Gets the Sword of Goliath. ( b. c. 1057.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.21.10-15:9:809586:8456",
+      "chapter": 21,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/21.json",
+      "source_blob": "27c6a8c15e26b7922780530d7e342f1934772892",
+      "source_record_sha256": "544280ab2c5963a1e6d40a4b71adabd0da059caaa10fb38f9c3911f55d25bf8c",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "ec03c6cf52cf3a65d5480d67178c7892e24ba51c",
+      "indexed_from": 10,
+      "indexed_to": 15,
+      "reader_sha256": "4e4f5313c60e31f6dd4843d5bc9c561877b48e4ab5d1734b091cd2ff4432fb7e",
+      "reader_length": 6980,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "David Driven from Achish. ( b. c. 1057.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.22.1-5:9:819300:7334",
+      "chapter": 22,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/22.json",
+      "source_blob": "56c59add576f012c4f81efc59fd6d4ec4de52cf5",
+      "source_record_sha256": "2be0f119255b90fde7b96582921536f8ee1297e5bf0ebebabcef8f5265def911",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "6fa1aaed67d572ecd3c18e4009cfbb45093ce135",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "d2615ce1ab492eb520a73f03b0b8ecd69b1af9c04e525a2fb837571979d17924",
+      "reader_length": 5905,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "David in the Cave of Adullam. ( b. c. 1057.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.22.6-19:9:826634:19940",
+      "chapter": 22,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/22.json",
+      "source_blob": "56c59add576f012c4f81efc59fd6d4ec4de52cf5",
+      "source_record_sha256": "6189732a5e74cb84a9bd163cefbfb4e326f898a229077f24bc985cae64b46aaa",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "6fa1aaed67d572ecd3c18e4009cfbb45093ce135",
+      "indexed_from": 6,
+      "indexed_to": 19,
+      "reader_sha256": "4e44193af798816d4144ce30b74421b91c71fbc0d98845b19db88718b0a1f4a7",
+      "reader_length": 17035,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Saul Destroys the Lord's Priests; the City of Nob Destroyed. ( b. c. 1057.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.22.20-23:9:846574:4700",
+      "chapter": 22,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/22.json",
+      "source_blob": "56c59add576f012c4f81efc59fd6d4ec4de52cf5",
+      "source_record_sha256": "0737342660f6bbefa120cf01e6a0fdbe38ba562b8ff7f484b49438d76fd5904b",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "6fa1aaed67d572ecd3c18e4009cfbb45093ce135",
+      "indexed_from": 20,
+      "indexed_to": 23,
+      "reader_sha256": "c1f54133b8712b29f1d00b20780ea63ad0f03edb3714c624f379da397c993c81",
+      "reader_length": 3530,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Abiathar's Escape. ( b. c. 1057.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.23.1-6:9:852641:6365",
+      "chapter": 23,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/23.json",
+      "source_blob": "72a8be90c31b5e4d2243ca71e5c3b1735408d506",
+      "source_record_sha256": "c5db07eeb9b889b4fcdc03966d0eaf7fa066148dc795f2f74e0a26d42f4cfcf1",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "00899d06d27c9f22705e6e619d365ef6caa68951",
+      "indexed_from": 1,
+      "indexed_to": 6,
+      "reader_sha256": "e2ade5c3374894c3d953527841295a835575bb6f9810395cc1537970b7621a83",
+      "reader_length": 5115,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "David Delivers Keilah. ( b. c. 1057.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.23.7-13:9:859006:8304",
+      "chapter": 23,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/23.json",
+      "source_blob": "72a8be90c31b5e4d2243ca71e5c3b1735408d506",
+      "source_record_sha256": "58b899d9ca6904cfe4baa6ce76d592819eae188cde4c849a6b596cb4ccfb635a",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "00899d06d27c9f22705e6e619d365ef6caa68951",
+      "indexed_from": 7,
+      "indexed_to": 13,
+      "reader_sha256": "18c6e0b50a1ff72cdfc6a9fd1e49419e4484251ba62f29eaca6c1272ce78538f",
+      "reader_length": 6826,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "David Escapes from Keilah. ( b. c. 1057.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.23.14-18:9:867310:6548",
+      "chapter": 23,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/23.json",
+      "source_blob": "72a8be90c31b5e4d2243ca71e5c3b1735408d506",
+      "source_record_sha256": "d2c8bb39c4a22aa2712ac1729b1626b64f1adeef0772ebe5c9c5db1433110da3",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "00899d06d27c9f22705e6e619d365ef6caa68951",
+      "indexed_from": 14,
+      "indexed_to": 18,
+      "reader_sha256": "90e540c77a22303eae8e58a8728e662b909581a53504e258eb5b64a5df016763",
+      "reader_length": 5492,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "David in the Wilderness of Ziph. ( b. c. 1057.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.23.19-29:9:873858:8948",
+      "chapter": 23,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/23.json",
+      "source_blob": "72a8be90c31b5e4d2243ca71e5c3b1735408d506",
+      "source_record_sha256": "3c170263c6d8c6e4320b2904ac334fae57302e26f1bf538c1ea1681d457aef36",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "00899d06d27c9f22705e6e619d365ef6caa68951",
+      "indexed_from": 19,
+      "indexed_to": 29,
+      "reader_sha256": "cb3cabf252054bea73d5cb19ef0de70dbd61f77e963ee79048bf7fe590ac923d",
+      "reader_length": 7287,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1740,
+        "detected_from": 19,
+        "verse": 29,
+        "letters": 53,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.13207547169811318,
+        "drop": 0.8679245283018868,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a357cd623f42ad22c49cc7caa83387e3934fbbb7fc5db2f0f1c7473bf2738212"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.24.1-8:9:883945:8836",
+      "chapter": 24,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/24.json",
+      "source_blob": "f52eb26c4afda870799ec7baadaefc388af47f27",
+      "source_record_sha256": "5a7cfa8af55fb4022e44f99eff48497004c1fa446c65a27a0a3ce730ee86c3fd",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "df64f8dfd7f0e5f574c08433f8df3e4f9d106355",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "fed744fab2ce0d4b1cea4d002db4a698548e11ac4f6f83b3f898f746b61904d1",
+      "reader_length": 7216,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "David Spares Saul in the Cave. ( b. c. 1057.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.24.9-15:9:892781:10754",
+      "chapter": 24,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/24.json",
+      "source_blob": "f52eb26c4afda870799ec7baadaefc388af47f27",
+      "source_record_sha256": "1cede2086336a68835dddf9ddce5cc74a18f44009a77290395c1aa74dbb43ab7",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "df64f8dfd7f0e5f574c08433f8df3e4f9d106355",
+      "indexed_from": 9,
+      "indexed_to": 15,
+      "reader_sha256": "a9b1bc9047690287e58a0aa7476b4d400f830bfde9fe6bd59d951ceab2f1a319",
+      "reader_length": 8561,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "David Expostulates with Saul. ( b. c. 1057.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.24.16-22:9:903535:8320",
+      "chapter": 24,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/24.json",
+      "source_blob": "f52eb26c4afda870799ec7baadaefc388af47f27",
+      "source_record_sha256": "2f2e62777956042b2a583212247ac1d7e91efd1c08f4a2111d3f137b1d115c45",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "df64f8dfd7f0e5f574c08433f8df3e4f9d106355",
+      "indexed_from": 16,
+      "indexed_to": 22,
+      "reader_sha256": "955e1837fa7571138fc1a6610b5ba2b07f2f3b46b7c1fdd2377310442a649cf2",
+      "reader_length": 6903,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Saul Relents at David's Reproof. ( b. c. 1057.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.25.2-11:9:913622:19307",
+      "chapter": 25,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/25.json",
+      "source_blob": "b624eb09d440b43c216595ade60a0e896a631ee2",
+      "source_record_sha256": "f54c09c350b04c584a88cc88feee0e527b17d5712d7ca5d9b6ee14c626bd99d6",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "72391a02fc5c540f25667336b006c3169aeaf6da",
+      "indexed_from": 2,
+      "indexed_to": 11,
+      "reader_sha256": "93939703ee82dbee25d65e277aa436b3b4866351ffa314d36a988f2b00689306",
+      "reader_length": 15922,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The Death of Samuel. ( b. c. 1057.)",
+        "David Sends to Nabal. ( b. c. 1057.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.25.12-17:9:932929:7273",
+      "chapter": 25,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/25.json",
+      "source_blob": "b624eb09d440b43c216595ade60a0e896a631ee2",
+      "source_record_sha256": "6003d78654a1d83358fe45fda2e098c83fa5226e31d6a1110be825c6ba6bb65c",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "72391a02fc5c540f25667336b006c3169aeaf6da",
+      "indexed_from": 12,
+      "indexed_to": 17,
+      "reader_sha256": "95725666e7c44ae87c39bb52ebb14b59bb06b5208893b12f0e4b4045a30d9f77",
+      "reader_length": 6004,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Abigail Wise Resolution. ( b. c. 1057.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.25.18-31:9:940202:18170",
+      "chapter": 25,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/25.json",
+      "source_blob": "b624eb09d440b43c216595ade60a0e896a631ee2",
+      "source_record_sha256": "062fa87bf1e5cd0e9f6b4d39026780d9fc3b53ba18cc91d348472fbf5b6da908",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "72391a02fc5c540f25667336b006c3169aeaf6da",
+      "indexed_from": 18,
+      "indexed_to": 31,
+      "reader_sha256": "d03e0975925ac31d745efc46ecd0c315f92d5d2b3e9f5c69143568538a7c9de2",
+      "reader_length": 14342,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Abigail Meets David. ( b. c. 1057.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.25.32-35:9:958372:5393",
+      "chapter": 25,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/25.json",
+      "source_blob": "b624eb09d440b43c216595ade60a0e896a631ee2",
+      "source_record_sha256": "0ce7405ae3c271aaa69d1d4faa3688544ba47def693e6792b5b238ddbfa0e3f3",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "72391a02fc5c540f25667336b006c3169aeaf6da",
+      "indexed_from": 32,
+      "indexed_to": 35,
+      "reader_sha256": "078154623294ae76185f3370d27543793a34e774c0d10984bd476ccded838bb2",
+      "reader_length": 4026,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "David Blesses Abigail. ( b. c. 1057.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.25.36-44:9:963765:11435",
+      "chapter": 25,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/25.json",
+      "source_blob": "b624eb09d440b43c216595ade60a0e896a631ee2",
+      "source_record_sha256": "30276e3e528780b4e7503a2bbf1530e411860ef9c97bd70db1fd85530031343b",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "72391a02fc5c540f25667336b006c3169aeaf6da",
+      "indexed_from": 36,
+      "indexed_to": 44,
+      "reader_sha256": "4d07091536e7a29b4380c7a9015a99925fe43ea0f662a4fa0e95416c68c88d3f",
+      "reader_length": 9379,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "David Marries Abigail. ( b. c. 1057.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.26.1-5:9:977087:3727",
+      "chapter": 26,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/26.json",
+      "source_blob": "2e088a5230234740ef1e19c0cf7be9d0387df4ad",
+      "source_record_sha256": "06c3166ff1d57889c49fee44822975ba4fff6d550a515bcc0a032e00914b9998",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "ddad0cfad3f0e2422dddeadb961903e0d48609da",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "98e43b2e1451555e00f3271b903287b4b653d65c62215baaae5c1d5043f5976e",
+      "reader_length": 2904,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Saul Again Pursues David. ( b. c. 1056.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.26.6-12:9:980814:8424",
+      "chapter": 26,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/26.json",
+      "source_blob": "2e088a5230234740ef1e19c0cf7be9d0387df4ad",
+      "source_record_sha256": "41b620c043ece359762ef06f14ec8b3d0562e6d225e0adba8740099fa9b61e20",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "ddad0cfad3f0e2422dddeadb961903e0d48609da",
+      "indexed_from": 6,
+      "indexed_to": 12,
+      "reader_sha256": "603fd3d82d810ff59b9d25f2d57cfb9784f8dc81c1f09ecded9e7e4f5085d12b",
+      "reader_length": 6680,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "David Spares Saul's Life. ( b. c. 1056.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.26.13-20:9:989238:12976",
+      "chapter": 26,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/26.json",
+      "source_blob": "2e088a5230234740ef1e19c0cf7be9d0387df4ad",
+      "source_record_sha256": "075278f02550d66837ff588344b10ebfeba10085a8c52caed4ab20acd4fd0d92",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "ddad0cfad3f0e2422dddeadb961903e0d48609da",
+      "indexed_from": 13,
+      "indexed_to": 20,
+      "reader_sha256": "f326f280b746f958ce8acf4e3b57fda05455c68793e17e0d69be6968f5b816f0",
+      "reader_length": 10524,
+      "status": "LATE_OPENING",
+      "range": null,
+      "headings": [
+        "David Expostulates with Saul. ( b. c. 1056.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.26.21-25:9:1002214:7058",
+      "chapter": 26,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/26.json",
+      "source_blob": "2e088a5230234740ef1e19c0cf7be9d0387df4ad",
+      "source_record_sha256": "94e281892dc8e4990a76cb8c62325fdfa363cf365490b86a9cac7f332f6b7df9",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "ddad0cfad3f0e2422dddeadb961903e0d48609da",
+      "indexed_from": 21,
+      "indexed_to": 25,
+      "reader_sha256": "9d027db4402595398c2182e4a56284898e6067bb807bf158268cdcad61db4ae0",
+      "reader_length": 5602,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Saul Relents. ( b. c. 1056.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.27.1-7:9:1010416:10940",
+      "chapter": 27,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/27.json",
+      "source_blob": "0c7a777655778a5abd417e99d2b1533d07bcc64b",
+      "source_record_sha256": "64b29ba22014c01042c8ceb37e4c834c4b18276fc0fce409d4f8bacf447ecc31",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "d091444cee03b48fb8ca7282854f3a2a26cdd6aa",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "a5a5a98696562f2fe268d58d411dd8e11a368e312d919ae442e636de3d6c5e7e",
+      "reader_length": 8952,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "David Returns to Gath. ( b. c. 1055.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.27.8-12:9:1021356:4543",
+      "chapter": 27,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/27.json",
+      "source_blob": "0c7a777655778a5abd417e99d2b1533d07bcc64b",
+      "source_record_sha256": "93656dad76e5b770f31f377dd7eafed6e609fa5abddb511cd965148dfa27222c",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "d091444cee03b48fb8ca7282854f3a2a26cdd6aa",
+      "indexed_from": 8,
+      "indexed_to": 12,
+      "reader_sha256": "276c1940b2049d0184c9b62ced6f0e6f039d674022d51db65cd841283c065ce6",
+      "reader_length": 3829,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "David Smites the Amalekites. ( b. c. 1055.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.28.1-6:9:1026984:8417",
+      "chapter": 28,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/28.json",
+      "source_blob": "480cb68b4520d1b33c1cb2e6aac6e5ee6bcb7317",
+      "source_record_sha256": "6029da735d5681b6d4cb4d73aab879b9b803babe7bec7ba14e70ed6bf364420f",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "c04f0110657d32416ce7f433a8b63929796f6ddb",
+      "indexed_from": 1,
+      "indexed_to": 6,
+      "reader_sha256": "6d125aa4e24559c0ee8f86a3bfe6ac7c2df09fda8b956f9969cb58d2f1e7ce69",
+      "reader_length": 6853,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The Philistines Make War on Israel. ( b. c. 1055.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.28.7-14:9:1035401:14263",
+      "chapter": 28,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/28.json",
+      "source_blob": "480cb68b4520d1b33c1cb2e6aac6e5ee6bcb7317",
+      "source_record_sha256": "992a1535609f1b886163ebc614c4834fa8086f5a64a41293a3051859d39ea4a2",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "c04f0110657d32416ce7f433a8b63929796f6ddb",
+      "indexed_from": 7,
+      "indexed_to": 14,
+      "reader_sha256": "131729d0e37246a2f482d54bfd9e5062498c6844205a6f22c870108f97ba2e30",
+      "reader_length": 11701,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Saul Consults the Witch at Endor. ( b. c. 1055.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.28.15-19:9:1049664:8580",
+      "chapter": 28,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/28.json",
+      "source_blob": "480cb68b4520d1b33c1cb2e6aac6e5ee6bcb7317",
+      "source_record_sha256": "2dfd362c88d2f9049661342bcb4cf5cd7abd0f8ca2bd4994b506caa3f0d9c3ce",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "c04f0110657d32416ce7f433a8b63929796f6ddb",
+      "indexed_from": 15,
+      "indexed_to": 19,
+      "reader_sha256": "b588e695369296c421c19f0fe748c04848ed26bb68b0973179ebf2f0d53f8fd2",
+      "reader_length": 7039,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Saul's Death Foretold. ( b. c. 1055.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.28.20-25:9:1058244:7609",
+      "chapter": 28,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/28.json",
+      "source_blob": "480cb68b4520d1b33c1cb2e6aac6e5ee6bcb7317",
+      "source_record_sha256": "ce9e46506a7561557fdc0b57b0d7f753966e4832b4cbe7f6f28eec2a2b3eb0ee",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "c04f0110657d32416ce7f433a8b63929796f6ddb",
+      "indexed_from": 20,
+      "indexed_to": 25,
+      "reader_sha256": "418c805daf9fcf44afa8eac8064e5445ae01e2b615196cc8fd3b5082157b247f",
+      "reader_length": 6207,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Saul's Despair. ( b. c. 1055.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.29.1-5:9:1066789:7622",
+      "chapter": 29,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/29.json",
+      "source_blob": "4ddf29ffdf2b50606fd032a19f528a7730e6e4c4",
+      "source_record_sha256": "cbaa709663ee6a1d2042b4b59653235e2ae6a53b2b8e48689dc1aeb1483b678b",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "022a657e1bd3741ee0f63b89264ad00f3379ff34",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "caa4ec3b46f3c395274da9f778f9a7a2b6c67fc3d2b69af32818c5aebbc14518",
+      "reader_length": 6437,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "David with the Philistines. ( b. c. 1055.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.29.6-11:9:1074411:6130",
+      "chapter": 29,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/29.json",
+      "source_blob": "4ddf29ffdf2b50606fd032a19f528a7730e6e4c4",
+      "source_record_sha256": "028e0cee74b9bf2b3c47c42b4868bf7365367911cac0fb56f804fbe005e8e973",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "022a657e1bd3741ee0f63b89264ad00f3379ff34",
+      "indexed_from": 6,
+      "indexed_to": 11,
+      "reader_sha256": "61228b746be972035e179d6afde607fa61426780eec7878b7c2dbe1ad51da0c1",
+      "reader_length": 4902,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "David Leaves the Philistines. ( b. c. 1055.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.30.1-6:9:1081899:9392",
+      "chapter": 30,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/30.json",
+      "source_blob": "0ece1ee9907bf3491c6196c993130697c938eed3",
+      "source_record_sha256": "237076f57bbf91ebba3c39b777acaf1db04fab104f3f313ba3e8db3bf6654a5b",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "3da0887485f3123fb725fba3c06448e4ff5ba0a8",
+      "indexed_from": 1,
+      "indexed_to": 6,
+      "reader_sha256": "9a3c5900c8736b4eaaed6b682c3a25e7c4dd476f6efee101d16e5179cd5318f1",
+      "reader_length": 7964,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Ziklag Burnt. ( b. c. 1055.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.30.7-20:9:1091291:15140",
+      "chapter": 30,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/30.json",
+      "source_blob": "0ece1ee9907bf3491c6196c993130697c938eed3",
+      "source_record_sha256": "69fa0376f44bf87752474afaccdf20a67a86f1d5da6876c054883d6704af0eff",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "3da0887485f3123fb725fba3c06448e4ff5ba0a8",
+      "indexed_from": 7,
+      "indexed_to": 20,
+      "reader_sha256": "fb0c1393cb0be73bac7381f0b936671437ebb9dea57f018184ddeb0e42fbe9a0",
+      "reader_length": 12526,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "David Recovers the Spoil. ( b. c. 1055.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.30.21-31:9:1106431:13513",
+      "chapter": 30,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/30.json",
+      "source_blob": "0ece1ee9907bf3491c6196c993130697c938eed3",
+      "source_record_sha256": "1375da9f5b9c80c588ae2c6c527df3dc2f240fa3b31aa1c227f2d31cb66accba",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "3da0887485f3123fb725fba3c06448e4ff5ba0a8",
+      "indexed_from": 21,
+      "indexed_to": 31,
+      "reader_sha256": "5d6194f84be19700fbd7643014c07b78fde9785fbf2af9a66905eaa6453845e9",
+      "reader_length": 10737,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "David's Division of the Spoil. ( b. c. 1055.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.31.1-7:9:1121750:10458",
+      "chapter": 31,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/31.json",
+      "source_blob": "eb133e4f713136cf25a4dd449ee7392af25b3356",
+      "source_record_sha256": "5e1a076e94cb1f63805b1b1b424ec5791fd93ce8f7517175649f25da9940c456",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "08957e825138dc814b323e56abc8d765a7b97ad6",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "654967e6bc69d22b5a50334527566afe852d332f072791928fc5fb97f5dfa925",
+      "reader_length": 8814,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The Death of Saul. ( b. c. 1055.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1SA.31.8-13:9:1132208:9137",
+      "chapter": 31,
+      "source_path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/matthew-henry/1SA/31.json",
+      "source_blob": "eb133e4f713136cf25a4dd449ee7392af25b3356",
+      "source_record_sha256": "9b7ab3483a2ccb974cce9b11f51e78665a80f61e7abec2de4c5a781e489a411d",
+      "projection_blob": "88d96dff51fa4737b714b8190781fbea29c4681a",
+      "reference_blob": "08957e825138dc814b323e56abc8d765a7b97ad6",
+      "indexed_from": 8,
+      "indexed_to": 13,
+      "reader_sha256": "173af4a9a3e1beaf22cccf50262403ef28c93e39faf693e19c000ca0adb1863f",
+      "reader_length": 7616,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The Disposal of Saul's Body. ( b. c. 1055.)"
+      ],
+      "heading_spans": []
+    }
+  ]
+}

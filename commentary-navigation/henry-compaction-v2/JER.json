@@ -1,0 +1,5218 @@
+{
+  "schema_version": "1.0.0",
+  "book": "JER",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "reference_commit": "bba00aeebafa96b9c02d2c8ddeb92c231ddec8e4",
+  "algorithm": "curve-35-v1",
+  "offsets": "UTF-16, end exclusive, trimmed projected reader text",
+  "rows": [
+    {
+      "id": "sword:mhc:JER.1.1-3:24:230:12467",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/1.json",
+      "source_blob": "ed4afe82f7d4b83fc19d5c6b5cb4a8e1cba0efae",
+      "source_record_sha256": "9d81058b878e98ddc2303cd0cf3b4b0eda44f856970071609053e3dec601b69d",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "5cbb0485be89b937bd4b8277742983e67c5cee4b",
+      "indexed_from": 1,
+      "indexed_to": 3,
+      "reader_sha256": "0561c001829c3a44eafb49ae472153ceedf0cbae0d322fe24af8fba218ea48bd",
+      "reader_length": 4437,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 448,
+        "detected_from": 1,
+        "verse": 3,
+        "letters": 169,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20118343195266275,
+        "drop": 0.7988165680473372,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "8788ea8fe543ef545d4eab4eb8e69ad36e64912912d7e917497da85c7e1fa887"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JER.1.4-10:24:12697:14050",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/1.json",
+      "source_blob": "ed4afe82f7d4b83fc19d5c6b5cb4a8e1cba0efae",
+      "source_record_sha256": "5c4c7d0de1584c97a74820d4aeac6e703608d9cbad0fea22d0cf6c3b69b6ad8f",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "5cbb0485be89b937bd4b8277742983e67c5cee4b",
+      "indexed_from": 4,
+      "indexed_to": 10,
+      "reader_sha256": "3974eda9a1c557c141900ab7d4b2b8f351c57379f13855fc72421baedf85c63d",
+      "reader_length": 10864,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 55,
+        "end": 862,
+        "detected_from": 4,
+        "verse": 10,
+        "letters": 119,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2016806722689075,
+        "drop": 0.7983193277310925,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "5a017d440fbe4ae8c3cb1e4aa37ab1d0754c6c48152b8664251278d66020d04d"
+      },
+      "headings": [
+        "Jeremiah's Call to the Prophetic Office. ( b. c. 629.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 48,
+          "text": "Jeremiah's Call to the Prophetic Office. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.1.11-19:24:26747:15800",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/1.json",
+      "source_blob": "ed4afe82f7d4b83fc19d5c6b5cb4a8e1cba0efae",
+      "source_record_sha256": "52435e7e21d35670c5c8138e0473d1c1634aa3e8cb1ce04ba40335b2c951c879",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "5cbb0485be89b937bd4b8277742983e67c5cee4b",
+      "indexed_from": 11,
+      "indexed_to": 19,
+      "reader_sha256": "6a3c251e92dd6d7fdb2b1625e3d0c72ebb03d28e75c282399065049a6b204aad",
+      "reader_length": 12846,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 1524,
+        "detected_from": 11,
+        "verse": 19,
+        "letters": 100,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14,
+        "drop": 0.86,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c80d4111dfa8431e8e1555765bc27d6a9c51b75bd4f8913e01c1bed19b137a9b"
+      },
+      "headings": [
+        "Charge Given to Jeremiah. ( b. c. 629.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "Charge Given to Jeremiah. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.2.1-8:24:45639:19046",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/2.json",
+      "source_blob": "d92b696e346a141d46ea6ebf371d3d632b0920ab",
+      "source_record_sha256": "c2c88780396fb294de72e2f8b05fa41056bd5e3a5691db3c3c8a82d7aa0a4b7f",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "633bf04998e7e8d8025765fd9781da33727ebb3d",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "d6aefd9c1868e07db1d307422ac8dee155c14c52d64a0933e32a089c514dd094",
+      "reader_length": 14755,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1338,
+        "detected_from": 1,
+        "verse": 8,
+        "letters": 163,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19631901840490795,
+        "drop": 0.803680981595092,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "9246acac8de3e8bafc6732ef408a416a8f1a366829702f9e73d6539780259c8c"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JER.2.9-13:24:64685:9721",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/2.json",
+      "source_blob": "d92b696e346a141d46ea6ebf371d3d632b0920ab",
+      "source_record_sha256": "44314120e5b874184738ed9716dd09d4226be3c1d0bb198c120b812d982e9511",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "633bf04998e7e8d8025765fd9781da33727ebb3d",
+      "indexed_from": 9,
+      "indexed_to": 13,
+      "reader_sha256": "21927712a95814db80bef01c74fc2e5ff39a913a25ea55498e62950c412c1a26",
+      "reader_length": 8116,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 42,
+        "end": 674,
+        "detected_from": 9,
+        "verse": 13,
+        "letters": 130,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2153846153846154,
+        "drop": 0.7846153846153846,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c489b404b69fbd30f25fe93bc9565984fb00ac30e7c5ca6229c926721a9a33a9"
+      },
+      "headings": [
+        "Expostulations with Israel. ( b. c. 629.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "Expostulations with Israel. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.2.14-19:24:74406:11150",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/2.json",
+      "source_blob": "d92b696e346a141d46ea6ebf371d3d632b0920ab",
+      "source_record_sha256": "d6ec55cdf0a923ae473dfaa0159dfb89337d647633f9a5ab09be89d494f8cfc5",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "633bf04998e7e8d8025765fd9781da33727ebb3d",
+      "indexed_from": 14,
+      "indexed_to": 19,
+      "reader_sha256": "ff6db51724757655b05af4d5cab232bee15b654efe00f345a587a6c5206c013c",
+      "reader_length": 8884,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 42,
+        "end": 840,
+        "detected_from": 14,
+        "verse": 19,
+        "letters": 194,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2010309278350515,
+        "drop": 0.7989690721649485,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f4ab8c4eae2552b603d00c2e9f7b618e2e9a507f85ba27538cf0664417179a37"
+      },
+      "headings": [
+        "Expostulations with Israel. ( b. c. 629.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "Expostulations with Israel. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.2.20-28:24:85556:20564",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/2.json",
+      "source_blob": "d92b696e346a141d46ea6ebf371d3d632b0920ab",
+      "source_record_sha256": "9919f89d59ef5fcdf0d3dea0030ed44c0fabbbe2118d11039f3f8ffcb2cd1410",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "633bf04998e7e8d8025765fd9781da33727ebb3d",
+      "indexed_from": 20,
+      "indexed_to": 28,
+      "reader_sha256": "b7938381b12f4ff5724e1f97e5a46428fd2350b50f09a02f2ee2b2bcdbd1c640",
+      "reader_length": 16486,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 42,
+        "end": 1590,
+        "detected_from": 20,
+        "verse": 28,
+        "letters": 138,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.23188405797101452,
+        "drop": 0.7681159420289855,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "d770ff522c82366a9c08e5a7916ab38c5d63adea9d7284bb0c6f8e3119bf0599"
+      },
+      "headings": [
+        "Expostulations with Israel. ( b. c. 629.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "Expostulations with Israel. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.2.29-37:24:106120:18979",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/2.json",
+      "source_blob": "d92b696e346a141d46ea6ebf371d3d632b0920ab",
+      "source_record_sha256": "a48dddb463e8d63ac072863dbe40e159566ac53653fad04ce1a9b7fcdbf98254",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "633bf04998e7e8d8025765fd9781da33727ebb3d",
+      "indexed_from": 29,
+      "indexed_to": 37,
+      "reader_sha256": "cabae76eefcf55cc4737fe69332510b6c09d240376f9cb13b7591e1e25b41a14",
+      "reader_length": 15451,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 42,
+        "end": 1220,
+        "detected_from": 29,
+        "verse": 37,
+        "letters": 116,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19827586206896552,
+        "drop": 0.8017241379310345,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a4359addd9dc50de6b15644e0157ef24eb68be86b4ce1277195f8832eb036692"
+      },
+      "headings": [
+        "Expostulations with Israel. ( b. c. 629.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "Expostulations with Israel. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.3.1-5:24:126724:13403",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/3.json",
+      "source_blob": "696be5ee5029fdc78da37e0a4985fcea936c299e",
+      "source_record_sha256": "df3d612bf03b1f0b9828801d94e77b4bbf2f3c190485b99d9e742f465fd64f26",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "0a57591822c0b5abccfdd67ca7180253f6d1c347",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "555097918b89a59f49d9e082721b12a6b3b50dd91fa312ebbbd2fbd0dbefb538",
+      "reader_length": 10317,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 848,
+        "detected_from": 1,
+        "verse": 5,
+        "letters": 99,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.24242424242424243,
+        "drop": 0.7575757575757576,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c897143f29f16a69fdf1f05a7babbc3007e95e09236761d2a11776faa27b34f9"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JER.3.6-11:24:140127:11223",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/3.json",
+      "source_blob": "696be5ee5029fdc78da37e0a4985fcea936c299e",
+      "source_record_sha256": "507970dee8fd71588320eb8d14cb8b6a8408b903fe6d722122cc73e43d3f8e5d",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "0a57591822c0b5abccfdd67ca7180253f6d1c347",
+      "indexed_from": 6,
+      "indexed_to": 11,
+      "reader_sha256": "7d40f8283efce81d87550b908db01ae494d4da4d8ae4ef62a599fab11e58a162",
+      "reader_length": 9210,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 60,
+        "end": 1005,
+        "detected_from": 6,
+        "verse": 11,
+        "letters": 84,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20238095238095233,
+        "drop": 0.7976190476190477,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ed0a16deac8bb9f905e3448aee701ff0f01a5aabe7e12051ed003dec10ed1886"
+      },
+      "headings": [
+        "Idolatries of Israel; The Treachery of Judah. ( b. c. 620.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 53,
+          "text": "Idolatries of Israel; The Treachery of Judah. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.3.12-19:24:151350:21857",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/3.json",
+      "source_blob": "696be5ee5029fdc78da37e0a4985fcea936c299e",
+      "source_record_sha256": "c75cc9054058e7f8ed186bacfb68b898f1bd60e316638141bf59e2e8c2624c2d",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "0a57591822c0b5abccfdd67ca7180253f6d1c347",
+      "indexed_from": 12,
+      "indexed_to": 19,
+      "reader_sha256": "b459be968c07cb1f993eec07a8e0557e056ae43adfcb04256f05f3abe026a37e",
+      "reader_length": 16936,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 44,
+        "end": 1694,
+        "detected_from": 12,
+        "verse": 19,
+        "letters": 154,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16883116883116878,
+        "drop": 0.8311688311688312,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "d323ada6ea2c007e8cbd94240b49fa1e51fa39c6de281e75f922b71ca0812cfe"
+      },
+      "headings": [
+        "Encouragements to Repentance. ( b. c. 620.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 37,
+          "text": "Encouragements to Repentance. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.3.20-25:24:173207:11831",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/3.json",
+      "source_blob": "696be5ee5029fdc78da37e0a4985fcea936c299e",
+      "source_record_sha256": "21ec987205bae581152b6b2b54106b6d9c19e3de5d11ee70524bf1441a088ade",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "0a57591822c0b5abccfdd67ca7180253f6d1c347",
+      "indexed_from": 20,
+      "indexed_to": 25,
+      "reader_sha256": "64fb567272b7b7281efacce5ae51fa56e7d2c625f39b9381a5f138ac58228467",
+      "reader_length": 9172,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 74,
+        "end": 1005,
+        "detected_from": 20,
+        "verse": 25,
+        "letters": 160,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1875,
+        "drop": 0.8125,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "131d83b415bb1a4b8178fed6b5b58293ef0146c454f006011294c89a58a864fd"
+      },
+      "headings": [
+        "Israel Returning to God; Israel Encouraged in Their Return. ( b. c. 620.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 67,
+          "text": "Israel Returning to God; Israel Encouraged in Their Return. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.4.1-2:24:186389:5805",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/4.json",
+      "source_blob": "08f0cad641c913f81d57591bb53016374b1643ba",
+      "source_record_sha256": "34195d11e9da95550cf2ee963dbc3b2f59ace72a42a00e92cee4bfd523d07dda",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "5cf379b42fa2cfa51b559b937708ad9e39578526",
+      "indexed_from": 1,
+      "indexed_to": 2,
+      "reader_sha256": "78d930f327b02016e9be3ccd89e6ce171fceb03d5a8e891f422ff2875a1ee5d1",
+      "reader_length": 4524,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 318,
+        "detected_from": 1,
+        "verse": 2,
+        "letters": 125,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15200000000000002,
+        "drop": 0.848,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e6d46882e64d84405527e254d6930795ef2f6079e7decc0c70fe734f44f90216"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JER.4.3-4:24:192194:5602",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/4.json",
+      "source_blob": "08f0cad641c913f81d57591bb53016374b1643ba",
+      "source_record_sha256": "67c6fa7c742588c8fb85c864e2c59caea518527e270dc7e5939319d76aba3d73",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "5cf379b42fa2cfa51b559b937708ad9e39578526",
+      "indexed_from": 3,
+      "indexed_to": 4,
+      "reader_sha256": "b1ed81a2fa39bfaa7fdc13549fc9b425e527bd8504f96724be54ee598a54bf65",
+      "reader_length": 4289,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 384,
+        "detected_from": 3,
+        "verse": 4,
+        "letters": 181,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20441988950276246,
+        "drop": 0.7955801104972375,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "29861b629230caa3befcfe72f8ce7766f701a24e89d6c6697bc0d95a9f43ea7f"
+      },
+      "headings": [
+        "Punishment Predicted. ( b. c. 620.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "Punishment Predicted. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.4.5-18:24:197796:24455",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/4.json",
+      "source_blob": "08f0cad641c913f81d57591bb53016374b1643ba",
+      "source_record_sha256": "93e067148a5fa537fdf0a88a77b7d4feb839e77d659456a7c671347b02e7af9d",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "5cf379b42fa2cfa51b559b937708ad9e39578526",
+      "indexed_from": 5,
+      "indexed_to": 18,
+      "reader_sha256": "21ed42bc09ba35a7fb0a98fd2c9d2307f96d906486cc2b8c1f3d134111db804a",
+      "reader_length": 19487,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 2087,
+        "detected_from": 5,
+        "verse": 18,
+        "letters": 116,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2068965517241379,
+        "drop": 0.7931034482758621,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2be74d3a250518e9d2e86a493d4d58a2d253cb15e0e8d880d25b05f895d17b82"
+      },
+      "headings": [
+        "Punishment Predicted. ( b. c. 620.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "Punishment Predicted. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.4.19-31:24:222251:24379",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/4.json",
+      "source_blob": "08f0cad641c913f81d57591bb53016374b1643ba",
+      "source_record_sha256": "4c604a00a11bf23dceb47a02df38c071f7d32be29a3335f34abd18e6d44d7013",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "5cf379b42fa2cfa51b559b937708ad9e39578526",
+      "indexed_from": 19,
+      "indexed_to": 31,
+      "reader_sha256": "527a47f0f8da1c1a0223558a713b0beddb25ca669c7a8faeba495fac358fd460",
+      "reader_length": 19019,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 2042,
+        "detected_from": 19,
+        "verse": 31,
+        "letters": 208,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1826923076923077,
+        "drop": 0.8173076923076923,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "3b7eb580edb5d1217990657de11748ceececc931c73791a0d73bb7b968a443c1"
+      },
+      "headings": [
+        "Punishment Predicted. ( b. c. 620.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "Punishment Predicted. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.5.1-9:24:249311:16412",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/5.json",
+      "source_blob": "c4b0d1604a5d7066a7a2fce3f620fee7df6716d1",
+      "source_record_sha256": "3626ca4f2cf4b4834ffea4000d927634cb1aac4cb71a7344985e6514e22cb9bb",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "2d0bfe54daa2b7aa7bcd00b77f0176928365dd7a",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "7c4501e10d99456b6559d3494d44d5eb22279bc316328240491ffe56e24df90a",
+      "reader_length": 12750,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1567,
+        "detected_from": 1,
+        "verse": 9,
+        "letters": 85,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18823529411764706,
+        "drop": 0.8117647058823529,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "37240d70806485e7ff6b441f65ec0c2691a69c91639491830b6ab1e6ac308716"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JER.5.10-19:24:265723:14474",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/5.json",
+      "source_blob": "c4b0d1604a5d7066a7a2fce3f620fee7df6716d1",
+      "source_record_sha256": "c8da4853c8bbd23aebeabb2c89a7e5cd5ad92b16abadce1892f74ad1bebb22de",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "2d0bfe54daa2b7aa7bcd00b77f0176928365dd7a",
+      "indexed_from": 10,
+      "indexed_to": 19,
+      "reader_sha256": "9257db289ed139d28b82144eb3a0d57759130305929436a5747c949275979272",
+      "reader_length": 11484,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 72,
+        "end": 1600,
+        "detected_from": 10,
+        "verse": 19,
+        "letters": 200,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18999999999999995,
+        "drop": 0.81,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "72d86e72faf9a5905d87279e163a58ed8d644c417583c478e35ef1eb2ebd903b"
+      },
+      "headings": [
+        "Divine Judgments Threatened; Divine Judgments Vindicated. ( b. c. 608.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 65,
+          "text": "Divine Judgments Threatened; Divine Judgments Vindicated. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.5.20-24:24:280197:11530",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/5.json",
+      "source_blob": "c4b0d1604a5d7066a7a2fce3f620fee7df6716d1",
+      "source_record_sha256": "ee4d6d2d1711083b5c43bd23614ee797f7b2ab2a7e76569d4d5d1f2ed4eeaa45",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "2d0bfe54daa2b7aa7bcd00b77f0176928365dd7a",
+      "indexed_from": 20,
+      "indexed_to": 24,
+      "reader_sha256": "74392e1275fd9653852db89d1189963132d2a551a4c0e8b71eba6db58ca0678d",
+      "reader_length": 9066,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 41,
+        "end": 809,
+        "detected_from": 20,
+        "verse": 24,
+        "letters": 147,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.25850340136054417,
+        "drop": 0.7414965986394558,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "deb0c99dfdd2a242a18aca109b29b8902d1999f2759e901397b48d65071f64fc"
+      },
+      "headings": [
+        "Expostulation with Israel. ( b. c. 608.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "Expostulation with Israel. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.5.25-31:24:291727:11093",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/5.json",
+      "source_blob": "c4b0d1604a5d7066a7a2fce3f620fee7df6716d1",
+      "source_record_sha256": "b78b2806fb99153164fb8a4f544a28a3808119030f49d66d57c1042dfd26a4e4",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "2d0bfe54daa2b7aa7bcd00b77f0176928365dd7a",
+      "indexed_from": 25,
+      "indexed_to": 31,
+      "reader_sha256": "1d9f9ae3095674aff6c248a825e2ea3bffe91c6e5fa13305f11a233ea136a087",
+      "reader_length": 8903,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 41,
+        "end": 898,
+        "detected_from": 25,
+        "verse": 31,
+        "letters": 114,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2543859649122807,
+        "drop": 0.7456140350877193,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "da9e4b654fcc4ccb26eaabc8f0a454b3fea8060b3d0497f2a59911e2fa63cae6"
+      },
+      "headings": [
+        "Expostulation with Israel. ( b. c. 608.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "Expostulation with Israel. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.6.1-8:24:304624:13540",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/6.json",
+      "source_blob": "93828c334afc59320637f45add5a176f0912d3a0",
+      "source_record_sha256": "63e69b1c01bdd06d87e00902dddf2439e7edcd4c9c64a46d17eaeb85b3442a58",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "78dc021ae369c454a706569a5701ccef0c660227",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "a65699702b3b584c53b9d5d10a00ce43c948a69be32046357d80288fd53303ed",
+      "reader_length": 10993,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1097,
+        "detected_from": 1,
+        "verse": 8,
+        "letters": 88,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19318181818181823,
+        "drop": 0.8068181818181818,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "3fb72ed23bdeac7c823fb0dee25b95e413e13d96d6ac33bde25868b7d289d1ec"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JER.6.9-17:24:318164:20234",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/6.json",
+      "source_blob": "93828c334afc59320637f45add5a176f0912d3a0",
+      "source_record_sha256": "44acd04d8de6ab80bcc5118dc1d1d86d9c7542d7b69fe6d0963823ed2fb9723b",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "78dc021ae369c454a706569a5701ccef0c660227",
+      "indexed_from": 9,
+      "indexed_to": 17,
+      "reader_sha256": "da72de6f5ef87c42a14241fbc919cde2713810ee2cc5575539fd5251cbdda251",
+      "reader_length": 16470,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 51,
+        "end": 1679,
+        "detected_from": 9,
+        "verse": 17,
+        "letters": 85,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18823529411764706,
+        "drop": 0.8117647058823529,
+        "prefix": 0.9915966386554622,
+        "reconstruction_ok": true,
+        "slice_sha256": "d2e68669b6d7dea99626cf9fb2f186050774f70c74c447f3758922728d21002e"
+      },
+      "headings": [
+        "The Universal Corruption of the Age. ( b. c. 608.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 44,
+          "text": "The Universal Corruption of the Age. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.6.18-30:24:338398:17423",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/6.json",
+      "source_blob": "93828c334afc59320637f45add5a176f0912d3a0",
+      "source_record_sha256": "6d1861bc2db70b9639ee6e7443250e205038953164e0723957b8be9e31e5a955",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "78dc021ae369c454a706569a5701ccef0c660227",
+      "indexed_from": 18,
+      "indexed_to": 30,
+      "reader_sha256": "17c73bb6f7f1e88f31b39bd329b38298ca151f6610151dcd89a714ea155a95f2",
+      "reader_length": 14222,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 64,
+        "end": 1861,
+        "detected_from": 18,
+        "verse": 30,
+        "letters": 61,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21311475409836067,
+        "drop": 0.7868852459016393,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c6390022aeed87e8584fc94aa107830e2d0b6a74fa0297bbba2051f2949b8b46"
+      },
+      "headings": [
+        "Equity of Divine Judgments; Punishment Predicted. ( b. c. 608.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 57,
+          "text": "Equity of Divine Judgments; Punishment Predicted. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.7.1-15:24:357426:23760",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/7.json",
+      "source_blob": "89f9362771293405f0738a0bbcd56ed7feba1463",
+      "source_record_sha256": "b2dc8e9f508e07b7c9fb13517930552b89ff0258ab700bdf5b66e028ecf6f607",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "ad092191750e36929a3aff0980b8224b4cf5cc7a",
+      "indexed_from": 1,
+      "indexed_to": 15,
+      "reader_sha256": "b9ea8ceb8cba28a79e7a5e31de3f13a00c46b16ad00db0bfff5ee024ae923102",
+      "reader_length": 19295,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1931,
+        "detected_from": 1,
+        "verse": 15,
+        "letters": 81,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.13580246913580252,
+        "drop": 0.8641975308641975,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "411f05d7bc28311fdf43615c486d6a05611485637a2fee9268d2282a20eacd8b"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JER.7.16-20:24:381186:10814",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/7.json",
+      "source_blob": "89f9362771293405f0738a0bbcd56ed7feba1463",
+      "source_record_sha256": "dddc9260561c72bb015083a12f7ff24c80515895a52115dda9eb65fc4328fba6",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "ad092191750e36929a3aff0980b8224b4cf5cc7a",
+      "indexed_from": 16,
+      "indexed_to": 20,
+      "reader_sha256": "ffdf5a7a04df821e8987a999d84c01b2a35fb0adba09671ba35b7271e22f8fbc",
+      "reader_length": 8692,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 847,
+        "detected_from": 16,
+        "verse": 20,
+        "letters": 186,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18817204301075274,
+        "drop": 0.8118279569892473,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ec51b292655edc2b6f980a276795938ba2869b83472417ba992104daccd5eb32"
+      },
+      "headings": [
+        "Punishment Predicted. ( b. c. 606.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "Punishment Predicted. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.7.21-28:24:392000:10535",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/7.json",
+      "source_blob": "89f9362771293405f0738a0bbcd56ed7feba1463",
+      "source_record_sha256": "934fbd263f4a68140203bcd797e54150203a82a825ef847a4145e6ec1609d4f5",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "ad092191750e36929a3aff0980b8224b4cf5cc7a",
+      "indexed_from": 21,
+      "indexed_to": 28,
+      "reader_sha256": "f569847c048262d30938f9bb4e074b4b85c9f334db0418a69634bc039a9f2ebc",
+      "reader_length": 8506,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 47,
+        "end": 1303,
+        "detected_from": 21,
+        "verse": 28,
+        "letters": 137,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18248175182481752,
+        "drop": 0.8175182481751825,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b7da5fe9955f2ed59e1bfb904665bfb9028ce9e66169ddf8e3a8030f266b1ca8"
+      },
+      "headings": [
+        "Obedience Better than Sacrifice. ( b. c. 606.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 40,
+          "text": "Obedience Better than Sacrifice. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.7.29-34:24:402535:12439",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/7.json",
+      "source_blob": "89f9362771293405f0738a0bbcd56ed7feba1463",
+      "source_record_sha256": "dadeaab88ff1f7c661f2fa718c4b26ee8461ba880e3441c47041559c2fcd4d1a",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "ad092191750e36929a3aff0980b8224b4cf5cc7a",
+      "indexed_from": 29,
+      "indexed_to": 34,
+      "reader_sha256": "535ffe036d8c6093a7fc8962e5e1b8d478aeaf3e68d8a0c7ae4a5f6b4db56f82",
+      "reader_length": 10090,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 1157,
+        "detected_from": 29,
+        "verse": 34,
+        "letters": 174,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2068965517241379,
+        "drop": 0.7931034482758621,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "dbb0a1cd9cde5f96a534e29681cbf1dca85eee2c68cc548565a801f61445b4b3"
+      },
+      "headings": [
+        "The Desolation of Judah. ( b. c. 606.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "The Desolation of Judah. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.8.1-3:24:416030:8024",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/8.json",
+      "source_blob": "58ae40b4537bd695eddc14d056fce3334bc8484e",
+      "source_record_sha256": "c953801fe1423caa93d61c95d8edeaa781b9536a6921f4ca5abc312837c3e6d3",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "02737ac5e5610c709adff4dddd72bbd4ef73c044",
+      "indexed_from": 1,
+      "indexed_to": 3,
+      "reader_sha256": "aaad6a640eb16ade36d1d3b97197ff29acdfe1998151086e1d854546b465d03c",
+      "reader_length": 6727,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 756,
+        "detected_from": 1,
+        "verse": 3,
+        "letters": 148,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21621621621621623,
+        "drop": 0.7837837837837838,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a8cafbdad6159cefe94f4a7e7c801ad6bdcb9c86260ad4e1203dd51890273d64"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JER.8.4-12:24:424054:16117",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/8.json",
+      "source_blob": "58ae40b4537bd695eddc14d056fce3334bc8484e",
+      "source_record_sha256": "dca4d700d86abb4f85f5874eff3bac50649e0c12000f8fe747d6d6edfe0a71ab",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "02737ac5e5610c709adff4dddd72bbd4ef73c044",
+      "indexed_from": 4,
+      "indexed_to": 12,
+      "reader_sha256": "7b04276f14584b2907a06ce8014621d65392bb121b639c1781e2c2bd7fc83616",
+      "reader_length": 13051,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 72,
+        "end": 1569,
+        "detected_from": 4,
+        "verse": 12,
+        "letters": 189,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21693121693121697,
+        "drop": 0.783068783068783,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "36c015b1cdc0c1f00b28642b757789c2b8f39d30b517fee3d3dd5977fa8a2394"
+      },
+      "headings": [
+        "Full of Impenitent Sinners; Hardened Wickedness of Judah. ( b. c. 606.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 65,
+          "text": "Full of Impenitent Sinners; Hardened Wickedness of Judah. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.8.13-22:24:440171:18669",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/8.json",
+      "source_blob": "58ae40b4537bd695eddc14d056fce3334bc8484e",
+      "source_record_sha256": "d16268fc3bbe7021dda89a4c16b3a7e7007b9c0373105b5d3b7a7e7c80e3e097",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "02737ac5e5610c709adff4dddd72bbd4ef73c044",
+      "indexed_from": 13,
+      "indexed_to": 22,
+      "reader_sha256": "c81c701c20e7387751f7d860e98332761671f3b7d751fb9b5f17374a9a9d6290",
+      "reader_length": 15080,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 104,
+        "end": 1610,
+        "detected_from": 13,
+        "verse": 22,
+        "letters": 97,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.23711340206185572,
+        "drop": 0.7628865979381443,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b1924d10fb12810d56c0b94083b10f2b9eb83f05c780cbaeda9ee94108822b47"
+      },
+      "headings": [
+        "Destruction Threatened for Sin; Despair of Sinners in Trouble; The Prophet's Lamentation. ( b. c. 606.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 97,
+          "text": "Destruction Threatened for Sin; Despair of Sinners in Trouble; The Prophet's Lamentation. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.9.1-11:24:459934:23089",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/9.json",
+      "source_blob": "0a7a7f48066119756862a694b40efb335651cc82",
+      "source_record_sha256": "36a9c1ea3972cd782e3302b63956fbb9316ff813e40372a8fa5e86f584bca98d",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "ff93503cb7a70176981d099463515e06fb8c09c9",
+      "indexed_from": 1,
+      "indexed_to": 11,
+      "reader_sha256": "69930b0ce826f79785bec58ee4e909f315753161170920eefe55ce2b858974ab",
+      "reader_length": 18656,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1749,
+        "detected_from": 1,
+        "verse": 11,
+        "letters": 97,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17525773195876293,
+        "drop": 0.8247422680412371,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "03f40de1b6db32afc88ba7a28ea720e6700c6e2b1de7d0514e5da188953f654a"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JER.9.12-22:24:483023:18099",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/9.json",
+      "source_blob": "0a7a7f48066119756862a694b40efb335651cc82",
+      "source_record_sha256": "a7cca12094a0bec3d833f2a0b238798a4871b01ea586c4556fd0065ab9837f06",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "ff93503cb7a70176981d099463515e06fb8c09c9",
+      "indexed_from": 12,
+      "indexed_to": 22,
+      "reader_sha256": "a95e0158d878c75e8fc2b9e5cb2df50fa24b6fd55e3649f2663573eb7443b99c",
+      "reader_length": 14649,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 1760,
+        "detected_from": 12,
+        "verse": 22,
+        "letters": 127,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20472440944881887,
+        "drop": 0.7952755905511811,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "61d4c8791ed905ebaf4e335c2df320b16a03dd295c85f3aa46e9dcac7a0c0f8d"
+      },
+      "headings": [
+        "Punishment Predicted. ( b. c. 606.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "Punishment Predicted. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.9.23-26:24:501122:9306",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/9.json",
+      "source_blob": "0a7a7f48066119756862a694b40efb335651cc82",
+      "source_record_sha256": "db312ecf0549a97e365316102e3d875393462abd633385883385f331d21c42dc",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "ff93503cb7a70176981d099463515e06fb8c09c9",
+      "indexed_from": 23,
+      "indexed_to": 26,
+      "reader_sha256": "16ee3b72b8289656a3dc86ff2a9f79d2e35d9f2751b351a01719bafc6ac7f0ef",
+      "reader_length": 7637,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 771,
+        "detected_from": 23,
+        "verse": 26,
+        "letters": 185,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17837837837837833,
+        "drop": 0.8216216216216217,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "259f4ce3bdd00421f6f8cdaa56bbaf40bff6f100fa506ebb3009385f6be8a15a"
+      },
+      "headings": [
+        "Punishment Predicted. ( b. c. 606.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "Punishment Predicted. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.10.1-16:24:512346:29188",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/10.json",
+      "source_blob": "8fc73cffd1cab1863322aed887b09c6862e9bf3d",
+      "source_record_sha256": "880433f45dd2fe9e2a7fbcb0cf95c3d361a2237b336fbc0498deb869dd01aef3",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "dba69ae1749ab9d8cd76db952944d5e61905b52d",
+      "indexed_from": 1,
+      "indexed_to": 16,
+      "reader_sha256": "9aaf62c6ab611b91a6305e8292d05ee85dbfdf315165e7cfd97620f1027e197a",
+      "reader_length": 22887,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 2321,
+        "detected_from": 1,
+        "verse": 16,
+        "letters": 113,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.23008849557522126,
+        "drop": 0.7699115044247787,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b86cc740ed57b200e2d4e4e94eb3e2227c20e628744f85625ea2e7b3daaad0af"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JER.10.17-25:24:541534:18062",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/10.json",
+      "source_blob": "8fc73cffd1cab1863322aed887b09c6862e9bf3d",
+      "source_record_sha256": "7740237146e975825308eb9fe2a4637bc6a3c1b0028f87dae6d0a2bdd155a637",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "dba69ae1749ab9d8cd76db952944d5e61905b52d",
+      "indexed_from": 17,
+      "indexed_to": 25,
+      "reader_sha256": "9d15ca0c31583491902009466bd505d98f4facb2fb4691f2ff57a8296d4d4865",
+      "reader_length": 14657,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 94,
+        "end": 1310,
+        "detected_from": 17,
+        "verse": 25,
+        "letters": 164,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17682926829268297,
+        "drop": 0.823170731707317,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "5ec0fa2e2b9f56b96294ecb0c476898270c549a168717bbd58e94a49ad256c13"
+      },
+      "headings": [
+        "Lamentation of Judah; Sovereignty of Divine Providence; Prophetic Imprecations. ( b. c. 606.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 87,
+          "text": "Lamentation of Judah; Sovereignty of Divine Providence; Prophetic Imprecations. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.11.1-10:24:561281:15096",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/11.json",
+      "source_blob": "d55561be839ecba81ec3f7ec6e5bb9742fa784ae",
+      "source_record_sha256": "992a53a6b54b078b01e5529fa6115d722af4c0c79418697465b1c9fc8d961df9",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "7354005c81452d55f8666ad25fcdea53bb81bab0",
+      "indexed_from": 1,
+      "indexed_to": 10,
+      "reader_sha256": "d25d4fc5ba6e900a1b0b6e9eff229ac5255a82b24c514c88dea80ffc789f8b0f",
+      "reader_length": 12459,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1644,
+        "detected_from": 1,
+        "verse": 10,
+        "letters": 191,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19895287958115182,
+        "drop": 0.8010471204188482,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "eb022e3a29e3b17a575c4f0b963c458d8712a1ed7bb08aabdffaf5d520dcb138"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JER.11.11-17:24:576377:13323",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/11.json",
+      "source_blob": "d55561be839ecba81ec3f7ec6e5bb9742fa784ae",
+      "source_record_sha256": "2cdbf31b27eb72530a79027b0c8bee815de62c81ae10672b24fb275ffb5c6b0b",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "7354005c81452d55f8666ad25fcdea53bb81bab0",
+      "indexed_from": 11,
+      "indexed_to": 17,
+      "reader_sha256": "500b21ef0c9b017fb17709ee9db6412052a8127882b183479ddfadc5df201f7f",
+      "reader_length": 10363,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 45,
+        "end": 1364,
+        "detected_from": 11,
+        "verse": 17,
+        "letters": 186,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15591397849462363,
+        "drop": 0.8440860215053764,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "66c3ef75b459ce8f420e05586d8b9b75b389b63b5daf22e8dde95655fc229a0e"
+      },
+      "headings": [
+        "Deplorable Condition of Judah. ( b. c. 606.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 38,
+          "text": "Deplorable Condition of Judah. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.11.18-23:24:589700:10941",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/11.json",
+      "source_blob": "d55561be839ecba81ec3f7ec6e5bb9742fa784ae",
+      "source_record_sha256": "0dbd37fcf0c28e7332b3b7cd9e534b18c4b1ee1c8417c8db5909544cb5700014",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "7354005c81452d55f8666ad25fcdea53bb81bab0",
+      "indexed_from": 18,
+      "indexed_to": 23,
+      "reader_sha256": "397be482aec50ab1454625d8172f6c2ce8d37632e3a75c8340927130fd8fdc6e",
+      "reader_length": 8854,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 79,
+        "end": 1054,
+        "detected_from": 18,
+        "verse": 23,
+        "letters": 95,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19999999999999996,
+        "drop": 0.8,
+        "prefix": 0.9863013698630136,
+        "reconstruction_ok": true,
+        "slice_sha256": "b53a1694b34fda30a8e08e4a08e8838c862fdd43c2a9935b3bab181702a4b0b8"
+      },
+      "headings": [
+        "Conspiracy against Jeremiah; Destruction of the Men of Anathoth. ( b. c. 606.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 72,
+          "text": "Conspiracy against Jeremiah; Destruction of the Men of Anathoth. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.12.1-6:24:601978:18668",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/12.json",
+      "source_blob": "12b856a3bd6c1c0cf02164b3d24915153b969559",
+      "source_record_sha256": "e0ccb9f6701ca554f74704cbe8cb5e21684ea280852c1c3a898847637007f467",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "9a525a4037ec7ee03f81ec08c3fa9f4ae6c8dfdb",
+      "indexed_from": 1,
+      "indexed_to": 6,
+      "reader_sha256": "b65bdefb90ab0db4c06aa0e0795d296b6d52f8ef8f29afe373830cf345a4f1e6",
+      "reader_length": 14786,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1164,
+        "detected_from": 1,
+        "verse": 6,
+        "letters": 160,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20625000000000004,
+        "drop": 0.79375,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "1d38b3191b620916b539ce841511647468e2ad7ab279887a00f964ed7b9f9217"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JER.12.7-13:24:620646:12174",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/12.json",
+      "source_blob": "12b856a3bd6c1c0cf02164b3d24915153b969559",
+      "source_record_sha256": "a12db5f26d30166a6e79872dbe220ddd773a5d727d7aba2fc7ba492227e9d5ec",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "9a525a4037ec7ee03f81ec08c3fa9f4ae6c8dfdb",
+      "indexed_from": 7,
+      "indexed_to": 13,
+      "reader_sha256": "1af1f127378a791d4edd5ebb0ddd85c35b9e76a3e961a57142218fba8a3071ac",
+      "reader_length": 9596,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 45,
+        "end": 1100,
+        "detected_from": 7,
+        "verse": 13,
+        "letters": 146,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21232876712328763,
+        "drop": 0.7876712328767124,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "5740a41b33e8899307ef2705ea4ad9b604bf953adead758dc8f8d7dd3b532017"
+      },
+      "headings": [
+        "The State of Judah and Israel. ( b. c. 606.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 38,
+          "text": "The State of Judah and Israel. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.12.14-17:24:632820:10706",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/12.json",
+      "source_blob": "12b856a3bd6c1c0cf02164b3d24915153b969559",
+      "source_record_sha256": "e76674dc00b31e79cfa90832c1d45207b74dc9e07c9b8861f68f51e48acf0094",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "9a525a4037ec7ee03f81ec08c3fa9f4ae6c8dfdb",
+      "indexed_from": 14,
+      "indexed_to": 17,
+      "reader_sha256": "fb7b32f2e5c1b55c0185c9b84d1c2925e349009d689e087e8ffefdb9b4d1abed",
+      "reader_length": 8995,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 766,
+        "detected_from": 14,
+        "verse": 17,
+        "letters": 71,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14084507042253525,
+        "drop": 0.8591549295774648,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "05a65d38219740c6bae37581cc17e53383e68177bb1bf09c00e4b66f5fe191ca"
+      },
+      "headings": [
+        "Predictions of Mercy. ( b. c. 606.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "Predictions of Mercy. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.13.1-11:24:644537:11523",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/13.json",
+      "source_blob": "11901e4111c869378805e62e8d838d858758724f",
+      "source_record_sha256": "61c38211014377193f7ed6c03e50e82c482c7fc33b589e79634552210fe85b20",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "463512e7335f70fcc6786b661b07faf8003897d4",
+      "indexed_from": 1,
+      "indexed_to": 11,
+      "reader_sha256": "dfe6558b8f6ad42f2aacb4453959b5de4d4c6a9e01c8474faa1a30b164f20497",
+      "reader_length": 9425,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1433,
+        "detected_from": 1,
+        "verse": 11,
+        "letters": 207,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17874396135265702,
+        "drop": 0.821256038647343,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2217a6b4b2952d90d76e8053dd0a81bdd332b6ae6d250ab801f63c4d571c957d"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JER.13.12-21:24:656060:19425",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/13.json",
+      "source_blob": "11901e4111c869378805e62e8d838d858758724f",
+      "source_record_sha256": "58b20d08fbf68cf8089d464014bb3ef4a453b1b375e502b483e69ddd158ee068",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "463512e7335f70fcc6786b661b07faf8003897d4",
+      "indexed_from": 12,
+      "indexed_to": 21,
+      "reader_sha256": "735f0011b9f9559515d7eb3d2be92c499e6b9a66b1e792428c7d29a39ad8c9a7",
+      "reader_length": 15535,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 88,
+        "end": 1780,
+        "detected_from": 12,
+        "verse": 21,
+        "letters": 127,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18110236220472442,
+        "drop": 0.8188976377952756,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "725c16fb02164f14d456e308225e2a771d93e121361b597ed338b4d1e3b0d7b3"
+      },
+      "headings": [
+        "The Bottles Filled with Wine; Punishment Predicted; A Call to Repentance. ( b. c. 606.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 81,
+          "text": "The Bottles Filled with Wine; Punishment Predicted; A Call to Repentance. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.13.22-27:24:675485:11037",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/13.json",
+      "source_blob": "11901e4111c869378805e62e8d838d858758724f",
+      "source_record_sha256": "c927a050f8081cd209de61d281bc200dabd3e056fde67e99e181a95dfc30b754",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "463512e7335f70fcc6786b661b07faf8003897d4",
+      "indexed_from": 22,
+      "indexed_to": 27,
+      "reader_sha256": "204cd3a15aa6f7124cdb07afca194129bc0b57516a806e2acce795b2f02cc55c",
+      "reader_length": 8634,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 64,
+        "end": 870,
+        "detected_from": 22,
+        "verse": 27,
+        "letters": 164,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17682926829268297,
+        "drop": 0.823170731707317,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "38ad6613fb54cb215f2e63c8a5b115fb6ac21605ed4543192fc7da9534f8a0e6"
+      },
+      "headings": [
+        "Punishment Predicted; Causes of Jerusalem's Ruin. ( b. c. 606.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 57,
+          "text": "Punishment Predicted; Causes of Jerusalem's Ruin. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.14.1-9:24:687942:17068",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/14.json",
+      "source_blob": "1a8e33d6f55df036e0c779289e477a9d495f3638",
+      "source_record_sha256": "f19f6e0f67c5a699e51cdbbd45867154cfa67a7799e234e17e49ff8a8be9b830",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "d6ef0b11943bcb9adb06de6622d63e0725e31761",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "7d7860604fcc333e98583398609a498f9497b4e08ceeed37174d737302b7832d",
+      "reader_length": 13765,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1222,
+        "detected_from": 1,
+        "verse": 9,
+        "letters": 120,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16666666666666663,
+        "drop": 0.8333333333333334,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "6e3694b14e4276c67fb5b0905b20eb992280d0094f43384ced361825fd6e20f8"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JER.14.10-16:24:705010:13239",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/14.json",
+      "source_blob": "1a8e33d6f55df036e0c779289e477a9d495f3638",
+      "source_record_sha256": "84eb59d8f901433ab91ec90bd36a4660a651f71765c4c34c868f2eb1e6d7c12c",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "d6ef0b11943bcb9adb06de6622d63e0725e31761",
+      "indexed_from": 10,
+      "indexed_to": 16,
+      "reader_sha256": "8c469b0c506ef7eb4bc3ad3ea66b7a622eef4f1f6f9b67436e338b19ec3b8ab8",
+      "reader_length": 10876,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 35,
+        "end": 1421,
+        "detected_from": 10,
+        "verse": 16,
+        "letters": 204,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2450980392156863,
+        "drop": 0.7549019607843137,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "36e7168a00ad0cc3a0f257aa6c02073b1c7ed8cf3227ad58e5c70ee5d8dc3188"
+      },
+      "headings": [
+        "Divine Threatenings. ( b. c. 606.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "Divine Threatenings. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.14.17-22:24:718249:13169",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/14.json",
+      "source_blob": "1a8e33d6f55df036e0c779289e477a9d495f3638",
+      "source_record_sha256": "8ffa410f15b010b5d2823f07a906dbfcda38bbddfa58da7d922a2768a325c6a3",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "d6ef0b11943bcb9adb06de6622d63e0725e31761",
+      "indexed_from": 17,
+      "indexed_to": 22,
+      "reader_sha256": "f92656ef0a85a2a22a9c719095b85070ab14d8b89e6bc7dfdc3f0883ac85777c",
+      "reader_length": 10218,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 42,
+        "end": 1141,
+        "detected_from": 17,
+        "verse": 22,
+        "letters": 161,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21739130434782605,
+        "drop": 0.782608695652174,
+        "prefix": 0.9939024390243902,
+        "reconstruction_ok": true,
+        "slice_sha256": "c33de9f50f26a0c7b4e6c986d142b5304eef15494eed8037dce4f515b574bafa"
+      },
+      "headings": [
+        "The Prophet's Intercession. ( b. c. 606.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "The Prophet's Intercession. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.15.1-9:24:733112:17508",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/15.json",
+      "source_blob": "c2e0fdcf3dad9c0d367c9b886c39af16d42dba4f",
+      "source_record_sha256": "713ed987d25ab9c251e5cce51b2b9ba18a385847ef748c11f430fdee300b9ef0",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "d55e7a8088808f9a30f2f9f9cd8e9667e3661b5f",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "d514b75c5c915d3255cfc98562618360cacca7adfad2d976b09c1fd832d71d33",
+      "reader_length": 13723,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1714,
+        "detected_from": 1,
+        "verse": 9,
+        "letters": 188,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19148936170212771,
+        "drop": 0.8085106382978723,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "1e3005a36e89d36f5202f237f9fdcbbe1b30c9de23ac31885547512232e3f6b1"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JER.15.10-14:24:750620:13491",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/15.json",
+      "source_blob": "c2e0fdcf3dad9c0d367c9b886c39af16d42dba4f",
+      "source_record_sha256": "02ec782cbd196bf305a791bf29663c20383ddeebeb257a8fcf49d4be4d8519d1",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "d55e7a8088808f9a30f2f9f9cd8e9667e3661b5f",
+      "indexed_from": 10,
+      "indexed_to": 14,
+      "reader_sha256": "34f1cef1213e3257c6b13846bcd331b90e27d8761650b904b045346d80506035",
+      "reader_length": 11192,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 74,
+        "end": 777,
+        "detected_from": 10,
+        "verse": 14,
+        "letters": 115,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17391304347826086,
+        "drop": 0.8260869565217391,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "fa7f7885fc504e647958de542aa7cedf10aaf192042ee30d547aed39fe2ec033"
+      },
+      "headings": [
+        "The Prophet's Complaint; The Prophet Assured of His Safety. ( b. c. 606.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 67,
+          "text": "The Prophet's Complaint; The Prophet Assured of His Safety. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.15.15-21:24:764111:18499",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/15.json",
+      "source_blob": "c2e0fdcf3dad9c0d367c9b886c39af16d42dba4f",
+      "source_record_sha256": "7d9cb326d4e24cdc35ed62b64bc5248d920716b5a049c5ebbd703cc041db6c79",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "d55e7a8088808f9a30f2f9f9cd8e9667e3661b5f",
+      "indexed_from": 15,
+      "indexed_to": 21,
+      "reader_sha256": "e5816957d4415ab067385946786dc8d8263d4d3c799144d2eccc909cdb1023bc",
+      "reader_length": 15036,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 86,
+        "end": 1272,
+        "detected_from": 15,
+        "verse": 21,
+        "letters": 85,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18823529411764706,
+        "drop": 0.8117647058823529,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "bcabe33a9fd73918f90d4c8806253d5f8107d7ef08d162115e1358c094c4e9ba"
+      },
+      "headings": [
+        "The Prophet's Humble Appeal to God; God's Answer to Jeremiah's Address. ( b. c. 606.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 79,
+          "text": "The Prophet's Humble Appeal to God; God's Answer to Jeremiah's Address. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.16.1-9:24:783807:14340",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/16.json",
+      "source_blob": "7dd5c0603979326c16706a977aaac9b440fb1e6f",
+      "source_record_sha256": "8df86625dee2a8cc4d99515783de3949b468bfcf26f9c77473841c0faa1a2065",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "56677550ef311400473b5c5c1b66129acdf2cb18",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "387089ea58f18234c607f2e0791e53cfe9e97d07910e0e222dd2f9dfe7c9ec8e",
+      "reader_length": 11682,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1536,
+        "detected_from": 1,
+        "verse": 9,
+        "letters": 180,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2055555555555556,
+        "drop": 0.7944444444444444,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "cef7d661d9c2668bcae5151c855ad55ba5504880b1f5e10c653ff292120dda80"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JER.16.10-13:24:798147:7374",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/16.json",
+      "source_blob": "7dd5c0603979326c16706a977aaac9b440fb1e6f",
+      "source_record_sha256": "8ec74af694d94cc7cf6121835989a22411f02b72d46d2a302bd00f86fc2f46ac",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "56677550ef311400473b5c5c1b66129acdf2cb18",
+      "indexed_from": 10,
+      "indexed_to": 13,
+      "reader_sha256": "6c96c0e6147fac86ae8f3afc619e3d3213bc2e5e207c3f24c7ab07edb56b1621",
+      "reader_length": 6226,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 42,
+        "end": 874,
+        "detected_from": 10,
+        "verse": 13,
+        "letters": 145,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21379310344827585,
+        "drop": 0.7862068965517242,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "fed41872f14e1082f620ebea4f243bdd9cd14bd26e864176ff87207aeeaa8095"
+      },
+      "headings": [
+        "Causes of Divine Judgments. ( b. c. 605.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "Causes of Divine Judgments. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.16.14-21:24:805521:17049",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/16.json",
+      "source_blob": "7dd5c0603979326c16706a977aaac9b440fb1e6f",
+      "source_record_sha256": "be04bbc81405820a62644c7eac18e4831adcd2c2759116fcefef0808a108d81a",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "56677550ef311400473b5c5c1b66129acdf2cb18",
+      "indexed_from": 14,
+      "indexed_to": 21,
+      "reader_sha256": "c7a0ffea48118a988111e8e28dfbc36b4c84af450d1a6d5c92a12b9f9fbd13aa",
+      "reader_length": 13747,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 85,
+        "end": 1477,
+        "detected_from": 14,
+        "verse": 21,
+        "letters": 116,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2068965517241379,
+        "drop": 0.7931034482758621,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "31da00ead1b22c464aa2df0f2893a0bc1c28661a37678910dcbc5e0c6b76f255"
+      },
+      "headings": [
+        "Judgment and Mercy; Restoration of the Jews; Deliverance from Babylon. ( b. c. 605.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 78,
+          "text": "Judgment and Mercy; Restoration of the Jews; Deliverance from Babylon. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.17.1-4:24:823823:8926",
+      "chapter": 17,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/17.json",
+      "source_blob": "5a644ee61fb0200b2cf0eef22ba19a122bf1ba36",
+      "source_record_sha256": "fc4198d0656a88d101008062fa947e18f1cd3f49c4ceb98182c5e1903da45fee",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "ad301afc39cc0b9c47cd2b1dbafa2a47206c0f05",
+      "indexed_from": 1,
+      "indexed_to": 4,
+      "reader_sha256": "019dea817adabf2dbd6d1d0c42bad3343e6780f747aacfb4616d0d5cec1f1558",
+      "reader_length": 6866,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 646,
+        "detected_from": 1,
+        "verse": 4,
+        "letters": 181,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20441988950276246,
+        "drop": 0.7955801104972375,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ad9baac6133799f7c4d1992cd5c8f74bb03bce2ab7ec856d141b460af587c1e6"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JER.17.5-11:24:832749:17503",
+      "chapter": 17,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/17.json",
+      "source_blob": "5a644ee61fb0200b2cf0eef22ba19a122bf1ba36",
+      "source_record_sha256": "2d022e97cf8972d01cce6957d9a2536f41fcf667bc052190f50a2e334b9306f4",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "ad301afc39cc0b9c47cd2b1dbafa2a47206c0f05",
+      "indexed_from": 5,
+      "indexed_to": 11,
+      "reader_sha256": "bb60a6fce07496543090974116f97cf30a8865cd80b06cac9d1071b535bd3288",
+      "reader_length": 14355,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 85,
+        "end": 1122,
+        "detected_from": 5,
+        "verse": 11,
+        "letters": 135,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1777777777777778,
+        "drop": 0.8222222222222222,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a664bb4bc3fe4365fa26fbef4c7639461876f32a51112e76edb64667cf866c37"
+      },
+      "headings": [
+        "True and False Confidence; Deceitfulness of the Heart; Unlawful Gains. ( b. c. 605.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 78,
+          "text": "True and False Confidence; Deceitfulness of the Heart; Unlawful Gains. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.17.12-18:24:850252:16673",
+      "chapter": 17,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/17.json",
+      "source_blob": "5a644ee61fb0200b2cf0eef22ba19a122bf1ba36",
+      "source_record_sha256": "d5c25de1e99e04ea0534a1f0cc030c2b756e34f6ecdbd98d08c0b2ff78a7ceb3",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "ad301afc39cc0b9c47cd2b1dbafa2a47206c0f05",
+      "indexed_from": 12,
+      "indexed_to": 18,
+      "reader_sha256": "077705cf653d80b682d43b9311402b128f331317571e41befdf05c7d620eb996",
+      "reader_length": 13446,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 71,
+        "end": 967,
+        "detected_from": 12,
+        "verse": 18,
+        "letters": 155,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1806451612903226,
+        "drop": 0.8193548387096774,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "0f16724193667253c876f587cb7b5c8511bc2a8578e7a9d356d3f4b4dfce2573"
+      },
+      "headings": [
+        "God's Justice Acknowledged; The Prophet's Appeal of God. ( b. c. 605.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 64,
+          "text": "God's Justice Acknowledged; The Prophet's Appeal of God. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.17.19-27:24:866925:11964",
+      "chapter": 17,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/17.json",
+      "source_blob": "5a644ee61fb0200b2cf0eef22ba19a122bf1ba36",
+      "source_record_sha256": "0ddf570a46314de2b42d8ae42656e185cb36ac9bb772ca87156cb97c88ec84f1",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "ad301afc39cc0b9c47cd2b1dbafa2a47206c0f05",
+      "indexed_from": 19,
+      "indexed_to": 27,
+      "reader_sha256": "528fd571582b80d0c70d1be430afc326a7d1e41751574ffb6c0d46dbd9b7c021",
+      "reader_length": 9940,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 38,
+        "end": 1855,
+        "detected_from": 19,
+        "verse": 27,
+        "letters": 214,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2009345794392523,
+        "drop": 0.7990654205607477,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a38d5e01978931edd909b7606565eb082ccdb7a7d4bd72f79de18cfda94511ca"
+      },
+      "headings": [
+        "Sabbath-Sanctification. ( b. c. 600.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 31,
+          "text": "Sabbath-Sanctification. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.18.1-10:24:880176:12298",
+      "chapter": 18,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/18.json",
+      "source_blob": "469b21d1a2a955c9ff0230983fccc83676c14126",
+      "source_record_sha256": "a7d93560c65d4cf8f77f2d17aba0bc21a7867316c751e4c575911854afc261ea",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "f5659a31bc3eca04a40cde3096db7ca53003c1f5",
+      "indexed_from": 1,
+      "indexed_to": 10,
+      "reader_sha256": "e4354c960d6846c18370fa77855f93bf0a8d2916807f49c188b8f8af960cbb03",
+      "reader_length": 9602,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1096,
+        "detected_from": 1,
+        "verse": 10,
+        "letters": 94,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21276595744680848,
+        "drop": 0.7872340425531915,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ad894a1ba53a65a6b1e1a7e21f25767f18187d000423d42d6fa8a0ecc8ad756b"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JER.18.11-17:24:892474:12475",
+      "chapter": 18,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/18.json",
+      "source_blob": "469b21d1a2a955c9ff0230983fccc83676c14126",
+      "source_record_sha256": "73290d5823123b4e5a7c536961b59b560c5d3763ca9236e8545b08b00c327258",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "f5659a31bc3eca04a40cde3096db7ca53003c1f5",
+      "indexed_from": 11,
+      "indexed_to": 17,
+      "reader_sha256": "08a907f3cdb4e6eacbc0e6f5e36543597eaa251c06d867af3fc1c322a7c2b70b",
+      "reader_length": 9952,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 71,
+        "end": 1234,
+        "detected_from": 11,
+        "verse": 17,
+        "letters": 102,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21568627450980393,
+        "drop": 0.7843137254901961,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c8d8390ea77985817c9f67d13e59c09f9fddc6d0edfedd767e186718b715fa7d"
+      },
+      "headings": [
+        "People of God Accused and Threatened; Folly of Idolatry. ( b. c. 600.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 64,
+          "text": "People of God Accused and Threatened; Folly of Idolatry. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.18.18-23:24:904949:16696",
+      "chapter": 18,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/18.json",
+      "source_blob": "469b21d1a2a955c9ff0230983fccc83676c14126",
+      "source_record_sha256": "606dccb125eda2f5e59f748815df5483d4e734e6636c5057f5fb76546b578486",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "f5659a31bc3eca04a40cde3096db7ca53003c1f5",
+      "indexed_from": 18,
+      "indexed_to": 23,
+      "reader_sha256": "78a0d6afe73113e0d69ac699f55524063987f35433b9fd4da34060a14f8f65d2",
+      "reader_length": 13053,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 62,
+        "end": 1230,
+        "detected_from": 18,
+        "verse": 23,
+        "letters": 176,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21590909090909094,
+        "drop": 0.7840909090909091,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "bf975095868d1ba7722e0647a97bf293649c2affebeb41a9e8c8e75720dffccb"
+      },
+      "headings": [
+        "Conduct of Persecutors; Prophetic Imprecations. ( b. c. 600.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 55,
+          "text": "Conduct of Persecutors; Prophetic Imprecations. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.19.1-9:24:923244:14098",
+      "chapter": 19,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/19.json",
+      "source_blob": "d347e9044970dbbe7c3c7289bf238cbb420d49bf",
+      "source_record_sha256": "fc78ede5c939e0f70e11270484542efccaa810432aa5b1d94b1530b6a79f5ba9",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "a9358cbba644507ab56b55c4d210db1f971e5957",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "bd34e26d7e8b7fe9408915701164323c0412ada4177796274217968979e7fffb",
+      "reader_length": 11032,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1787,
+        "detected_from": 1,
+        "verse": 9,
+        "letters": 196,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18367346938775508,
+        "drop": 0.8163265306122449,
+        "prefix": 0.9915966386554622,
+        "reconstruction_ok": true,
+        "slice_sha256": "e335fc19a94a4b46a6e04fcd69073858340ccce69324d394f0bf509dfc3513b0"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JER.19.10-15:24:937342:10573",
+      "chapter": 19,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/19.json",
+      "source_blob": "d347e9044970dbbe7c3c7289bf238cbb420d49bf",
+      "source_record_sha256": "e7c7e349c84c24f5a02f48fb081c307c0513d1ba30e2f6d4f72d024411295d4d",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "a9358cbba644507ab56b55c4d210db1f971e5957",
+      "indexed_from": 10,
+      "indexed_to": 15,
+      "reader_sha256": "90422e9e1980e234dc20c893e4fca65c458c222a20a1664ee1afdf5270320ee1",
+      "reader_length": 8577,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 43,
+        "end": 1132,
+        "detected_from": 10,
+        "verse": 15,
+        "letters": 181,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20441988950276246,
+        "drop": 0.7955801104972375,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "00ec633d6fdcbe9851b654e2b7e8069eee9862c7094a0a098d572b2bdfec558a"
+      },
+      "headings": [
+        "The Desolation of Jerusalem. ( b. c. 600.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 36,
+          "text": "The Desolation of Jerusalem. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.20.1-6:24:949267:14217",
+      "chapter": 20,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/20.json",
+      "source_blob": "fe46d4c8c12d4ac41473aff4bea26d53df2e63e2",
+      "source_record_sha256": "a23cf28d2fbaa0804bf127fcaf92d2103eb65ce25e3c1ec934f38596e7293192",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "ccfff954bf0a828bbd57151b8d8d88d6391973c8",
+      "indexed_from": 1,
+      "indexed_to": 6,
+      "reader_sha256": "7c4b047ddb83024fe082830f9874d65146369cf58211dab7ab22013afd41fc9b",
+      "reader_length": 11956,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1299,
+        "detected_from": 1,
+        "verse": 6,
+        "letters": 174,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.23563218390804597,
+        "drop": 0.764367816091954,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "23b0b36c51f468df40cb5769b116345db2f6b8be9af4fe8f2b9f3decb73db6f2"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JER.20.7-13:24:963484:23198",
+      "chapter": 20,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/20.json",
+      "source_blob": "fe46d4c8c12d4ac41473aff4bea26d53df2e63e2",
+      "source_record_sha256": "e3a5a9c56d3d48ebe17ab8e53531b222f8f9a18fdf534f441bc1e99b1e7d9655",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "ccfff954bf0a828bbd57151b8d8d88d6391973c8",
+      "indexed_from": 7,
+      "indexed_to": 13,
+      "reader_sha256": "b3969feb5fd31ebd5ada36136560cb5a6ac933aee5375d26369fd799c178050b",
+      "reader_length": 19118,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 46,
+        "end": 1300,
+        "detected_from": 7,
+        "verse": 13,
+        "letters": 86,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22093023255813948,
+        "drop": 0.7790697674418605,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "42286d6dd60ca51c006c79c71ba30acb99954c4a7668366ed17ac0f078ac2287"
+      },
+      "headings": [
+        "The Prophet's Impatient Appeal. ( b. c. 600.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 39,
+          "text": "The Prophet's Impatient Appeal. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.20.14-18:24:986682:7625",
+      "chapter": 20,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/20.json",
+      "source_blob": "fe46d4c8c12d4ac41473aff4bea26d53df2e63e2",
+      "source_record_sha256": "3c0d367cb6d528d9e8d0277117884ea2d96dbf84040e8cf1ef6df3cc84e81c6b",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "ccfff954bf0a828bbd57151b8d8d88d6391973c8",
+      "indexed_from": 14,
+      "indexed_to": 18,
+      "reader_sha256": "c8bd695a3ad182fd94773575dc1047972c9bb16f7c5990be3a1b90d9910201c0",
+      "reader_length": 6096,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 46,
+        "end": 647,
+        "detected_from": 14,
+        "verse": 18,
+        "letters": 86,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2325581395348837,
+        "drop": 0.7674418604651163,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c0f99ef01e4eafef64f16f19f3bcea4d52e9005edf83264171c64e2ed2d0fcff"
+      },
+      "headings": [
+        "The Prophet's Impatient Appeal. ( b. c. 600.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 39,
+          "text": "The Prophet's Impatient Appeal. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.21.1-7:24:995617:12055",
+      "chapter": 21,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/21.json",
+      "source_blob": "8f9b6e08bb8e62222c5179fcc14aa7d9de9d53a6",
+      "source_record_sha256": "529b651fe396502eabaccc8dda4997bef5818ae962d9bbda97ac9f8275873f78",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "acb79c53d71e2f0070f55e73a1d41d29af887c51",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "afc9b08df19c7452389dfc92dd5fcc858d0701f7c5711ada30a1b101476f2493",
+      "reader_length": 9547,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1395,
+        "detected_from": 1,
+        "verse": 7,
+        "letters": 344,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21220930232558144,
+        "drop": 0.7877906976744186,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "add3e2266174e977f26571e75e3e4d8ada772013a496f686cbcbf78cf968607d"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JER.21.8-14:24:1007672:11159",
+      "chapter": 21,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/21.json",
+      "source_blob": "8f9b6e08bb8e62222c5179fcc14aa7d9de9d53a6",
+      "source_record_sha256": "fd753a9c0fafea0b9e66f66a30a0bd6da217f3b87fd9781c45ff5d1e34af2bbb",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "acb79c53d71e2f0070f55e73a1d41d29af887c51",
+      "indexed_from": 8,
+      "indexed_to": 14,
+      "reader_sha256": "fcd682537e9d0552f6bdcfee9552dc65e4203582bb295cca653b0628fe70a6f8",
+      "reader_length": 9047,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 79,
+        "end": 1291,
+        "detected_from": 8,
+        "verse": 14,
+        "letters": 134,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19402985074626866,
+        "drop": 0.8059701492537313,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "14a01d141dcf55939a01653605aa3fd619fde7cbf7ec8f0aa36c55499e38f975"
+      },
+      "headings": [
+        "Answer to Zedekiah's Message; Advice to the King and the People. ( b. c. 590.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 72,
+          "text": "Answer to Zedekiah's Message; Advice to the King and the People. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.22.1-9:24:1020318:9318",
+      "chapter": 22,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/22.json",
+      "source_blob": "19c670af2197dcd5fb7fa1ae7248a6b393ff3beb",
+      "source_record_sha256": "21bcfb3e2f3606ca9c972785ce746bc91709a351bbde853e3831d2e372b85bf2",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "ef989380eb0fa005cf69f98a0c88cc4061907009",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "dc5b2270160c2ac4aef81d3bf76ef52a23b7c5e5ad113551501ab74ecff82b27",
+      "reader_length": 6980,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1431,
+        "detected_from": 1,
+        "verse": 9,
+        "letters": 105,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22857142857142854,
+        "drop": 0.7714285714285715,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "84f62796bf80ecb0f9d045674d7475dc96b460b35dbe41196d68a042c81e31ea"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JER.22.10-19:24:1029636:21251",
+      "chapter": 22,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/22.json",
+      "source_blob": "19c670af2197dcd5fb7fa1ae7248a6b393ff3beb",
+      "source_record_sha256": "4e9bb15982f17c0a2e9ab8aa04fe7beb299714728e54cadc9176936c6178f1dd",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "ef989380eb0fa005cf69f98a0c88cc4061907009",
+      "indexed_from": 10,
+      "indexed_to": 19,
+      "reader_sha256": "8182b24568f114f27cd82ff24c2d2e1c14bf2819cb52fd85f42da02ca60fdef3",
+      "reader_length": 17258,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 49,
+        "end": 1550,
+        "detected_from": 10,
+        "verse": 19,
+        "letters": 77,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1298701298701299,
+        "drop": 0.8701298701298701,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "417a9485a9b3557c5bccce18649568c9df3bc50a13484d23edbe85806ffb6412"
+      },
+      "headings": [
+        "The Doom of Shallum and Jehoiakim. ( b. c. 590.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 42,
+          "text": "The Doom of Shallum and Jehoiakim. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.22.20-30:24:1050887:17146",
+      "chapter": 22,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/22.json",
+      "source_blob": "19c670af2197dcd5fb7fa1ae7248a6b393ff3beb",
+      "source_record_sha256": "320f8afdf1516308beb76972a18b89a941b37ffa66727bbf6f4a99bf6a838ca2",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "ef989380eb0fa005cf69f98a0c88cc4061907009",
+      "indexed_from": 20,
+      "indexed_to": 30,
+      "reader_sha256": "74dde5e58cca9c7cd120c91aeb6a39241ee99dac2f286d987ab99da87625d58e",
+      "reader_length": 13782,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 61,
+        "end": 1638,
+        "detected_from": 20,
+        "verse": 30,
+        "letters": 150,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18000000000000005,
+        "drop": 0.82,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "9805174c0077a28b8524b2d73a1561f7f25fe584bd7739c74590f574667e0730"
+      },
+      "headings": [
+        "The Desolation of Judah; The Doom of Jeconiah. ( b. c. 590.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 54,
+          "text": "The Desolation of Judah; The Doom of Jeconiah. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.23.1-8:24:1069138:13701",
+      "chapter": 23,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/23.json",
+      "source_blob": "479bf7e0e75d00160859bc27bd41d0467ebe4207",
+      "source_record_sha256": "025fa8e0afcc1fd41c37e3241253de2e4407336a9d7c12aa760383168bbd35d4",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "b5fa604f6eab3625fb33e9d9a5b9f7ba3357b79f",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "0d47f7054c14ff730c0148760d213167affed6c768e601f68a2d46b7c1947918",
+      "reader_length": 11203,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1354,
+        "detected_from": 1,
+        "verse": 8,
+        "letters": 157,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19108280254777066,
+        "drop": 0.8089171974522293,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "0498e9e4247ef71bbe0e084e9bc1f6fe507a72cb61952a4d1daa3e1c7c2d5205"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JER.23.9-32:24:1082839:37121",
+      "chapter": 23,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/23.json",
+      "source_blob": "479bf7e0e75d00160859bc27bd41d0467ebe4207",
+      "source_record_sha256": "4dedc52f1c9d00bf64f51ec6900ff6928ff69644b214d1f8448e4fa3ff8e5a53",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "b5fa604f6eab3625fb33e9d9a5b9f7ba3357b79f",
+      "indexed_from": 9,
+      "indexed_to": 32,
+      "reader_sha256": "834c51888022c03c7b8ab8ffd9498fbe040cbb1ce1bcfc4d3d60845af4ad6d25",
+      "reader_length": 30367,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 3822,
+        "detected_from": 9,
+        "verse": 32,
+        "letters": 204,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2450980392156863,
+        "drop": 0.7549019607843137,
+        "prefix": 0.9954128440366973,
+        "reconstruction_ok": true,
+        "slice_sha256": "ba07fdede4a962f804b02f30408f4c4f40a883186c09358199e8d985f67fd6d4"
+      },
+      "headings": [
+        "Guilt of False Prophets. ( b. c. 600.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "Guilt of False Prophets. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.23.33-40:24:1119960:12481",
+      "chapter": 23,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/23.json",
+      "source_blob": "479bf7e0e75d00160859bc27bd41d0467ebe4207",
+      "source_record_sha256": "15d958ab9f1b7b9ca21126db1a1b52b0a14812463f35367c59aed8419ebe60dd",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "b5fa604f6eab3625fb33e9d9a5b9f7ba3357b79f",
+      "indexed_from": 33,
+      "indexed_to": 40,
+      "reader_sha256": "5967404cfa7fe9002088d613d74cf5dadfb835a404960499b5650302641e6963",
+      "reader_length": 9916,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 68,
+        "end": 1307,
+        "detected_from": 33,
+        "verse": 40,
+        "letters": 83,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14457831325301207,
+        "drop": 0.8554216867469879,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "84263c17212c6a10f21a88800379aad778bfdbeabca84daad49cecc84dae054c"
+      },
+      "headings": [
+        "Profaneness of the People; Reproofs and Threatenings. ( b. c. 600.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 61,
+          "text": "Profaneness of the People; Reproofs and Threatenings. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.24.1-10:24:1133953:18341",
+      "chapter": 24,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/24.json",
+      "source_blob": "c35231092b293af583b6767e25bdd3348e87f9c6",
+      "source_record_sha256": "8b7fbe0d37638948e12719692ecf0843aee4b36f9ea026716d6b64e0bd4e12d4",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "8b4ede77953e2f67f7288f140a07c4be25b5c217",
+      "indexed_from": 1,
+      "indexed_to": 10,
+      "reader_sha256": "b7b3108240f0ed6fbd1e14d99efb7cc5f627577f2065c434f95c210db068301a",
+      "reader_length": 15158,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1857,
+        "detected_from": 1,
+        "verse": 10,
+        "letters": 120,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15000000000000002,
+        "drop": 0.85,
+        "prefix": 0.9921875,
+        "reconstruction_ok": true,
+        "slice_sha256": "795a23586e71c8dc8feabec0c381ce33687faf9df15da3524d6f89cbe0a3522c"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JER.25.1-7:24:1153986:10351",
+      "chapter": 25,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/25.json",
+      "source_blob": "7fc0ae18926db4ef40ca31518ce4a92ec46b00ad",
+      "source_record_sha256": "f0a29dd7a95ce1cf929bd88ed2e421d1df30517285f37c594f2d714bfba2c4d2",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "9d5f02bdc9d39294a8a59bc7986de523e3f45fa5",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "e33e005438cb46a5e9355cf4365c2f5cfbb41eba19dbe12ef77ff4a240de96c9",
+      "reader_length": 8196,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1187,
+        "detected_from": 1,
+        "verse": 7,
+        "letters": 102,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16666666666666663,
+        "drop": 0.8333333333333334,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c6fed5b8e00ea068e570b91ea0cf015408eade2fc185a1eaf6e57bc57e286f6f"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JER.25.8-14:24:1164337:11251",
+      "chapter": 25,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/25.json",
+      "source_blob": "7fc0ae18926db4ef40ca31518ce4a92ec46b00ad",
+      "source_record_sha256": "74349037b0ecfa5d0918417ea4110449e8bdf51d7ef40a189abd2c992875b864",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "9d5f02bdc9d39294a8a59bc7986de523e3f45fa5",
+      "indexed_from": 8,
+      "indexed_to": 14,
+      "reader_sha256": "3dfd7d0792f69a507d0784bd8db1f983be837cc7f433873ef3e9adaa875d0917",
+      "reader_length": 9328,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 1380,
+        "detected_from": 8,
+        "verse": 14,
+        "letters": 137,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17518248175182483,
+        "drop": 0.8248175182481752,
+        "prefix": 0.9964539007092199,
+        "reconstruction_ok": true,
+        "slice_sha256": "f93501553583f8fd61c855248839ffe5e02e5898e276b075676e7adee4793eaf"
+      },
+      "headings": [
+        "Desolation Predicted. ( b. c. 607.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "Desolation Predicted. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.25.15-29:24:1175588:15164",
+      "chapter": 25,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/25.json",
+      "source_blob": "7fc0ae18926db4ef40ca31518ce4a92ec46b00ad",
+      "source_record_sha256": "a1df69a4a869a9bae733658a6c0eb0245d9f82eed1a89c3faa566be4d189fc89",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "9d5f02bdc9d39294a8a59bc7986de523e3f45fa5",
+      "indexed_from": 15,
+      "indexed_to": 29,
+      "reader_sha256": "8b05d128e8b04eb1830ea9dc2a8b481bb8f3ac869697cd795b6c45ad93ce3740",
+      "reader_length": 11904,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 52,
+        "end": 2061,
+        "detected_from": 15,
+        "verse": 29,
+        "letters": 175,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18285714285714283,
+        "drop": 0.8171428571428572,
+        "prefix": 0.9927007299270073,
+        "reconstruction_ok": true,
+        "slice_sha256": "37c3bfaa99413e8a5c3e916ea4b520adbe67ed4380e0667a691babcc763df026"
+      },
+      "headings": [
+        "The Cup of Wrath; General Desolation. ( b. c. 607.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 45,
+          "text": "The Cup of Wrath; General Desolation. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.25.30-38:24:1190752:12710",
+      "chapter": 25,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/25.json",
+      "source_blob": "7fc0ae18926db4ef40ca31518ce4a92ec46b00ad",
+      "source_record_sha256": "1a9bf4116e6ad685472a58e715869d054723bf1a7bebc0d1247cc97816a0595e",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "9d5f02bdc9d39294a8a59bc7986de523e3f45fa5",
+      "indexed_from": 30,
+      "indexed_to": 38,
+      "reader_sha256": "579d838548a5ddee333a0638386b8c1b6cfc3869e2cb6f17f7e0e92a42c04480",
+      "reader_length": 9744,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 65,
+        "end": 1601,
+        "detected_from": 30,
+        "verse": 38,
+        "letters": 116,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22413793103448276,
+        "drop": 0.7758620689655172,
+        "prefix": 0.9908256880733946,
+        "reconstruction_ok": true,
+        "slice_sha256": "a30acaa2e3221db3db6a30e48152e8f4d48703f8a4f80200621fb028176d05a3"
+      },
+      "headings": [
+        "General Desolation; Jeremiah's Faithful Preaching. ( b. c. 607.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 58,
+          "text": "General Desolation; Jeremiah's Faithful Preaching. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.26.1-6:24:1204648:7789",
+      "chapter": 26,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/26.json",
+      "source_blob": "4d13b4a83480d90f8fdecb7a40f5a61541d3aa7d",
+      "source_record_sha256": "9d7a1516cc9d717187c73a492f8bb7183fec020e376b8c4bdb3dc2fede8a58c7",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "7c9689dbf7c1ce04b6a0026c52202962c63adba1",
+      "indexed_from": 1,
+      "indexed_to": 6,
+      "reader_sha256": "f76c9c429929923318d995169d5683acf13f0424d30e834eda818ed68d25d298",
+      "reader_length": 6411,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 895,
+        "detected_from": 1,
+        "verse": 6,
+        "letters": 82,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18292682926829273,
+        "drop": 0.8170731707317073,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c89ee3559123a1f51b77212cd9303fa02de6bd566fe00195236bad4d5b776998"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JER.26.7-15:24:1212437:12330",
+      "chapter": 26,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/26.json",
+      "source_blob": "4d13b4a83480d90f8fdecb7a40f5a61541d3aa7d",
+      "source_record_sha256": "50cc8e258c8df2b5e01b49de1dd12b43ac195d87021b7d1287847d6a757998c8",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "7c9689dbf7c1ce04b6a0026c52202962c63adba1",
+      "indexed_from": 7,
+      "indexed_to": 15,
+      "reader_sha256": "01d51f490bd12c481c0dfe70abe0b8b8499938abc77cc4783f8cb8deabcf70f6",
+      "reader_length": 9701,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 73,
+        "end": 1699,
+        "detected_from": 7,
+        "verse": 15,
+        "letters": 192,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17708333333333337,
+        "drop": 0.8229166666666666,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a57f73acf3a8d7167ce4d4db28c67398fafc717b4ad81f4248b3e52aa0f2e8b2"
+      },
+      "headings": [
+        "Jeremiah Prosecuted for His Preaching; Jeremiah's Defence. ( b. c. 608.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 66,
+          "text": "Jeremiah Prosecuted for His Preaching; Jeremiah's Defence. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.26.16-24:24:1224767:13717",
+      "chapter": 26,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/26.json",
+      "source_blob": "4d13b4a83480d90f8fdecb7a40f5a61541d3aa7d",
+      "source_record_sha256": "4949dc6cfee69dc594d48f39e6b3d0a4cfd912426e9a26383addc3db464bae94",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "7c9689dbf7c1ce04b6a0026c52202962c63adba1",
+      "indexed_from": 16,
+      "indexed_to": 24,
+      "reader_sha256": "6ee5c168a11a148c14785905884bed4765051b9664667204e7c94b8b539062b6",
+      "reader_length": 11434,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 60,
+        "end": 1729,
+        "detected_from": 16,
+        "verse": 24,
+        "letters": 118,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22881355932203384,
+        "drop": 0.7711864406779662,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "5a4f32d357c15a8473acfde8b2b9ac9c27158e5537355c98e5b9cab27c1fa4f3"
+      },
+      "headings": [
+        "Jeremiah's Acquittal; Jeremiah's Deliverance. ( b. c. 608.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 53,
+          "text": "Jeremiah's Acquittal; Jeremiah's Deliverance. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.27.1-11:24:1240112:13967",
+      "chapter": 27,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/27.json",
+      "source_blob": "3916f05edf557b67f92dcd30a8db8ca7573bd4f4",
+      "source_record_sha256": "8969f34f625002dacedd15ea869c86f259ea97f043b2a0b24385186636650644",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "fe5c538fb56efd133d2e39100063d3ebaf87b895",
+      "indexed_from": 1,
+      "indexed_to": 11,
+      "reader_sha256": "ce3d581c4aef926236966165b0f9d3e33f57869907edfbab8311b8d2b6ec6d39",
+      "reader_length": 11077,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1967,
+        "detected_from": 1,
+        "verse": 11,
+        "letters": 155,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2129032258064516,
+        "drop": 0.7870967741935484,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c4ccd708b78c7f75de71bd427fba8a6a528ea73b7edaf529debc08bcfb522b48"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JER.27.12-22:24:1254079:13853",
+      "chapter": 27,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/27.json",
+      "source_blob": "3916f05edf557b67f92dcd30a8db8ca7573bd4f4",
+      "source_record_sha256": "d21ab584195b949598da8dc370ebeeb4df25518e7cc9cb6ebd3c0beec1529f0a",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "fe5c538fb56efd133d2e39100063d3ebaf87b895",
+      "indexed_from": 12,
+      "indexed_to": 22,
+      "reader_sha256": "960ca9ee032dfee1806635dde2bb92999e4670ec5a1c79fb78570104b3f257c5",
+      "reader_length": 11223,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 82,
+        "end": 2137,
+        "detected_from": 12,
+        "verse": 22,
+        "letters": 128,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2109375,
+        "drop": 0.7890625,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "40a43a25da3287d78cda90d5309a76b405abb9a53f87807beaf097e3053ace13"
+      },
+      "headings": [
+        "Jeremiah's Counsel to Zedekiah; Submission to Nebuchadnezzar Urged. ( b. c. 597.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 75,
+          "text": "Jeremiah's Counsel to Zedekiah; Submission to Nebuchadnezzar Urged. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.28.1-9:24:1269390:9640",
+      "chapter": 28,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/28.json",
+      "source_blob": "ee9bb611738d89baace99b31c00dede4562825bb",
+      "source_record_sha256": "124608eef10912c7e4211da19550a9d15f148ebaf99577d76f53d616683640b7",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "87676d482931d2a551642d78d585bf0440f50934",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "966df9613988afaa7e53bba6915e0f2911169b7ac5fe858c8c9c73a74cef7c1e",
+      "reader_length": 7825,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1637,
+        "detected_from": 1,
+        "verse": 9,
+        "letters": 124,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19354838709677424,
+        "drop": 0.8064516129032258,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "1f20ce6cdc86fb9ddf9aab1f99008e19d3017af54a35f16b775b060757baf4ac"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JER.28.10-17:24:1279030:8088",
+      "chapter": 28,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/28.json",
+      "source_blob": "ee9bb611738d89baace99b31c00dede4562825bb",
+      "source_record_sha256": "4c3c9ed7c3c9a10c4be1cac22eb9c3b84c8dbcdaeecd2b6942d3d3f30e2f3556",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "87676d482931d2a551642d78d585bf0440f50934",
+      "indexed_from": 10,
+      "indexed_to": 17,
+      "reader_sha256": "319cd1a575625e6e911546b0b53936dea7663ed41a2e9da03721588c17ef1508",
+      "reader_length": 6612,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 1327,
+        "detected_from": 10,
+        "verse": 17,
+        "letters": 52,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1923076923076923,
+        "drop": 0.8076923076923077,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c8b2f2b7e517d0d23761bd6e5947ea08f0206ca287f60235a5f7585cbf0f255d"
+      },
+      "headings": [
+        "Hananiah Condemned. ( b. c. 597.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "Hananiah Condemned. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.29.1-7:24:1289254:12442",
+      "chapter": 29,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/29.json",
+      "source_blob": "2e76b51ebf1c99134f619a91b22c5330b93c4f0f",
+      "source_record_sha256": "1a7bc21bb96bf4056e61289f60caf6d4494612046734e1d55db996e7c53435d5",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "f809c99cdcf089fb304337cb4a08d68ba959af2e",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "9d57afa717e404cc19f1f40eea93037034a5051051909f394f3f10fa4143a6f3",
+      "reader_length": 10291,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1234,
+        "detected_from": 1,
+        "verse": 7,
+        "letters": 127,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1889763779527559,
+        "drop": 0.8110236220472441,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "97bbbcbb8f906f3ca919b2965c049d7fbaa13661f7ae98d369c308161021548a"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JER.29.8-14:24:1301696:10237",
+      "chapter": 29,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/29.json",
+      "source_blob": "2e76b51ebf1c99134f619a91b22c5330b93c4f0f",
+      "source_record_sha256": "d97afb38dbfed097ec9197377a3a4fcb2f0109d92d7e5c95140294c07ea4dc65",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "f809c99cdcf089fb304337cb4a08d68ba959af2e",
+      "indexed_from": 8,
+      "indexed_to": 14,
+      "reader_sha256": "8f084e0df92ff6e8819310034a844bc493c9c5a5d15ee2090feae2bd5973ece6",
+      "reader_length": 8090,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 49,
+        "end": 1114,
+        "detected_from": 8,
+        "verse": 14,
+        "letters": 218,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18807339449541283,
+        "drop": 0.8119266055045872,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "4be31a6de9f96bd5d9f8677bab5f0f272456dbc4eaf2f038b9a23fd0ef8ae353"
+      },
+      "headings": [
+        "Advice to the Captives in Babylon. ( b. c. 596.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 42,
+          "text": "Advice to the Captives in Babylon. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.29.15-23:24:1311933:8837",
+      "chapter": 29,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/29.json",
+      "source_blob": "2e76b51ebf1c99134f619a91b22c5330b93c4f0f",
+      "source_record_sha256": "b82b17b16491a1808a49fd8f1745b0526744c62b7907ac02bdbdea8354ca34d5",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "f809c99cdcf089fb304337cb4a08d68ba959af2e",
+      "indexed_from": 15,
+      "indexed_to": 23,
+      "reader_sha256": "9a85902c315624414570cda2130d7fac7ba3a25adac8e1b711dc355d26c2716d",
+      "reader_length": 7095,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 46,
+        "end": 1783,
+        "detected_from": 15,
+        "verse": 23,
+        "letters": 178,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2078651685393258,
+        "drop": 0.7921348314606742,
+        "prefix": 0.9952830188679245,
+        "reconstruction_ok": true,
+        "slice_sha256": "36487cb17d398eb1b8e4b7f52f222910d3b783bac6035bcc5b4fcfa9c5f3cc42"
+      },
+      "headings": [
+        "The Doom of the False Prophets. ( b. c. 596.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 39,
+          "text": "The Doom of the False Prophets. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.29.24-32:24:1320770:13210",
+      "chapter": 29,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/29.json",
+      "source_blob": "2e76b51ebf1c99134f619a91b22c5330b93c4f0f",
+      "source_record_sha256": "ee940f435fe7b232562d4190bbdd1344ce4b86b2dfd9b44f2af0fbd007aaa3ab",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "f809c99cdcf089fb304337cb4a08d68ba959af2e",
+      "indexed_from": 24,
+      "indexed_to": 32,
+      "reader_sha256": "70fee8ba2a9a9013e84d641a80a8e8da64b4a24e39a37f577ebbb394fa77d82e",
+      "reader_length": 10836,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 60,
+        "end": 1486,
+        "detected_from": 24,
+        "verse": 32,
+        "letters": 216,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18981481481481477,
+        "drop": 0.8101851851851852,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "0a70fd0c985d6af657a4912250de54dc3b60f963800cb9c5d18553afd64ac207"
+      },
+      "headings": [
+        "The Malice of Shemaiah; The Doom of Shemaiah. ( b. c. 596.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 53,
+          "text": "The Malice of Shemaiah; The Doom of Shemaiah. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.30.1-9:24:1336156:11895",
+      "chapter": 30,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/30.json",
+      "source_blob": "4b097af7750107fb67d40a0ce941a774913a46e9",
+      "source_record_sha256": "9322f871b71fc55d97efc2a96e4dff807c930b9456a8153fd17acdfa7b11ce4b",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "fd57a92f730595cf42ba65f98a59a986c364bf35",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "6e7ef38b5f0992b51784bfda25da0221a7fee8e43a7e39179907fe65aa121727",
+      "reader_length": 9022,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1176,
+        "detected_from": 1,
+        "verse": 9,
+        "letters": 73,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20547945205479456,
+        "drop": 0.7945205479452054,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "4ba9059261f9fc83feb948e1c0b42b9dc7bb04a4b97d56c6a1eeb0f5b6e102ba"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JER.30.10-17:24:1348051:14955",
+      "chapter": 30,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/30.json",
+      "source_blob": "4b097af7750107fb67d40a0ce941a774913a46e9",
+      "source_record_sha256": "71fda932890c0bd47393de44a6c56506208f5fe79bc188c2fe511e43910be766",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "fd57a92f730595cf42ba65f98a59a986c364bf35",
+      "indexed_from": 10,
+      "indexed_to": 17,
+      "reader_sha256": "349d519777f4f3c7a23e0e188fc92c8310068acf99fb65f57ef718299d65b3e0",
+      "reader_length": 11593,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 33,
+        "end": 1526,
+        "detected_from": 10,
+        "verse": 17,
+        "letters": 135,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1703703703703704,
+        "drop": 0.8296296296296296,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "29b8fad2f9e266ff2d766e8628648bdbb5cae828d4daa276455bd3568ca9dac0"
+      },
+      "headings": [
+        "Promises of Mercy. ( b. c. 594.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 26,
+          "text": "Promises of Mercy. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.30.18-24:24:1363006:11991",
+      "chapter": 30,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/30.json",
+      "source_blob": "4b097af7750107fb67d40a0ce941a774913a46e9",
+      "source_record_sha256": "68137c2c8dac534b595982971b57c6994f382ce9484d2713e6581c9258b524e9",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "fd57a92f730595cf42ba65f98a59a986c364bf35",
+      "indexed_from": 18,
+      "indexed_to": 24,
+      "reader_sha256": "084cdd65be584f7030e47fba9035e612e3e6614cae8b6f22d4b104ffced96ce4",
+      "reader_length": 8791,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 33,
+        "end": 1197,
+        "detected_from": 18,
+        "verse": 24,
+        "letters": 129,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20155038759689925,
+        "drop": 0.7984496124031008,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2b56fb03cd22d46fb901a5f927bb02ab88042ad62f1e10fdaa90cbe7313849b0"
+      },
+      "headings": [
+        "Promises of Mercy. ( b. c. 594.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 26,
+          "text": "Promises of Mercy. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.31.1-9:24:1376857:18520",
+      "chapter": 31,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/31.json",
+      "source_blob": "f23afabd8c38a6e2bf57c6ad2950e05e9061c550",
+      "source_record_sha256": "ced2ea508c56af733f22f7e8d619a5f73e1ccc74e37c360cdb75b109c82af7db",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "3a8d46d293cafa21f7b2da53a7beb5ccd7e4413e",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "abe8b16f599bbc77eb73f059c412b0347216c9f9bd933ca569b609a09af88201",
+      "reader_length": 14623,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1494,
+        "detected_from": 1,
+        "verse": 9,
+        "letters": 180,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1777777777777778,
+        "drop": 0.8222222222222222,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ff503963abf5882d31737bea8f55f1671299db2507e32320223cf2f65107f748"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JER.31.10-17:24:1395377:13952",
+      "chapter": 31,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/31.json",
+      "source_blob": "f23afabd8c38a6e2bf57c6ad2950e05e9061c550",
+      "source_record_sha256": "9005c92b3382d91b3a202bb6c7a8fa0a1cea629706ab16d226f505fc022d3a3e",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "3a8d46d293cafa21f7b2da53a7beb5ccd7e4413e",
+      "indexed_from": 10,
+      "indexed_to": 17,
+      "reader_sha256": "5660411e72e6d1d2250f70625c0a765998f80eff652a9339255189d1a0349820",
+      "reader_length": 11045,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 57,
+        "end": 1417,
+        "detected_from": 10,
+        "verse": 17,
+        "letters": 81,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16049382716049387,
+        "drop": 0.8395061728395061,
+        "prefix": 0.993006993006993,
+        "reconstruction_ok": true,
+        "slice_sha256": "9168f7c71ccd814db795366393e39820667573dd318fca8cbbee428f03e7eafc"
+      },
+      "headings": [
+        "Restoration of Israel; Promises to Israel. ( b. c. 594.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 50,
+          "text": "Restoration of Israel; Promises to Israel. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.31.18-26:24:1409329:20208",
+      "chapter": 31,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/31.json",
+      "source_blob": "f23afabd8c38a6e2bf57c6ad2950e05e9061c550",
+      "source_record_sha256": "3681827c3e53fa21fc883f2ff56537bae684a47c0e8e4dbc7cb4df3ea4ae70db",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "3a8d46d293cafa21f7b2da53a7beb5ccd7e4413e",
+      "indexed_from": 18,
+      "indexed_to": 26,
+      "reader_sha256": "7cee0f817d247a7d1964f07b9d5024890f4a5fcb4df2d680f176402afaca498a",
+      "reader_length": 16102,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 82,
+        "end": 1535,
+        "detected_from": 18,
+        "verse": 26,
+        "letters": 48,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14583333333333337,
+        "drop": 0.8541666666666666,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "1a6b0529beb00d3be2972b38395c158a7a73d509a3f0074689f1acd8eb2a81a4"
+      },
+      "headings": [
+        "Ephraim's Repentance and Privilege; Encouragements to the Captives. ( b. c. 594.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 75,
+          "text": "Ephraim's Repentance and Privilege; Encouragements to the Captives. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.31.27-34:24:1429537:13751",
+      "chapter": 31,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/31.json",
+      "source_blob": "f23afabd8c38a6e2bf57c6ad2950e05e9061c550",
+      "source_record_sha256": "f58899953845094c5935acba9f592f4411f0c8bec5a879e6092ec3c4eaf555ac",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "3a8d46d293cafa21f7b2da53a7beb5ccd7e4413e",
+      "indexed_from": 27,
+      "indexed_to": 34,
+      "reader_sha256": "d0796ca4d30ea5f172cb3f6e6118b7edc5fe80ca665deee5573b57ef47c7bb33",
+      "reader_length": 11498,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 38,
+        "end": 1518,
+        "detected_from": 27,
+        "verse": 34,
+        "letters": 211,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18957345971563977,
+        "drop": 0.8104265402843602,
+        "prefix": 0.9942857142857143,
+        "reconstruction_ok": true,
+        "slice_sha256": "7d6814578e2a7d577efc51b5478d65b9d23f4a3531177b693bf22e15ae514cad"
+      },
+      "headings": [
+        "God's Covenant Renewed. ( b. c. 594.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 31,
+          "text": "God's Covenant Renewed. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.31.35-40:24:1443288:11975",
+      "chapter": 31,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/31.json",
+      "source_blob": "f23afabd8c38a6e2bf57c6ad2950e05e9061c550",
+      "source_record_sha256": "5607584e9760f48f63454bbdb21b5487f9110ffb4b8d709d6d8d5a07c7200043",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "3a8d46d293cafa21f7b2da53a7beb5ccd7e4413e",
+      "indexed_from": 35,
+      "indexed_to": 40,
+      "reader_sha256": "ddbfcc606892ba3dee569b88c0ea508e3e566760791b0f877612e1d745bf4b1a",
+      "reader_length": 9208,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 65,
+        "end": 1138,
+        "detected_from": 35,
+        "verse": 40,
+        "letters": 190,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1842105263157895,
+        "drop": 0.8157894736842105,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "152ead0457378bbab2e5978ef72bde33cc106b08fe9b7bc35f563755475bc5f4"
+      },
+      "headings": [
+        "Evangelical Promises; The Rebuilding of Jerusalem. ( b. c. 594.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 58,
+          "text": "Evangelical Promises; The Rebuilding of Jerusalem. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.32.1-15:24:1456680:15217",
+      "chapter": 32,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/32.json",
+      "source_blob": "5c2fda00a877c194847707f2e35c1ab6dd6cbf53",
+      "source_record_sha256": "6019b5404f09622cc1421e2f02ef5b70d60ed29f7c53c23ac432e76c04480e83",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "911a27d928aa3d905a7ea7a8eb8b8496b4bb4f4a",
+      "indexed_from": 1,
+      "indexed_to": 15,
+      "reader_sha256": "fed21deaf3415205c103e1f9d9678f0df739a6597ebbb29a94abff4a083e149b",
+      "reader_length": 12338,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 2518,
+        "detected_from": 1,
+        "verse": 15,
+        "letters": 98,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16326530612244894,
+        "drop": 0.8367346938775511,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "1b704e0f03bc68f083cb7223487187bb9154582afa8966c56e804356f4cd714e"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JER.32.16-25:24:1471897:13062",
+      "chapter": 32,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/32.json",
+      "source_blob": "5c2fda00a877c194847707f2e35c1ab6dd6cbf53",
+      "source_record_sha256": "1742a929d158c3c6a5852ac4221c27cb2afe1c37807d2b9e390be76312f4dbf2",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "911a27d928aa3d905a7ea7a8eb8b8496b4bb4f4a",
+      "indexed_from": 16,
+      "indexed_to": 25,
+      "reader_sha256": "2f44215db7ff025c3e37ab7aef98bfab998e07b1acbb60faf8a8a713eddd8660",
+      "reader_length": 10406,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 33,
+        "end": 1783,
+        "detected_from": 16,
+        "verse": 25,
+        "letters": 110,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.13636363636363635,
+        "drop": 0.8636363636363636,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "4795fb7668c427f6a1bad258523b8d9e30429875d38a992370d72723a219cd15"
+      },
+      "headings": [
+        "Jeremiah's Prayer. ( b. c. 589.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 26,
+          "text": "Jeremiah's Prayer. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.32.26-44:24:1484959:26258",
+      "chapter": 32,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/32.json",
+      "source_blob": "5c2fda00a877c194847707f2e35c1ab6dd6cbf53",
+      "source_record_sha256": "ad822f0d8a4e8a14f05dbe608c2caff6a19c612d741ef34bfd48c22157cfb446",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "911a27d928aa3d905a7ea7a8eb8b8496b4bb4f4a",
+      "indexed_from": 26,
+      "indexed_to": 44,
+      "reader_sha256": "6322ef7c793a81aabd0ebd0656359819ecc500780f0eda1efb6c5f425df269ff",
+      "reader_length": 21445,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 82,
+        "end": 3411,
+        "detected_from": 26,
+        "verse": 44,
+        "letters": 265,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21132075471698109,
+        "drop": 0.7886792452830189,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e6736929bffa25da9756f6fd4887c280ccfb7dad8cfdca3bcaf95b7975439321"
+      },
+      "headings": [
+        "Judgments Predicted; Restoration of the Jews; Encouraging Promises. ( b. c. 589.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 75,
+          "text": "Judgments Predicted; Restoration of the Jews; Encouraging Promises. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.33.1-9:24:1512793:14503",
+      "chapter": 33,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/33.json",
+      "source_blob": "956cb9c9d64b0106f9114ae286c325848ecda1c5",
+      "source_record_sha256": "dbf89c2cbb1806b9c4d243fdcf52ea3ff83a590704879ad78f89953f7f0d8178",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "5837f9105be160161117157400ae89ad0d2c4c5e",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "2fe872e50d3d382e7dc18611cd4b33b9f3c5635e649c182af54ad324b2778625",
+      "reader_length": 10993,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1427,
+        "detected_from": 1,
+        "verse": 9,
+        "letters": 195,
+        "full_verse": true,
+        "score": 0.9948717948717949,
+        "after": 0.18461538461538463,
+        "drop": 0.8102564102564103,
+        "prefix": 0.9948717948717949,
+        "reconstruction_ok": true,
+        "slice_sha256": "f96cb353cd68d79e2cda856f86cf78f567fa0e6e24951693199a7581c1e21e0d"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JER.33.10-16:24:1527296:12406",
+      "chapter": 33,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/33.json",
+      "source_blob": "956cb9c9d64b0106f9114ae286c325848ecda1c5",
+      "source_record_sha256": "fc2823a4d9476831c89fe3d35c9a8c1e45b5b07f6f3b3b4a13b0f3595682d8f9",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "5837f9105be160161117157400ae89ad0d2c4c5e",
+      "indexed_from": 10,
+      "indexed_to": 16,
+      "reader_sha256": "567c31eef533616a61600e7b8db441c53b4b06bc1615db7767976c01c2af6a6a",
+      "reader_length": 9526,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 37,
+        "end": 1636,
+        "detected_from": 10,
+        "verse": 16,
+        "letters": 120,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15833333333333333,
+        "drop": 0.8416666666666667,
+        "prefix": 0.99375,
+        "reconstruction_ok": true,
+        "slice_sha256": "bc6ecd808204b373937a8bd475472abdc5131f2b1d5c3b59f1d5577dd6f58fcc"
+      },
+      "headings": [
+        "Encouraging Prospects. ( b. c. 589.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "Encouraging Prospects. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.33.17-26:24:1539702:14653",
+      "chapter": 33,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/33.json",
+      "source_blob": "956cb9c9d64b0106f9114ae286c325848ecda1c5",
+      "source_record_sha256": "d9101a03f2517787e966a3e45277c5885a00b0bcc94c2344de07932efa6e52b4",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "5837f9105be160161117157400ae89ad0d2c4c5e",
+      "indexed_from": 17,
+      "indexed_to": 26,
+      "reader_sha256": "af7b70c3b2c4ee1ec8aa88299481387ff9f48470c54026e903341cfd16f6d7b9",
+      "reader_length": 10975,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 71,
+        "end": 1516,
+        "detected_from": 17,
+        "verse": 26,
+        "letters": 174,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20114942528735635,
+        "drop": 0.7988505747126436,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "9348771465e5f5f60fca0699769c2bd58bbfdffb2124aabe14c1e8e735091099"
+      },
+      "headings": [
+        "Security of God's Covenants; The Covenant of Priesthood. ( b. c. 589.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 64,
+          "text": "Security of God's Covenants; The Covenant of Priesthood. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.34.1-7:24:1555423:6731",
+      "chapter": 34,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/34.json",
+      "source_blob": "405a4b35a786ba8a6afd3c0b89c2d567d4c7202c",
+      "source_record_sha256": "e93b7da858a824c20a02f31a94aa950647a1ae952f279e2e2648d55bcbdbd7fd",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "69b0a5af087e98024faf7de898d0ec2cf4ec8820",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "aaf86196a575bd6c648d45db2aa27c1b16d98f8966abf629fdb02449f0a9ba93",
+      "reader_length": 5016,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1365,
+        "detected_from": 1,
+        "verse": 7,
+        "letters": 166,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1987951807228916,
+        "drop": 0.8012048192771084,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7550a54211d727706c562fc4f65462b3e4f510c73993016f0eca94079f42c0a9"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JER.34.8-22:24:1562154:19289",
+      "chapter": 34,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/34.json",
+      "source_blob": "405a4b35a786ba8a6afd3c0b89c2d567d4c7202c",
+      "source_record_sha256": "f499c050070074fcaa2ddfb9d43526d2ced2a48805e1b9031957f7d89cb77139",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "69b0a5af087e98024faf7de898d0ec2cf4ec8820",
+      "indexed_from": 8,
+      "indexed_to": 22,
+      "reader_sha256": "505b87ae054c1709d1adb31ab0c8d27e4ff95f4be2107f476ee67b1f3c4b260c",
+      "reader_length": 15845,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 63,
+        "end": 3149,
+        "detected_from": 8,
+        "verse": 22,
+        "letters": 170,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17647058823529416,
+        "drop": 0.8235294117647058,
+        "prefix": 0.9861111111111112,
+        "reconstruction_ok": true,
+        "slice_sha256": "9a4d538587f70e538c86f5169a72a822cbb94b3e79b488a71bb7667965a1a74a"
+      },
+      "headings": [
+        "Transient Reformation; The Servants Re-enslaved. ( b. c. 589.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 56,
+          "text": "Transient Reformation; The Servants Re-enslaved. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.35.1-11:24:1582904:15253",
+      "chapter": 35,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/35.json",
+      "source_blob": "97a8046031fa2a3a2d54ccf239d80f38849b9ea1",
+      "source_record_sha256": "e2f3a5ba0c72acdfd8f76c7e3e1e0a34323c2bb62e823208b591b2c9ba147837",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "19511b231a79386fa5dc1cb9ee451bc6dd92938a",
+      "indexed_from": 1,
+      "indexed_to": 11,
+      "reader_sha256": "649d054d7f3d56f4a65727755012535bf253bbc8e80eb401066e6d179acfefbd",
+      "reader_length": 12813,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1756,
+        "detected_from": 1,
+        "verse": 11,
+        "letters": 179,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1899441340782123,
+        "drop": 0.8100558659217877,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f439c272e5922c974dd11c9ccaea7a301d19b80620a26ce0f0b65bb89c2f6ed1"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JER.35.12-19:24:1598157:8461",
+      "chapter": 35,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/35.json",
+      "source_blob": "97a8046031fa2a3a2d54ccf239d80f38849b9ea1",
+      "source_record_sha256": "432b076cbc9214d2a8edb4e8cb088a289288ea588b84998a2f049fa2bb6d5e1b",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "19511b231a79386fa5dc1cb9ee451bc6dd92938a",
+      "indexed_from": 12,
+      "indexed_to": 19,
+      "reader_sha256": "17851ec4955540df4e65ad2cd53ed41201198f0505c90490b07dab5f7ec0e688",
+      "reader_length": 6840,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 46,
+        "end": 1769,
+        "detected_from": 12,
+        "verse": 19,
+        "letters": 105,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19047619047619047,
+        "drop": 0.8095238095238095,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7543f746aeb202e188a623ab83c493f686375fc882a7e768782e8f90d31863b6"
+      },
+      "headings": [
+        "Case of the Rechabites Applied. ( b. c. 607.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 39,
+          "text": "Case of the Rechabites Applied. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.36.1-8:24:1607999:10782",
+      "chapter": 36,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/36.json",
+      "source_blob": "eb47a9d76ab50fff06704b5c8abcd6a8a45d0fc3",
+      "source_record_sha256": "dd9809b7eacda84e51d492a36e048c83f01cff7dbd2558b139a1d1ad63d27bca",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "f9e9036c9919180f9a14e65815be9ad825d74318",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "349317a9e69a882c4f282d89cad94d4bd0f49c5ca62bd807008fff3a3f892609",
+      "reader_length": 8640,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1453,
+        "detected_from": 1,
+        "verse": 8,
+        "letters": 122,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1885245901639344,
+        "drop": 0.8114754098360656,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "58b1bdf91b733abd8e8d145c2047354b870b0986adb5678988902dc317b4c5e0"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JER.36.9-19:24:1618781:9459",
+      "chapter": 36,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/36.json",
+      "source_blob": "eb47a9d76ab50fff06704b5c8abcd6a8a45d0fc3",
+      "source_record_sha256": "62ea30ef57dc9dcf3d77e27a0bda2ea9577de42e29c14085df4c1a06c909431c",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "f9e9036c9919180f9a14e65815be9ad825d74318",
+      "indexed_from": 9,
+      "indexed_to": 19,
+      "reader_sha256": "4bc0ab71fc9b346c724c7211f5e0708ac6e0d96f74e2b402bbfc16043a06bf28",
+      "reader_length": 7805,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 52,
+        "end": 1948,
+        "detected_from": 9,
+        "verse": 19,
+        "letters": 77,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16883116883116878,
+        "drop": 0.8311688311688312,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "9e06ac571430fb75ed1ff6ff3fb3acc02b949a30c5ebd80943dfe5a77278b14f"
+      },
+      "headings": [
+        "Baruch Reads the Roll to the Princes. ( b. c. 607.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 45,
+          "text": "Baruch Reads the Roll to the Princes. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.36.20-32:24:1628240:12575",
+      "chapter": 36,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/36.json",
+      "source_blob": "eb47a9d76ab50fff06704b5c8abcd6a8a45d0fc3",
+      "source_record_sha256": "754624900238500d9d319649806c9ee6d5f782989dde831c8a3ac3aa66d9e9d5",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "f9e9036c9919180f9a14e65815be9ad825d74318",
+      "indexed_from": 20,
+      "indexed_to": 32,
+      "reader_sha256": "2b685092f8ba4b7a4042d9c5e27b43c54332e2fc0df65e92f6f4ff7199cb72a2",
+      "reader_length": 10077,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 2489,
+        "detected_from": 20,
+        "verse": 32,
+        "letters": 212,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21698113207547165,
+        "drop": 0.7830188679245284,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "931ea7f44d5b00161fceb0f17a88ad362fd7f0e2d82a20565a2d8d1202efe76b"
+      },
+      "headings": [
+        "Jeremiah's Roll Consumed. ( b. c. 607.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "Jeremiah's Roll Consumed. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.37.1-10:24:1642095:10253",
+      "chapter": 37,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/37.json",
+      "source_blob": "7dccfb7cd753ed3850e95513bf253a146cdbf416",
+      "source_record_sha256": "a538e4f2887cac1a006803cd33584836d2804f2d9592e11f4795174b8a8ca785",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "821cccaa0e0957931ad1ff58c9ce54ca421d1410",
+      "indexed_from": 1,
+      "indexed_to": 10,
+      "reader_sha256": "350b51ec1c076b6e8acfb0c4f0fb789ddd08af937f0c6a09e301c392e0a129e9",
+      "reader_length": 8503,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1446,
+        "detected_from": 1,
+        "verse": 10,
+        "letters": 163,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16564417177914115,
+        "drop": 0.8343558282208589,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ea6a65a915d474f44b9ab393b08d8a91b01bf2bb2357e6e5d64a5f7324d91781"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JER.37.11-21:24:1652348:14702",
+      "chapter": 37,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/37.json",
+      "source_blob": "7dccfb7cd753ed3850e95513bf253a146cdbf416",
+      "source_record_sha256": "a160d6ef987145d304f6c4e166cdbe0ec7280c1cbe17c1f4c1b3f04fa3b99283",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "821cccaa0e0957931ad1ff58c9ce54ca421d1410",
+      "indexed_from": 11,
+      "indexed_to": 21,
+      "reader_sha256": "9c42a3f631aed4efd13e5461f5083b0c789ba704d7c1201fa5e76c745688b5a7",
+      "reader_length": 12485,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 103,
+        "end": 2021,
+        "detected_from": 11,
+        "verse": 21,
+        "letters": 216,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20370370370370372,
+        "drop": 0.7962962962962963,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "240e2e30b03f8df01c35775b10e9a39af470dfbd1f2ed0ce8cb4d5613df7d1a8"
+      },
+      "headings": [
+        "Jeremiah Attempts to Quit Jerusalem; Jeremiah Imprisoned; Jeremiah Favoured by the King. ( b. c. 589.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 96,
+          "text": "Jeremiah Attempts to Quit Jerusalem; Jeremiah Imprisoned; Jeremiah Favoured by the King. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.38.1-13:24:1668098:14015",
+      "chapter": 38,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/38.json",
+      "source_blob": "a46fdf2b6a3363b756d6b6be6a90e1f80ec47275",
+      "source_record_sha256": "9c4bfc03b32550ea4f52bcb085eb1c9ebee0509f57acdcdd0cf9fea51596be00",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "3e79837492ca45368d7403475f1e53390bf23176",
+      "indexed_from": 1,
+      "indexed_to": 13,
+      "reader_sha256": "91510af51ab2729bbc7fc4ac663b78ebd173dab212d7cfba3b17d2c68cf2981f",
+      "reader_length": 11866,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 2372,
+        "detected_from": 1,
+        "verse": 13,
+        "letters": 96,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20833333333333337,
+        "drop": 0.7916666666666666,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "0fef8d71d4ad27b2e1b5f2c3bf3f8f51d200f7f530e5627de19408dc2e4450e2"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JER.38.14-28:24:1682113:18563",
+      "chapter": 38,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/38.json",
+      "source_blob": "a46fdf2b6a3363b756d6b6be6a90e1f80ec47275",
+      "source_record_sha256": "d82f019e25c9e377685464e43d8102d0101c2051266b81ae352a8b75d2baaa30",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "3e79837492ca45368d7403475f1e53390bf23176",
+      "indexed_from": 14,
+      "indexed_to": 28,
+      "reader_sha256": "98064cc5cfab400a349fb22f9d0f377266633ca3e9a30ed853bacae4b1d6c752",
+      "reader_length": 15235,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 51,
+        "end": 2866,
+        "detected_from": 14,
+        "verse": 28,
+        "letters": 102,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16666666666666663,
+        "drop": 0.8333333333333334,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "3c0ab394770cb1ca88a10367a06a9a2d1b44e22744feb05ed41291ebf3fd330a"
+      },
+      "headings": [
+        "Zedekiah's Conference with Jeremiah. ( b. c. 589.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 44,
+          "text": "Zedekiah's Conference with Jeremiah. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.39.1-10:24:1702255:11064",
+      "chapter": 39,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/39.json",
+      "source_blob": "a6a8e26a2d939244c589845d92dae6e7824cb38c",
+      "source_record_sha256": "74517e98703beff1541545b5c7710722e8dfa57a6928203b904d4a9f5cbc0833",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "d545e5541c074ac2439053cb2cecb8f2d94e0ee2",
+      "indexed_from": 1,
+      "indexed_to": 10,
+      "reader_sha256": "ac32b15aaf27b5099f290d4098a210a8f6f834cc998a5f1f127c33395d46c847",
+      "reader_length": 8517,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1740,
+        "detected_from": 1,
+        "verse": 10,
+        "letters": 131,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.25190839694656486,
+        "drop": 0.7480916030534351,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "085dde14dc3793e94980c2d0934d7e30551e9c0546315a15534347d191b5a963"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JER.39.11-18:24:1713319:7981",
+      "chapter": 39,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/39.json",
+      "source_blob": "a6a8e26a2d939244c589845d92dae6e7824cb38c",
+      "source_record_sha256": "ec9c5b544c807983283ec2c7da3d042ca549c925a552480bf92d337415f5e1d9",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "d545e5541c074ac2439053cb2cecb8f2d94e0ee2",
+      "indexed_from": 11,
+      "indexed_to": 18,
+      "reader_sha256": "ecdaa3a32e6e345a2ac2958cbcf819c242351c01b8fcd930051b470daa29785b",
+      "reader_length": 6752,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 1249,
+        "detected_from": 11,
+        "verse": 18,
+        "letters": 129,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16279069767441856,
+        "drop": 0.8372093023255814,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ac8cbaec6b8723af0ec1567c82b4c38c9cb965e53b4177e50bcd19eb399c0917"
+      },
+      "headings": [
+        "Jerusalem Released. ( b. c. 588.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "Jerusalem Released. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.40.1-6:24:1722990:8481",
+      "chapter": 40,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/40.json",
+      "source_blob": "bb9e3fc9420ac709275f52f54ce7d4c3ac8987e8",
+      "source_record_sha256": "45f98cecc28a19564f0e3789b68972614a3f81aaed9b0b65cee4cff899c6d195",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "804d9c5babdcf0d26e8851f6caa95c1a3794aa27",
+      "indexed_from": 1,
+      "indexed_to": 6,
+      "reader_sha256": "e850847f51c316ff939b22fc444f509285c38b9b9cd7764cb252af5aeb94795a",
+      "reader_length": 7023,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1414,
+        "detected_from": 1,
+        "verse": 6,
+        "letters": 100,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20999999999999996,
+        "drop": 0.79,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "230fd68a97ecdbdc11dab8e7e84a61035e02b319a2511848fb33688adf9ce374"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JER.40.7-16:24:1731471:13223",
+      "chapter": 40,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/40.json",
+      "source_blob": "bb9e3fc9420ac709275f52f54ce7d4c3ac8987e8",
+      "source_record_sha256": "453804584aeacd5c4a57a5f206bb89dc5fdf09ec8fcb4a995154fec315c5ebad",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "804d9c5babdcf0d26e8851f6caa95c1a3794aa27",
+      "indexed_from": 7,
+      "indexed_to": 16,
+      "reader_sha256": "f8cb92a7509590457472774d4f7c785feb2f238450af45d09225e5677029ce01",
+      "reader_length": 11282,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 48,
+        "end": 2253,
+        "detected_from": 7,
+        "verse": 16,
+        "letters": 108,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18518518518518523,
+        "drop": 0.8148148148148148,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "8f8d827e5afc68b06b6885c68d8f2d9e7a53f43d29fed6c3b18e2bf7c7ce49fe"
+      },
+      "headings": [
+        "Gedaliah's Address to the People. ( b. c. 588.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 41,
+          "text": "Gedaliah's Address to the People. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.41.1-10:24:1746547:13038",
+      "chapter": 41,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/41.json",
+      "source_blob": "2c9e17feb2e989ad6ba890378e755b4544683cc2",
+      "source_record_sha256": "5a6605fa05ac3096defd6d43e3ac0b94ef8dd8c4d87169b0a2924b3c8c521174",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "8612e0b225fb7a491afc1d17e949f1dc4060b437",
+      "indexed_from": 1,
+      "indexed_to": 10,
+      "reader_sha256": "52cdcdb8a336bb17c7b785fdcfc251374ddf8069315503b6430c0c10d83f2f28",
+      "reader_length": 10494,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 2163,
+        "detected_from": 1,
+        "verse": 10,
+        "letters": 278,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1834532374100719,
+        "drop": 0.8165467625899281,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "af87f0d16f5e422260c80c3e01aa4249e3f109dac1f09eb046900c09cb8f2557"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JER.41.11-18:24:1759585:7674",
+      "chapter": 41,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/41.json",
+      "source_blob": "2c9e17feb2e989ad6ba890378e755b4544683cc2",
+      "source_record_sha256": "74fae53c76e83b85cadbc2cfedaf45d5bdec36bc0de330845c0ae6aa0f23603d",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "8612e0b225fb7a491afc1d17e949f1dc4060b437",
+      "indexed_from": 11,
+      "indexed_to": 18,
+      "reader_sha256": "f9af43aa0aa19607eecc17d8eaa33db54ed2d57383c681bfdd539df1579d2b41",
+      "reader_length": 6313,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 58,
+        "end": 1432,
+        "detected_from": 11,
+        "verse": 18,
+        "letters": 146,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.226027397260274,
+        "drop": 0.773972602739726,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "75a12b524183459fabf312b6989813021575a37918f122031cd7470517b524e1"
+      },
+      "headings": [
+        "Johanan Pursues Ishmael; Ishmael's Retreat. ( b. c. 588.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 51,
+          "text": "Johanan Pursues Ishmael; Ishmael's Retreat. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.42.1-6:24:1768595:8396",
+      "chapter": 42,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/42.json",
+      "source_blob": "8db38abbd8ab173a7f844d05603b9a46601e2c39",
+      "source_record_sha256": "fbd78fa602c951c39e4ac0abfb43f9835d25c14f19702ebc9f25b719748eac49",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "5ebcbad379cf1c99544788a7093577d1cf4981ef",
+      "indexed_from": 1,
+      "indexed_to": 6,
+      "reader_sha256": "292d71cf5706d03cc0392836ba06a670161208a29d1190e5d4a88ffb7e56756f",
+      "reader_length": 6488,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1132,
+        "detected_from": 1,
+        "verse": 6,
+        "letters": 135,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2222222222222222,
+        "drop": 0.7777777777777778,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2f9f5281d702b58b93a620c22e33b2932cc3e49ab97918f7a7875c022961d7b6"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JER.42.7-22:24:1776991:17154",
+      "chapter": 42,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/42.json",
+      "source_blob": "8db38abbd8ab173a7f844d05603b9a46601e2c39",
+      "source_record_sha256": "c2652c39955e2d331ae71d5303eff85a3fa14d346602b1b7a146fbb4382bbf01",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "5ebcbad379cf1c99544788a7093577d1cf4981ef",
+      "indexed_from": 7,
+      "indexed_to": 22,
+      "reader_sha256": "e39313f03bec57737c31ced657244f7b9a5fb9fb7302b1d0bac7a3645a740de9",
+      "reader_length": 13639,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 48,
+        "end": 2788,
+        "detected_from": 7,
+        "verse": 22,
+        "letters": 119,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18487394957983194,
+        "drop": 0.8151260504201681,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "aa44d1d42a6e624f5242bcf1d0c7677396635c91761c42521fa78623a3171eac"
+      },
+      "headings": [
+        "Jeremiah's Address to the People. ( b. c. 588.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 41,
+          "text": "Jeremiah's Address to the People. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.43.1-7:24:1795064:8486",
+      "chapter": 43,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/43.json",
+      "source_blob": "d07bf19cefc4ac44a86b85e9b3efb2006fbec9ea",
+      "source_record_sha256": "cae852b31bf528cd52dcdfc588922900544b7de3c9a8b609958888fabc40473b",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "8d4009121d4aeae1d2cf38338076c188d4134877",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "ed4cb38974ee3fb31676e030833c0f4860c515629c477d5dd473376d724525c4",
+      "reader_length": 6995,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1312,
+        "detected_from": 1,
+        "verse": 7,
+        "letters": 88,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19318181818181823,
+        "drop": 0.8068181818181818,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b7675ce2ea072ff698cbd318c5feea328a16e84e81b4e58cc6410c5f668195a0"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JER.43.8-13:24:1803550:9134",
+      "chapter": 43,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/43.json",
+      "source_blob": "d07bf19cefc4ac44a86b85e9b3efb2006fbec9ea",
+      "source_record_sha256": "8c7bba5b2a8bc4f5d31d6cd74b2840839a2bbaaa5c14ed8f45734ea15f5b9cb6",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "8d4009121d4aeae1d2cf38338076c188d4134877",
+      "indexed_from": 8,
+      "indexed_to": 13,
+      "reader_sha256": "ed3d0873c7af378b835793c6b6f92eae6891bb3141db356b684358f13b3e64ee",
+      "reader_length": 7432,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 46,
+        "end": 1131,
+        "detected_from": 8,
+        "verse": 13,
+        "letters": 114,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2543859649122807,
+        "drop": 0.7456140350877193,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "0540532a3138a4283f209160f804cffa1ec8ffc43ca97e2b1c507f621bf2127d"
+      },
+      "headings": [
+        "Jeremiah's Prophecies in Egypt. ( b. c. 588.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 39,
+          "text": "Jeremiah's Prophecies in Egypt. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.44.1-14:24:1813807:15151",
+      "chapter": 44,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/44.json",
+      "source_blob": "cdfe12d200206e4f41f5fc275143e323a9fd0d97",
+      "source_record_sha256": "243e03b0a66a37209ce9afed52ae1aeed44dd9b47942ef5757df850cb98925f2",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "d31ccf3a9c9653f404c6e9c172a6abf35f0ccfb0",
+      "indexed_from": 1,
+      "indexed_to": 14,
+      "reader_sha256": "12f11fb8b2b062cc67735c287076bd1adae92d8e9722cfb6b4550dbdd0730a4b",
+      "reader_length": 11923,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 2912,
+        "detected_from": 1,
+        "verse": 14,
+        "letters": 213,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22065727699530513,
+        "drop": 0.7793427230046949,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b629b00aa8df39013d90f0aa669576849a79124732b0b10c2d6378b0cbb64717"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JER.44.15-19:24:1828958:11608",
+      "chapter": 44,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/44.json",
+      "source_blob": "cdfe12d200206e4f41f5fc275143e323a9fd0d97",
+      "source_record_sha256": "18c26afa2bdca5d8b5333b3df5ec0d9cfd69aad3850082cd9d04aa112e7b7a31",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "d31ccf3a9c9653f404c6e9c172a6abf35f0ccfb0",
+      "indexed_from": 15,
+      "indexed_to": 19,
+      "reader_sha256": "c5a6df6e6cbc743a6070adf804ba498d2c2689001c763576d4b94ef53b669f08",
+      "reader_length": 9272,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 43,
+        "end": 1109,
+        "detected_from": 15,
+        "verse": 19,
+        "letters": 146,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21232876712328763,
+        "drop": 0.7876712328767124,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ee59dcadf9475ac4077c44c6b6938bdd4d4318979a9398dcbbdc8dd8fe61a5ea"
+      },
+      "headings": [
+        "The People's Insolent Reply. ( b. c. 587.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 36,
+          "text": "The People's Insolent Reply. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.44.20-30:24:1840566:13415",
+      "chapter": 44,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/44.json",
+      "source_blob": "cdfe12d200206e4f41f5fc275143e323a9fd0d97",
+      "source_record_sha256": "590e7c7df8a6ed68eab350e4efd7797ed1b6d5df5954bb15597641298a2cb611",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "d31ccf3a9c9653f404c6e9c172a6abf35f0ccfb0",
+      "indexed_from": 20,
+      "indexed_to": 30,
+      "reader_sha256": "8d299f472c7e0463f814b3951b49d838a0c2cc2117ca9c848f3aad7fcccb08c2",
+      "reader_length": 10294,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 49,
+        "end": 2544,
+        "detected_from": 20,
+        "verse": 30,
+        "letters": 207,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14009661835748788,
+        "drop": 0.8599033816425121,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a45998b9622bde36c9378f2899cb14fa6ede5c2787269d2966b61bdda753e9a9"
+      },
+      "headings": [
+        "Jeremiah's Continued Remonstrance. ( b. c. 587.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 42,
+          "text": "Jeremiah's Continued Remonstrance. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.45.1-5:24:1855266:8914",
+      "chapter": 45,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/45.json",
+      "source_blob": "8dc87bdc10200825c2756ea07c96deb506afb736",
+      "source_record_sha256": "cbd97409ce9597662c4fcaae0c2d90098ebda1716839bd6be39115413a51f658",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "767cc45502304e30f8ed552fe675981d124fec90",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "48f3de2e9df00143a19051e447eb7014a5104e4a4007374e39979b8c939d6159",
+      "reader_length": 7468,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 778,
+        "detected_from": 1,
+        "verse": 5,
+        "letters": 155,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.12903225806451613,
+        "drop": 0.8709677419354839,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c471ba362f8102d0e7f0183edff2944dd9b673586f40b68742234cc8a1872639"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JER.46.1-12:24:1865438:12013",
+      "chapter": 46,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/46.json",
+      "source_blob": "7535c79546b69c319600ba86a8816773d2538e05",
+      "source_record_sha256": "b492592440f68b85e21f66f1879bbd42a00f60d70a7cbeebf444c95053b511d1",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "75c15a301c6478e9197250e38039216e10a6c8b8",
+      "indexed_from": 1,
+      "indexed_to": 12,
+      "reader_sha256": "a4f4dc95f9969ccb2d6ca299003825ad0ba944f38c64506978cb1c4ba1c79bfb",
+      "reader_length": 9034,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1667,
+        "detected_from": 1,
+        "verse": 11,
+        "letters": 103,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16504854368932043,
+        "drop": 0.8349514563106796,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c28b9dd6894eb9f5d9253ae8c52a79ff2e51ce476e3ea48359c67a5046dbe776"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JER.46.13-28:24:1877451:19363",
+      "chapter": 46,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/46.json",
+      "source_blob": "7535c79546b69c319600ba86a8816773d2538e05",
+      "source_record_sha256": "24909f1b30339bd9192bc2a479692668ed2339b1eedd4090d3e76c9322b4d048",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "75c15a301c6478e9197250e38039216e10a6c8b8",
+      "indexed_from": 13,
+      "indexed_to": 28,
+      "reader_sha256": "0a5fdc6f39dbd6a3aa24c68e86732b04c7e35ba843f375012818f9e42072a547",
+      "reader_length": 15136,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 37,
+        "end": 2801,
+        "detected_from": 12,
+        "verse": 28,
+        "letters": 197,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19289340101522845,
+        "drop": 0.8071065989847716,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "0bbf06e54e0114efbb7c49adbcc51411480771c7656e8e931a496568e83ea962"
+      },
+      "headings": [
+        "The Judgment of Egypt. ( b. c. 608.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "The Judgment of Egypt. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.47.1-7:24:1897612:9548",
+      "chapter": 47,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/47.json",
+      "source_blob": "61df8d238e1106662b4cced29e8cc8efded99976",
+      "source_record_sha256": "c0e2a624f4527a565a131d273bc94043a0e8ad7affd703f8a2d1da26d6eb0c20",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "4e8ddb05df84ce5baaf15adf5c35dabf575ed196",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "6d80be2e57ab3af36181549ff5f1b444c84e53667f5a71f08c14babfb12357b6",
+      "reader_length": 7782,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1168,
+        "detected_from": 1,
+        "verse": 7,
+        "letters": 104,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16346153846153844,
+        "drop": 0.8365384615384616,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "571310b12cffaba3433c8592fdd3d187e54b7974bd449728c9f103d4c6fad4b2"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JER.48.1-13:24:1910091:13923",
+      "chapter": 48,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/48.json",
+      "source_blob": "c820680d2987d0d9768ed5cf8c9dc641160d41b7",
+      "source_record_sha256": "08865b6ac7783b74f8ea0d365d2fbaf0c5e35ba05108f8f68ee18e0e1aba6861",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "7e8c1845cf66bdb87b0c04e01527ebc4e9e38e64",
+      "indexed_from": 1,
+      "indexed_to": 13,
+      "reader_sha256": "28253ab3fb43a65e8ba3b82c9bbc36aadf7302dc53ec060052a2b8a2b88f25f6",
+      "reader_length": 10645,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1819,
+        "detected_from": 1,
+        "verse": 13,
+        "letters": 81,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14814814814814814,
+        "drop": 0.8518518518518519,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "358bda47dde126ac4e21ae4865ac359d4c5a052c21f4457fc7f67b7ef15aad70"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JER.48.14-47:24:1924014:29125",
+      "chapter": 48,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/48.json",
+      "source_blob": "c820680d2987d0d9768ed5cf8c9dc641160d41b7",
+      "source_record_sha256": "1e870756beb5c0e6786a7359405bbe4b5faa8358444575c5fcbb82b53f2b5071",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "7e8c1845cf66bdb87b0c04e01527ebc4e9e38e64",
+      "indexed_from": 14,
+      "indexed_to": 47,
+      "reader_sha256": "24acbe9f95f8b3f38ef42b9078938ac7d55f858798bbb8a477cd3d856f61ae25",
+      "reader_length": 21771,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 4560,
+        "detected_from": 14,
+        "verse": 47,
+        "letters": 89,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1797752808988764,
+        "drop": 0.8202247191011236,
+        "prefix": 0.9938650306748467,
+        "reconstruction_ok": true,
+        "slice_sha256": "23671630c1038f50b15e5cbdb18c3c75ab5f4133a1b8746993113def5a9a541f"
+      },
+      "headings": [
+        "The Judgment of Moab. ( b. c. 605.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "The Judgment of Moab. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.49.1-6:24:1954058:9302",
+      "chapter": 49,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/49.json",
+      "source_blob": "c6ecf4997cc8cf35b385b91550fc6d25b73a8208",
+      "source_record_sha256": "b0c4ef64ced5609d5d5511d3bc71162b5052b6a67da8823c452cf9b29a53f6f4",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "0329e553fb5aa1ad633823e198e90732b4ffa709",
+      "indexed_from": 1,
+      "indexed_to": 6,
+      "reader_sha256": "e63010f694996f516178c7b614334e36a687b037ee79648e74ac12756b54a346",
+      "reader_length": 7343,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1098,
+        "detected_from": 1,
+        "verse": 6,
+        "letters": 71,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22535211267605637,
+        "drop": 0.7746478873239436,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a7d726415f4505adc635ff8169bdc8afa746d51b57bbd55c23af86926bd30f3a"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JER.49.7-22:24:1963360:17756",
+      "chapter": 49,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/49.json",
+      "source_blob": "c6ecf4997cc8cf35b385b91550fc6d25b73a8208",
+      "source_record_sha256": "8d8fd9f56f7bc8d5291fce286475d4291477ddc0fc3187da1c1d0d4b48f53b4f",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "0329e553fb5aa1ad633823e198e90732b4ffa709",
+      "indexed_from": 7,
+      "indexed_to": 22,
+      "reader_sha256": "8143ad3f78f459f4d91fa80a5deeab2cdaa2bfc12d75b11269fbaac20ef6e52e",
+      "reader_length": 13650,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 2791,
+        "detected_from": 7,
+        "verse": 22,
+        "letters": 137,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1897810218978102,
+        "drop": 0.8102189781021898,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "3c732f161ed65c156312b8f3460e662b0c48affc1ace84ed260c37b50684663f"
+      },
+      "headings": [
+        "The Judgment of Edom. ( b. c. 595.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "The Judgment of Edom. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.49.23-27:24:1981116:5035",
+      "chapter": 49,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/49.json",
+      "source_blob": "c6ecf4997cc8cf35b385b91550fc6d25b73a8208",
+      "source_record_sha256": "8df99ba0590d697be0338bd64b484a26b412b2261d325c37c05085cbe5c1b7fc",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "0329e553fb5aa1ad633823e198e90732b4ffa709",
+      "indexed_from": 23,
+      "indexed_to": 27,
+      "reader_sha256": "afac398576744edd3ba337053c88e71f4831b0a796c1755ea3242058cb73b416",
+      "reader_length": 3657,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 639,
+        "detected_from": 23,
+        "verse": 27,
+        "letters": 75,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16000000000000003,
+        "drop": 0.84,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2ab7876adb2e50a1756619370bd39c53327790c6ed126d6959103cb07be38f42"
+      },
+      "headings": [
+        "The Judgment of Damascus. ( b. c. 595.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "The Judgment of Damascus. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.49.28-33:24:1986151:9245",
+      "chapter": 49,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/49.json",
+      "source_blob": "c6ecf4997cc8cf35b385b91550fc6d25b73a8208",
+      "source_record_sha256": "772b9bfde1aa030168bfceed12c3f28bd4e4d01f863c709a5b3c19e3e50f763f",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "0329e553fb5aa1ad633823e198e90732b4ffa709",
+      "indexed_from": 28,
+      "indexed_to": 33,
+      "reader_sha256": "3d980839938cb4236f5bf6cf4d3a2d7fc8dee337d68fcbf3d9e28571a8d2e644",
+      "reader_length": 7067,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 37,
+        "end": 1117,
+        "detected_from": 28,
+        "verse": 33,
+        "letters": 103,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21359223300970875,
+        "drop": 0.7864077669902912,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "438cbd337f1a143aeb961d608718ea5f181d8ec74c9e3dcd5df90e118d24aff1"
+      },
+      "headings": [
+        "The Judgment of Kedar. ( b. c. 595.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "The Judgment of Kedar. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.49.34-39:24:1995396:6030",
+      "chapter": 49,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/49.json",
+      "source_blob": "c6ecf4997cc8cf35b385b91550fc6d25b73a8208",
+      "source_record_sha256": "770cc5cdd9eee7578c6337048925cbe825cc9c1f31714f9b07a63440ff087280",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "0329e553fb5aa1ad633823e198e90732b4ffa709",
+      "indexed_from": 34,
+      "indexed_to": 39,
+      "reader_sha256": "d78d02e9dda843e0ff6b35ac77120d45a4035ae1c60dc30f42e60b2f08248a42",
+      "reader_length": 4538,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 927,
+        "detected_from": 34,
+        "verse": 39,
+        "letters": 84,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16666666666666663,
+        "drop": 0.8333333333333334,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "3def21bdd327359825b166ebf39f5eff70e9820b05c5ccc552f66c607ac8dddb"
+      },
+      "headings": [
+        "The Judgment of Elam. ( b. c. 595.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "The Judgment of Elam. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.50.1-8:24:2004334:12233",
+      "chapter": 50,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/50.json",
+      "source_blob": "96b0da91b8e3c86e2ca25a20ed2f13305009b01c",
+      "source_record_sha256": "f271a2e955f7c6e0a383bd833b27aae65ff0b38fcd406a3a7fcafdcf338b79e4",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "4a90bb857b70c32a540e4c956f7b30b91629af75",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "9bcb7947e01a0a81aa02b28967485bfd8f045bba2b6c5064415b856bbcc3a2ff",
+      "reader_length": 9768,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1409,
+        "detected_from": 1,
+        "verse": 8,
+        "letters": 96,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22916666666666663,
+        "drop": 0.7708333333333334,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b061092d941f07118b7bb672468eafa316ec4399e5380968a54834ccfa93e13f"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JER.50.9-20:24:2016567:15592",
+      "chapter": 50,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/50.json",
+      "source_blob": "96b0da91b8e3c86e2ca25a20ed2f13305009b01c",
+      "source_record_sha256": "dc269e7da91b7721b95dec2fafdee8253cd69c1349db07337fd996dba9817e3b",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "4a90bb857b70c32a540e4c956f7b30b91629af75",
+      "indexed_from": 9,
+      "indexed_to": 20,
+      "reader_sha256": "0caacf6585cfe9f0f25089fc11d972820b45d76b87eaeccb7bdb39d7eea98154",
+      "reader_length": 12211,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 2170,
+        "detected_from": 9,
+        "verse": 20,
+        "letters": 159,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16352201257861632,
+        "drop": 0.8364779874213837,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "81e45fe70f53d7eb2ff7d63f235ce85290277948251f8b1b264165dd2223f88a"
+      },
+      "headings": [
+        "The Judgment of Babylon. ( b. c. 595.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "The Judgment of Babylon. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.50.21-32:24:2032159:11187",
+      "chapter": 50,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/50.json",
+      "source_blob": "96b0da91b8e3c86e2ca25a20ed2f13305009b01c",
+      "source_record_sha256": "aa4fd9ed82e39781ce717c74ff699946c2f94ac9db4641648b95cf019641f606",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "4a90bb857b70c32a540e4c956f7b30b91629af75",
+      "indexed_from": 21,
+      "indexed_to": 32,
+      "reader_sha256": "fc5ace505a833323ef0c6d06556a0c9e2a373b4ec99c972b37c101a2199b5d64",
+      "reader_length": 8277,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 1886,
+        "detected_from": 21,
+        "verse": 32,
+        "letters": 118,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17796610169491522,
+        "drop": 0.8220338983050848,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "593995e62563db834199ce93aaf097cfa220291152a74bf43cceea3cf9b6af1c"
+      },
+      "headings": [
+        "The Judgment of Babylon. ( b. c. 595.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "The Judgment of Babylon. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.50.33-46:24:2043346:15374",
+      "chapter": 50,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/50.json",
+      "source_blob": "96b0da91b8e3c86e2ca25a20ed2f13305009b01c",
+      "source_record_sha256": "743087391fe6d97aa4ab7813cbed8352775ff7371e5f57a20dd672cb9fbea93c",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "4a90bb857b70c32a540e4c956f7b30b91629af75",
+      "indexed_from": 33,
+      "indexed_to": 46,
+      "reader_sha256": "088a572a20addff982385a391de414f724b663afe7bf89ab3daa630d8c06b9b4",
+      "reader_length": 11407,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 2578,
+        "detected_from": 33,
+        "verse": 46,
+        "letters": 76,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1842105263157895,
+        "drop": 0.8157894736842105,
+        "prefix": 0.9926470588235294,
+        "reconstruction_ok": true,
+        "slice_sha256": "c6970255e185428ffd1f8a75ba0c2a835c08b8df41c7f351173d77081220b6c4"
+      },
+      "headings": [
+        "The Judgment of Babylon. ( b. c. 595.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "The Judgment of Babylon. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.51.1-58:24:2059685:52532",
+      "chapter": 51,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/51.json",
+      "source_blob": "efcd17301f56d0b0c97878f90d8ed3ca20390008",
+      "source_record_sha256": "3b27f0144d2bdedadec7a8e0fad714eede98dcc08ef6db416e708a8d70934ac5",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "6bd67bf06890a9785c0cadd7c2ee10d8c062c3b7",
+      "indexed_from": 1,
+      "indexed_to": 58,
+      "reader_sha256": "d936144662f6df919f81a416ace7c04326cc67e0aa0949775f5b7dece8169a8f",
+      "reader_length": 40695,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 9109,
+        "detected_from": 1,
+        "verse": 58,
+        "letters": 168,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2321428571428571,
+        "drop": 0.7678571428571429,
+        "prefix": 0.9894736842105263,
+        "reconstruction_ok": true,
+        "slice_sha256": "82cd86d83814fc5140fbf551b6437aeba6da4774fea39b88137fceb4b01ecd5e"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JER.51.59-64:24:2112217:7886",
+      "chapter": 51,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/51.json",
+      "source_blob": "efcd17301f56d0b0c97878f90d8ed3ca20390008",
+      "source_record_sha256": "c23e48c25b8e20ad03dac77fd9dceca0b1df18f3b12c27789311f4af0644ebe9",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "6bd67bf06890a9785c0cadd7c2ee10d8c062c3b7",
+      "indexed_from": 59,
+      "indexed_to": 64,
+      "reader_sha256": "59e790b237af6d4b30ef095f2b1fc78b8cd91fc82568505e6c5c36cf417e4ffa",
+      "reader_length": 6280,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 47,
+        "end": 1005,
+        "detected_from": 59,
+        "verse": 64,
+        "letters": 129,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17829457364341084,
+        "drop": 0.8217054263565892,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "99509de50b01f744976303b96bdec4c9817e03a9477e5046ef0eacc8d01f24c0"
+      },
+      "headings": [
+        "The Prophecy Sent to the People. ( b. c. 595.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 40,
+          "text": "The Prophecy Sent to the People. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.52.1-11:24:2122399:9228",
+      "chapter": 52,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/52.json",
+      "source_blob": "9ca76f23043731772e51179cf26486a3e87265fc",
+      "source_record_sha256": "fda5979099e7dd9ea3fc53601a8a6eb4cdb758ebaa02ad237cd431a952d7a239",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "9b602b34585597f96854eba6de6cde5b8adc2d74",
+      "indexed_from": 1,
+      "indexed_to": 11,
+      "reader_sha256": "2ad35bf4752d2f806d51374046f248c9dd2d22f729068c914b09a96ad2244c44",
+      "reader_length": 7240,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1746,
+        "detected_from": 1,
+        "verse": 11,
+        "letters": 123,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2032520325203252,
+        "drop": 0.7967479674796748,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "cc21f51f2888b705cca874550570d258363e7c1ea8d67bcb910f20a7499bfa54"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JER.52.12-23:24:2131627:8248",
+      "chapter": 52,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/52.json",
+      "source_blob": "9ca76f23043731772e51179cf26486a3e87265fc",
+      "source_record_sha256": "e0ef9a39444179bae0fdbfd702105e32271d4118ba74389bba9c620f22b956dd",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "9b602b34585597f96854eba6de6cde5b8adc2d74",
+      "indexed_from": 12,
+      "indexed_to": 23,
+      "reader_sha256": "95d80e4b8349ad6aee374306e99917cef59a80f853ae06b221d8391da8bef2ca",
+      "reader_length": 6048,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 2219,
+        "detected_from": 12,
+        "verse": 23,
+        "letters": 101,
+        "full_verse": true,
+        "score": 0.9900990099009901,
+        "after": 0.2376237623762376,
+        "drop": 0.7524752475247525,
+        "prefix": 0.9900990099009901,
+        "reconstruction_ok": true,
+        "slice_sha256": "edbb2ae24016752fbc1c7935aa16b3c018a41cc037dacf287f6269ee85c27cfd"
+      },
+      "headings": [
+        "The Babylonish Captivity. ( b. c. 588.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "The Babylonish Captivity. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.52.24-30:24:2139875:6042",
+      "chapter": 52,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/52.json",
+      "source_blob": "9ca76f23043731772e51179cf26486a3e87265fc",
+      "source_record_sha256": "06d656d860d2937fff03330d40d509c701f011a2e3bf5cb37038972d8b51d567",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "9b602b34585597f96854eba6de6cde5b8adc2d74",
+      "indexed_from": 24,
+      "indexed_to": 30,
+      "reader_sha256": "0c24e1e1e64c4a8252db120c0f946fe99670214bfb1244c2c6f0f5412130a35b",
+      "reader_length": 4950,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 1219,
+        "detected_from": 24,
+        "verse": 30,
+        "letters": 173,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18497109826589597,
+        "drop": 0.815028901734104,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "975cbfaf519481638156b92749e55a230724bc9b7dd2c2aa7cebb392b691eed2"
+      },
+      "headings": [
+        "The Babylonish Captivity. ( b. c. 588.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "The Babylonish Captivity. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JER.52.31-34:24:2145917:5289",
+      "chapter": 52,
+      "source_path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/52.json",
+      "source_blob": "9ca76f23043731772e51179cf26486a3e87265fc",
+      "source_record_sha256": "45f8a82d957a469f37800ac3296824daa524046a32c1e7c2661a78d14c9a49d6",
+      "projection_blob": "b51c557ab3c76f03a3c8ab0a999d230cf228c651",
+      "reference_blob": "9b602b34585597f96854eba6de6cde5b8adc2d74",
+      "indexed_from": 31,
+      "indexed_to": 34,
+      "reader_sha256": "04f22ffe1efb95ff5d36d8a82e7cb76708fc7397887e4e1b0e3cc89d8e804fb9",
+      "reader_length": 4478,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 52,
+        "end": 742,
+        "detected_from": 31,
+        "verse": 34,
+        "letters": 117,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16239316239316237,
+        "drop": 0.8376068376068376,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "359a1a2498896d3512a12c944965e716ad987de682d3e5de0a78b679a7c41e71"
+      },
+      "headings": [
+        "Jehoiachin Favoured by Evil-merodach. ( b. c. 588.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 45,
+          "text": "Jehoiachin Favoured by Evil-merodach. ( b. c."
+        }
+      ]
+    }
+  ]
+}

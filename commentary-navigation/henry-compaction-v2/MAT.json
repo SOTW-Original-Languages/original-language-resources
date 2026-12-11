@@ -1,0 +1,4661 @@
+{
+  "schema_version": "1.0.0",
+  "book": "MAT",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "reference_commit": "bba00aeebafa96b9c02d2c8ddeb92c231ddec8e4",
+  "algorithm": "curve-35-v1",
+  "offsets": "UTF-16, end exclusive, trimmed projected reader text",
+  "rows": [
+    {
+      "id": "sword:mhc:MAT.1.1-17:1:229:68983",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/1.json",
+      "source_blob": "127ab25ea23c9c9a28ccb4f411d1ea16f35aca1c",
+      "source_record_sha256": "553a04124de5d2fa830944cfc6bd2d067ba6d956905b08e93c338a8c4739d7c8",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "af57a5a38ba18ffb2abaacadddaf531f0fc39322",
+      "indexed_from": 1,
+      "indexed_to": 17,
+      "reader_sha256": "adbe38a74edc5a29265aeb436f1ebb18312428786ea709f6c561696b60fe5278",
+      "reader_length": 14789,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1589,
+        "detected_from": 1,
+        "verse": 17,
+        "letters": 189,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2063492063492064,
+        "drop": 0.7936507936507936,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "4900efd856226d40fe2aab1b74ce5cc8806fb5d61c9c70bf3cb5391c07a1e8f0"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:MAT.1.18-25:1:69212:30472",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/1.json",
+      "source_blob": "127ab25ea23c9c9a28ccb4f411d1ea16f35aca1c",
+      "source_record_sha256": "9d3b689c93bfe4aede36019109f0b287f690e77ef43eefb9e14ad66fea78d27e",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "af57a5a38ba18ffb2abaacadddaf531f0fc39322",
+      "indexed_from": 18,
+      "indexed_to": 25,
+      "reader_sha256": "9018010e663eac2ce141c471933fc1ff57fe93c66470f3b87d268b63be2e5300",
+      "reader_length": 23081,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 21,
+        "end": 1136,
+        "detected_from": 18,
+        "verse": 25,
+        "letters": 73,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.136986301369863,
+        "drop": 0.863013698630137,
+        "prefix": 0.9897959183673469,
+        "reconstruction_ok": true,
+        "slice_sha256": "c154d495e3d9284303bb53b4edd0d0244088ee75831c326b661789d31e71087e"
+      },
+      "headings": [
+        "The Birth of Christ."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 20,
+          "text": "The Birth of Christ."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.2.1-8:1:100718:22981",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/2.json",
+      "source_blob": "9ff4ac754075274b0c5d07ece665281baaf883d4",
+      "source_record_sha256": "7856a32f19c8d0a262e9f38e06c7e50863a42e9db9cbbe3fa293d671bdfc5ef5",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "558ac12b3cc4a28e839d5a5895eedb5cb72340e2",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "aeb6b97c0740e10fed312508fbe7e03af22c9a645fb5f02d278b027d77d3fb23",
+      "reader_length": 18015,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1018,
+        "detected_from": 1,
+        "verse": 8,
+        "letters": 134,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17164179104477617,
+        "drop": 0.8283582089552238,
+        "prefix": 0.9850746268656716,
+        "reconstruction_ok": true,
+        "slice_sha256": "669dcb4ce20f74592a7f939e16b9b146dd1d1a248201b94f3f8a2cd530a2a9e0"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:MAT.2.9-12:1:123699:12506",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/2.json",
+      "source_blob": "9ff4ac754075274b0c5d07ece665281baaf883d4",
+      "source_record_sha256": "9b674cbdb3f248ee8187e0229d7f28910330c50fb86cb9bde0d1a8906b312098",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "558ac12b3cc4a28e839d5a5895eedb5cb72340e2",
+      "indexed_from": 9,
+      "indexed_to": 12,
+      "reader_sha256": "1726dbc851c26776c83c34b67db449cd2c4bbb9b30d5f8c8da5e4f6b3295ccee",
+      "reader_length": 10147,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 29,
+        "end": 622,
+        "detected_from": 9,
+        "verse": 12,
+        "letters": 98,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.173469387755102,
+        "drop": 0.826530612244898,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "da6c8fa2f7664e40fa90088048bd62783e23de97f0d851caf8934e9679b5a146"
+      },
+      "headings": [
+        "The Wise Men Worship Christ."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "The Wise Men Worship Christ."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.2.13-15:1:136205:12425",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/2.json",
+      "source_blob": "9ff4ac754075274b0c5d07ece665281baaf883d4",
+      "source_record_sha256": "a193442e0334ece086bf843e7d7cadf3005609a2866b9ae8722c2bc9d7df31c2",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "558ac12b3cc4a28e839d5a5895eedb5cb72340e2",
+      "indexed_from": 13,
+      "indexed_to": 15,
+      "reader_sha256": "b32b5c5cf5648f17c2111dbdf6a869d56a3c6947aef1e5f260dadab6ead1862e",
+      "reader_length": 9929,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 23,
+        "end": 539,
+        "detected_from": 13,
+        "verse": 15,
+        "letters": 120,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20833333333333337,
+        "drop": 0.7916666666666666,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c7c8b3df1642852bb47e27c7b66c7037a9dbd30bfeacf641273921e6a03877ce"
+      },
+      "headings": [
+        "The Flight into Egypt."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 22,
+          "text": "The Flight into Egypt."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.2.16-18:1:148630:13220",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/2.json",
+      "source_blob": "9ff4ac754075274b0c5d07ece665281baaf883d4",
+      "source_record_sha256": "6a62d6f5a4dd06772e534f3eb64b2c71125189fdf2d750f56c9d108d0075ad8c",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "558ac12b3cc4a28e839d5a5895eedb5cb72340e2",
+      "indexed_from": 16,
+      "indexed_to": 18,
+      "reader_sha256": "6d9ad22d6ed9ef81b653620b94133d7171beb0225947849f9d6dfac119574b37",
+      "reader_length": 10947,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 31,
+        "end": 554,
+        "detected_from": 16,
+        "verse": 18,
+        "letters": 128,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2109375,
+        "drop": 0.7890625,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "0924d857f45f118079ad2a7d69a43ca1dab4afaa5be2209ef76651b90f955601"
+      },
+      "headings": [
+        "The Slaughter of the Children."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "The Slaughter of the Children."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.2.19-23:1:161850:11465",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/2.json",
+      "source_blob": "9ff4ac754075274b0c5d07ece665281baaf883d4",
+      "source_record_sha256": "c1c8e58ff1bf61f110b67bbee05b394ac9de23db3c49788383fcfff28979cd5f",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "558ac12b3cc4a28e839d5a5895eedb5cb72340e2",
+      "indexed_from": 19,
+      "indexed_to": 23,
+      "reader_sha256": "e04a00e914bc43387008c7008430db219d854bd1708e63cc3e605989492fca5d",
+      "reader_length": 9022,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 28,
+        "end": 717,
+        "detected_from": 19,
+        "verse": 23,
+        "letters": 111,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15315315315315314,
+        "drop": 0.8468468468468469,
+        "prefix": 0.9938650306748467,
+        "reconstruction_ok": true,
+        "slice_sha256": "94cb0176365ee765468e63462ca3c174e8da5cdf453624c9db572baae386c29f"
+      },
+      "headings": [
+        "Christ's Return from Egypt."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "Christ's Return from Egypt."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.3.1-6:1:175112:29891",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/3.json",
+      "source_blob": "8852e46d72c2b75a916a626a3426b1f60a1eb0db",
+      "source_record_sha256": "48259a186ceebd06c26b5d9e2fe5238447282949bcef246867ecf2376147e1fb",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "ddd8835d173144d42f81d69a707cdb61ba5c48dc",
+      "indexed_from": 1,
+      "indexed_to": 6,
+      "reader_sha256": "25afac4f457032602f0b0cc822fc6ea5364c8cb7b9923b6030f2d3c7ff2a0ec5",
+      "reader_length": 22553,
+      "status": "LATE_OPENING",
+      "range": null,
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:MAT.3.7-12:1:205003:22603",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/3.json",
+      "source_blob": "8852e46d72c2b75a916a626a3426b1f60a1eb0db",
+      "source_record_sha256": "4d7367efac87a88b2957966b0ca1976010210fefc8618e71532933dfd5c5c637",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "ddd8835d173144d42f81d69a707cdb61ba5c48dc",
+      "indexed_from": 7,
+      "indexed_to": 12,
+      "reader_sha256": "2a15a1c89d05e7767c8a684a4a88c489ed69ac2e6cc5a8a8db0fc69f6d166e5b",
+      "reader_length": 17814,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 35,
+        "end": 927,
+        "detected_from": 7,
+        "verse": 12,
+        "letters": 123,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19512195121951215,
+        "drop": 0.8048780487804879,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "80c138903b061b770a20af063954773f0f83e7a792e22af1a9cb6d4379113a68"
+      },
+      "headings": [
+        "The Preaching of John the Baptist."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "The Preaching of John the Baptist."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.3.13-17:1:227606:24567",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/3.json",
+      "source_blob": "8852e46d72c2b75a916a626a3426b1f60a1eb0db",
+      "source_record_sha256": "39a9281954d2ba23988ff1d2f9a0c2c43a68a2d81fcd233b32e66568c250e458",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "ddd8835d173144d42f81d69a707cdb61ba5c48dc",
+      "indexed_from": 13,
+      "indexed_to": 17,
+      "reader_sha256": "75fd4d457f7f09604783ce9be09abd361270121c2bd5a6428c670a1f8ac756ad",
+      "reader_length": 18152,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 22,
+        "end": 611,
+        "detected_from": 13,
+        "verse": 17,
+        "letters": 65,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16923076923076918,
+        "drop": 0.8307692307692308,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "efc80a10d1442d0cba4780e3bd05a39d12a78915143c8a487f2e8316bbf3136f"
+      },
+      "headings": [
+        "The Baptism of Jesus."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 21,
+          "text": "The Baptism of Jesus."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.4.1-11:1:253475:61675",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/4.json",
+      "source_blob": "f14fe9b3e5175806171a548756de999d9b79c3d3",
+      "source_record_sha256": "f4baf29a3edaaf171bd8c77648ac3c218975c5c3dd0c856ff21f8c5bcac89be7",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "bbe0424ebff1e8723904f7e8eab527e07e9db86e",
+      "indexed_from": 1,
+      "indexed_to": 11,
+      "reader_sha256": "d17265893bd997a94451e1d9b3363202bc53d4222bb202181790151dc6abc76a",
+      "reader_length": 49475,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1284,
+        "detected_from": 1,
+        "verse": 11,
+        "letters": 61,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14754098360655743,
+        "drop": 0.8524590163934426,
+        "prefix": 0.9904761904761905,
+        "reconstruction_ok": true,
+        "slice_sha256": "021dbc3443c5d9c35c82b7b0e12bd6ee52b03653b9c4dc91f1a662f9b9da3e30"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:MAT.4.12-17:1:315150:18551",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/4.json",
+      "source_blob": "f14fe9b3e5175806171a548756de999d9b79c3d3",
+      "source_record_sha256": "1aa1353e9b56e58b92e4146a170886d36876995c33cde86b6a287780b6f840a0",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "bbe0424ebff1e8723904f7e8eab527e07e9db86e",
+      "indexed_from": 12,
+      "indexed_to": 17,
+      "reader_sha256": "ab7a401d7532afe5888acc349babebcb9f704db6b3910ddf2fb44b27f99b2aff",
+      "reader_length": 14304,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 30,
+        "end": 665,
+        "detected_from": 12,
+        "verse": 17,
+        "letters": 73,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1917808219178082,
+        "drop": 0.8082191780821918,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "1ebf6e9d99c083b1a21460862f16ba9b51bf44ab6895bec063ccc2e1420853ae"
+      },
+      "headings": [
+        "Opening of Christ's Ministry."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "Opening of Christ's Ministry."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.4.18-22:1:333701:14954",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/4.json",
+      "source_blob": "f14fe9b3e5175806171a548756de999d9b79c3d3",
+      "source_record_sha256": "d62521fcf3ceb0faee340a9fd1d3eb6d709359d3a598a9978c54ea7d06426ad1",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "bbe0424ebff1e8723904f7e8eab527e07e9db86e",
+      "indexed_from": 18,
+      "indexed_to": 22,
+      "reader_sha256": "51624d1e039562575912bd47a1e68db89a7b2ff830b3a6c98b50d2290b4178ef",
+      "reader_length": 11977,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 45,
+        "end": 591,
+        "detected_from": 18,
+        "verse": 22,
+        "letters": 57,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19298245614035092,
+        "drop": 0.8070175438596491,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b4062a81a23a6cf1f84c0b049b58af09f4d88fa7a8938c77e488289b6a5a29e2"
+      },
+      "headings": [
+        "Christ Calls Peter, Andrew, James, and John."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 44,
+          "text": "Christ Calls Peter, Andrew, James, and John."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.4.23-25:1:348655:12631",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/4.json",
+      "source_blob": "f14fe9b3e5175806171a548756de999d9b79c3d3",
+      "source_record_sha256": "203fa5024b1a06d3821fa765281eac42f7e309e0f9e89b2df477b881fc8bcd97",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "bbe0424ebff1e8723904f7e8eab527e07e9db86e",
+      "indexed_from": 23,
+      "indexed_to": 25,
+      "reader_sha256": "fa1fdedde4849bd373e9f6665757f0cd92523a72d15632107e244a4cac08a40d",
+      "reader_length": 9398,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 59,
+        "end": 653,
+        "detected_from": 23,
+        "verse": 25,
+        "letters": 117,
+        "full_verse": true,
+        "score": 0.9914529914529915,
+        "after": 0.17948717948717952,
+        "drop": 0.811965811965812,
+        "prefix": 0.9914529914529915,
+        "reconstruction_ok": true,
+        "slice_sha256": "555e3b77e38901be1cc009d041206ca575f6dbc99f08e393f3affece3b66bc8a"
+      },
+      "headings": [
+        "Christ Preaches in Galilee; Miracles of Christ in Galilee."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 58,
+          "text": "Christ Preaches in Galilee; Miracles of Christ in Galilee."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.5.1-2:1:363988:10353",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/5.json",
+      "source_blob": "070492ce43526099dab5f79514c5a43dd460e8f8",
+      "source_record_sha256": "eb945ada3c141bf71d1e5a5a80cb19c526c5ddbb2b150012f4e3c035cdaeb373",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "e6a01a55e7ce9a6eb49288e3fba80339c6162fcf",
+      "indexed_from": 1,
+      "indexed_to": 2,
+      "reader_sha256": "824833417745484add340f3a96e48fd0cfb8ccfb132d517892f919599c526b4b",
+      "reader_length": 7053,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 159,
+        "detected_from": 1,
+        "verse": 2,
+        "letters": 38,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1842105263157895,
+        "drop": 0.8157894736842105,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f71409e0ac2ff85d89e04ef43b1de1c80ab87c1a122f062ce206aa95e7e70aa2"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:MAT.5.3-12:1:374341:46870",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/5.json",
+      "source_blob": "070492ce43526099dab5f79514c5a43dd460e8f8",
+      "source_record_sha256": "de64a6794b787aec68fbadcb08d00f889438ecbfb904aed47a42980bde2dd44f",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "e6a01a55e7ce9a6eb49288e3fba80339c6162fcf",
+      "indexed_from": 3,
+      "indexed_to": 12,
+      "reader_sha256": "5ff8f606f7ff2cd8084d1eeb77f4dce7632bf6d8e97a3745e27fe7c7f91d8e8c",
+      "reader_length": 34764,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 25,
+        "end": 863,
+        "detected_from": 3,
+        "verse": 12,
+        "letters": 101,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2178217821782178,
+        "drop": 0.7821782178217822,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "4268fd2e0950b083d3f0bbcbd7b80f73bc8f21ebd637557fc77cf30307eed668"
+      },
+      "headings": [
+        "The Sermon on the Mount."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 24,
+          "text": "The Sermon on the Mount."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.5.13-16:1:421211:14734",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/5.json",
+      "source_blob": "070492ce43526099dab5f79514c5a43dd460e8f8",
+      "source_record_sha256": "383c14944f5d50685d3cccd96f0748bec2d88cd9a741c64b6e3ff84272475fd1",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "e6a01a55e7ce9a6eb49288e3fba80339c6162fcf",
+      "indexed_from": 13,
+      "indexed_to": 16,
+      "reader_sha256": "7d303b4d697d8b53ade167f3bf376531ed136bb50b24719adba0116f77492cad",
+      "reader_length": 11165,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 25,
+        "end": 550,
+        "detected_from": 13,
+        "verse": 16,
+        "letters": 90,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1777777777777778,
+        "drop": 0.8222222222222222,
+        "prefix": 0.9821428571428571,
+        "reconstruction_ok": true,
+        "slice_sha256": "5152677ecf2ed9b45ce74aeee2d2a1a3633a764cffa21e0c23d5801ae23cbd10"
+      },
+      "headings": [
+        "The Sermon on the Mount."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 24,
+          "text": "The Sermon on the Mount."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.5.17-20:1:435945:13678",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/5.json",
+      "source_blob": "070492ce43526099dab5f79514c5a43dd460e8f8",
+      "source_record_sha256": "8538d6e517711413ea450a7e21f976a755519c3105f2b34f30926bc2a70a2e44",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "e6a01a55e7ce9a6eb49288e3fba80339c6162fcf",
+      "indexed_from": 17,
+      "indexed_to": 20,
+      "reader_sha256": "6719e43b081a06514450f0cc3b2ef7d9c2c5c959f2d58e53490f2b3e602ace60",
+      "reader_length": 11387,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 25,
+        "end": 682,
+        "detected_from": 17,
+        "verse": 20,
+        "letters": 134,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.23134328358208955,
+        "drop": 0.7686567164179104,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a90ed14e6fee53dac381ede31b4308b4aca4d4791899bf1c29823a2bcd392463"
+      },
+      "headings": [
+        "The Sermon on the Mount."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 24,
+          "text": "The Sermon on the Mount."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.5.21-26:1:449623:20543",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/5.json",
+      "source_blob": "070492ce43526099dab5f79514c5a43dd460e8f8",
+      "source_record_sha256": "57cdcabf4f5ad2a8137b1fd535aed4c17fb36f63b3004afd5b5a14bfc5ab59ac",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "e6a01a55e7ce9a6eb49288e3fba80339c6162fcf",
+      "indexed_from": 21,
+      "indexed_to": 26,
+      "reader_sha256": "054a2f77cc192d91e7ac9ee5f8c3eef83dc2ea4d197fe34d588f5df7283cece9",
+      "reader_length": 16549,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 25,
+        "end": 988,
+        "detected_from": 21,
+        "verse": 26,
+        "letters": 85,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18823529411764706,
+        "drop": 0.8117647058823529,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "46fff3195b8455898e9a918e299c5074e5de4d67cb0ac4d70df408b464f33d4a"
+      },
+      "headings": [
+        "The Sermon on the Mount."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 24,
+          "text": "The Sermon on the Mount."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.5.27-32:1:470166:13788",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/5.json",
+      "source_blob": "070492ce43526099dab5f79514c5a43dd460e8f8",
+      "source_record_sha256": "de3d5a8f43044a84e46d93428ff2d23d3ce0b342f26a540a10f55507ad23b13a",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "e6a01a55e7ce9a6eb49288e3fba80339c6162fcf",
+      "indexed_from": 27,
+      "indexed_to": 32,
+      "reader_sha256": "28590ce526582de70a4d2f45538f2434f74bcee86365f453203dffa15ff24dee",
+      "reader_length": 10855,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 25,
+        "end": 935,
+        "detected_from": 27,
+        "verse": 32,
+        "letters": 159,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15094339622641506,
+        "drop": 0.8490566037735849,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f394e3ef34a9392b169ea4301244d802d3793f4c02b5eb08cc00c91316f6c640"
+      },
+      "headings": [
+        "The Sermon on the Mount."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 24,
+          "text": "The Sermon on the Mount."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.5.33-37:1:483954:12056",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/5.json",
+      "source_blob": "070492ce43526099dab5f79514c5a43dd460e8f8",
+      "source_record_sha256": "d76e77db0b38bf4933306a5c59f6592b87cc832a52f89485730bbd8fb1f94793",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "e6a01a55e7ce9a6eb49288e3fba80339c6162fcf",
+      "indexed_from": 33,
+      "indexed_to": 37,
+      "reader_sha256": "22fd86bca27f936275b1a748ecdd7e7f722d4c4c2ef0f374aee1a2d0b37f2862",
+      "reader_length": 8854,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 25,
+        "end": 559,
+        "detected_from": 33,
+        "verse": 37,
+        "letters": 77,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16883116883116878,
+        "drop": 0.8311688311688312,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "539308639de489b3de967bdd1290dd9922843b046054057eec2dba632d8690d7"
+      },
+      "headings": [
+        "The Sermon on the Mount."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 24,
+          "text": "The Sermon on the Mount."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.5.38-42:1:496010:13241",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/5.json",
+      "source_blob": "070492ce43526099dab5f79514c5a43dd460e8f8",
+      "source_record_sha256": "14ba8b2b84be1af251719bc8b3b9b8ca020bd4d3d74206a301d72e28e95426b2",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "e6a01a55e7ce9a6eb49288e3fba80339c6162fcf",
+      "indexed_from": 38,
+      "indexed_to": 42,
+      "reader_sha256": "06e7948a379c60b776513abf8d2c75a088b5fc86c72e464d6c1fae5cd9b90ad2",
+      "reader_length": 10436,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 25,
+        "end": 494,
+        "detected_from": 38,
+        "verse": 42,
+        "letters": 69,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17391304347826086,
+        "drop": 0.8260869565217391,
+        "prefix": 0.9714285714285714,
+        "reconstruction_ok": true,
+        "slice_sha256": "13bff77d6b22069a3cc3a66209d27c7c28b721522828e53d817e83a67f9cac80"
+      },
+      "headings": [
+        "The Sermon on the Mount."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 24,
+          "text": "The Sermon on the Mount."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.5.43-48:1:509251:14053",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/5.json",
+      "source_blob": "070492ce43526099dab5f79514c5a43dd460e8f8",
+      "source_record_sha256": "6d593bccd56f48e78078d749ff484a53970be88698d1d412edb12e944227a04f",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "e6a01a55e7ce9a6eb49288e3fba80339c6162fcf",
+      "indexed_from": 43,
+      "indexed_to": 48,
+      "reader_sha256": "e37bc5c2503d7e0fb36b9331b15b2419c30ded50d76f9fbd8b0c3afd27b437bb",
+      "reader_length": 10784,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 25,
+        "end": 731,
+        "detected_from": 43,
+        "verse": 48,
+        "letters": 60,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18333333333333335,
+        "drop": 0.8166666666666667,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "5cf5477e47f68ee6ebb7d2766417ba88b7dfa730b089941b5256910c1eeb8d07"
+      },
+      "headings": [
+        "The Sermon on the Mount."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 24,
+          "text": "The Sermon on the Mount."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.6.1-4:1:525148:14083",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/6.json",
+      "source_blob": "76ac00aabee3acfd19a453553ad502386bc62d86",
+      "source_record_sha256": "a3b6c83ce953eebf854afc3fb431ad2e4dc87ce04a9a493e63637c36b1e855b4",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "66f583292a78e554b945051c412f8e8cec623c62",
+      "indexed_from": 1,
+      "indexed_to": 4,
+      "reader_sha256": "60d8387c314270b889e3b3841bcba0ca90299366c92aafd9bfce41057683604f",
+      "reader_length": 10160,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 536,
+        "detected_from": 1,
+        "verse": 4,
+        "letters": 84,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2142857142857143,
+        "drop": 0.7857142857142857,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ae49660582eae7a8a4f2223b0b15737d203b739ecbfdee5d401dcd3053c5db97"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:MAT.6.5-8:1:539231:19974",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/6.json",
+      "source_blob": "76ac00aabee3acfd19a453553ad502386bc62d86",
+      "source_record_sha256": "39a37cb397241b32181f5ff78d07de12ca3f29547171b519b07abec8b36b8fea",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "66f583292a78e554b945051c412f8e8cec623c62",
+      "indexed_from": 5,
+      "indexed_to": 8,
+      "reader_sha256": "9219671e4028ac7debef2fe72d3736e8781166cf023516e5b78e7c5333eb720b",
+      "reader_length": 14839,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 25,
+        "end": 682,
+        "detected_from": 5,
+        "verse": 8,
+        "letters": 84,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2142857142857143,
+        "drop": 0.7857142857142857,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b10b3193a75b99fc4e0d80d06e4651219236f3c7fdc074bc3c37cbfe8945ba6f"
+      },
+      "headings": [
+        "The Sermon on the Mount."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 24,
+          "text": "The Sermon on the Mount."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.6.9-15:1:559205:32623",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/6.json",
+      "source_blob": "76ac00aabee3acfd19a453553ad502386bc62d86",
+      "source_record_sha256": "08fe00118a91b644eb0626e755cc245f4a32c3881eaaf8bc3679bcb6c4b19659",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "66f583292a78e554b945051c412f8e8cec623c62",
+      "indexed_from": 9,
+      "indexed_to": 15,
+      "reader_sha256": "75a12d4381116cf6ce2545f769f24d3cdb4cbfde70c1b84eaddce7b14ff34c69",
+      "reader_length": 25910,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 25,
+        "end": 597,
+        "detected_from": 9,
+        "verse": 15,
+        "letters": 77,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22077922077922074,
+        "drop": 0.7792207792207793,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "241590e6bac61ff6e4eb6b5528c746ace5413b8eabed87d38f05fa43212d6523"
+      },
+      "headings": [
+        "The Sermon on the Mount."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 24,
+          "text": "The Sermon on the Mount."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.6.16-18:1:591828:7302",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/6.json",
+      "source_blob": "76ac00aabee3acfd19a453553ad502386bc62d86",
+      "source_record_sha256": "1a6adb0517d45e750fe6de0977961fca34fa86817ee1626a0c50a48df170aaee",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "66f583292a78e554b945051c412f8e8cec623c62",
+      "indexed_from": 16,
+      "indexed_to": 18,
+      "reader_sha256": "bec60a489b9a8cea393c45f53b50259cff408ddd94ff0e72149a9e3a1d45180a",
+      "reader_length": 5889,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 25,
+        "end": 435,
+        "detected_from": 16,
+        "verse": 18,
+        "letters": 112,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1875,
+        "drop": 0.8125,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a91e93d0378fc846767e19b1dbf05c3c2290bc6aeb0f3ec8e3c59f180e14799e"
+      },
+      "headings": [
+        "The Sermon on the Mount."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 24,
+          "text": "The Sermon on the Mount."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.6.19-24:1:599130:27094",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/6.json",
+      "source_blob": "76ac00aabee3acfd19a453553ad502386bc62d86",
+      "source_record_sha256": "4dd6657e762c0bfe3935088aa0a8115f8646d7ae98ae71c1a9dd7db84b7b287e",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "66f583292a78e554b945051c412f8e8cec623c62",
+      "indexed_from": 19,
+      "indexed_to": 24,
+      "reader_sha256": "68dda111b33f00b153ce78fe4778ca77d73376de58a580a24c9c4ec878526afd",
+      "reader_length": 19423,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 25,
+        "end": 792,
+        "detected_from": 19,
+        "verse": 24,
+        "letters": 130,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17692307692307696,
+        "drop": 0.823076923076923,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "5a0e0d6c5bd5bd4a39c7a3854f0eed16a0b58759f333b85f0e78eaf23558fccc"
+      },
+      "headings": [
+        "The Sermon on the Mount."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 24,
+          "text": "The Sermon on the Mount."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.6.25-34:1:626224:38982",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/6.json",
+      "source_blob": "76ac00aabee3acfd19a453553ad502386bc62d86",
+      "source_record_sha256": "50a4ef825d5bd26a3571d83c10ce0eb3eb62c43a8a43f1c5bd84ab8697539cc6",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "66f583292a78e554b945051c412f8e8cec623c62",
+      "indexed_from": 25,
+      "indexed_to": 34,
+      "reader_sha256": "81bf85f774ad3615b68f611cdacc45cb11897cdb29f7fd5e26b1d5d08118fade",
+      "reader_length": 30384,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 25,
+        "end": 1364,
+        "detected_from": 25,
+        "verse": 34,
+        "letters": 118,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22033898305084743,
+        "drop": 0.7796610169491526,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a8aa7d855b73d32f7b8d301527a7b6cf5ae725e1942ecdfeb425c4be5387a722"
+      },
+      "headings": [
+        "The Sermon on the Mount."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 24,
+          "text": "The Sermon on the Mount."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.7.1-6:1:666473:18434",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/7.json",
+      "source_blob": "06d56aa1ca4f470d53585ff20257d27129be36d1",
+      "source_record_sha256": "d4d981e0a0deb81c59a001ae61bef818824a666ae2587369848def41c159dd56",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "7388c2f2569a78d4dc49e556db7ed1d876d2d367",
+      "indexed_from": 1,
+      "indexed_to": 6,
+      "reader_sha256": "96060a2d51628fed9fe5d96b920200ac05da3d442ab23512c43549b57aeec9b6",
+      "reader_length": 14423,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 699,
+        "detected_from": 1,
+        "verse": 6,
+        "letters": 122,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19672131147540983,
+        "drop": 0.8032786885245902,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "5570595016e8f7a4459198609cea767e4e470bb5f3067d4d11718eddd4b67780"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:MAT.7.7-11:1:684907:15469",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/7.json",
+      "source_blob": "06d56aa1ca4f470d53585ff20257d27129be36d1",
+      "source_record_sha256": "c8e76d46798729e5debab076fb31eb11b12a2511d29af2849e51fdb3b821bb9e",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "7388c2f2569a78d4dc49e556db7ed1d876d2d367",
+      "indexed_from": 7,
+      "indexed_to": 11,
+      "reader_sha256": "17f999935cb6f26c968b112d0331ec8bfb289a9580a9cb2c85d35b88855957ed",
+      "reader_length": 11116,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 25,
+        "end": 538,
+        "detected_from": 7,
+        "verse": 11,
+        "letters": 126,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17460317460317465,
+        "drop": 0.8253968253968254,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "bcb2dfe72fa67c87175906cb21164791e9aa48821b32905b65e47e35da0dbdd1"
+      },
+      "headings": [
+        "The Sermon on the Mount."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 24,
+          "text": "The Sermon on the Mount."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.7.12-14:1:700376:15633",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/7.json",
+      "source_blob": "06d56aa1ca4f470d53585ff20257d27129be36d1",
+      "source_record_sha256": "49c938ba088f891babad93adf23c955c70bdc1db41e19f50e4543272e5171d78",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "7388c2f2569a78d4dc49e556db7ed1d876d2d367",
+      "indexed_from": 12,
+      "indexed_to": 14,
+      "reader_sha256": "649a7b3d7348936a0eb86d799c7153800f6dd95b36bc4010e056d2f1b718a709",
+      "reader_length": 12315,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 25,
+        "end": 414,
+        "detected_from": 12,
+        "verse": 14,
+        "letters": 82,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1707317073170732,
+        "drop": 0.8292682926829268,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b67a2663e1923a5de0a01b9f861dce973a0e9e3aedc16fd276f0dbc3be5f5041"
+      },
+      "headings": [
+        "The Sermon on the Mount."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 24,
+          "text": "The Sermon on the Mount."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.7.15-20:1:716009:14580",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/7.json",
+      "source_blob": "06d56aa1ca4f470d53585ff20257d27129be36d1",
+      "source_record_sha256": "2373a727b1ac7dced8f38c62970203652d8db11fce5fe5b0c6efa500b3e3da65",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "7388c2f2569a78d4dc49e556db7ed1d876d2d367",
+      "indexed_from": 15,
+      "indexed_to": 20,
+      "reader_sha256": "3aa8e330934ecc62153a2d59b409a94b2239224ea97d85891bee0bb7e9a564fe",
+      "reader_length": 10618,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 25,
+        "end": 557,
+        "detected_from": 15,
+        "verse": 20,
+        "letters": 37,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2702702702702703,
+        "drop": 0.7297297297297297,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "26bcf642381e2d8d3c44950b120a5570766d9b3a012a2d9d76d67ac3f4955832"
+      },
+      "headings": [
+        "The Sermon on the Mount."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 24,
+          "text": "The Sermon on the Mount."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.7.21-29:1:730589:29460",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/7.json",
+      "source_blob": "06d56aa1ca4f470d53585ff20257d27129be36d1",
+      "source_record_sha256": "0e48c5616b46563fca083c205296fcf4c15bfd8840fc7d42fd4438bdb8c7a976",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "7388c2f2569a78d4dc49e556db7ed1d876d2d367",
+      "indexed_from": 21,
+      "indexed_to": 29,
+      "reader_sha256": "c98c9febf75514c10e890eed554a362de8bf59c3202cebf262c2e55444bbbd14",
+      "reader_length": 22129,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 25,
+        "end": 1175,
+        "detected_from": 21,
+        "verse": 29,
+        "letters": 53,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2075471698113207,
+        "drop": 0.7924528301886793,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a86dcebd65d8289ae485a5a1a9da0763f1681fdb1f553b7cc5e2e2fda5b450f6"
+      },
+      "headings": [
+        "The Sermon on the Mount."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 24,
+          "text": "The Sermon on the Mount."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.8.1-4:1:761012:13818",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/8.json",
+      "source_blob": "65a0ca226406f556935acc793aad7f8035d0733b",
+      "source_record_sha256": "b3cd2031ec9d66c15e713a886ff3da0f69fde57fb887accfc3e455e7e261ddff",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "a2d2169228d36cdc4534861f3b4838e4325b2030",
+      "indexed_from": 1,
+      "indexed_to": 4,
+      "reader_sha256": "5a3b5234b0f43bc57da697f8336e6874b1d424b21a82f5bebfd327343047312e",
+      "reader_length": 11217,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 466,
+        "detected_from": 1,
+        "verse": 4,
+        "letters": 123,
+        "full_verse": true,
+        "score": 0.991869918699187,
+        "after": 0.2032520325203252,
+        "drop": 0.7886178861788617,
+        "prefix": 0.991869918699187,
+        "reconstruction_ok": true,
+        "slice_sha256": "058486cf8453e5192c48cd4a0dd1b38826afbd3f23d00b6e997aa238de5180c9"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:MAT.8.5-13:1:774830:33140",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/8.json",
+      "source_blob": "65a0ca226406f556935acc793aad7f8035d0733b",
+      "source_record_sha256": "4b5630a9542e8fd32e853f2fdb89df6699700ffad6e4cddfe5a8564b097e2b13",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "a2d2169228d36cdc4534861f3b4838e4325b2030",
+      "indexed_from": 5,
+      "indexed_to": 13,
+      "reader_sha256": "0a243c3666db074ca700ac0a767bf25d85c91f0ec31b14df9554d250f9361d47",
+      "reader_length": 25904,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 38,
+        "end": 1174,
+        "detected_from": 5,
+        "verse": 13,
+        "letters": 114,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1842105263157895,
+        "drop": 0.8157894736842105,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "fd7446712e857bcc7272448f47bb50a82cf5090e3ddf105f177189a36c7aeeef"
+      },
+      "headings": [
+        "Christ Heals the Centurion's Servant."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 37,
+          "text": "Christ Heals the Centurion's Servant."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.8.14-17:1:807970:8746",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/8.json",
+      "source_blob": "65a0ca226406f556935acc793aad7f8035d0733b",
+      "source_record_sha256": "6a811ada89e891be77de381e1ec7d76a9bdea4a970950108a1c2fddb697faff2",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "a2d2169228d36cdc4534861f3b4838e4325b2030",
+      "indexed_from": 14,
+      "indexed_to": 17,
+      "reader_sha256": "478a64d028970e0526d4d39dc2bfd358e2510b76b676c33921e8863f065120f6",
+      "reader_length": 7015,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 30,
+        "end": 516,
+        "detected_from": 14,
+        "verse": 17,
+        "letters": 105,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1523809523809524,
+        "drop": 0.8476190476190476,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "13f736f6d8a7c009f70b719e71a3617019443a730c671884a639598eb1edab0f"
+      },
+      "headings": [
+        "Peter's Wife's Mother Healed."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "Peter's Wife's Mother Healed."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.8.18-22:1:816716:15893",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/8.json",
+      "source_blob": "65a0ca226406f556935acc793aad7f8035d0733b",
+      "source_record_sha256": "021d0a4db5dc857fa69b352bed757c3fb0acbcb82116e7a00f958c4300c7b41d",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "a2d2169228d36cdc4534861f3b4838e4325b2030",
+      "indexed_from": 18,
+      "indexed_to": 22,
+      "reader_sha256": "e7486e923909c2e4c2f657dbf346a6004eab7213f893273c769800370a9c365f",
+      "reader_length": 12705,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 41,
+        "end": 551,
+        "detected_from": 18,
+        "verse": 22,
+        "letters": 53,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2075471698113207,
+        "drop": 0.7924528301886793,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "3dee7d66d172939a065f7c678f3c24cff8b9e9bfc6332af54b5fbbc0c36de9ba"
+      },
+      "headings": [
+        "Christ's Answer to a Scribe and Another."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 40,
+          "text": "Christ's Answer to a Scribe and Another."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.8.23-27:1:832609:12327",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/8.json",
+      "source_blob": "65a0ca226406f556935acc793aad7f8035d0733b",
+      "source_record_sha256": "fa7067ebd52d57f12b68ccbb05f9611d6f8bfdb7293030ffc8cc0312d0b2c5b6",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "a2d2169228d36cdc4534861f3b4838e4325b2030",
+      "indexed_from": 23,
+      "indexed_to": 27,
+      "reader_sha256": "4a6b0f557cbaebfd95d17f0a2428f5a8f7911454aed3e90c141b24b6c30e6a39",
+      "reader_length": 9546,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 22,
+        "end": 550,
+        "detected_from": 23,
+        "verse": 27,
+        "letters": 77,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22077922077922074,
+        "drop": 0.7792207792207793,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2e4bd18b257f72e7cbea09ccceb258d002c0250883db40dfaebfb1a64db75c77"
+      },
+      "headings": [
+        "Jesus Allays a Storm."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 21,
+          "text": "Jesus Allays a Storm."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.8.28-34:1:844936:21829",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/8.json",
+      "source_blob": "65a0ca226406f556935acc793aad7f8035d0733b",
+      "source_record_sha256": "f6fb044c04cf21e6e9129831e3519173098e087720196b7a64c02f46aa3f7b7e",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "a2d2169228d36cdc4534861f3b4838e4325b2030",
+      "indexed_from": 28,
+      "indexed_to": 34,
+      "reader_sha256": "520d4575bed6f8845d5c9e0d3c7fd596f974fb698c2b363c8fb3465552197dbf",
+      "reader_length": 17204,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 32,
+        "end": 1043,
+        "detected_from": 28,
+        "verse": 34,
+        "letters": 104,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22115384615384615,
+        "drop": 0.7788461538461539,
+        "prefix": 0.9814814814814815,
+        "reconstruction_ok": true,
+        "slice_sha256": "206730d023b1fac425179158379e0ac2b16a8486492b45da546907c592cfc1fb"
+      },
+      "headings": [
+        "The Devils Cast Out of Two Men."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 31,
+          "text": "The Devils Cast Out of Two Men."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.9.1-8:1:868632:16167",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/9.json",
+      "source_blob": "906c235e9fb7adcd5dfaad086fd641add677881c",
+      "source_record_sha256": "28e1a93a739c64bca2ddcc08e8a03cb5459a52f9b3b95cfc913bdd746732e208",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "41943a2ad947d69ed6d2f7069df6825eb389ab16",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "5982c370a06ff6e83e30197e19c01e01c6cae86172146dbd84eca8c921c8e9bf",
+      "reader_length": 12507,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 836,
+        "detected_from": 1,
+        "verse": 8,
+        "letters": 82,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1585365853658537,
+        "drop": 0.8414634146341463,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "bbd757292502681e1c4a2db47077b39709469ae4be2276a1c159fe86bdc05078"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:MAT.9.9-13:1:884799:18909",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/9.json",
+      "source_blob": "906c235e9fb7adcd5dfaad086fd641add677881c",
+      "source_record_sha256": "0950831ad9a7c23d3e93fb6719026e2523f3e124d9cd0a4a96d31602d3279eac",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "41943a2ad947d69ed6d2f7069df6825eb389ab16",
+      "indexed_from": 9,
+      "indexed_to": 13,
+      "reader_sha256": "edcb195a89654f866232135a3e85da7afa34b68636f8ed625ac77a87eae02cae",
+      "reader_length": 15297,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 16,
+        "end": 703,
+        "detected_from": 9,
+        "verse": 13,
+        "letters": 112,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1785714285714286,
+        "drop": 0.8214285714285714,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c9b83736879cbb18f463aebd4eed11f8c32bed17ab2125081e25f64b7f758b5b"
+      },
+      "headings": [
+        "Matthew Called."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 15,
+          "text": "Matthew Called."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.9.14-17:1:903708:15830",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/9.json",
+      "source_blob": "906c235e9fb7adcd5dfaad086fd641add677881c",
+      "source_record_sha256": "d26c18fc4280c21a83e4e6edb0070cb496fa96884d1ced58e4f1a1a4489bc353",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "41943a2ad947d69ed6d2f7069df6825eb389ab16",
+      "indexed_from": 14,
+      "indexed_to": 17,
+      "reader_sha256": "63e8484d6fa6313c726b649619c79da83b256b9aa2efcd4e753bd96878fd6005",
+      "reader_length": 12912,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 41,
+        "end": 706,
+        "detected_from": 14,
+        "verse": 17,
+        "letters": 144,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19444444444444442,
+        "drop": 0.8055555555555556,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a2b287a0e393cc53d269a52abd307f25dc83eeca67ab7141b5dcd5b00304d2d1"
+      },
+      "headings": [
+        "Christ's Reply to the Disciples of John."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 40,
+          "text": "Christ's Reply to the Disciples of John."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.9.18-26:1:919538:23325",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/9.json",
+      "source_blob": "906c235e9fb7adcd5dfaad086fd641add677881c",
+      "source_record_sha256": "f07dd41957daeaeb6cf10bead376f34ffeef86a0d877a17c95ef2f564eaf6d27",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "41943a2ad947d69ed6d2f7069df6825eb389ab16",
+      "indexed_from": 18,
+      "indexed_to": 26,
+      "reader_sha256": "12ba957966dffa79c0b9e0113726a8523aba37722684bddac224b9c7d50c899d",
+      "reader_length": 18549,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 29,
+        "end": 1026,
+        "detected_from": 18,
+        "verse": 26,
+        "letters": 41,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2195121951219512,
+        "drop": 0.7804878048780488,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a31f3f68ae5aa42cf34d31e1bede99987e52288e631d1eb1162f20489e4629b6"
+      },
+      "headings": [
+        "The Ruler's Daughter Raised."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "The Ruler's Daughter Raised."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.9.27-34:1:942863:18895",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/9.json",
+      "source_blob": "906c235e9fb7adcd5dfaad086fd641add677881c",
+      "source_record_sha256": "093cd6e7c9761df07abf676a73486c308194955b36ef6db97b4847e600fb1b65",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "41943a2ad947d69ed6d2f7069df6825eb389ab16",
+      "indexed_from": 27,
+      "indexed_to": 34,
+      "reader_sha256": "11186c232d61bae65af1847c86b5f41c43e60fb9012af464449189d9295d82e4",
+      "reader_length": 14524,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 33,
+        "end": 863,
+        "detected_from": 27,
+        "verse": 34,
+        "letters": 64,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.234375,
+        "drop": 0.765625,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "cd576e7c4a5d5dfee44ec52e207483e84f70e5126297510698631a06ffe5ecf6"
+      },
+      "headings": [
+        "Two Blind and a Dumb Man Healed."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "Two Blind and a Dumb Man Healed."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.9.35-38:1:961758:14928",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/9.json",
+      "source_blob": "906c235e9fb7adcd5dfaad086fd641add677881c",
+      "source_record_sha256": "27588d97d5dbc5db9af792fd65300320906f5d0bd6722a24f7c66835c4ca4b01",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "41943a2ad947d69ed6d2f7069df6825eb389ab16",
+      "indexed_from": 35,
+      "indexed_to": 38,
+      "reader_sha256": "58cd1a3df3cb66689dab35d9b5ffe5dba526245186c9941ca74383b47588126e",
+      "reader_length": 11435,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 572,
+        "detected_from": 35,
+        "verse": 38,
+        "letters": 76,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14473684210526316,
+        "drop": 0.8552631578947368,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "489c85a3731ade88e02e514f0d219a86e29866fcdaceb68b3f17dbf30ae155b2"
+      },
+      "headings": [
+        "Jesus Preaching throughout the Country."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 39,
+          "text": "Jesus Preaching throughout the Country."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.10.1-4:1:978367:16374",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/10.json",
+      "source_blob": "3add093aec101aa3a5aceac2169e12a3d7108440",
+      "source_record_sha256": "4a12df2d027f0cb3f8dad9a86a8aeefd2f32e1bab805ad4fd92cb0a41c197af8",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "d653b0b76543e7b35dd123c95ce0323ba2c9777a",
+      "indexed_from": 1,
+      "indexed_to": 4,
+      "reader_sha256": "6b56d846d4103e15a1ed4343952f244001e8bdeb7c5c4a80ed964082c52d1cd0",
+      "reader_length": 12455,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 535,
+        "detected_from": 1,
+        "verse": 4,
+        "letters": 51,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1568627450980392,
+        "drop": 0.8431372549019608,
+        "prefix": 0.970873786407767,
+        "reconstruction_ok": true,
+        "slice_sha256": "aacfb0f28986896a6ba6302fc87976866f31bc3604cad8debce617489fd8bd41"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:MAT.10.5-15:1:994741:28844",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/10.json",
+      "source_blob": "3add093aec101aa3a5aceac2169e12a3d7108440",
+      "source_record_sha256": "f10c6581e4acf972f6c74f9427acfc2e17cd7c6816d9f981b7783d289e8feac1",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "d653b0b76543e7b35dd123c95ce0323ba2c9777a",
+      "indexed_from": 5,
+      "indexed_to": 15,
+      "reader_sha256": "027569b824380786e3b2a9c02089b0a1b27af22752ad6fee6449bfe0e1c8dd69",
+      "reader_length": 22664,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 30,
+        "end": 1136,
+        "detected_from": 5,
+        "verse": 15,
+        "letters": 100,
+        "full_verse": true,
+        "score": 0.98,
+        "after": 0.16000000000000003,
+        "drop": 0.82,
+        "prefix": 0.96875,
+        "reconstruction_ok": true,
+        "slice_sha256": "2f42c02c6d882a9953ec18ce54c4474ad85b7143f7efb4964a103c2f1c667b18"
+      },
+      "headings": [
+        "Instructions to the Apostles."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "Instructions to the Apostles."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.10.16-42:1:1023585:74269",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/10.json",
+      "source_blob": "3add093aec101aa3a5aceac2169e12a3d7108440",
+      "source_record_sha256": "8227b573a6d4929b30519fee86f0d14aa10f98f117ee432c97d5360e3bf48023",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "d653b0b76543e7b35dd123c95ce0323ba2c9777a",
+      "indexed_from": 16,
+      "indexed_to": 42,
+      "reader_sha256": "c1a6fdf6b94490c4313a7f56a4b27d8a5eeee425fa2651fca3c84dc6fe4227e0",
+      "reader_length": 55694,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 30,
+        "end": 3243,
+        "detected_from": 16,
+        "verse": 42,
+        "letters": 136,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22058823529411764,
+        "drop": 0.7794117647058824,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "4d1849942d56fa9058ca057f3357e66d785ae819d60233f78ea1857079525a1a"
+      },
+      "headings": [
+        "Instructions to the Apostles."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "Instructions to the Apostles."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.11.1-6:1:1099317:20452",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/11.json",
+      "source_blob": "5aa30fd923a8d546a33f7984afbcf6bf785bbc6b",
+      "source_record_sha256": "62fa7dd356adde969869b12d9efa43428814ca3b0b02756d54cc844e5feb7a9f",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "3580878e7e989783e0be1f77787c8c1d51f7eaa0",
+      "indexed_from": 1,
+      "indexed_to": 6,
+      "reader_sha256": "763ef3c356c5c7e8f1bc7e3e0af48aa72e83a49e1a555f516bdce0fe54ae9a85",
+      "reader_length": 15997,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 640,
+        "detected_from": 1,
+        "verse": 6,
+        "letters": 45,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15555555555555556,
+        "drop": 0.8444444444444444,
+        "prefix": 0.9868421052631579,
+        "reconstruction_ok": true,
+        "slice_sha256": "3d5fb469e8a78dabfc773b882e03879ce160694ca965961c57c5f9dcbdfc8a97"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:MAT.11.7-15:1:1119769:30108",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/11.json",
+      "source_blob": "5aa30fd923a8d546a33f7984afbcf6bf785bbc6b",
+      "source_record_sha256": "05ff053e11c34552d1defb03ceb5cf853ea286c942a586aa8ffbad4af2b38e8a",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "3580878e7e989783e0be1f77787c8c1d51f7eaa0",
+      "indexed_from": 7,
+      "indexed_to": 15,
+      "reader_sha256": "20e142bfe59d1f0325319f75a39fd044262807cb0f4f34d8bdf916378ffe97b2",
+      "reader_length": 23703,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 28,
+        "end": 1017,
+        "detected_from": 7,
+        "verse": 15,
+        "letters": 30,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2666666666666667,
+        "drop": 0.7333333333333333,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b0328aaedaf9be0dfffd63b4f944428299e3f338670be7f2adbfd5895b8c9d22"
+      },
+      "headings": [
+        "Christ's Testimony of John."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "Christ's Testimony of John."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.11.16-24:1:1149877:32572",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/11.json",
+      "source_blob": "5aa30fd923a8d546a33f7984afbcf6bf785bbc6b",
+      "source_record_sha256": "74466271a87e3f9973b295d1a92e72ca3512134d54492e3d47fb7e6b169edb13",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "3580878e7e989783e0be1f77787c8c1d51f7eaa0",
+      "indexed_from": 16,
+      "indexed_to": 24,
+      "reader_sha256": "1bb759124518e962b8000563c68d14fbb86b9a772816e91e5ea55e46f778f328",
+      "reader_length": 25302,
+      "status": "UNEXPLAINED_PREFIX",
+      "range": null,
+      "headings": [
+        "Christ Reproaches Chorazin, &amp;c.."
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:MAT.11.25-30:1:1182449:31901",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/11.json",
+      "source_blob": "5aa30fd923a8d546a33f7984afbcf6bf785bbc6b",
+      "source_record_sha256": "50eff2f137c1f1bd75cc101784370ef9f2274c9fd71a68198e64d147151998ee",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "3580878e7e989783e0be1f77787c8c1d51f7eaa0",
+      "indexed_from": 25,
+      "indexed_to": 30,
+      "reader_sha256": "be160f26b67d3171b4241c9fdbdb5a522ed34b693ec8d5391ccbc63e4342268b",
+      "reader_length": 23050,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 722,
+        "detected_from": 25,
+        "verse": 30,
+        "letters": 33,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1515151515151515,
+        "drop": 0.8484848484848485,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2a9adf68606198ff2fb763cd2d2c2e1fd3bcfde6126fde04926aa365bb2ad811"
+      },
+      "headings": [
+        "Christ's Invitation to Burthened Souls."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 39,
+          "text": "Christ's Invitation to Burthened Souls."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.12.1-13:1:1215554:24697",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/12.json",
+      "source_blob": "628307ae4fe386492a4274e605afc0fb1347eec2",
+      "source_record_sha256": "355642c06984798f682bfb2c587a749f6691b610dec43524e06281b678a0b981",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "5f1da075663f958da87c9a5cc4b165ef5270a7db",
+      "indexed_from": 1,
+      "indexed_to": 13,
+      "reader_sha256": "173b475ac69d08996b069c2d85eb6b2f86e25b2c07c1c24a3e399c01879b1d58",
+      "reader_length": 19481,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1568,
+        "detected_from": 1,
+        "verse": 13,
+        "letters": 96,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.25,
+        "drop": 0.75,
+        "prefix": 0.9921875,
+        "reconstruction_ok": true,
+        "slice_sha256": "099ccc8f63254cbcde94b922f06a43cd95c0fe6cb1d2b556b2fd0ec71ec06476"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:MAT.12.14-21:1:1240251:21733",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/12.json",
+      "source_blob": "628307ae4fe386492a4274e605afc0fb1347eec2",
+      "source_record_sha256": "5d55db27e44bb1353277982fe1381fcd5614746b6385a7d3a19bcaa6c24db6a6",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "5f1da075663f958da87c9a5cc4b165ef5270a7db",
+      "indexed_from": 14,
+      "indexed_to": 21,
+      "reader_sha256": "8dfa34e197cd40540fc634243169b32df8e1d72d05a8011aa01a9390a14987cd",
+      "reader_length": 16889,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 55,
+        "end": 812,
+        "detected_from": 14,
+        "verse": 21,
+        "letters": 33,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.303030303030303,
+        "drop": 0.696969696969697,
+        "prefix": 0.9918032786885246,
+        "reconstruction_ok": true,
+        "slice_sha256": "c54d872b2a7b85cb2be932c6e247b2aa0b0bfec78b3a207cd09659c8ea40c06e"
+      },
+      "headings": [
+        "The Malice of the Pharisees; Christ Withdraws Himself."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 54,
+          "text": "The Malice of the Pharisees; Christ Withdraws Himself."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.12.22-37:1:1261984:40862",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/12.json",
+      "source_blob": "628307ae4fe386492a4274e605afc0fb1347eec2",
+      "source_record_sha256": "cec22417a283f707e1fbb35f0ab512f62735ff43d1a2b167c7f96441b33cd220",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "5f1da075663f958da87c9a5cc4b165ef5270a7db",
+      "indexed_from": 22,
+      "indexed_to": 37,
+      "reader_sha256": "a2145d1fb226b5a8d29afa1bf2739d6f844b873aa4bfc3c2b2a6ed548fd27174",
+      "reader_length": 32401,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 32,
+        "end": 2113,
+        "detected_from": 22,
+        "verse": 37,
+        "letters": 66,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.10606060606060608,
+        "drop": 0.8939393939393939,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "50a5efd3b7a6a2ad2bdc0cf99c80f1fc5c14f081398ad935f25a4886c2aa0cbe"
+      },
+      "headings": [
+        "The Sin against the Holy Ghost."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 31,
+          "text": "The Sin against the Holy Ghost."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.12.38-45:1:1302846:18609",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/12.json",
+      "source_blob": "628307ae4fe386492a4274e605afc0fb1347eec2",
+      "source_record_sha256": "a55d3658eeb67d7a71a836d924a6af058a914b057cbcb8586efdf63128402362",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "5f1da075663f958da87c9a5cc4b165ef5270a7db",
+      "indexed_from": 38,
+      "indexed_to": 45,
+      "reader_sha256": "4f7d207ad9208bbab0170228bb62845f1a8004599fd2f500d80aa774650040de",
+      "reader_length": 15133,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 26,
+        "end": 1344,
+        "detected_from": 38,
+        "verse": 45,
+        "letters": 182,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2582417582417582,
+        "drop": 0.7417582417582418,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "870950be4a85280665423faca7cccb71a264b3e4745c535a4cbba6d50d7cb8f9"
+      },
+      "headings": [
+        "The Pharisees Ask a Sign."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 25,
+          "text": "The Pharisees Ask a Sign."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.12.46-50:1:1321455:10019",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/12.json",
+      "source_blob": "628307ae4fe386492a4274e605afc0fb1347eec2",
+      "source_record_sha256": "f7d61b9ca903543f60708de2baea27e40fe13ae3f3d6bf2a8eed19dab82aab8b",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "5f1da075663f958da87c9a5cc4b165ef5270a7db",
+      "indexed_from": 46,
+      "indexed_to": 50,
+      "reader_sha256": "aef1849ed60fe46b03257720f3cf00790f757781ee0c6700f5c39977c37092a1",
+      "reader_length": 7903,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 28,
+        "end": 564,
+        "detected_from": 46,
+        "verse": 50,
+        "letters": 87,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.11494252873563215,
+        "drop": 0.8850574712643678,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f2833ef1a781a4fd7fc8f41e812fd7e102b4e30cbd269cb3b4e34bff39741507"
+      },
+      "headings": [
+        "Who Are Christ's Relations."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "Who Are Christ's Relations."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.13.1-23:1:1334576:50168",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/13.json",
+      "source_blob": "f800fe10d0004c92534ad6ddf2e5c747e0da9061",
+      "source_record_sha256": "ab5dce2e468fee0564ad7341ebfa51504e91219124584a74f2f0897a3dd10a9c",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "684b2b11ad97d10df00c81ce3389c507dfa12880",
+      "indexed_from": 1,
+      "indexed_to": 23,
+      "reader_sha256": "52cf954fc432bc03cfb82c6df4a8ded392f70c5031938a7151bc31fe54d6141e",
+      "reader_length": 39036,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 2970,
+        "detected_from": 1,
+        "verse": 23,
+        "letters": 151,
+        "full_verse": true,
+        "score": 0.9933774834437086,
+        "after": 0.19867549668874174,
+        "drop": 0.7947019867549668,
+        "prefix": 0.9888888888888889,
+        "reconstruction_ok": true,
+        "slice_sha256": "f192a05d15b7e9adb4e183406d65aadcb639ee9cccd7721f37d39fb23a77093e"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:MAT.13.24-43:1:1384744:40872",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/13.json",
+      "source_blob": "f800fe10d0004c92534ad6ddf2e5c747e0da9061",
+      "source_record_sha256": "86d568c74c50e7850924f729012d7dbbcd6c07256cf6337220f59a54864d639d",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "684b2b11ad97d10df00c81ce3389c507dfa12880",
+      "indexed_from": 24,
+      "indexed_to": 43,
+      "reader_sha256": "a2290aed84bd7a5d62f51609815df320ab296138d04a1fa508b243fe7b8b6ae0",
+      "reader_length": 31304,
+      "status": "UNEXPLAINED_PREFIX",
+      "range": null,
+      "headings": [
+        "Parable of the Tares, the Mustard-Seed, the Leaven, &amp;c.."
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:MAT.13.44-52:1:1425616:16927",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/13.json",
+      "source_blob": "f800fe10d0004c92534ad6ddf2e5c747e0da9061",
+      "source_record_sha256": "d318bb3f4d23ae5ea45849836388b6910143ebfbcfdacc045f5d30b763ba0fb9",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "684b2b11ad97d10df00c81ce3389c507dfa12880",
+      "indexed_from": 44,
+      "indexed_to": 52,
+      "reader_sha256": "fa1c723656a93219d8be1259d2aff205a7431dcdb1b1e3a0fcd6d08711ecb96e",
+      "reader_length": 13038,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 18,
+        "end": 1124,
+        "detected_from": 44,
+        "verse": 52,
+        "letters": 159,
+        "full_verse": true,
+        "score": 0.9937106918238994,
+        "after": 0.20125786163522008,
+        "drop": 0.7924528301886793,
+        "prefix": 0.9937106918238994,
+        "reconstruction_ok": true,
+        "slice_sha256": "a028494f04dc4fbe6c241b53d4e202854bdba264bda46c75c0d3eb57e594a83c"
+      },
+      "headings": [
+        "Various Parables."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 17,
+          "text": "Various Parables."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.13.53-58:1:1442543:8364",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/13.json",
+      "source_blob": "f800fe10d0004c92534ad6ddf2e5c747e0da9061",
+      "source_record_sha256": "1ca4ba8a4e631f3a7057e5d1f8488fc46059a0f8b9860529e3bf3bdc4d7d5fff",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "684b2b11ad97d10df00c81ce3389c507dfa12880",
+      "indexed_from": 53,
+      "indexed_to": 58,
+      "reader_sha256": "27a696afc02cfa37c5fcb9bc109bf373b3af28858b0302de9912fe3b0b0a5e88",
+      "reader_length": 6211,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 42,
+        "end": 740,
+        "detected_from": 53,
+        "verse": 58,
+        "letters": 53,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16981132075471694,
+        "drop": 0.8301886792452831,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ef76dd876c4326c014e2ba6d2878971331d25fea1dc4d3f74d17e351e6afaf85"
+      },
+      "headings": [
+        "The Contempt of Christ by His Countrymen."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 41,
+          "text": "The Contempt of Christ by His Countrymen."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.14.1-12:1:1452143:33556",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/14.json",
+      "source_blob": "7a333746aeb1cf6c45226105a47c38128ad1b242",
+      "source_record_sha256": "fcec56b03210ce6d9f6a894509324f5ae398fe9ba2c09fd77419f20367bba744",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "6566b327403590524e570aa77d684049ef799395",
+      "indexed_from": 1,
+      "indexed_to": 12,
+      "reader_sha256": "327a2692632e9df8c5f52487bfbb181c3fb9fc9c68aad474d6f1d4c3ec2ab24c",
+      "reader_length": 26896,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1145,
+        "detected_from": 1,
+        "verse": 12,
+        "letters": 65,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.12307692307692308,
+        "drop": 0.8769230769230769,
+        "prefix": 0.990990990990991,
+        "reconstruction_ok": true,
+        "slice_sha256": "8f3b86e478889157bec7c0041da32cbe34ff38195e3ffbd1bf959c9fd7a976e4"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:MAT.14.13-21:1:1485699:19146",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/14.json",
+      "source_blob": "7a333746aeb1cf6c45226105a47c38128ad1b242",
+      "source_record_sha256": "4199da4941ac1e52d39f9d6af531713345683b7aecdc8714d6acf81aa9fddef1",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "6566b327403590524e570aa77d684049ef799395",
+      "indexed_from": 13,
+      "indexed_to": 21,
+      "reader_sha256": "d70d84982bf336d3ad0f299990e9e8156473d29132b74230f8043319c303b966",
+      "reader_length": 14805,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 23,
+        "end": 1117,
+        "detected_from": 13,
+        "verse": 21,
+        "letters": 65,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16923076923076918,
+        "drop": 0.8307692307692308,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c2fa00df3e3390bd8146b42203d79a9e4b7a7f5ddd80e20db82a7e7785322b43"
+      },
+      "headings": [
+        "The Five Thousand Fed."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 22,
+          "text": "The Five Thousand Fed."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.14.22-33:1:1504845:36596",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/14.json",
+      "source_blob": "7a333746aeb1cf6c45226105a47c38128ad1b242",
+      "source_record_sha256": "7c446893847112071749277a96c7196b0e5094f1e514f7aa2212bd43db6ff533",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "6566b327403590524e570aa77d684049ef799395",
+      "indexed_from": 22,
+      "indexed_to": 33,
+      "reader_sha256": "5d6b35cfae14671f47bca0bf0d89848bc3980fe63075674385ed7d1f88120947",
+      "reader_length": 27041,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 41,
+        "end": 1336,
+        "detected_from": 22,
+        "verse": 33,
+        "letters": 77,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19480519480519476,
+        "drop": 0.8051948051948052,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "90a2bd691340259077cf9c84806bd676d88fce3928c7aa9ca540785e0490cc18"
+      },
+      "headings": [
+        "Jesus Walks to His Disciples on the Sea."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 40,
+          "text": "Jesus Walks to His Disciples on the Sea."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.14.34-36:1:1541441:9363",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/14.json",
+      "source_blob": "7a333746aeb1cf6c45226105a47c38128ad1b242",
+      "source_record_sha256": "13b26e47089fe393381af03c69ec7db1ec72db08594535cb4e3787c0bc758a39",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "6566b327403590524e570aa77d684049ef799395",
+      "indexed_from": 34,
+      "indexed_to": 36,
+      "reader_sha256": "45f99c90dc63f4cef846e07434d7a687685df82ee92491cc707ae56b16f7648d",
+      "reader_length": 7569,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 42,
+        "end": 385,
+        "detected_from": 34,
+        "verse": 36,
+        "letters": 94,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15957446808510634,
+        "drop": 0.8404255319148937,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7d339cb2dc60c689933af89d2c347cc491ea7f5a87afb8391347192236ed702f"
+      },
+      "headings": [
+        "The People of Gennesaret Flock to Christ."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 41,
+          "text": "The People of Gennesaret Flock to Christ."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.15.1-9:1:1552035:23247",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/15.json",
+      "source_blob": "103c533077cc2b1d4decbee2a3fa11f9326b08e5",
+      "source_record_sha256": "87c59fb44fbd53040c67134c53a23bc4a290d3367cea039b8d001043e2bb105c",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "005638b5b89068cf20c058672b2fdd9c085843d8",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "e6a0e6d28830a8ff5d5a6586ec34285f937b6a07c57ec46209bc01d5333b5eae",
+      "reader_length": 18131,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 937,
+        "detected_from": 1,
+        "verse": 9,
+        "letters": 64,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15625,
+        "drop": 0.84375,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "25f54f076b97b72aeb361631b287b5bc24c678e1937c3f22e3e2053382cf347b"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:MAT.15.10-20:1:1575282:30717",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/15.json",
+      "source_blob": "103c533077cc2b1d4decbee2a3fa11f9326b08e5",
+      "source_record_sha256": "dd4f775aa1cb3e224de46c174192a01d9a899ee6575d7214de0472ddc0c64543",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "005638b5b89068cf20c058672b2fdd9c085843d8",
+      "indexed_from": 10,
+      "indexed_to": 20,
+      "reader_sha256": "f624976e87c5e795f3fcd693e3f51199a3e43dd522a2fc09113508b5dc3c0666",
+      "reader_length": 23441,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 21,
+        "end": 1132,
+        "detected_from": 10,
+        "verse": 20,
+        "letters": 72,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.3472222222222222,
+        "drop": 0.6527777777777778,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "6073525b84d361bd989bdc42b476432427675c3bf30cdb7f0e98f4cedf10e705"
+      },
+      "headings": [
+        "What Defileth a Man."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 20,
+          "text": "What Defileth a Man."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.15.21-28:1:1605999:33331",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/15.json",
+      "source_blob": "103c533077cc2b1d4decbee2a3fa11f9326b08e5",
+      "source_record_sha256": "17f8fe68a267f2f7fc1bd2462b4c84c734b0b7c1c08c292fd7e8525ac0faa282",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "005638b5b89068cf20c058672b2fdd9c085843d8",
+      "indexed_from": 21,
+      "indexed_to": 28,
+      "reader_sha256": "cf9c9ab838361ee70496b4787a5d44550a69cea0271b71137986f53e89b5fa62",
+      "reader_length": 26277,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 33,
+        "end": 921,
+        "detected_from": 21,
+        "verse": 28,
+        "letters": 120,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22499999999999998,
+        "drop": 0.775,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a86e677fe43957ac0077a07f794121ed2fe03c6fbf485afec47778ec4a8f7e8c"
+      },
+      "headings": [
+        "The Canaanite's Daughter Healed."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "The Canaanite's Daughter Healed."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.15.29-39:1:1639330:22308",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/15.json",
+      "source_blob": "103c533077cc2b1d4decbee2a3fa11f9326b08e5",
+      "source_record_sha256": "aefb2016ba7fa0001db1f5adb7e3eaccce2bec4afb545fc3966c0edfcbea3581",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "005638b5b89068cf20c058672b2fdd9c085843d8",
+      "indexed_from": 29,
+      "indexed_to": 39,
+      "reader_sha256": "7eeeaf66c91b6bf325dc6675faf0e68703c880c5a3298d389a3ff0332b5be654",
+      "reader_length": 17153,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 23,
+        "end": 1427,
+        "detected_from": 29,
+        "verse": 39,
+        "letters": 65,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.12307692307692308,
+        "drop": 0.8769230769230769,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "673a86c0ad628b9b859f5eb2ad25afb0ba6fc4712c1312e40b11c360733930f8"
+      },
+      "headings": [
+        "Four Thousand Men Fed."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 22,
+          "text": "Four Thousand Men Fed."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.16.1-4:1:1662549:10835",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/16.json",
+      "source_blob": "8db9eac0a662da299b7beae32a337e93d6779a1e",
+      "source_record_sha256": "c2a17a0e4f23c89d6c49dfb5c8a05bf7392acf619895df3c02492d8c34128393",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "2546756ae9beaf2eaa534b9ea7e557cf8fd916ef",
+      "indexed_from": 1,
+      "indexed_to": 4,
+      "reader_sha256": "7cec1c68c9e91fdad0bfa245b405cf6d4a2bd0c51fd0bc8ced820fc095cfe73f",
+      "reader_length": 8249,
+      "status": "LATE_OPENING",
+      "range": null,
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:MAT.16.5-12:1:1673384:10939",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/16.json",
+      "source_blob": "8db9eac0a662da299b7beae32a337e93d6779a1e",
+      "source_record_sha256": "3f87ef40a2f5b5a0c6b77a4592a71649b24753cad04cd29fdd21e69c9f1a1dfb",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "2546756ae9beaf2eaa534b9ea7e557cf8fd916ef",
+      "indexed_from": 5,
+      "indexed_to": 12,
+      "reader_sha256": "82f73600ae614087ec4a1a019e5043d0705e53c729d923ef52b9fe9c1f09ef73",
+      "reader_length": 8948,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 32,
+        "end": 942,
+        "detected_from": 5,
+        "verse": 12,
+        "letters": 109,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1834862385321101,
+        "drop": 0.8165137614678899,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "40662b05cf94146696c1f49f329f153ae3de666e49b071112c61255bff3b65d0"
+      },
+      "headings": [
+        "Of the Leaven of the Pharisees."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 31,
+          "text": "Of the Leaven of the Pharisees."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.16.13-20:1:1684323:45413",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/16.json",
+      "source_blob": "8db9eac0a662da299b7beae32a337e93d6779a1e",
+      "source_record_sha256": "58f9cb33cc9dc40c16fd4b5f64fc5217bbc8fa19402fbb0f5f6f169f1d0798dd",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "2546756ae9beaf2eaa534b9ea7e557cf8fd916ef",
+      "indexed_from": 13,
+      "indexed_to": 20,
+      "reader_sha256": "bef6cf5981f85d7bf0614a69b628b751958564e10a17e0302ae7b71bf0c53294",
+      "reader_length": 34672,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 1020,
+        "detected_from": 13,
+        "verse": 20,
+        "letters": 71,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14084507042253525,
+        "drop": 0.8591549295774648,
+        "prefix": 0.9797979797979798,
+        "reconstruction_ok": true,
+        "slice_sha256": "11a590b3bac6e9ae98509bbba10ccf2bc20f91ea5e8ca2198b991733492c27fd"
+      },
+      "headings": [
+        "Christ's Conference with His Disciples."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 39,
+          "text": "Christ's Conference with His Disciples."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.16.21-23:1:1729736:16497",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/16.json",
+      "source_blob": "8db9eac0a662da299b7beae32a337e93d6779a1e",
+      "source_record_sha256": "850fa00d75b836081fd359bb250e4f506fe24a7090bc353ab51e347111579890",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "2546756ae9beaf2eaa534b9ea7e557cf8fd916ef",
+      "indexed_from": 21,
+      "indexed_to": 23,
+      "reader_sha256": "9079409ccf4d10b37bb5bcfe4d3f13c2e4a01f67684b323e14a35d9c846b0628",
+      "reader_length": 13477,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 23,
+        "end": 525,
+        "detected_from": 21,
+        "verse": 23,
+        "letters": 127,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20472440944881887,
+        "drop": 0.7952755905511811,
+        "prefix": 0.9941176470588236,
+        "reconstruction_ok": true,
+        "slice_sha256": "8ee65e143e21accde5162e82aedde67b5a19d662bf41a6aa4ca7cab7963e4a0e"
+      },
+      "headings": [
+        "Christ Reproves Peter."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 22,
+          "text": "Christ Reproves Peter."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.16.24-28:1:1746233:25392",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/16.json",
+      "source_blob": "8db9eac0a662da299b7beae32a337e93d6779a1e",
+      "source_record_sha256": "a8b46e70bf96b600c1c62f10171325418a3bb185d999d1647046e95764b90097",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "2546756ae9beaf2eaa534b9ea7e557cf8fd916ef",
+      "indexed_from": 24,
+      "indexed_to": 28,
+      "reader_sha256": "b429e36ee4d12f8ac819a03db6c1a9611cc834a8a0c809f646940d58e6e2b71b",
+      "reader_length": 20707,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 23,
+        "end": 678,
+        "detected_from": 24,
+        "verse": 28,
+        "letters": 105,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18095238095238098,
+        "drop": 0.819047619047619,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "649d51a7875b368491d053c5cb2fece64a5c63231c2acbde2bd7bad039e817ae"
+      },
+      "headings": [
+        "The Value of the Soul."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 22,
+          "text": "The Value of the Soul."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.17.1-13:1:1772602:41405",
+      "chapter": 17,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/17.json",
+      "source_blob": "547017b1921bdbd649ff6325a1fa3d0d79f146d4",
+      "source_record_sha256": "5441cb6b55de2df66bf582a364e736cedfb863a1cf97dcf45ad338c251e14ae3",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "e2b5b00f3629c6cf933e337bc1f3891ffaefd02b",
+      "indexed_from": 1,
+      "indexed_to": 13,
+      "reader_sha256": "2d037744e72d90a05d37c4cf62ffd25df8acfae0d4c9c910566ecff046c5e6df",
+      "reader_length": 32545,
+      "status": "LATE_OPENING",
+      "range": null,
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:MAT.17.14-21:1:1814007:17090",
+      "chapter": 17,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/17.json",
+      "source_blob": "547017b1921bdbd649ff6325a1fa3d0d79f146d4",
+      "source_record_sha256": "574eb40175211dca1955e155a02a5c7dd1d24985c4c8c07ed89ba400f02c381b",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "e2b5b00f3629c6cf933e337bc1f3891ffaefd02b",
+      "indexed_from": 14,
+      "indexed_to": 21,
+      "reader_sha256": "7f61d2bd8d802bb30b6d1322874e28a4a4a772419b8aeca3fb5995cf051b1958",
+      "reader_length": 14262,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 26,
+        "end": 992,
+        "detected_from": 14,
+        "verse": 21,
+        "letters": 47,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.12765957446808507,
+        "drop": 0.8723404255319149,
+        "prefix": 0.9895833333333334,
+        "reconstruction_ok": true,
+        "slice_sha256": "6deee84ca72d4a4d52f34056f9b2d769973e9b10fbf045d5b7b7aa238178cafd"
+      },
+      "headings": [
+        "The Expulsion of a Demon."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 25,
+          "text": "The Expulsion of a Demon."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.17.22-23:1:1831097:3640",
+      "chapter": 17,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/17.json",
+      "source_blob": "547017b1921bdbd649ff6325a1fa3d0d79f146d4",
+      "source_record_sha256": "42e760e3ade92400941af1c56374938b394f855712fd75e334ed3bc801f7b385",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "e2b5b00f3629c6cf933e337bc1f3891ffaefd02b",
+      "indexed_from": 22,
+      "indexed_to": 23,
+      "reader_sha256": "e01c2ac31db7adac8f115189a21a9dd2f59cc0d66fd580e474b2e3f5e099537c",
+      "reader_length": 2706,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 30,
+        "end": 247,
+        "detected_from": 22,
+        "verse": 23,
+        "letters": 78,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14102564102564108,
+        "drop": 0.8589743589743589,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c8ee179aa6f0eb33c9a5373a8a300a75394d109238459ffb420ecb02c47606fb"
+      },
+      "headings": [
+        "Christ's Sufferings Foretold."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "Christ's Sufferings Foretold."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.17.24-27:1:1834737:14042",
+      "chapter": 17,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/17.json",
+      "source_blob": "547017b1921bdbd649ff6325a1fa3d0d79f146d4",
+      "source_record_sha256": "27bd362387bf17e3b277e9f03718f88fd7c78160738279212b9aa073514604fd",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "e2b5b00f3629c6cf933e337bc1f3891ffaefd02b",
+      "indexed_from": 24,
+      "indexed_to": 27,
+      "reader_sha256": "61a71d93d04af8454033af51e80346ef65586b9f8a0e582e07354d04bcc63db2",
+      "reader_length": 10862,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 31,
+        "end": 708,
+        "detected_from": 24,
+        "verse": 27,
+        "letters": 187,
+        "full_verse": true,
+        "score": 0.9946524064171123,
+        "after": 0.1871657754010695,
+        "drop": 0.8074866310160428,
+        "prefix": 0.9946524064171123,
+        "reconstruction_ok": true,
+        "slice_sha256": "c0809ff0e6cf472cd0cf1a81d304bf00c0dbb3ec97da58788a61ef63a50e7e90"
+      },
+      "headings": [
+        "Our Lord's Payment of Tribute."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "Our Lord's Payment of Tribute."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.18.1-6:1:1850123:17564",
+      "chapter": 18,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/18.json",
+      "source_blob": "484a8d3311f82c702173151d709cd8b254bcce10",
+      "source_record_sha256": "a76303dcfbcacfae14738d31dd8a2732c2b95e97b5ade2069f3fea5ed89b2bdb",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "d368ea8eb1bbc3b64934b82804a5ffa8594eae2c",
+      "indexed_from": 1,
+      "indexed_to": 6,
+      "reader_sha256": "18f7143c53f8d47636bc3be3b0b1063f51137015872c3c7efb78c089d8abd0ff",
+      "reader_length": 13862,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 693,
+        "detected_from": 1,
+        "verse": 6,
+        "letters": 147,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18367346938775508,
+        "drop": 0.8163265306122449,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "6f75f21e623a7cadb998eb739da798394b1c83bcb6a32efda7261de68b20008c"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:MAT.18.7-14:1:1867687:24536",
+      "chapter": 18,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/18.json",
+      "source_blob": "484a8d3311f82c702173151d709cd8b254bcce10",
+      "source_record_sha256": "7b5d61b3e5b3b51ab58087027ffd9ff73d6eb91fa4ea2f0fda8531170e1a595c",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "d368ea8eb1bbc3b64934b82804a5ffa8594eae2c",
+      "indexed_from": 7,
+      "indexed_to": 14,
+      "reader_sha256": "0e4df66d4703c353c2fbda0529789e3edac10f3aaec97cc81c261f7d2989f23c",
+      "reader_length": 19248,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 27,
+        "end": 1220,
+        "detected_from": 7,
+        "verse": 14,
+        "letters": 83,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1807228915662651,
+        "drop": 0.8192771084337349,
+        "prefix": 0.993006993006993,
+        "reconstruction_ok": true,
+        "slice_sha256": "3c4a97252cdcb8bffaf67513ce39e68ada3af6274c73e765b036bd14f9670e10"
+      },
+      "headings": [
+        "Cautions against Offences."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 26,
+          "text": "Cautions against Offences."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.18.15-20:1:1892223:32032",
+      "chapter": 18,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/18.json",
+      "source_blob": "484a8d3311f82c702173151d709cd8b254bcce10",
+      "source_record_sha256": "7486b979534e2b2d90bfa25044a8834e7a6cc1b5518207c948d46a6736b34974",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "d368ea8eb1bbc3b64934b82804a5ffa8594eae2c",
+      "indexed_from": 15,
+      "indexed_to": 20,
+      "reader_sha256": "fdc8b4d272830374325f7c9101f9f8fe7e0113a1ab82ff0e7f1e15c53a26ad24",
+      "reader_length": 26116,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 25,
+        "end": 903,
+        "detected_from": 15,
+        "verse": 20,
+        "letters": 69,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1594202898550725,
+        "drop": 0.8405797101449275,
+        "prefix": 0.9915966386554622,
+        "reconstruction_ok": true,
+        "slice_sha256": "9bd1e515a39e1b7e3b0974e063b80ff5ede0f511d8af0578f1d08ba9cd634132"
+      },
+      "headings": [
+        "The Removal of Offences."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 24,
+          "text": "The Removal of Offences."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.18.21-35:1:1924255:31263",
+      "chapter": 18,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/18.json",
+      "source_blob": "484a8d3311f82c702173151d709cd8b254bcce10",
+      "source_record_sha256": "9ebe48d70d7714831c65f25425f53385661f2b46ed34a92bb824960174d6dce6",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "d368ea8eb1bbc3b64934b82804a5ffa8594eae2c",
+      "indexed_from": 21,
+      "indexed_to": 35,
+      "reader_sha256": "781e203d9a89369b0c5caf2de8fe11521ac10d0ad706e39c8ce2fc3d8748fb61",
+      "reader_length": 24809,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 54,
+        "end": 1854,
+        "detected_from": 21,
+        "verse": 35,
+        "letters": 105,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1428571428571429,
+        "drop": 0.8571428571428571,
+        "prefix": 0.9930555555555556,
+        "reconstruction_ok": true,
+        "slice_sha256": "7590ce06b6adfc3e16ed97edc704f7f31784be4661b84ceeff63af4861b90f12"
+      },
+      "headings": [
+        "Christian Worshippers Encouraged; The Cruel Creditor."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 53,
+          "text": "Christian Worshippers Encouraged; The Cruel Creditor."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.19.1-2:1:1956650:4363",
+      "chapter": 19,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/19.json",
+      "source_blob": "5232ace786eb55a36c5bdbe5b57541c8e49f604d",
+      "source_record_sha256": "dbf8a89cb0f66ab0eb0cce32c5c43641c166394d9acac71351296c667365d115",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "02990b6330efa91ab2a52e1917eb2ac42b70725c",
+      "indexed_from": 1,
+      "indexed_to": 2,
+      "reader_sha256": "5d0fa3d3f2f9c2b66c3000c06625b34345cc2f5b43bd8f778a7fdb0b965577e0",
+      "reader_length": 3339,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 205,
+        "detected_from": 1,
+        "verse": 2,
+        "letters": 49,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.12244897959183676,
+        "drop": 0.8775510204081632,
+        "prefix": 0.9910714285714286,
+        "reconstruction_ok": true,
+        "slice_sha256": "91377dfb36437084c22c4b33b442b34760a28f07be8deb5883338b7e8b6fb8e0"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:MAT.19.3-12:1:1961013:26558",
+      "chapter": 19,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/19.json",
+      "source_blob": "5232ace786eb55a36c5bdbe5b57541c8e49f604d",
+      "source_record_sha256": "5c9c58b3f08ed05b140f555e9a9632d45f62d2366e84378b699b180facd62a41",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "02990b6330efa91ab2a52e1917eb2ac42b70725c",
+      "indexed_from": 3,
+      "indexed_to": 12,
+      "reader_sha256": "744e04f7d161f54ee3b3e582c6fb342621e76d9bf5d649b92baef899dc3c5445",
+      "reader_length": 21693,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 20,
+        "end": 1434,
+        "detected_from": 3,
+        "verse": 12,
+        "letters": 215,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19069767441860463,
+        "drop": 0.8093023255813954,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "eaf94796e7e6c4c77bc46acab6e66142e6a22cf5a7c2b9b5511e7ebe004fdc35"
+      },
+      "headings": [
+        "The Law of Divorce."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 19,
+          "text": "The Law of Divorce."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.19.13-15:1:1987571:8144",
+      "chapter": 19,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/19.json",
+      "source_blob": "5232ace786eb55a36c5bdbe5b57541c8e49f604d",
+      "source_record_sha256": "9c01d98d9267749a73ffdae86893eec3d95751ce76d4b40dfefce07ca18fc4f3",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "02990b6330efa91ab2a52e1917eb2ac42b70725c",
+      "indexed_from": 13,
+      "indexed_to": 15,
+      "reader_sha256": "f17429634594b795ca6cc884dcafca763836920564780309c955806875d76693",
+      "reader_length": 6658,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 33,
+        "end": 340,
+        "detected_from": 13,
+        "verse": 15,
+        "letters": 40,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.07499999999999996,
+        "drop": 0.925,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "050896792436939b1b68b46660670227611231e08e12ccf54b7c418bc85ec3e3"
+      },
+      "headings": [
+        "Christ's Tenderness to Children."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "Christ's Tenderness to Children."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.19.16-22:1:1995715:28906",
+      "chapter": 19,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/19.json",
+      "source_blob": "5232ace786eb55a36c5bdbe5b57541c8e49f604d",
+      "source_record_sha256": "243c3a250aa8a3ba7b9920883f811d4c9cba3894f64809696c058b31b7393a3d",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "02990b6330efa91ab2a52e1917eb2ac42b70725c",
+      "indexed_from": 16,
+      "indexed_to": 22,
+      "reader_sha256": "021dc762bc5be539d0490276f0e9be0ca913cc4ee5ad15547f18041c540fceed",
+      "reader_length": 23458,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 59,
+        "end": 922,
+        "detected_from": 16,
+        "verse": 22,
+        "letters": 76,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19736842105263153,
+        "drop": 0.8026315789473685,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "0daac9bbc0c275011c2b64db6ff453860a737e1d16f235af8562f1c5ba4434a1"
+      },
+      "headings": [
+        "The Rich Ruler's Enquiry; The Rich Ruler's Disappointment."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 58,
+          "text": "The Rich Ruler's Enquiry; The Rich Ruler's Disappointment."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.19.23-30:1:2024621:30630",
+      "chapter": 19,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/19.json",
+      "source_blob": "5232ace786eb55a36c5bdbe5b57541c8e49f604d",
+      "source_record_sha256": "fb4a2f189bc35cdf2be55b3e8559579509614feaca5cf02b211af03a6c8254f2",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "02990b6330efa91ab2a52e1917eb2ac42b70725c",
+      "indexed_from": 23,
+      "indexed_to": 30,
+      "reader_sha256": "740a765de77d13c6d68038b0479986417cc6509f0d9f0f659540bfe98c85942a",
+      "reader_length": 24497,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 38,
+        "end": 1150,
+        "detected_from": 23,
+        "verse": 30,
+        "letters": 52,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15384615384615385,
+        "drop": 0.8461538461538461,
+        "prefix": 0.99375,
+        "reconstruction_ok": true,
+        "slice_sha256": "d549eb054ca89e223eb7008c2938ff96bc49d00f230a9e7481824f082e26c0e1"
+      },
+      "headings": [
+        "The Recompense of Christ's Followers."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 37,
+          "text": "The Recompense of Christ's Followers."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.20.1-16:1:2055986:38889",
+      "chapter": 20,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/20.json",
+      "source_blob": "75ed23312b192e620df8b1cf6a1474f226af763a",
+      "source_record_sha256": "9ba3aaf6a039ea134ef80a4bb38078f27bcea20aa2a39834b64280e98e440899",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "dc33dd34d5dd4a4070a5ddd85ba65bc9b37fb6bf",
+      "indexed_from": 1,
+      "indexed_to": 16,
+      "reader_sha256": "3ea67563e9a7f0f36afa856ce30f5a2c3c1b8f787d90c5185e531e4c2f4d06e7",
+      "reader_length": 29624,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1779,
+        "detected_from": 1,
+        "verse": 16,
+        "letters": 63,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19047619047619047,
+        "drop": 0.8095238095238095,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "412cf9b3501ccbde1bfabce5f322ce36caa01a2a1cf0255889d64f07a8bacca9"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:MAT.20.17-19:1:2094875:6875",
+      "chapter": 20,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/20.json",
+      "source_blob": "75ed23312b192e620df8b1cf6a1474f226af763a",
+      "source_record_sha256": "22e86ef6dd43c271f8389bbde91c8dbe57a6f76de40eee33909c9ac84eed3149",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "dc33dd34d5dd4a4070a5ddd85ba65bc9b37fb6bf",
+      "indexed_from": 17,
+      "indexed_to": 19,
+      "reader_sha256": "c0e574fb8e5bcc521f8ba8bcec168a40ce84d902f03a15c51d59f88a425a001e",
+      "reader_length": 5289,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 413,
+        "detected_from": 17,
+        "verse": 19,
+        "letters": 94,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19148936170212771,
+        "drop": 0.8085106382978723,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "9bcdf9b6e0e894783870a71bf132c3eec4ba5f5466d61653ca516160b6613b2b"
+      },
+      "headings": [
+        "The Sufferings of Christ Predicted."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "The Sufferings of Christ Predicted."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.20.20-28:1:2101750:32145",
+      "chapter": 20,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/20.json",
+      "source_blob": "75ed23312b192e620df8b1cf6a1474f226af763a",
+      "source_record_sha256": "1de1c4abb3558a85c1714a53f0f19a7f36e21a296a4325061de508428030aa6c",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "dc33dd34d5dd4a4070a5ddd85ba65bc9b37fb6bf",
+      "indexed_from": 20,
+      "indexed_to": 28,
+      "reader_sha256": "5d5f39432e7b95ea94cde0a28138e9bf4302dd568501256b588fc9e3721ba121",
+      "reader_length": 25951,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 20,
+        "end": 1310,
+        "detected_from": 20,
+        "verse": 28,
+        "letters": 85,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16470588235294115,
+        "drop": 0.8352941176470589,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "3c4ee0b0c488e44c33c48e4ac5f55abc42fde202e02a514c04a1954da7db6cec"
+      },
+      "headings": [
+        "Ambition Corrected."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 19,
+          "text": "Ambition Corrected."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.20.29-34:1:2133895:13520",
+      "chapter": 20,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/20.json",
+      "source_blob": "75ed23312b192e620df8b1cf6a1474f226af763a",
+      "source_record_sha256": "1376e4c28389dd228939daa6e21046d634ac8a416aa4f1cc2679f3c7953185ba",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "dc33dd34d5dd4a4070a5ddd85ba65bc9b37fb6bf",
+      "indexed_from": 29,
+      "indexed_to": 34,
+      "reader_sha256": "b91cd10cf186ff0edd531574321a059b8864b1369ab15cff19ca2ac1823da02f",
+      "reader_length": 10771,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 26,
+        "end": 679,
+        "detected_from": 29,
+        "verse": 34,
+        "letters": 99,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16161616161616166,
+        "drop": 0.8383838383838383,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f54473b2d20cc7d7abb9c184c3a8bee1b435d4bbe389a1753cfa6421e3b14e86"
+      },
+      "headings": [
+        "Sight Given to the Blind."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 25,
+          "text": "Sight Given to the Blind."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.21.1-11:1:2149406:26494",
+      "chapter": 21,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/21.json",
+      "source_blob": "4b918f29f1aa0fe98c2981b09caa6edc304d68b1",
+      "source_record_sha256": "e262bad5cbf5807903b97516d3cd562599de9bfc0c09bef386eb704439aafb0c",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "ce402f5fc64bde9c2e3b360089059cd797554659",
+      "indexed_from": 1,
+      "indexed_to": 11,
+      "reader_sha256": "c568c273226bc2c196cfa56bdd7e31067625182ff215b0934b820ab6b34b03d8",
+      "reader_length": 20507,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1242,
+        "detected_from": 1,
+        "verse": 11,
+        "letters": 59,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18644067796610164,
+        "drop": 0.8135593220338984,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "74ddaed58d52c3615618ea25eedd506061e01418a1403d651b5415d186ef6049"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:MAT.21.12-17:1:2175900:16462",
+      "chapter": 21,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/21.json",
+      "source_blob": "4b918f29f1aa0fe98c2981b09caa6edc304d68b1",
+      "source_record_sha256": "e0e9601aaf957259f6eb4406b83181d8b529bcd8dd7ba8d4fb36bde463073381",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "ce402f5fc64bde9c2e3b360089059cd797554659",
+      "indexed_from": 12,
+      "indexed_to": 17,
+      "reader_sha256": "00cfba5578c4e355043b4cf35501f85eb94ee2d62cbd8e2c53822d6c981b8c0c",
+      "reader_length": 13084,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 38,
+        "end": 863,
+        "detected_from": 12,
+        "verse": 17,
+        "letters": 59,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18644067796610164,
+        "drop": 0.8135593220338984,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "d0bfb99162e0f2b4a3aa94c036f89cb44a476255ef9382892361c4255d8837e2"
+      },
+      "headings": [
+        "The Profaners of the Temple Punished."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 37,
+          "text": "The Profaners of the Temple Punished."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.21.18-22:1:2192362:12308",
+      "chapter": 21,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/21.json",
+      "source_blob": "4b918f29f1aa0fe98c2981b09caa6edc304d68b1",
+      "source_record_sha256": "aa2adcb35611fc4ca0a06e19f172a3a4fbecca4580552e01dfe0e5b43614590a",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "ce402f5fc64bde9c2e3b360089059cd797554659",
+      "indexed_from": 18,
+      "indexed_to": 22,
+      "reader_sha256": "f418d3b3265562849bee82d05ee3bae05034447bd6d8ab375ecd4ae76f5668e2",
+      "reader_length": 9728,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 28,
+        "end": 746,
+        "detected_from": 18,
+        "verse": 22,
+        "letters": 63,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15873015873015872,
+        "drop": 0.8412698412698413,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "78a0459ece611e26c90db9b50d5cf34a9dded58523fbddb5dfe694990ffb6044"
+      },
+      "headings": [
+        "The Barren Fig-Tree Cursed."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "The Barren Fig-Tree Cursed."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.21.23-27:1:2204670:17211",
+      "chapter": 21,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/21.json",
+      "source_blob": "4b918f29f1aa0fe98c2981b09caa6edc304d68b1",
+      "source_record_sha256": "b414873847cb0bd63635929687f6ddea4b91c2192b4944927bbe2d635e326422",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "ce402f5fc64bde9c2e3b360089059cd797554659",
+      "indexed_from": 23,
+      "indexed_to": 27,
+      "reader_sha256": "1b2005934bc5b7621a88a61347ee13790f3a0fd88fc6cf24df1b760c5bead124",
+      "reader_length": 13504,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 815,
+        "detected_from": 23,
+        "verse": 27,
+        "letters": 100,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15000000000000002,
+        "drop": 0.85,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f218a9df934e39138b38f5882d22bce6b99025a11ae415b1953bbaf999e662ba"
+      },
+      "headings": [
+        "Christ Questioned as to His Authority."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 38,
+          "text": "Christ Questioned as to His Authority."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.21.28-32:1:2221881:17905",
+      "chapter": 21,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/21.json",
+      "source_blob": "4b918f29f1aa0fe98c2981b09caa6edc304d68b1",
+      "source_record_sha256": "e5cac712a324d28728f9cdf6e0c87291dda0cfef4b5e49c95c95d00cda2b6ad0",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "ce402f5fc64bde9c2e3b360089059cd797554659",
+      "indexed_from": 28,
+      "indexed_to": 32,
+      "reader_sha256": "d2e8d34da97c40f0c58625565913026443f1e3fdf408955a9a62ef53dad6789b",
+      "reader_length": 13830,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 29,
+        "end": 736,
+        "detected_from": 28,
+        "verse": 32,
+        "letters": 160,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15625,
+        "drop": 0.84375,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "8f2d11a4ad33f661ecaeaa244c3124ffadcfe9ecef51396da0cef92285d21e3e"
+      },
+      "headings": [
+        "The Parable of the Two Sons."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "The Parable of the Two Sons."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.21.33-46:1:2239786:32557",
+      "chapter": 21,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/21.json",
+      "source_blob": "4b918f29f1aa0fe98c2981b09caa6edc304d68b1",
+      "source_record_sha256": "54cbf567287bec2849c7dbf78ec559f84e2475329f5f7c37231bc513b54212c1",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "ce402f5fc64bde9c2e3b360089059cd797554659",
+      "indexed_from": 33,
+      "indexed_to": 46,
+      "reader_sha256": "03fabfa270567627287ba17cb80324711c61a8034a4b7f6f292c48361d7f9c03",
+      "reader_length": 24990,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 38,
+        "end": 1798,
+        "detected_from": 33,
+        "verse": 46,
+        "letters": 83,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19277108433734935,
+        "drop": 0.8072289156626506,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "42593b59e5f3ab2ecee93fbe103e449b4fbd212f53b632d33216fa1d3beacd94"
+      },
+      "headings": [
+        "The Parable of the Wicked Husbandmen."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 37,
+          "text": "The Parable of the Wicked Husbandmen."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.22.1-14:1:2273687:38892",
+      "chapter": 22,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/22.json",
+      "source_blob": "ae526e8b0d0ef06d4156c0f75e05f2dbe151a1d0",
+      "source_record_sha256": "c02dc2015e0d2da17e8d51f4c52de5bd186e907bb99ab0e65e008fc46e17d6af",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "8d86449b1082c1820c256b40b4e3242b21578d59",
+      "indexed_from": 1,
+      "indexed_to": 14,
+      "reader_sha256": "e725d768727676be54821f51819de35f1d0434a9930c988482109bdd6c2587b8",
+      "reader_length": 28739,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1538,
+        "detected_from": 1,
+        "verse": 14,
+        "letters": 31,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.12903225806451613,
+        "drop": 0.8709677419354839,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "6f4ee7abd0bfdc0643e4cd231c61b71fb12d075cfa5f2d29bccce03466dc2c94"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:MAT.22.15-22:1:2312579:26827",
+      "chapter": 22,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/22.json",
+      "source_blob": "ae526e8b0d0ef06d4156c0f75e05f2dbe151a1d0",
+      "source_record_sha256": "74ab8a4393c6f95e84d88c953a48276b499c258ae673d130c922b240d84da5b0",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "8d86449b1082c1820c256b40b4e3242b21578d59",
+      "indexed_from": 15,
+      "indexed_to": 22,
+      "reader_sha256": "34d7df56dd9ebf411f56624f9c08b1185521fd53b1071de173a2a64d606a7ab1",
+      "reader_length": 21433,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 33,
+        "end": 892,
+        "detected_from": 15,
+        "verse": 22,
+        "letters": 64,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.203125,
+        "drop": 0.796875,
+        "prefix": 0.9495798319327731,
+        "reconstruction_ok": true,
+        "slice_sha256": "018a7e4187ceec2bf8a9fb700cd7d8e02f25df230d5cb068886326c83cf88f01"
+      },
+      "headings": [
+        "The Question Respecting Tribute."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "The Question Respecting Tribute."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.22.23-33:1:2339406:27792",
+      "chapter": 22,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/22.json",
+      "source_blob": "ae526e8b0d0ef06d4156c0f75e05f2dbe151a1d0",
+      "source_record_sha256": "44427134af1cfc09e49be523847eb952700f2e1af62bab5b5af507e67741298c",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "8d86449b1082c1820c256b40b4e3242b21578d59",
+      "indexed_from": 23,
+      "indexed_to": 33,
+      "reader_sha256": "d4ce93e9574634396bd776660e0fbdaa0c1e7fa5bf4e3f01db7764ef4a6bf2a4",
+      "reader_length": 22409,
+      "status": "AMBIGUOUS_TRANSITION",
+      "range": null,
+      "headings": [
+        "The Question Respecting Marriage."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "The Question Respecting Marriage."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.22.34-40:1:2367198:13973",
+      "chapter": 22,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/22.json",
+      "source_blob": "ae526e8b0d0ef06d4156c0f75e05f2dbe151a1d0",
+      "source_record_sha256": "74f9a756342c1b4cc26ec7b63d86ea4c8944869b3da2b721bd62c14a1bb8adf9",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "8d86449b1082c1820c256b40b4e3242b21578d59",
+      "indexed_from": 34,
+      "indexed_to": 40,
+      "reader_sha256": "23a4de2833094c77694f51d52811e81926d9fb098e7b6ded7b095611a4ee1667",
+      "reader_length": 10865,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 35,
+        "end": 593,
+        "detected_from": 34,
+        "verse": 40,
+        "letters": 49,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1428571428571429,
+        "drop": 0.8571428571428571,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "330ce67e6f86fa372fe4852cb2f436c4ebd6fd42d69810a8f94177f321787a1a"
+      },
+      "headings": [
+        "The Substance of the Commandments."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "The Substance of the Commandments."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.22.41-46:1:2381171:11546",
+      "chapter": 22,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/22.json",
+      "source_blob": "ae526e8b0d0ef06d4156c0f75e05f2dbe151a1d0",
+      "source_record_sha256": "64c0ee64de7fd64bae6b7066bad76cc085a030ee2bc788c01ce6f3152b17b0c1",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "8d86449b1082c1820c256b40b4e3242b21578d59",
+      "indexed_from": 41,
+      "indexed_to": 46,
+      "reader_sha256": "4263145c7788d16f0c64a9e695358529d819b78fdf0db9a43724f888f02fc8ac",
+      "reader_length": 8558,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 24,
+        "end": 520,
+        "detected_from": 41,
+        "verse": 46,
+        "letters": 87,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2068965517241379,
+        "drop": 0.7931034482758621,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "84fae766f4ae30f5ec4e0a9a7468a54b6a7efb73b38a638c93cb0431dd0291c2"
+      },
+      "headings": [
+        "The Pharisees Silenced."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 23,
+          "text": "The Pharisees Silenced."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.23.1-12:1:2393755:33342",
+      "chapter": 23,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/23.json",
+      "source_blob": "e80c2edd5440fe010bfe38ed1bbddd622c67bfd6",
+      "source_record_sha256": "7d303b23412fe293f5964e6e43b7905e7bd3a0ebb6ba38378d523b33d8a7f1f8",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "fa28e9bc5c65beb369459dee0943d8eb61d0db6f",
+      "indexed_from": 1,
+      "indexed_to": 12,
+      "reader_sha256": "e8eb6838ff1875752828e4b3897f7fcc58ca2444d1c9e4fc888d7b49d74ce04f",
+      "reader_length": 25805,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1104,
+        "detected_from": 1,
+        "verse": 12,
+        "letters": 83,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1686746987951807,
+        "drop": 0.8313253012048193,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "776da8899f6f1284359cb78f0f072a8cc67134c194302f6dd71f07207e13fb94"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:MAT.23.13-33:1:2427097:58301",
+      "chapter": 23,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/23.json",
+      "source_blob": "e80c2edd5440fe010bfe38ed1bbddd622c67bfd6",
+      "source_record_sha256": "8db8e94d5897a5b53096351e4685fbaaa7354c7b219a86d2b7dc822013b0d060",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "fa28e9bc5c65beb369459dee0943d8eb61d0db6f",
+      "indexed_from": 13,
+      "indexed_to": 33,
+      "reader_sha256": "1306c85cc8fa12f9a7628f0e32b23ae559f187b88d1472dfdde246ef7e03783c",
+      "reader_length": 46830,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 29,
+        "end": 2739,
+        "detected_from": 13,
+        "verse": 33,
+        "letters": 62,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16129032258064513,
+        "drop": 0.8387096774193549,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ae82df01e6bf109c064f93313eff9fdc13d6a220b8c86d3d1bc6a27ec7f12340"
+      },
+      "headings": [
+        "The Crimes of the Pharisees."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "The Crimes of the Pharisees."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.23.34-39:1:2485398:24870",
+      "chapter": 23,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/23.json",
+      "source_blob": "e80c2edd5440fe010bfe38ed1bbddd622c67bfd6",
+      "source_record_sha256": "a3dc27b5c9f37dc130880767f31307263a79009287be60a3562576d2fbbc78b8",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "fa28e9bc5c65beb369459dee0943d8eb61d0db6f",
+      "indexed_from": 34,
+      "indexed_to": 39,
+      "reader_sha256": "8cca7ab882c4e847d1c71158954611f9615c5609c20637ecfd7190ae8ef448c7",
+      "reader_length": 19135,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 60,
+        "end": 947,
+        "detected_from": 34,
+        "verse": 39,
+        "letters": 92,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1630434782608695,
+        "drop": 0.8369565217391305,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f9ca46135948d71cb7a7d8b388a986d85ae59c5288655d6c7c42f8ff32914067"
+      },
+      "headings": [
+        "The Doom of the Pharisees; The Guilt and Doom of Jerusalem."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 59,
+          "text": "The Doom of the Pharisees; The Guilt and Doom of Jerusalem."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.24.1-3:1:2512269:12384",
+      "chapter": 24,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/24.json",
+      "source_blob": "d9637d660e107edacf73ae0bf3463448647df05a",
+      "source_record_sha256": "70a590b89d10b25f3a0b20aa3be3e2b7de628c0e27eaf514a56e6f2262d90601",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "ab85991af4eabfd4954d958f8ad398e9059d81d3",
+      "indexed_from": 1,
+      "indexed_to": 3,
+      "reader_sha256": "d07cf3c5ef6050870fb52da03866127a3a901c333b8b1563a8dfb03ae3528503",
+      "reader_length": 9848,
+      "status": "LATE_OPENING",
+      "range": null,
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:MAT.24.4-31:1:2524653:100755",
+      "chapter": 24,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/24.json",
+      "source_blob": "d9637d660e107edacf73ae0bf3463448647df05a",
+      "source_record_sha256": "3fa6deec7c1a249b7dba95599a74139ab7be78bc331bcb263f60c63ca5c10a66",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "ab85991af4eabfd4954d958f8ad398e9059d81d3",
+      "indexed_from": 4,
+      "indexed_to": 31,
+      "reader_sha256": "ca50be4cfde7af6d8c8cd92843f0c03629dde49e074f33d514a5f6c0568c0d3d",
+      "reader_length": 76104,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 19,
+        "end": 3069,
+        "detected_from": 4,
+        "verse": 31,
+        "letters": 126,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18253968253968256,
+        "drop": 0.8174603174603174,
+        "prefix": 0.9782608695652174,
+        "reconstruction_ok": true,
+        "slice_sha256": "35496d2c1c7a6439d6f3cb634678d0b8be3d93234982157e78f53b1a94a7e296"
+      },
+      "headings": [
+        "Awful Predictions."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 18,
+          "text": "Awful Predictions."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.24.32-51:1:2625408:53542",
+      "chapter": 24,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/24.json",
+      "source_blob": "d9637d660e107edacf73ae0bf3463448647df05a",
+      "source_record_sha256": "4a7ef3d414f2d863036f0de77563e19e0e2821ac7f33995aa7a3541f2eb9f8bb",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "ab85991af4eabfd4954d958f8ad398e9059d81d3",
+      "indexed_from": 32,
+      "indexed_to": 51,
+      "reader_sha256": "b24226bed85978fe6f95545b433aac02293449d095ca83f0adb8a6ee55c5aa86",
+      "reader_length": 39936,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 97,
+        "end": 2118,
+        "detected_from": 32,
+        "verse": 51,
+        "letters": 98,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2142857142857143,
+        "drop": 0.7857142857142857,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "3200196c98fd96d0b9353ff3af86021a21fe8bb8159c4e22a58173fa6cd2ebd9"
+      },
+      "headings": [
+        "Parable of the Fig-Tree; Awful Predictions; The Duty of Watchfulness; The Good and Evil Steward."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 96,
+          "text": "Parable of the Fig-Tree; Awful Predictions; The Duty of Watchfulness; The Good and Evil Steward."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.25.1-13:1:2680938:33536",
+      "chapter": 25,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/25.json",
+      "source_blob": "49ed509309e7c1467e371a5ef769be8a924b4f9f",
+      "source_record_sha256": "15d9e4b698f69e3387f978f5a0d31a2809e3bcaf37e5f2df656de310e1a26633",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "8bb7bb2bcef9c0b18ed2dd2027b91ef30bd33824",
+      "indexed_from": 1,
+      "indexed_to": 13,
+      "reader_sha256": "b3baafe0cd751881fa6fc10b5b3b22f9314d906eb54dc3ceaefab474ed7bff40",
+      "reader_length": 25717,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1119,
+        "detected_from": 1,
+        "verse": 13,
+        "letters": 70,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17142857142857137,
+        "drop": 0.8285714285714286,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f888a2aacbb3f6030f2d19cc7594108bfc5469c815eba059b7fabedd4269a5ff"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:MAT.25.14-30:1:2714474:43510",
+      "chapter": 25,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/25.json",
+      "source_blob": "49ed509309e7c1467e371a5ef769be8a924b4f9f",
+      "source_record_sha256": "4bf499c8242f87fd64ae6718aceca7a9bf321cf401de4eb9e7858ef6657522e0",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "8bb7bb2bcef9c0b18ed2dd2027b91ef30bd33824",
+      "indexed_from": 14,
+      "indexed_to": 30,
+      "reader_sha256": "fd03bf5b169895ddb61d63fbb583efc2caaf771b3c586eb174792c9d6e72af08",
+      "reader_length": 33661,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 28,
+        "end": 2291,
+        "detected_from": 14,
+        "verse": 30,
+        "letters": 85,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22352941176470587,
+        "drop": 0.7764705882352941,
+        "prefix": 0.9928571428571429,
+        "reconstruction_ok": true,
+        "slice_sha256": "6a6ef701069097c0c7b6a1e4c100dd5d54d94b0c6021dbdd1f7c7f0942845361"
+      },
+      "headings": [
+        "The Parable of the Talents."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "The Parable of the Talents."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.25.31-46:1:2757984:42461",
+      "chapter": 25,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/25.json",
+      "source_blob": "49ed509309e7c1467e371a5ef769be8a924b4f9f",
+      "source_record_sha256": "61182eb4cd134b419be1a82d11f468ec6262d99090112f560bcf49ed260e1a3a",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "8bb7bb2bcef9c0b18ed2dd2027b91ef30bd33824",
+      "indexed_from": 31,
+      "indexed_to": 46,
+      "reader_sha256": "5e68829f02fa48969676296414b7f4d9f8beb7feb7d45d884d87dda801f372c4",
+      "reader_length": 33781,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 1950,
+        "detected_from": 31,
+        "verse": 46,
+        "letters": 74,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18918918918918914,
+        "drop": 0.8108108108108109,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a72ed9c4efe250d911cd5ad445cb0bd537865223384fa0873a32878caa7f9d22"
+      },
+      "headings": [
+        "The Process of the Last Judgment."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "The Process of the Last Judgment."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.26.1-5:1:2802663:4727",
+      "chapter": 26,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/26.json",
+      "source_blob": "0d781bcf0a00ab318513cc861c4e4d86d632d76f",
+      "source_record_sha256": "e0c1d95161beb7165928e9ea1d1776e3db5e611423532af5503834373ee1a10e",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "bb1f7f1ce0d8271bc7715698c492f2f672aad0f4",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "487837d5df0a48c384e2a85111241c8c04ebf31394924990ff953572998870e7",
+      "reader_length": 3714,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 506,
+        "detected_from": 1,
+        "verse": 5,
+        "letters": 60,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21666666666666667,
+        "drop": 0.7833333333333333,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "24c27fbd092f00fc678917d59d5008aa4f5fe5010e886bd77895e8d72acee0b2"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:MAT.26.6-13:1:2807390:12903",
+      "chapter": 26,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/26.json",
+      "source_blob": "0d781bcf0a00ab318513cc861c4e4d86d632d76f",
+      "source_record_sha256": "481190a37f9f4ddaa36620bd833fa3356d01edd65dba132dee14d3257a1edc9d",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "bb1f7f1ce0d8271bc7715698c492f2f672aad0f4",
+      "indexed_from": 6,
+      "indexed_to": 13,
+      "reader_sha256": "167f55d921037fd4db9a04dbaef8a97357cc38c6f96b8eef5122e96dedb3c7ba",
+      "reader_length": 9937,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 28,
+        "end": 825,
+        "detected_from": 6,
+        "verse": 13,
+        "letters": 130,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20769230769230773,
+        "drop": 0.7923076923076923,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a849b2f5c874ff89ed5fba78f3cdd85ca516658518a494c2f92520c5ef79c46c"
+      },
+      "headings": [
+        "Christ Anointed at Bethany."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "Christ Anointed at Bethany."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.26.14-16:1:2820293:8773",
+      "chapter": 26,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/26.json",
+      "source_blob": "0d781bcf0a00ab318513cc861c4e4d86d632d76f",
+      "source_record_sha256": "b8f0a179b0f43617c5d832dbd9d25a1b2987d8b9915165c6917a920d4321cf2b",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "bb1f7f1ce0d8271bc7715698c492f2f672aad0f4",
+      "indexed_from": 14,
+      "indexed_to": 16,
+      "reader_sha256": "a8a7ddb296b9ba39965992a986ad42b429fd88422a3b81c9a2d0c63217151069",
+      "reader_length": 6964,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 28,
+        "end": 302,
+        "detected_from": 14,
+        "verse": 16,
+        "letters": 45,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.11111111111111116,
+        "drop": 0.8888888888888888,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "329fbbb52c6b6380ca1f6b85ef4bdeffa12d43d3ca20df75bc57518453a1a7b0"
+      },
+      "headings": [
+        "Christ Anointed at Bethany."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "Christ Anointed at Bethany."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.26.17-25:1:2829066:17285",
+      "chapter": 26,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/26.json",
+      "source_blob": "0d781bcf0a00ab318513cc861c4e4d86d632d76f",
+      "source_record_sha256": "e200d04798f60d8c9118ec2f6c17c668a513ccf9a49154c95f0589f283d66f14",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "bb1f7f1ce0d8271bc7715698c492f2f672aad0f4",
+      "indexed_from": 17,
+      "indexed_to": 25,
+      "reader_sha256": "858f8f9570ebbb48401687193ddd3e9de5801cccc9825ea2c86465bac92f01bc",
+      "reader_length": 13311,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 33,
+        "end": 1059,
+        "detected_from": 17,
+        "verse": 25,
+        "letters": 76,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1842105263157895,
+        "drop": 0.8157894736842105,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "30a7948fa841f007efe7acdbdfd886a6dd3f70e12723fce0720f6aa0c8ced602"
+      },
+      "headings": [
+        "The Treachery of Judas Foretold."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "The Treachery of Judas Foretold."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.26.26-30:1:2846351:18916",
+      "chapter": 26,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/26.json",
+      "source_blob": "0d781bcf0a00ab318513cc861c4e4d86d632d76f",
+      "source_record_sha256": "705bf0dfb7016467f6af30394a27daa98553057bd307dedb08f12f1dd08c0445",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "bb1f7f1ce0d8271bc7715698c492f2f672aad0f4",
+      "indexed_from": 26,
+      "indexed_to": 30,
+      "reader_sha256": "27c42108c4b0acd1f3b588957839517bed89a8ee89aa22e684f1dd5ab4babe3c",
+      "reader_length": 13879,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 584,
+        "detected_from": 26,
+        "verse": 30,
+        "letters": 55,
+        "full_verse": true,
+        "score": 0.9818181818181818,
+        "after": 0.21818181818181814,
+        "drop": 0.7636363636363637,
+        "prefix": 0.9818181818181818,
+        "reconstruction_ok": true,
+        "slice_sha256": "c2f9dda4383a5b627db6138032454ebd28b9b17aa701f4a9af03395d11eb7378"
+      },
+      "headings": [
+        "Institution of the Lord's Supper."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "Institution of the Lord's Supper."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.26.31-35:1:2865267:10599",
+      "chapter": 26,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/26.json",
+      "source_blob": "0d781bcf0a00ab318513cc861c4e4d86d632d76f",
+      "source_record_sha256": "9bdcd5f8482766ee9f1ce6fde4b051f03a90d9e20ca2e7ae4d33fbcda23d0255",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "bb1f7f1ce0d8271bc7715698c492f2f672aad0f4",
+      "indexed_from": 31,
+      "indexed_to": 35,
+      "reader_sha256": "18944f9eeb6616d4264a7f264a797dd68122b8663c0d8360ba6df900569e5eb1",
+      "reader_length": 8082,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 632,
+        "detected_from": 31,
+        "verse": 35,
+        "letters": 90,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21111111111111114,
+        "drop": 0.7888888888888889,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "6f487cbb4aade3a3f9db68ed6081ee99792eed823198e71d90903e75bd726adc"
+      },
+      "headings": [
+        "The Apostles' Cowardice Foretold."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "The Apostles' Cowardice Foretold."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.26.36-46:1:2875866:37541",
+      "chapter": 26,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/26.json",
+      "source_blob": "0d781bcf0a00ab318513cc861c4e4d86d632d76f",
+      "source_record_sha256": "60dcfe7e929f6768575fabb250ce25f7c654900795d24e61f3351cd796606fe9",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "bb1f7f1ce0d8271bc7715698c492f2f672aad0f4",
+      "indexed_from": 36,
+      "indexed_to": 46,
+      "reader_sha256": "a7c0133f92267ad5da28fc31961c0fe70c0e7341c7ce594adc7eaa9454ff6e51",
+      "reader_length": 29144,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 25,
+        "end": 1343,
+        "detected_from": 36,
+        "verse": 46,
+        "letters": 48,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16666666666666663,
+        "drop": 0.8333333333333334,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "8a78e20a55cf46bc286e97f2a3a43e690a8fcc785e9c0e2aafb1119c68ccc624"
+      },
+      "headings": [
+        "The Agony in the Garden."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 24,
+          "text": "The Agony in the Garden."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.26.47-56:1:2913407:32015",
+      "chapter": 26,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/26.json",
+      "source_blob": "0d781bcf0a00ab318513cc861c4e4d86d632d76f",
+      "source_record_sha256": "65217ca703ab59cd7d05640d8b357e3b41fe731b1ad44817f8c345e5327702df",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "bb1f7f1ce0d8271bc7715698c492f2f672aad0f4",
+      "indexed_from": 47,
+      "indexed_to": 56,
+      "reader_sha256": "3573b32a9a146b8b042e9add5f5bea94b6578fde9498ddcb2e8659670abeadea",
+      "reader_length": 24946,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 99,
+        "end": 1377,
+        "detected_from": 47,
+        "verse": 56,
+        "letters": 99,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19191919191919193,
+        "drop": 0.8080808080808081,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "afe4221a85937171a7e2dbfe2fd1de5b3bd98942bd4b51f6cf30f3ec5443c77b"
+      },
+      "headings": [
+        "Christ Betrayed by Judas; The Priest's Servant Smitten by Peter; Christ Deserted by His Disciples."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 98,
+          "text": "Christ Betrayed by Judas; The Priest's Servant Smitten by Peter; Christ Deserted by His Disciples."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.26.57-68:1:2945422:33475",
+      "chapter": 26,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/26.json",
+      "source_blob": "0d781bcf0a00ab318513cc861c4e4d86d632d76f",
+      "source_record_sha256": "43669eb0e36bdd73720d07507604faff8a1f32c8f112e69c4b4e583077fa4d87",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "bb1f7f1ce0d8271bc7715698c492f2f672aad0f4",
+      "indexed_from": 57,
+      "indexed_to": 68,
+      "reader_sha256": "9de07fd5648e7d7b483339c9187f1f62dbf3b2567e5b3c58e7464e502480e47e",
+      "reader_length": 25678,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 1490,
+        "detected_from": 57,
+        "verse": 68,
+        "letters": 50,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.12,
+        "drop": 0.88,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "87ec140639357b9d373d7d9509fa784f7df787d98c89fe48f839e1001e5ac0ca"
+      },
+      "headings": [
+        "Christ in the High Priest's Palace."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "Christ in the High Priest's Palace."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.26.69-75:1:2978897:15186",
+      "chapter": 26,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/26.json",
+      "source_blob": "0d781bcf0a00ab318513cc861c4e4d86d632d76f",
+      "source_record_sha256": "bcbda22792c624cd651c25837c342373371ad6c728d1f2f8ae456909fe28b4de",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "bb1f7f1ce0d8271bc7715698c492f2f672aad0f4",
+      "indexed_from": 69,
+      "indexed_to": 75,
+      "reader_sha256": "473ee6f557aa48c7a3af11a6a26f6d70114120b5bebd83f1cb3fcff1d75dab34",
+      "reader_length": 12071,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 24,
+        "end": 803,
+        "detected_from": 69,
+        "verse": 75,
+        "letters": 113,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18584070796460173,
+        "drop": 0.8141592920353983,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c891b83bbc975cbb5b40b7a9457ce7d005024b3162ff274295a3487cdf82e61d"
+      },
+      "headings": [
+        "Christ Denied by Peter."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 23,
+          "text": "Christ Denied by Peter."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.27.1-10:1:2996063:32826",
+      "chapter": 27,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/27.json",
+      "source_blob": "b9eb45ad8493c6f89ffac6e79ce1c65793a977ab",
+      "source_record_sha256": "b42874368abcded1fae72a44ffacfb49015a894d8b8850484d03a7a045928766",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "87cd00d51048eff95659255a503ea74c1e9ee9f5",
+      "indexed_from": 1,
+      "indexed_to": 10,
+      "reader_sha256": "285ce8eb72f4107f6de6bedbd7c6541d163a42ad5a809424a802bf6685e056be",
+      "reader_length": 26057,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1180,
+        "detected_from": 1,
+        "verse": 10,
+        "letters": 49,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.12244897959183676,
+        "drop": 0.8775510204081632,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "32dd5a82f52312e5cdb8d8109c19012466243f5c613644ab0883644f1de53a1c"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:MAT.27.11-25:1:3028889:38618",
+      "chapter": 27,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/27.json",
+      "source_blob": "b9eb45ad8493c6f89ffac6e79ce1c65793a977ab",
+      "source_record_sha256": "a08c03e643a132ec690ce7a1e911df42feab03a2d692d88cfa988156c10c2b6f",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "87cd00d51048eff95659255a503ea74c1e9ee9f5",
+      "indexed_from": 11,
+      "indexed_to": 25,
+      "reader_sha256": "9614234af550cc1f633f0656f66cf9eab8eee5233e374d59cc8f2afb1850d7d4",
+      "reader_length": 30138,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 29,
+        "end": 1751,
+        "detected_from": 11,
+        "verse": 25,
+        "letters": 61,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.180327868852459,
+        "drop": 0.819672131147541,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "8b10983f5d523eef73b5349237358bc6fb16ccdc7220521319c91960ba8ca3e4"
+      },
+      "headings": [
+        "Christ at the Bar of Pilate."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "Christ at the Bar of Pilate."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.27.26-32:1:3067507:20880",
+      "chapter": 27,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/27.json",
+      "source_blob": "b9eb45ad8493c6f89ffac6e79ce1c65793a977ab",
+      "source_record_sha256": "5680524b475fde5f74202b85228de15cf6d7fc569a89f2f48776c52cd59e64c1",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "87cd00d51048eff95659255a503ea74c1e9ee9f5",
+      "indexed_from": 26,
+      "indexed_to": 32,
+      "reader_sha256": "fabfca5b05e7cf631c3137dc0fcdcf1bb7e870851ece063f252df25a8a0bf1e3",
+      "reader_length": 15083,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 60,
+        "end": 848,
+        "detected_from": 26,
+        "verse": 32,
+        "letters": 78,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1923076923076923,
+        "drop": 0.8076923076923077,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "93fc7f6ff7d6c4504334929205dbdfb61e35ae5bfa6080d4f4ce9cfcb846b380"
+      },
+      "headings": [
+        "Christ Scourged and Derided; Christ Mocked by the Soldiers."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 59,
+          "text": "Christ Scourged and Derided; Christ Mocked by the Soldiers."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.27.33-49:1:3088387:45355",
+      "chapter": 27,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/27.json",
+      "source_blob": "b9eb45ad8493c6f89ffac6e79ce1c65793a977ab",
+      "source_record_sha256": "72bb143122e578419119012c82a8220e4620542d509c7b606d5c928f8b9d4174",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "87cd00d51048eff95659255a503ea74c1e9ee9f5",
+      "indexed_from": 33,
+      "indexed_to": 49,
+      "reader_sha256": "7263c04f226a84ae326fc49c0b5fc037b2e2bf417fdda7d6747ea2af57a51ae3",
+      "reader_length": 34553,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 17,
+        "end": 1787,
+        "detected_from": 33,
+        "verse": 49,
+        "letters": 53,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.09433962264150941,
+        "drop": 0.9056603773584906,
+        "prefix": 0.9893617021276596,
+        "reconstruction_ok": true,
+        "slice_sha256": "0a3b3f9f7d648611d66d65fe45156d58d6051ce01d9c5a146d0c6011b32bece5"
+      },
+      "headings": [
+        "The Crucifixion."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 16,
+          "text": "The Crucifixion."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.27.50-56:1:3133742:33865",
+      "chapter": 27,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/27.json",
+      "source_blob": "b9eb45ad8493c6f89ffac6e79ce1c65793a977ab",
+      "source_record_sha256": "c86c8f0886f576e5ff6242bbbbe85c7b57265b14762bcb4c47488dfaee4083b1",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "87cd00d51048eff95659255a503ea74c1e9ee9f5",
+      "indexed_from": 50,
+      "indexed_to": 56,
+      "reader_sha256": "98268afbb931e66ed187fbedd6a8057a50a5ba35eeeae09181368a63dc273fbc",
+      "reader_length": 24421,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 38,
+        "end": 834,
+        "detected_from": 50,
+        "verse": 56,
+        "letters": 87,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1839080459770115,
+        "drop": 0.8160919540229885,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ee8e41f9769b6cff7424b66ef33d9d41b808194dcfd18ea2db425c777aad3366"
+      },
+      "headings": [
+        "The Crucifixion; The Death of Christ."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 37,
+          "text": "The Crucifixion; The Death of Christ."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.27.57-66:1:3167607:22932",
+      "chapter": 27,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/27.json",
+      "source_blob": "b9eb45ad8493c6f89ffac6e79ce1c65793a977ab",
+      "source_record_sha256": "ebdc69c8bde0f3ed37f3fbecdebfbc27a57b41ae1ec4dc7a0721142d9ff9b6bb",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "87cd00d51048eff95659255a503ea74c1e9ee9f5",
+      "indexed_from": 57,
+      "indexed_to": 66,
+      "reader_sha256": "08da2b8a2030fbfd6a1800cf752dda95641062e0991bc64ee6d2a7f12aca8090",
+      "reader_length": 17390,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 22,
+        "end": 1179,
+        "detected_from": 57,
+        "verse": 66,
+        "letters": 64,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.25,
+        "drop": 0.75,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "efa8cd9967dd6a3e1c00685b9ce77c4fcf71ef4348630e1ca0e2d9ae29e3c215"
+      },
+      "headings": [
+        "The Burial of Christ."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 21,
+          "text": "The Burial of Christ."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.28.1-10:1:3192527:46000",
+      "chapter": 28,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/28.json",
+      "source_blob": "445bda7981d133759bd78cb6878d32824ce63782",
+      "source_record_sha256": "8858117339d4d7b8fa4fd7cd033a68a2b41eb6bc64860589eb1afe5a33d9eb46",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "4ac21de1debc5cef29d11d7128c5e5417806da73",
+      "indexed_from": 1,
+      "indexed_to": 10,
+      "reader_sha256": "4decd219bb16b9fd7baa07abe151deb4c1e23ee8b34dba0f517fbd8cbaafea97",
+      "reader_length": 32876,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1188,
+        "detected_from": 1,
+        "verse": 10,
+        "letters": 91,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18681318681318682,
+        "drop": 0.8131868131868132,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ed8a582e073aba884609c9f8ccb1a5576ed57c855c43e160134bc79a92d8fd57"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:MAT.28.11-15:1:3238527:10806",
+      "chapter": 28,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/28.json",
+      "source_blob": "445bda7981d133759bd78cb6878d32824ce63782",
+      "source_record_sha256": "f12c5fb9c3f979792c6fbb83e04eabe0bf44c95ee66d07decb06f0e9d2ce91bc",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "4ac21de1debc5cef29d11d7128c5e5417806da73",
+      "indexed_from": 11,
+      "indexed_to": 15,
+      "reader_sha256": "4b79f0f2f4e8aa951dab22567a17de557e11e6aa9b39a20cade2573b1a9fab24",
+      "reader_length": 8765,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 18,
+        "end": 560,
+        "detected_from": 11,
+        "verse": 15,
+        "letters": 95,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16842105263157892,
+        "drop": 0.8315789473684211,
+        "prefix": 0.9906542056074766,
+        "reconstruction_ok": true,
+        "slice_sha256": "dde76e0bf88f91c11cecbce7d064de806fd8993610ffbf16b1b39db0f0736fe8"
+      },
+      "headings": [
+        "The Resurrection."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 17,
+          "text": "The Resurrection."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAT.28.16-20:1:3249333:33662",
+      "chapter": 28,
+      "source_path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/28.json",
+      "source_blob": "445bda7981d133759bd78cb6878d32824ce63782",
+      "source_record_sha256": "f8cc11a226b50867338bc2138f3b9e2f31a1cfe96fe0449037e9f82eecc8a8fe",
+      "projection_blob": "d044641778b39a54dddf5072e566ece953c2b727",
+      "reference_blob": "4ac21de1debc5cef29d11d7128c5e5417806da73",
+      "indexed_from": 16,
+      "indexed_to": 20,
+      "reader_sha256": "96f40e01362a43479ba3da8a06700028888a66304657fc90cc2a36776af6cf58",
+      "reader_length": 24027,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 26,
+        "end": 554,
+        "detected_from": 16,
+        "verse": 20,
+        "letters": 105,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.24761904761904763,
+        "drop": 0.7523809523809524,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "16474ccf05db252a1d1572494ffdf9bdf7cf05e108c98a23a3c8cdc868c33a42"
+      },
+      "headings": [
+        "The Apostolic Commission."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 25,
+          "text": "The Apostolic Commission."
+        }
+      ]
+    }
+  ]
+}

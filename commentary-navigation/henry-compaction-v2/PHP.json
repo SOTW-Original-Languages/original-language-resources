@@ -1,0 +1,732 @@
+{
+  "schema_version": "1.0.0",
+  "book": "PHP",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "reference_commit": "bba00aeebafa96b9c02d2c8ddeb92c231ddec8e4",
+  "algorithm": "curve-35-v1",
+  "offsets": "UTF-16, end exclusive, trimmed projected reader text",
+  "rows": [
+    {
+      "id": "sword:mhc:PHP.1.1-2:11:233:10048",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-philippians-2026-11-13/authors/matthew-henry/PHP/1.json",
+      "source_blob": "a0462971262c917ab58c55e7ed8cf5ebf33e6a4c",
+      "source_record_sha256": "10ccc92c73470a63f9ecac993de593a341a593df3271a0e2cd0f9fd329dc9133",
+      "projection_blob": "d1bf05bf8bd8b34b73742dcbc23672f26c786217",
+      "reference_blob": "2106e62eaada2b8338e9cf958c185899660725be",
+      "indexed_from": 1,
+      "indexed_to": 2,
+      "reader_sha256": "18175520a3c0686a8fa8ba0bba498a723422104f0a90aa020a37de7b98cfba63",
+      "reader_length": 4774,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 260,
+        "detected_from": 1,
+        "verse": 2,
+        "letters": 63,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17460317460317465,
+        "drop": 0.8253968253968254,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "3bfa5b8adbd9e1a681e334aa85ba3620deb48e52e2b713ced99658fd7fefdb9a"
+      },
+      "headings": [
+        "Apostolic Benediction. ( a. d. 62.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "Apostolic Benediction. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:PHP.1.3-6:11:10281:8380",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-philippians-2026-11-13/authors/matthew-henry/PHP/1.json",
+      "source_blob": "a0462971262c917ab58c55e7ed8cf5ebf33e6a4c",
+      "source_record_sha256": "e8c5efa8431bdd53c80dc1d68dc5f0fc5e8f351f7275c090105bc627dcda1090",
+      "projection_blob": "d1bf05bf8bd8b34b73742dcbc23672f26c786217",
+      "reference_blob": "2106e62eaada2b8338e9cf958c185899660725be",
+      "indexed_from": 3,
+      "indexed_to": 6,
+      "reader_sha256": "cb0c4670b72632f9327f7921f8c4703632506cc24ec7201dfca2ef7f7f5ae406",
+      "reader_length": 6825,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 49,
+        "end": 362,
+        "detected_from": 3,
+        "verse": 6,
+        "letters": 100,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18999999999999995,
+        "drop": 0.81,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "237793b9952e31293ea83d424eb68bc610b95153dada8e8ecde0243674127b78"
+      },
+      "headings": [
+        "The Apostle's Thankfulness and Joy. ( a. d. 62.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 43,
+          "text": "The Apostle's Thankfulness and Joy. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:PHP.1.7-8:11:18661:4787",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-philippians-2026-11-13/authors/matthew-henry/PHP/1.json",
+      "source_blob": "a0462971262c917ab58c55e7ed8cf5ebf33e6a4c",
+      "source_record_sha256": "5af6010d494cabe7ac7496fdcacc97642e25f895d825333f1568b094b9969cd6",
+      "projection_blob": "d1bf05bf8bd8b34b73742dcbc23672f26c786217",
+      "reference_blob": "2106e62eaada2b8338e9cf958c185899660725be",
+      "indexed_from": 7,
+      "indexed_to": 8,
+      "reader_sha256": "bf6bd337625daf4cde4be8f80343b49de80b947feb7739e1e139029151486a89",
+      "reader_length": 4090,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 47,
+        "end": 336,
+        "detected_from": 7,
+        "verse": 8,
+        "letters": 66,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18181818181818177,
+        "drop": 0.8181818181818182,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "d44a1f302d09614cfe444596a7450ca2050c152fc6cd911aabfa6c2d8681dc9b"
+      },
+      "headings": [
+        "The Apostle's Affection and Hope. ( a. d. 62.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 41,
+          "text": "The Apostle's Affection and Hope. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:PHP.1.9-11:11:23448:6736",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-philippians-2026-11-13/authors/matthew-henry/PHP/1.json",
+      "source_blob": "a0462971262c917ab58c55e7ed8cf5ebf33e6a4c",
+      "source_record_sha256": "5b66f35550cc6b6a71b21c4de1480860d2b3c05cb0dab6573e8ac6680b40486d",
+      "projection_blob": "d1bf05bf8bd8b34b73742dcbc23672f26c786217",
+      "reference_blob": "2106e62eaada2b8338e9cf958c185899660725be",
+      "indexed_from": 9,
+      "indexed_to": 11,
+      "reader_sha256": "611854d06c675aac4cc3d45da836a34103d41d7ea1e3bfb067898950417e3cb4",
+      "reader_length": 5343,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 47,
+        "end": 372,
+        "detected_from": 9,
+        "verse": 11,
+        "letters": 86,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17441860465116277,
+        "drop": 0.8255813953488372,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "6a23fcf08fab0da6cf30af3f22eef25719088b7ef0dd9a51c9cb27f670a046ea"
+      },
+      "headings": [
+        "The Apostle's Affection and Hope. ( a. d. 62.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 41,
+          "text": "The Apostle's Affection and Hope. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:PHP.1.12-20:11:30184:13273",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-philippians-2026-11-13/authors/matthew-henry/PHP/1.json",
+      "source_blob": "a0462971262c917ab58c55e7ed8cf5ebf33e6a4c",
+      "source_record_sha256": "ab8e5177160fcd84c5e6abfc3b94785d698981ecbf3e5261ca714e60d4de0290",
+      "projection_blob": "d1bf05bf8bd8b34b73742dcbc23672f26c786217",
+      "reference_blob": "2106e62eaada2b8338e9cf958c185899660725be",
+      "indexed_from": 12,
+      "indexed_to": 20,
+      "reader_sha256": "903979ca92e7c50666f6e8d04b39c1ef78ffce0a85ecb67abd48fa0141b221b4",
+      "reader_length": 11026,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 44,
+        "end": 1131,
+        "detected_from": 12,
+        "verse": 20,
+        "letters": 163,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16564417177914115,
+        "drop": 0.8343558282208589,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "4f3117af9d71e69cbeb61d430c901fcb0256e70355782cd689b6c2b986d48657"
+      },
+      "headings": [
+        "The Apostle's Success and Joy. ( a. d. 62.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 38,
+          "text": "The Apostle's Success and Joy. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:PHP.1.21-26:11:43457:8518",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-philippians-2026-11-13/authors/matthew-henry/PHP/1.json",
+      "source_blob": "a0462971262c917ab58c55e7ed8cf5ebf33e6a4c",
+      "source_record_sha256": "b7fb44851ed30093f8a0198ad128131701f229c2d5b916c0145ed87285a358cd",
+      "projection_blob": "d1bf05bf8bd8b34b73742dcbc23672f26c786217",
+      "reference_blob": "2106e62eaada2b8338e9cf958c185899660725be",
+      "indexed_from": 21,
+      "indexed_to": 26,
+      "reader_sha256": "576179206c8c87bc7fd288f71048c74018ee7c64d3f713c667c4b8813430450b",
+      "reader_length": 6869,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 48,
+        "end": 585,
+        "detected_from": 21,
+        "verse": 26,
+        "letters": 72,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1527777777777778,
+        "drop": 0.8472222222222222,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ae3b37f40e7f47382de7b62beece2cda2068c060be98efed04aa6db40926fa76"
+      },
+      "headings": [
+        "The Apostle's Generous Exultation. ( a. d. 62.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 42,
+          "text": "The Apostle's Generous Exultation. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:PHP.1.27-30:11:51975:6890",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-philippians-2026-11-13/authors/matthew-henry/PHP/1.json",
+      "source_blob": "a0462971262c917ab58c55e7ed8cf5ebf33e6a4c",
+      "source_record_sha256": "0ddaacee4eaba553e549c4a791c9ed3388bc00f4b579f865629dc9c084953286",
+      "projection_blob": "d1bf05bf8bd8b34b73742dcbc23672f26c786217",
+      "reference_blob": "2106e62eaada2b8338e9cf958c185899660725be",
+      "indexed_from": 27,
+      "indexed_to": 30,
+      "reader_sha256": "b3a8d6600b85c8a84bc07146ba1b99b24a432c09b2f9f3adc8b632995b89c64c",
+      "reader_length": 5686,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 41,
+        "end": 613,
+        "detected_from": 27,
+        "verse": 30,
+        "letters": 53,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2264150943396226,
+        "drop": 0.7735849056603774,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c173dac433e20a752dc97d907d2c2e74e1bd6d982f3473460212b2eee59a036a"
+      },
+      "headings": [
+        "The Apostle's Exhortations. ( a. d. 62.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "The Apostle's Exhortations. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:PHP.2.1-11:11:59720:17593",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-philippians-2026-11-13/authors/matthew-henry/PHP/2.json",
+      "source_blob": "7039cffa0fcf3664a195000008ea795538aa41b6",
+      "source_record_sha256": "d7a800a34de42433bf51a7815ab774c6f064cf68888e0b29654bb6ed90588afe",
+      "projection_blob": "d1bf05bf8bd8b34b73742dcbc23672f26c786217",
+      "reference_blob": "ffa8d94c48200acd8e464fe829af0ab02bc59379",
+      "indexed_from": 1,
+      "indexed_to": 11,
+      "reader_sha256": "93427e025bec97693a4585618fb7099d1020488c543a444d143f28ca64572d18",
+      "reader_length": 13938,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 76,
+        "end": 1203,
+        "detected_from": 1,
+        "verse": 11,
+        "letters": 76,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17105263157894735,
+        "drop": 0.8289473684210527,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "8faa097de957b6d938089b2c43f09ed90b349169bd0ab1454e0054498418bc9d"
+      },
+      "headings": [
+        "Brotherly Love Recommended; Glory and Condescension of Christ. ( a. d. 62.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 70,
+          "text": "Brotherly Love Recommended; Glory and Condescension of Christ. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:PHP.2.12-13:11:77313:4953",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-philippians-2026-11-13/authors/matthew-henry/PHP/2.json",
+      "source_blob": "7039cffa0fcf3664a195000008ea795538aa41b6",
+      "source_record_sha256": "ee3a5e4f3752e099a8909056dd0282e6e137bd84baa33427b07db5822d87ca8b",
+      "projection_blob": "d1bf05bf8bd8b34b73742dcbc23672f26c786217",
+      "reference_blob": "ffa8d94c48200acd8e464fe829af0ab02bc59379",
+      "indexed_from": 12,
+      "indexed_to": 13,
+      "reader_sha256": "0981948feaf47904a6ca91b5be2d9b32dec8a0f42368f1ee3e35a38ac32e8725",
+      "reader_length": 4001,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 33,
+        "end": 282,
+        "detected_from": 12,
+        "verse": 13,
+        "letters": 61,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.11475409836065575,
+        "drop": 0.8852459016393442,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ac905fb4ad6245b5f01653f49c0ca8f0bfd9124b4b3d73ef88477334bc189157"
+      },
+      "headings": [
+        "Practical Religion. ( a. d. 62.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "Practical Religion. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:PHP.2.14-18:11:82266:7782",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-philippians-2026-11-13/authors/matthew-henry/PHP/2.json",
+      "source_blob": "7039cffa0fcf3664a195000008ea795538aa41b6",
+      "source_record_sha256": "048a5319aed4d7b03e68cd5179a12b2f559a3ef829bb556edab698e0c6244f25",
+      "projection_blob": "d1bf05bf8bd8b34b73742dcbc23672f26c786217",
+      "reference_blob": "ffa8d94c48200acd8e464fe829af0ab02bc59379",
+      "indexed_from": 14,
+      "indexed_to": 18,
+      "reader_sha256": "56aac252b7ec45a6034838c734409eae591e9b8e1fc4645d0d16e05da6461bd1",
+      "reader_length": 6330,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 33,
+        "end": 548,
+        "detected_from": 14,
+        "verse": 18,
+        "letters": 42,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.09523809523809523,
+        "drop": 0.9047619047619048,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "aedb64b8eab4fedf6b2e070ae32178f45cdbcae96a4d833a55d6f869853225ad"
+      },
+      "headings": [
+        "Practical Religion. ( a. d. 62.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "Practical Religion. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:PHP.2.19-30:11:90048:11357",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-philippians-2026-11-13/authors/matthew-henry/PHP/2.json",
+      "source_blob": "7039cffa0fcf3664a195000008ea795538aa41b6",
+      "source_record_sha256": "699379ce6e35d54378ae3988d9e9023b8d64d6de413b9bc60cde11bbe0616aa5",
+      "projection_blob": "d1bf05bf8bd8b34b73742dcbc23672f26c786217",
+      "reference_blob": "ffa8d94c48200acd8e464fe829af0ab02bc59379",
+      "indexed_from": 19,
+      "indexed_to": 30,
+      "reader_sha256": "9bcdd4b3ca1a883973e0f4d984a20986e769f2feca16eb58bb4b70444e6e3f25",
+      "reader_length": 9262,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 49,
+        "end": 1339,
+        "detected_from": 19,
+        "verse": 30,
+        "letters": 95,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1578947368421053,
+        "drop": 0.8421052631578947,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e45ee5d5b5976491da02d3e9bd92eeb7313aaa48bc9aade3b941557a4ba13853"
+      },
+      "headings": [
+        "Praise of Timothy and Epaphroditus. ( a. d. 62.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 43,
+          "text": "Praise of Timothy and Epaphroditus. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:PHP.3.1-3:11:102119:5316",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-philippians-2026-11-13/authors/matthew-henry/PHP/3.json",
+      "source_blob": "1a3d9f4a5aefb6606a8f105c3ae9fa00c4fab1f9",
+      "source_record_sha256": "0014ea2d56d52ee20f8afe41404582f3af2f1d0912cb5544faeb1bb1c9304068",
+      "projection_blob": "d1bf05bf8bd8b34b73742dcbc23672f26c786217",
+      "reference_blob": "e064bd02e387be7f9ed4d0ef98139b35cef34a2e",
+      "indexed_from": 1,
+      "indexed_to": 3,
+      "reader_sha256": "f38b1e2e7d3bd099bc8adb5d5c70709cf87bce17fca3989a5fe7229d5ac942b8",
+      "reader_length": 4248,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 45,
+        "end": 374,
+        "detected_from": 1,
+        "verse": 3,
+        "letters": 101,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20792079207920788,
+        "drop": 0.7920792079207921,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2712760fcf4fdfff8d62206909bb073aa3c317a019104fb122f5b6f6b3b82871"
+      },
+      "headings": [
+        "Description of True Christians. ( a. d. 62.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 39,
+          "text": "Description of True Christians. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:PHP.3.4-8:11:107435:8405",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-philippians-2026-11-13/authors/matthew-henry/PHP/3.json",
+      "source_blob": "1a3d9f4a5aefb6606a8f105c3ae9fa00c4fab1f9",
+      "source_record_sha256": "6c587500a7b5334aa3fde9d6b93a1310c59d462f0cea149e1ff02e562da13bad",
+      "projection_blob": "d1bf05bf8bd8b34b73742dcbc23672f26c786217",
+      "reference_blob": "e064bd02e387be7f9ed4d0ef98139b35cef34a2e",
+      "indexed_from": 4,
+      "indexed_to": 8,
+      "reader_sha256": "ac2922aaae406f73668a8cc2c976087acaab6a10d6a4b892c2335e4583b9ed78",
+      "reader_length": 6863,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 41,
+        "end": 695,
+        "detected_from": 4,
+        "verse": 8,
+        "letters": 162,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19753086419753085,
+        "drop": 0.8024691358024691,
+        "prefix": 0.9905660377358491,
+        "reconstruction_ok": true,
+        "slice_sha256": "86e65764961564850bc593c7efbbca911653db759a506b6454645f6bd898bbac"
+      },
+      "headings": [
+        "False Confidence Renounced. ( a. d. 62.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "False Confidence Renounced. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:PHP.3.9-14:11:115840:12907",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-philippians-2026-11-13/authors/matthew-henry/PHP/3.json",
+      "source_blob": "1a3d9f4a5aefb6606a8f105c3ae9fa00c4fab1f9",
+      "source_record_sha256": "2512eb8dea97fe64387553f5cced2da89478ea1ad4cc328bfd320eb5b6d4fa46",
+      "projection_blob": "d1bf05bf8bd8b34b73742dcbc23672f26c786217",
+      "reference_blob": "e064bd02e387be7f9ed4d0ef98139b35cef34a2e",
+      "indexed_from": 9,
+      "indexed_to": 14,
+      "reader_sha256": "5ddf2d0f43ceac6c01acf047f91e6b6be69c027c1af2cf8878020f12fec95d50",
+      "reader_length": 10248,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 51,
+        "end": 854,
+        "detected_from": 9,
+        "verse": 14,
+        "letters": 64,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.125,
+        "drop": 0.875,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c3a3b5e89c801c3d60c185e87e711374229ec80c4965985dcb1800f59c639399"
+      },
+      "headings": [
+        "The Apostle's Concern, Hope, and Aim. ( a. d. 62.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 45,
+          "text": "The Apostle's Concern, Hope, and Aim. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:PHP.3.15-16:11:128747:2375",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-philippians-2026-11-13/authors/matthew-henry/PHP/3.json",
+      "source_blob": "1a3d9f4a5aefb6606a8f105c3ae9fa00c4fab1f9",
+      "source_record_sha256": "4b689ad7b1119311bc0461867c53e83eb99618dc4f956b85f1036b4e04668395",
+      "projection_blob": "d1bf05bf8bd8b34b73742dcbc23672f26c786217",
+      "reference_blob": "e064bd02e387be7f9ed4d0ef98139b35cef34a2e",
+      "indexed_from": 15,
+      "indexed_to": 16,
+      "reader_sha256": "8a7248933535830118bfc3b16a68df4f43710d270bd43c2eefd8871a40cbdc90",
+      "reader_length": 2051,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 290,
+        "detected_from": 15,
+        "verse": 16,
+        "letters": 83,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2168674698795181,
+        "drop": 0.7831325301204819,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "1fb570d866290d99b101f63ee9f43d780ae216821a6786b85a4b22d87407cb54"
+      },
+      "headings": [
+        "Warnings and Exhortations. ( a. d. 62.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "Warnings and Exhortations. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:PHP.3.17-21:11:131122:10860",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-philippians-2026-11-13/authors/matthew-henry/PHP/3.json",
+      "source_blob": "1a3d9f4a5aefb6606a8f105c3ae9fa00c4fab1f9",
+      "source_record_sha256": "582d0a74cac6e226854eab12d30ca51463d06d6987aa8ece62d22f3f1c25a433",
+      "projection_blob": "d1bf05bf8bd8b34b73742dcbc23672f26c786217",
+      "reference_blob": "e064bd02e387be7f9ed4d0ef98139b35cef34a2e",
+      "indexed_from": 17,
+      "indexed_to": 21,
+      "reader_sha256": "a2078b910a7247481ebf422ccd9cabc118efcae477c6d1dedbf273991ed4dd19",
+      "reader_length": 8308,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 48,
+        "end": 672,
+        "detected_from": 17,
+        "verse": 21,
+        "letters": 136,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16911764705882348,
+        "drop": 0.8308823529411765,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2365d09c8fd34771a3e0097be5ca381a011be5469b0ba293ca7fe26cb173e4e9"
+      },
+      "headings": [
+        "The Apostle Urges His Own Example. ( a. d. 62.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 42,
+          "text": "The Apostle Urges His Own Example. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:PHP.4.1-9:11:142648:16994",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-philippians-2026-11-13/authors/matthew-henry/PHP/4.json",
+      "source_blob": "f09647d75570088a4768253ce6c12ddbe77503f8",
+      "source_record_sha256": "a847a6dceea97d243a420c204d3f95f64ee1b9693190abf7b4b28796f7e2b2d8",
+      "projection_blob": "d1bf05bf8bd8b34b73742dcbc23672f26c786217",
+      "reference_blob": "137e03121e9d39e481d626888bf7490f504d3b06",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "be9e89865e0dbcff523d2ad980a93899d084367a2efba43441c72fabca93e2d2",
+      "reader_length": 13220,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 35,
+        "end": 1203,
+        "detected_from": 1,
+        "verse": 9,
+        "letters": 95,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21052631578947367,
+        "drop": 0.7894736842105263,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "796de6fb0bf1faeec5d7ffe6802e06a14c722623dcdda6fb21a0103291ca9ac0"
+      },
+      "headings": [
+        "Various Exhortations. ( a. d. 62.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "Various Exhortations. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:PHP.4.10-19:11:159642:13552",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-philippians-2026-11-13/authors/matthew-henry/PHP/4.json",
+      "source_blob": "f09647d75570088a4768253ce6c12ddbe77503f8",
+      "source_record_sha256": "21809ab4be5b0aba504891bf9e940fafdd66bdf2139bf3167417844fcabae1bb",
+      "projection_blob": "d1bf05bf8bd8b34b73742dcbc23672f26c786217",
+      "reference_blob": "137e03121e9d39e481d626888bf7490f504d3b06",
+      "indexed_from": 10,
+      "indexed_to": 19,
+      "reader_sha256": "035ba6d658df371bf0e7f5eea04065957214b846009feb0d5315dadf6a191590",
+      "reader_length": 11240,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 59,
+        "end": 1254,
+        "detected_from": 10,
+        "verse": 19,
+        "letters": 70,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.11428571428571432,
+        "drop": 0.8857142857142857,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "13f1db10331c590633d749621f6ee293278dc58435c105e705459ce9a6032197"
+      },
+      "headings": [
+        "Kindness Acknowledged; Christian Contentment. ( a. d. 62.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 53,
+          "text": "Kindness Acknowledged; Christian Contentment. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:PHP.4.20-23:11:173194:3593",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-philippians-2026-11-13/authors/matthew-henry/PHP/4.json",
+      "source_blob": "f09647d75570088a4768253ce6c12ddbe77503f8",
+      "source_record_sha256": "106ec21ef74ac62f007271e5ac92cbf8806ee73e9717cf5acf258730d7018cc6",
+      "projection_blob": "d1bf05bf8bd8b34b73742dcbc23672f26c786217",
+      "reference_blob": "137e03121e9d39e481d626888bf7490f504d3b06",
+      "indexed_from": 20,
+      "indexed_to": 23,
+      "reader_sha256": "2350f4facd52a7bdc103ed8cc6be1a8ee6a790b61b78c0e39a4bb1864e573658",
+      "reader_length": 2592,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 25,
+        "end": 306,
+        "detected_from": 20,
+        "verse": 23,
+        "letters": 44,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2727272727272727,
+        "drop": 0.7272727272727273,
+        "prefix": 0.9649122807017544,
+        "reconstruction_ok": true,
+        "slice_sha256": "e28f22960784cc964b3fd1e9aad7d8b355cfcc1805336f4c8b5cc97a90d82e6d"
+      },
+      "headings": [
+        "Conclusion. ( a. d. 62.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 19,
+          "text": "Conclusion. ( a. d."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1598 @@
+{
+  "schema_version": "1.0.0",
+  "book": "ECC",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "reference_commit": "bba00aeebafa96b9c02d2c8ddeb92c231ddec8e4",
+  "algorithm": "curve-35-v1",
+  "offsets": "UTF-16, end exclusive, trimmed projected reader text",
+  "rows": [
+    {
+      "id": "sword:mhc:ECC.1.1-3:21:238:24641",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-ecclesiastes-2026-11-08/authors/matthew-henry/ECC/1.json",
+      "source_blob": "ae67e8c068e3420e7660a28e8c5661062422bbcf",
+      "source_record_sha256": "a1c275d0d1dae946f498dbdc301da974cf567507ca3b8873369038d08d53f88b",
+      "projection_blob": "715b437d667f21f487978c12f4042039e9682c9b",
+      "reference_blob": "4024a3435d7edc77b125705b7ca42cf3e61ee679",
+      "indexed_from": 1,
+      "indexed_to": 3,
+      "reader_sha256": "971ed910cdc2c2dd588c26236412705f68df3f4e6d10143ecb5884aed8854b13",
+      "reader_length": 12895,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 217,
+        "detected_from": 1,
+        "verse": 3,
+        "letters": 56,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1607142857142857,
+        "drop": 0.8392857142857143,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "0923d3aad6c14d813a0c82b6da5ed939995e3910ac5a33cee68dc99a0b0feb20"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:ECC.1.4-8:21:24879:7092",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-ecclesiastes-2026-11-08/authors/matthew-henry/ECC/1.json",
+      "source_blob": "ae67e8c068e3420e7660a28e8c5661062422bbcf",
+      "source_record_sha256": "96a767fb5dc87df1933448925c7512b7265647f82a921042202da524afb6cc29",
+      "projection_blob": "715b437d667f21f487978c12f4042039e9682c9b",
+      "reference_blob": "4024a3435d7edc77b125705b7ca42cf3e61ee679",
+      "indexed_from": 4,
+      "indexed_to": 8,
+      "reader_sha256": "5386c25d38c8c35c33fc57fb44a26b9e5788b7cb3b250867c0ec0c9c85368cd4",
+      "reader_length": 5990,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 25,
+        "end": 620,
+        "detected_from": 4,
+        "verse": 8,
+        "letters": 96,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14583333333333337,
+        "drop": 0.8541666666666666,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "35daa0316a8a70b8308ec2ba100a13eeaed81b734e7a4000b478edcb5f2d5ccf"
+      },
+      "headings": [
+        "The Vanity of the World."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 24,
+          "text": "The Vanity of the World."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ECC.1.9-11:21:31971:7481",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-ecclesiastes-2026-11-08/authors/matthew-henry/ECC/1.json",
+      "source_blob": "ae67e8c068e3420e7660a28e8c5661062422bbcf",
+      "source_record_sha256": "ac77719ff3d64b3763d1df800d73e70b12cb470b8d64c0155d25d2aad57812bb",
+      "projection_blob": "715b437d667f21f487978c12f4042039e9682c9b",
+      "reference_blob": "4024a3435d7edc77b125705b7ca42cf3e61ee679",
+      "indexed_from": 9,
+      "indexed_to": 11,
+      "reader_sha256": "e02f95c942ca4a3dcdfc1341eb8be7c26b7e7cd6cb654e1303e6ab8278313cfe",
+      "reader_length": 5922,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 24,
+        "end": 436,
+        "detected_from": 9,
+        "verse": 11,
+        "letters": 115,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15652173913043477,
+        "drop": 0.8434782608695652,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2c7397d253c80484ac62faa28459e9e798222c9ee9ad3dc4163a2063ac59240f"
+      },
+      "headings": [
+        "Change without Novelty."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 23,
+          "text": "Change without Novelty."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ECC.1.12-18:21:39452:14928",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-ecclesiastes-2026-11-08/authors/matthew-henry/ECC/1.json",
+      "source_blob": "ae67e8c068e3420e7660a28e8c5661062422bbcf",
+      "source_record_sha256": "910d752eeaba4eca07dbc7336f140f24598fdc7d7cd1dccdc1a78f1ae3e3e605",
+      "projection_blob": "715b437d667f21f487978c12f4042039e9682c9b",
+      "reference_blob": "4024a3435d7edc77b125705b7ca42cf3e61ee679",
+      "indexed_from": 12,
+      "indexed_to": 18,
+      "reader_sha256": "d7feb7f63ead9113fc2b92663a6e64bf758ae4e79060bac367d779fe34653f20",
+      "reader_length": 12172,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 24,
+        "end": 891,
+        "detected_from": 12,
+        "verse": 18,
+        "letters": 70,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19999999999999996,
+        "drop": 0.8,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "67130e76b709331b112643255f8ba885379faee38ad9ce6209102ee809d604d6"
+      },
+      "headings": [
+        "Vanity of Human Wisdom."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 23,
+          "text": "Vanity of Human Wisdom."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ECC.2.1-11:21:55768:23145",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-ecclesiastes-2026-11-08/authors/matthew-henry/ECC/2.json",
+      "source_blob": "c5902e21d6956136e036a645c8e2db5bdc7f83f8",
+      "source_record_sha256": "72db2ca60ab39f31eed8eb6ce69d4f3b61a258b7795652fa7cc9c01093851823",
+      "projection_blob": "715b437d667f21f487978c12f4042039e9682c9b",
+      "reference_blob": "02614d88cacfe9807ef4f140dae566fc55b01e33",
+      "indexed_from": 1,
+      "indexed_to": 11,
+      "reader_sha256": "7132d6d6e00767adc4f498aee5aee096ec32466377633449b467b8f8aee01bc8",
+      "reader_length": 18645,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 28,
+        "end": 1567,
+        "detected_from": 1,
+        "verse": 11,
+        "letters": 149,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15436241610738255,
+        "drop": 0.8456375838926175,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "659c53bc7371444d7d8b1d640d172472b1558b3b3de67a5c6e8ff1de3adb97aa"
+      },
+      "headings": [
+        "Vanity of Worldly Pleasure."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "Vanity of Worldly Pleasure."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ECC.2.12-16:21:78913:10085",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-ecclesiastes-2026-11-08/authors/matthew-henry/ECC/2.json",
+      "source_blob": "c5902e21d6956136e036a645c8e2db5bdc7f83f8",
+      "source_record_sha256": "2f5afd3a7c79062693a4cb448ec2d0e48181dc82fd0eb5ff8306bfa8e820e3de",
+      "projection_blob": "715b437d667f21f487978c12f4042039e9682c9b",
+      "reference_blob": "02614d88cacfe9807ef4f140dae566fc55b01e33",
+      "indexed_from": 12,
+      "indexed_to": 16,
+      "reader_sha256": "70b7ded0fe0d2ea225f7f1a188b6348196c51960323d0ee649e3ed583554ca9c",
+      "reader_length": 8192,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 32,
+        "end": 759,
+        "detected_from": 12,
+        "verse": 16,
+        "letters": 140,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18571428571428572,
+        "drop": 0.8142857142857143,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a6ef4763ad2384d4b8aa49a59071d89d4ce1d50cf21a4be4d432e44773f14c8c"
+      },
+      "headings": [
+        "Superiority of Wisdom to Folly."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 31,
+          "text": "Superiority of Wisdom to Folly."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ECC.2.17-26:21:88998:22247",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-ecclesiastes-2026-11-08/authors/matthew-henry/ECC/2.json",
+      "source_blob": "c5902e21d6956136e036a645c8e2db5bdc7f83f8",
+      "source_record_sha256": "7117e8e101ea2eb045731c3c5927ff22465a2831fc89ec9fea83ed07acb2bef5",
+      "projection_blob": "715b437d667f21f487978c12f4042039e9682c9b",
+      "reference_blob": "02614d88cacfe9807ef4f140dae566fc55b01e33",
+      "indexed_from": 17,
+      "indexed_to": 26,
+      "reader_sha256": "5f1e466b9d7d63ce62ffcd24c3ef34a7a61f69b552dd3843df7ac58d81ad486a",
+      "reader_length": 17938,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 59,
+        "end": 1550,
+        "detected_from": 17,
+        "verse": 26,
+        "letters": 182,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20879120879120883,
+        "drop": 0.7912087912087912,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "10e5e7436098bc8511552dcfb7fa26de4569c50320e1c4daff3e5663e317d758"
+      },
+      "headings": [
+        "Sources of Dissatisfaction; The Cheerful Use of Abundance."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 58,
+          "text": "Sources of Dissatisfaction; The Cheerful Use of Abundance."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ECC.3.1-10:21:112868:15125",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-ecclesiastes-2026-11-08/authors/matthew-henry/ECC/3.json",
+      "source_blob": "a380b6e89ca7037074faa97bca42a47e29857ae4",
+      "source_record_sha256": "5c565921948370cfe0a52be4e284831fb8a1b9c69e9d6bdd8ed5dc4bc809a4ab",
+      "projection_blob": "715b437d667f21f487978c12f4042039e9682c9b",
+      "reference_blob": "7f7bf3303f03faf6da0f78e000a9aa7c0dd1fd9d",
+      "indexed_from": 1,
+      "indexed_to": 10,
+      "reader_sha256": "81208396abe0d61566df56edbd4c7ae1850386dc27fde1a45913426da930fcd3",
+      "reader_length": 11886,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 29,
+        "end": 890,
+        "detected_from": 1,
+        "verse": 10,
+        "letters": 67,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20895522388059706,
+        "drop": 0.7910447761194029,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "dcca1818cdeb789d64895e1abaea7715a38f191caacb0edef27a97bc5cab983d"
+      },
+      "headings": [
+        "Mutability of Human Affairs."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "Mutability of Human Affairs."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ECC.3.11-15:21:127993:12379",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-ecclesiastes-2026-11-08/authors/matthew-henry/ECC/3.json",
+      "source_blob": "a380b6e89ca7037074faa97bca42a47e29857ae4",
+      "source_record_sha256": "93aef18c33dad9d1fdf159444ab9149f5de9742aa34bcf0caaf1c8479d2627dd",
+      "projection_blob": "715b437d667f21f487978c12f4042039e9682c9b",
+      "reference_blob": "7f7bf3303f03faf6da0f78e000a9aa7c0dd1fd9d",
+      "indexed_from": 11,
+      "indexed_to": 15,
+      "reader_sha256": "175c26fe02729dd21bf0a7184152623180c78707c18f87d84121624a9f11aea9",
+      "reader_length": 10430,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 29,
+        "end": 691,
+        "detected_from": 11,
+        "verse": 15,
+        "letters": 85,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18823529411764706,
+        "drop": 0.8117647058823529,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2598d3d2a3e86d142311cbc1237f5aec01ebfae82d1accfe6322cb88dc9c6866"
+      },
+      "headings": [
+        "Mutability of Human Affairs."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "Mutability of Human Affairs."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ECC.3.16-22:21:140372:16021",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-ecclesiastes-2026-11-08/authors/matthew-henry/ECC/3.json",
+      "source_blob": "a380b6e89ca7037074faa97bca42a47e29857ae4",
+      "source_record_sha256": "261806c55058c2eec3fe3e34b1263efb8ed28c99ab03f00d567da22a3931a078",
+      "projection_blob": "715b437d667f21f487978c12f4042039e9682c9b",
+      "reference_blob": "7f7bf3303f03faf6da0f78e000a9aa7c0dd1fd9d",
+      "indexed_from": 16,
+      "indexed_to": 22,
+      "reader_sha256": "92593601651825531aeef3a7dc4d3f243fd1e2d5f2ba6c79b686c321ba99b46e",
+      "reader_length": 12551,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 56,
+        "end": 1090,
+        "detected_from": 16,
+        "verse": 22,
+        "letters": 142,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18309859154929575,
+        "drop": 0.8169014084507042,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "189b8f8503dc6c32796f75845675365b8ec6f7cddf17387b98757fd3f5b9465b"
+      },
+      "headings": [
+        "Immutability of God's Counsel; The Extent of Mortality."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 55,
+          "text": "Immutability of God's Counsel; The Extent of Mortality."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ECC.4.1-3:21:157796:7045",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-ecclesiastes-2026-11-08/authors/matthew-henry/ECC/4.json",
+      "source_blob": "2ea0bbdcfb5c77401143425c40136bfe9a8437fe",
+      "source_record_sha256": "04cd3d45292643871467784a88786da7e28f08410724063a6ac74618f8c06e12",
+      "projection_blob": "715b437d667f21f487978c12f4042039e9682c9b",
+      "reference_blob": "6561cdc29b0e3fbce01d12e69532c9136d0d8c84",
+      "indexed_from": 1,
+      "indexed_to": 3,
+      "reader_sha256": "88681471582bfd7f2a99723f86dd0cf4c143f915b43531fb61f84fbdb423b196",
+      "reader_length": 5698,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 30,
+        "end": 483,
+        "detected_from": 1,
+        "verse": 3,
+        "letters": 90,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16666666666666663,
+        "drop": 0.8333333333333334,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b1b9f23b7fef58055722a442811bc12a8a025bd08c8e4fbf9a8ed618f9580877"
+      },
+      "headings": [
+        "The Prevalence of Oppression."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "The Prevalence of Oppression."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ECC.4.4-6:21:164841:5658",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-ecclesiastes-2026-11-08/authors/matthew-henry/ECC/4.json",
+      "source_blob": "2ea0bbdcfb5c77401143425c40136bfe9a8437fe",
+      "source_record_sha256": "45f5a385a09abeb69cedbed70d1c71be68f9d25c68ec84ca1b54887e1ad71dd4",
+      "projection_blob": "715b437d667f21f487978c12f4042039e9682c9b",
+      "reference_blob": "6561cdc29b0e3fbce01d12e69532c9136d0d8c84",
+      "indexed_from": 4,
+      "indexed_to": 6,
+      "reader_sha256": "b9261aed4948aa1b5e7cc863b367f57f65a2a389a3af2a73f70d9400e83a7476",
+      "reader_length": 4406,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 30,
+        "end": 344,
+        "detected_from": 4,
+        "verse": 6,
+        "letters": 80,
+        "full_verse": true,
+        "score": 0.9875,
+        "after": 0.36250000000000004,
+        "drop": 0.625,
+        "prefix": 0.9875,
+        "reconstruction_ok": true,
+        "slice_sha256": "8d8888b8b29fabcf38e81ac8ab0fa64e0033b9db19dfc807c263aead623f3078"
+      },
+      "headings": [
+        "The Prevalence of Oppression."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "The Prevalence of Oppression."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ECC.4.7-12:21:170499:10041",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-ecclesiastes-2026-11-08/authors/matthew-henry/ECC/4.json",
+      "source_blob": "2ea0bbdcfb5c77401143425c40136bfe9a8437fe",
+      "source_record_sha256": "5e622393ca2f7fc2a59fe8d8ffafcb0cb52babfbd24e11cf102d83fc407d7af3",
+      "projection_blob": "715b437d667f21f487978c12f4042039e9682c9b",
+      "reference_blob": "6561cdc29b0e3fbce01d12e69532c9136d0d8c84",
+      "indexed_from": 7,
+      "indexed_to": 12,
+      "reader_sha256": "b4d94dfa47c56b9db15d043c62328bc30b213509c517f290a9e4d7e237736412",
+      "reader_length": 8277,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 28,
+        "end": 770,
+        "detected_from": 7,
+        "verse": 12,
+        "letters": 80,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19999999999999996,
+        "drop": 0.8,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "1b7e9e2beeefb968d850300a11706380ef7125e461eb2b3b1199f1673fe7d79f"
+      },
+      "headings": [
+        "The Vanity of Human Wishes."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "The Vanity of Human Wishes."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ECC.4.13-16:21:180540:6412",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-ecclesiastes-2026-11-08/authors/matthew-henry/ECC/4.json",
+      "source_blob": "2ea0bbdcfb5c77401143425c40136bfe9a8437fe",
+      "source_record_sha256": "8f93aa6b952d026df3ffa3ae24ba0aa46898d78e0b2c7171fd9f8eae14d4c09a",
+      "projection_blob": "715b437d667f21f487978c12f4042039e9682c9b",
+      "reference_blob": "6561cdc29b0e3fbce01d12e69532c9136d0d8c84",
+      "indexed_from": 13,
+      "indexed_to": 16,
+      "reader_sha256": "9af93b579eb818950d2d5e8481b844323e182149bca92bd6ab8f41c837f9532c",
+      "reader_length": 4820,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 27,
+        "end": 520,
+        "detected_from": 13,
+        "verse": 16,
+        "letters": 139,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20143884892086328,
+        "drop": 0.7985611510791367,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c9f26475ca62a56dc21df46f876900bfaa0b8c07c70fd14f17e9a2afd0cb1605"
+      },
+      "headings": [
+        "The Advantages of Society."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 26,
+          "text": "The Advantages of Society."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ECC.5.1-3:21:190034:11533",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-ecclesiastes-2026-11-08/authors/matthew-henry/ECC/5.json",
+      "source_blob": "6a76f9a7e16ffa47d550dd97899cf83a29dff5f0",
+      "source_record_sha256": "07c54a5bf0f5a0c2840324fa7384ad5145146f1e52de5af57d75c20e97cd789c",
+      "projection_blob": "715b437d667f21f487978c12f4042039e9682c9b",
+      "reference_blob": "e036a97db8d365212bc9e3494d64524d5f07dd41",
+      "indexed_from": 1,
+      "indexed_to": 3,
+      "reader_sha256": "f8ad630141af1191d16ebae005b878a91989056de8a061cdcd39a68643571666",
+      "reader_length": 8823,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 26,
+        "end": 460,
+        "detected_from": 1,
+        "verse": 3,
+        "letters": 83,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15662650602409633,
+        "drop": 0.8433734939759037,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "40bb1a9fd72fb4b7d89ff17e163ba2a14d7835d5124e1c1aa96bdc2ac03c4d2e"
+      },
+      "headings": [
+        "A Caution to Worshippers."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 25,
+          "text": "A Caution to Worshippers."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ECC.5.4-8:21:201567:12222",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-ecclesiastes-2026-11-08/authors/matthew-henry/ECC/5.json",
+      "source_blob": "6a76f9a7e16ffa47d550dd97899cf83a29dff5f0",
+      "source_record_sha256": "f52d6bbb1f1cb76a0185ba453c5692bdc2e4df63ea2b3ceeaf50f50ac36c96ee",
+      "projection_blob": "715b437d667f21f487978c12f4042039e9682c9b",
+      "reference_blob": "e036a97db8d365212bc9e3494d64524d5f07dd41",
+      "indexed_from": 4,
+      "indexed_to": 8,
+      "reader_sha256": "bef9503427066f1db2099c91b451e82f882170a1155e7501e833d6493fe6f386",
+      "reader_length": 9387,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 25,
+        "end": 733,
+        "detected_from": 4,
+        "verse": 8,
+        "letters": 168,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16666666666666663,
+        "drop": 0.8333333333333334,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "89423620add814eb17c57f0eb8c2224c9728ed8f12961d6a732747961d32a736"
+      },
+      "headings": [
+        "The Obligation of a Vow."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 24,
+          "text": "The Obligation of a Vow."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ECC.5.9-17:21:213789:17557",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-ecclesiastes-2026-11-08/authors/matthew-henry/ECC/5.json",
+      "source_blob": "6a76f9a7e16ffa47d550dd97899cf83a29dff5f0",
+      "source_record_sha256": "bc089c6aa7b6a55cfa3eceee5d436ee922c7fdeb3bd4142923e158f93bf59626",
+      "projection_blob": "715b437d667f21f487978c12f4042039e9682c9b",
+      "reference_blob": "e036a97db8d365212bc9e3494d64524d5f07dd41",
+      "indexed_from": 9,
+      "indexed_to": 17,
+      "reader_sha256": "841bab38a1a6b3324b187d08bcc7d5a86bdb967459bff9079926b76d091b54e7",
+      "reader_length": 13923,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 22,
+        "end": 1127,
+        "detected_from": 9,
+        "verse": 17,
+        "letters": 74,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14864864864864868,
+        "drop": 0.8513513513513513,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e81b86bdb936ee4097ac977b14019574bc5b4d89b46f42cba1e6599303242382"
+      },
+      "headings": [
+        "The Vanity of Riches."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 21,
+          "text": "The Vanity of Riches."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ECC.5.18-20:21:231346:5436",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-ecclesiastes-2026-11-08/authors/matthew-henry/ECC/5.json",
+      "source_blob": "6a76f9a7e16ffa47d550dd97899cf83a29dff5f0",
+      "source_record_sha256": "519649faa7767dd08fbb34dfa62ca39587f5966be9e257fc71dfb7baa380f54b",
+      "projection_blob": "715b437d667f21f487978c12f4042039e9682c9b",
+      "reference_blob": "e036a97db8d365212bc9e3494d64524d5f07dd41",
+      "indexed_from": 18,
+      "indexed_to": 20,
+      "reader_sha256": "fa02dbead89b110a2bcf19b731b812580cf518d0bbfd8a1a3483b915379196c7",
+      "reader_length": 4344,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 20,
+        "end": 533,
+        "detected_from": 18,
+        "verse": 20,
+        "letters": 81,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.13580246913580252,
+        "drop": 0.8641975308641975,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "bea534ec6a078d6ffeae7037bff591de11d9c4f4e0c8700b6a2c1a95b690a5a7"
+      },
+      "headings": [
+        "Grateful Enjoyment."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 19,
+          "text": "Grateful Enjoyment."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ECC.6.1-6:21:239147:14204",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-ecclesiastes-2026-11-08/authors/matthew-henry/ECC/6.json",
+      "source_blob": "6f33efe52596523df37813993b7a5a9046f8be29",
+      "source_record_sha256": "8c55aaa4f4759f3e9131107cb177650e193cf51cdac43590d3d1b66a8173f0ec",
+      "projection_blob": "715b437d667f21f487978c12f4042039e9682c9b",
+      "reference_blob": "e93121fb9ddea1ca70f361632be19a7a474ae7d6",
+      "indexed_from": 1,
+      "indexed_to": 6,
+      "reader_sha256": "a9ad2855f3fd391d3f896ca7b562ba21296926aaa22fa67f217316fd8a64633b",
+      "reader_length": 10878,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 30,
+        "end": 868,
+        "detected_from": 1,
+        "verse": 6,
+        "letters": 77,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18181818181818177,
+        "drop": 0.8181818181818182,
+        "prefix": 0.9939024390243902,
+        "reconstruction_ok": true,
+        "slice_sha256": "26ac65a0692141dd751d1d9d7579d160b69e4c3e664e9c11242aa62425ffd481"
+      },
+      "headings": [
+        "The Miseries of Covetousness."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "The Miseries of Covetousness."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ECC.6.7-10:21:253351:9569",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-ecclesiastes-2026-11-08/authors/matthew-henry/ECC/6.json",
+      "source_blob": "6f33efe52596523df37813993b7a5a9046f8be29",
+      "source_record_sha256": "65ea066690c5d3d2087721174a4c1081b7886963dcce023c7bb6d67952c961ee",
+      "projection_blob": "715b437d667f21f487978c12f4042039e9682c9b",
+      "reference_blob": "e93121fb9ddea1ca70f361632be19a7a474ae7d6",
+      "indexed_from": 7,
+      "indexed_to": 10,
+      "reader_sha256": "c92bd3c16b41764f77214c6b034076d2ac30651d818329613a210a7d5d19216c",
+      "reader_length": 7184,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 30,
+        "end": 457,
+        "detected_from": 7,
+        "verse": 10,
+        "letters": 100,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18999999999999995,
+        "drop": 0.81,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7f655998827c533cf07ea0788fa07ed9f8a5453b91ab4971b9e5eddb37f54625"
+      },
+      "headings": [
+        "The Insatiableness of Desire."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "The Insatiableness of Desire."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ECC.6.11-12:21:262920:3739",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-ecclesiastes-2026-11-08/authors/matthew-henry/ECC/6.json",
+      "source_blob": "6f33efe52596523df37813993b7a5a9046f8be29",
+      "source_record_sha256": "2f1184effceaf30534bbdeb7636beac8836763a407ade02bc3c1e6b70d997d69",
+      "projection_blob": "715b437d667f21f487978c12f4042039e9682c9b",
+      "reference_blob": "e93121fb9ddea1ca70f361632be19a7a474ae7d6",
+      "indexed_from": 11,
+      "indexed_to": 12,
+      "reader_sha256": "1375ba7e08109dd2213e49da71c3d283f20fefe31a763aebef6597e9a32b8cb2",
+      "reader_length": 3156,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 30,
+        "end": 284,
+        "detected_from": 11,
+        "verse": 12,
+        "letters": 133,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20300751879699253,
+        "drop": 0.7969924812030075,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a119cd5431a9ca0bae744b686b75288058e367db77cbe52fee50574a42a63693"
+      },
+      "headings": [
+        "The Insatiableness of Desire."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "The Insatiableness of Desire."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ECC.7.1-6:21:268383:11952",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-ecclesiastes-2026-11-08/authors/matthew-henry/ECC/7.json",
+      "source_blob": "a23dc737d7327a8b8ff45eff34e394fae6f308eb",
+      "source_record_sha256": "9c69e2fe719faf50d0e598409579f2500dc71f156ac6a8e88ab2b24b22a287a9",
+      "projection_blob": "715b437d667f21f487978c12f4042039e9682c9b",
+      "reference_blob": "6c062ce7be061502f3ad2b5fa78f52bd8586d4b7",
+      "indexed_from": 1,
+      "indexed_to": 6,
+      "reader_sha256": "f03dff11711ad790ac4f2e168333e5b31ae27549869e19219e5836fedb785ff6",
+      "reader_length": 8865,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 26,
+        "end": 669,
+        "detected_from": 1,
+        "verse": 6,
+        "letters": 74,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16216216216216217,
+        "drop": 0.8378378378378378,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a29368d7c8ee425a3a66c64173e4a4bbf4082f81122122e48cf98e570ea4c2ab"
+      },
+      "headings": [
+        "The Value of a Good Name."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 25,
+          "text": "The Value of a Good Name."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ECC.7.7-10:21:280335:8769",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-ecclesiastes-2026-11-08/authors/matthew-henry/ECC/7.json",
+      "source_blob": "a23dc737d7327a8b8ff45eff34e394fae6f308eb",
+      "source_record_sha256": "a3955bae906eb107159c883cdce048883677c56192c779b6da4f0ef9d315980c",
+      "projection_blob": "715b437d667f21f487978c12f4042039e9682c9b",
+      "reference_blob": "6c062ce7be061502f3ad2b5fa78f52bd8586d4b7",
+      "indexed_from": 7,
+      "indexed_to": 10,
+      "reader_sha256": "adab029cee4fc0f036e589ce2da1605ccf099112b68831eeea26432717da88e0",
+      "reader_length": 6977,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 31,
+        "end": 441,
+        "detected_from": 7,
+        "verse": 10,
+        "letters": 101,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19801980198019797,
+        "drop": 0.801980198019802,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a5aa2227e935d9e26b4ae7a37a36639550a8794e9ea7c6458a83638fbe76308e"
+      },
+      "headings": [
+        "Scenes of Mourning and of Joy."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "Scenes of Mourning and of Joy."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ECC.7.11-22:21:289104:24966",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-ecclesiastes-2026-11-08/authors/matthew-henry/ECC/7.json",
+      "source_blob": "a23dc737d7327a8b8ff45eff34e394fae6f308eb",
+      "source_record_sha256": "f5b23e8b9fd5c1ba0251cd6e99b766ba96e563caeb2b0823d9a3ee2da57e1ea5",
+      "projection_blob": "715b437d667f21f487978c12f4042039e9682c9b",
+      "reference_blob": "6c062ce7be061502f3ad2b5fa78f52bd8586d4b7",
+      "indexed_from": 11,
+      "indexed_to": 22,
+      "reader_sha256": "100a8308d40b85e8977526147bf99c77e288e52b0d107d8e49a2589d4c22f5e1",
+      "reader_length": 20574,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 26,
+        "end": 1385,
+        "detected_from": 11,
+        "verse": 22,
+        "letters": 76,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22368421052631582,
+        "drop": 0.7763157894736842,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "517f0602a70a0e5b5d4a871ea657e27af72bba1f32e0d9706b4711180f03317a"
+      },
+      "headings": [
+        "The Advantages of Wisdom."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 25,
+          "text": "The Advantages of Wisdom."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ECC.7.23-29:21:314070:20384",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-ecclesiastes-2026-11-08/authors/matthew-henry/ECC/7.json",
+      "source_blob": "a23dc737d7327a8b8ff45eff34e394fae6f308eb",
+      "source_record_sha256": "e68e13c7d93dd6934badf49f1ff055ec805c92efef8114ddba150aa659a99887",
+      "projection_blob": "715b437d667f21f487978c12f4042039e9682c9b",
+      "reference_blob": "6c062ce7be061502f3ad2b5fa78f52bd8586d4b7",
+      "indexed_from": 23,
+      "indexed_to": 29,
+      "reader_sha256": "8781d36b0f734eecc77d9bfe410934757954989160f736eaea52f060bf27e9f4",
+      "reader_length": 16381,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 17,
+        "end": 853,
+        "detected_from": 23,
+        "verse": 29,
+        "letters": 79,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16455696202531644,
+        "drop": 0.8354430379746836,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e9c50e5db5f3f380a5c538cf7f04b9e5f6ddaef5bd034f69c28a8492235bf83a"
+      },
+      "headings": [
+        "The Evil of Sin."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 16,
+          "text": "The Evil of Sin."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ECC.8.1-5:21:336232:10433",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-ecclesiastes-2026-11-08/authors/matthew-henry/ECC/8.json",
+      "source_blob": "e5580d5e2c89746feda009b6c21a0d57aab81acc",
+      "source_record_sha256": "38808459f6bf28b1261ae41ec59f140e3d2fb6982154e5b197ffecc4cdd855e7",
+      "projection_blob": "715b437d667f21f487978c12f4042039e9682c9b",
+      "reference_blob": "77fb3c34b8a0a8e5d34d2f1511817587740c4684",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "a9cdbfd73006b6eddcbb1b4489a9285f25aee6c30c16cbffb5a051b302584135",
+      "reader_length": 8204,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 48,
+        "end": 608,
+        "detected_from": 1,
+        "verse": 5,
+        "letters": 92,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18478260869565222,
+        "drop": 0.8152173913043478,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "00882a576951a209e0f5a8e600424938a756696db05d95897a06b11c2f7b0a03"
+      },
+      "headings": [
+        "The Excellence of Wisdom; The Duty of Subjects."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 47,
+          "text": "The Excellence of Wisdom; The Duty of Subjects."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ECC.8.6-8:21:346665:5800",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-ecclesiastes-2026-11-08/authors/matthew-henry/ECC/8.json",
+      "source_blob": "e5580d5e2c89746feda009b6c21a0d57aab81acc",
+      "source_record_sha256": "26498113ef30241a43c2de0fba97d1228e45969e32e82df0972003623b1199b7",
+      "projection_blob": "715b437d667f21f487978c12f4042039e9682c9b",
+      "reference_blob": "77fb3c34b8a0a8e5d34d2f1511817587740c4684",
+      "indexed_from": 6,
+      "indexed_to": 8,
+      "reader_sha256": "163d6b83da0a8d8f04ff4ec01aded4d7011330d5acdd51c1c3193fdaf8936091",
+      "reader_length": 4843,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 24,
+        "end": 422,
+        "detected_from": 6,
+        "verse": 8,
+        "letters": 168,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2321428571428571,
+        "drop": 0.7678571428571429,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "5ae821f5a97231e48e2f76af3bd0444dcef108b6bd8097192c3e31da54327d04"
+      },
+      "headings": [
+        "The Certainty of Death."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 23,
+          "text": "The Certainty of Death."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ECC.8.9-13:21:352465:10088",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-ecclesiastes-2026-11-08/authors/matthew-henry/ECC/8.json",
+      "source_blob": "e5580d5e2c89746feda009b6c21a0d57aab81acc",
+      "source_record_sha256": "92a7b3d8d0c73a3f25ec8c11707a2500e0a828f72ad827cb9dd377f1786c994e",
+      "projection_blob": "715b437d667f21f487978c12f4042039e9682c9b",
+      "reference_blob": "77fb3c34b8a0a8e5d34d2f1511817587740c4684",
+      "indexed_from": 9,
+      "indexed_to": 13,
+      "reader_sha256": "2254f2a673ebd53f8bba0a624f7ff31daa2b1be5fb16307bd9ae0d125ce77848",
+      "reader_length": 7853,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 31,
+        "end": 791,
+        "detected_from": 9,
+        "verse": 13,
+        "letters": 105,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18095238095238098,
+        "drop": 0.819047619047619,
+        "prefix": 0.9918032786885246,
+        "reconstruction_ok": true,
+        "slice_sha256": "3d83ccc1ee9667de87b4dd58c8add370e959c3d5a4d2ff28203c27c5468c5010"
+      },
+      "headings": [
+        "The Evil of Oppressive Rulers."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "The Evil of Oppressive Rulers."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ECC.8.14-17:21:362553:8224",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-ecclesiastes-2026-11-08/authors/matthew-henry/ECC/8.json",
+      "source_blob": "e5580d5e2c89746feda009b6c21a0d57aab81acc",
+      "source_record_sha256": "32a658c8682c783772cf601261965f610b1d535ff550bdc808e0e3564f146d7f",
+      "projection_blob": "715b437d667f21f487978c12f4042039e9682c9b",
+      "reference_blob": "77fb3c34b8a0a8e5d34d2f1511817587740c4684",
+      "indexed_from": 14,
+      "indexed_to": 17,
+      "reader_sha256": "d380e6ecb031caf087b4925049d531717aa47662f69e49cb028838fba1666af5",
+      "reader_length": 6577,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 29,
+        "end": 939,
+        "detected_from": 14,
+        "verse": 17,
+        "letters": 192,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1875,
+        "drop": 0.8125,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b9c205073adbc80bf8d188b78310c869fcd1d9ae8a8e614cbe1a7488c04c774a"
+      },
+      "headings": [
+        "The Mysteries of Providence."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "The Mysteries of Providence."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ECC.9.1-3:21:372108:12314",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-ecclesiastes-2026-11-08/authors/matthew-henry/ECC/9.json",
+      "source_blob": "037e3597ce6b2391363eac8e0a53c4e262ba8b55",
+      "source_record_sha256": "6eb678ba63b3c69e14752c892fe0669265c80c7ae2d685b0772b91d4b7dcef7e",
+      "projection_blob": "715b437d667f21f487978c12f4042039e9682c9b",
+      "reference_blob": "cb6f896e7eb640c582ba199a5c5006f748b57bd4",
+      "indexed_from": 1,
+      "indexed_to": 3,
+      "reader_sha256": "f1633d6e0cc9a5b8535e9cde052dc77d150ece5588c52b6c59a97d6640c0d746",
+      "reader_length": 9497,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 25,
+        "end": 748,
+        "detected_from": 1,
+        "verse": 3,
+        "letters": 179,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22346368715083798,
+        "drop": 0.776536312849162,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e1d6a885f7d9b33dfb40caf63e535c60e2f7a0b931334b655566dccb219ffb08"
+      },
+      "headings": [
+        "Mysteries in Providence."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 24,
+          "text": "Mysteries in Providence."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ECC.9.4-10:21:384422:17375",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-ecclesiastes-2026-11-08/authors/matthew-henry/ECC/9.json",
+      "source_blob": "037e3597ce6b2391363eac8e0a53c4e262ba8b55",
+      "source_record_sha256": "3ee7b7af75d87bea06aea52b1e2891f641ca1fe0cd3ce0f699e222542ad38700",
+      "projection_blob": "715b437d667f21f487978c12f4042039e9682c9b",
+      "reference_blob": "cb6f896e7eb640c582ba199a5c5006f748b57bd4",
+      "indexed_from": 4,
+      "indexed_to": 10,
+      "reader_sha256": "3e88b6dd90cdb080d9ddbcd0589d831213a6e13797e6265421a8cb42e64299d8",
+      "reader_length": 13603,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 57,
+        "end": 1050,
+        "detected_from": 4,
+        "verse": 10,
+        "letters": 116,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22413793103448276,
+        "drop": 0.7758620689655172,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "53e3eb1ae04bfa2d6d427e0cc521a34bfb0485e94aeab76d6ac4ae2eb34b58b3"
+      },
+      "headings": [
+        "The Consequences of Death; The Proper Enjoyment of Life."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 56,
+          "text": "The Consequences of Death; The Proper Enjoyment of Life."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ECC.9.11-12:21:401797:6593",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-ecclesiastes-2026-11-08/authors/matthew-henry/ECC/9.json",
+      "source_blob": "037e3597ce6b2391363eac8e0a53c4e262ba8b55",
+      "source_record_sha256": "bd570cf3e5164cbc02e99a5766bd8272ddc10081b05142bc79077abae04265cb",
+      "projection_blob": "715b437d667f21f487978c12f4042039e9682c9b",
+      "reference_blob": "cb6f896e7eb640c582ba199a5c5006f748b57bd4",
+      "indexed_from": 11,
+      "indexed_to": 12,
+      "reader_sha256": "9b260adaff03115588f140c3dde08142d5dceffac54fdefa09d426db81846e60",
+      "reader_length": 5213,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 29,
+        "end": 491,
+        "detected_from": 11,
+        "verse": 12,
+        "letters": 161,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1863354037267081,
+        "drop": 0.8136645962732919,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7df4d654f110f77b91cf20d2d648cefa96ed76786f5d1db1f8ca3c4fade064d2"
+      },
+      "headings": [
+        "The Disappointment of Hopes."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "The Disappointment of Hopes."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ECC.9.13-18:21:408390:11125",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-ecclesiastes-2026-11-08/authors/matthew-henry/ECC/9.json",
+      "source_blob": "037e3597ce6b2391363eac8e0a53c4e262ba8b55",
+      "source_record_sha256": "af8dc225556be04c9b93f5d40a66e6037ced56d3b50c4958cb26f8a01afafe44",
+      "projection_blob": "715b437d667f21f487978c12f4042039e9682c9b",
+      "reference_blob": "cb6f896e7eb640c582ba199a5c5006f748b57bd4",
+      "indexed_from": 13,
+      "indexed_to": 18,
+      "reader_sha256": "1a059f528f693bbfdc45162f2625b44e3b9505ea3eb77bf52ae6c64de4b04015",
+      "reader_length": 9312,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 26,
+        "end": 673,
+        "detected_from": 13,
+        "verse": 18,
+        "letters": 60,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16666666666666663,
+        "drop": 0.8333333333333334,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "99ae432e5368a559af2058c37b8cbb3455f72b5cf00cc070e6c6bc27d20bfead"
+      },
+      "headings": [
+        "The Advantages of Wisdom."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 25,
+          "text": "The Advantages of Wisdom."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ECC.10.1-3:21:421719:3601",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-ecclesiastes-2026-11-08/authors/matthew-henry/ECC/10.json",
+      "source_blob": "61f5d212cbdec2defb2cf61a01cce234a743e27e",
+      "source_record_sha256": "7b9f2277ceeccd61a716441330db79de118d58959051e2dec5bc2bcf5ab8049d",
+      "projection_blob": "715b437d667f21f487978c12f4042039e9682c9b",
+      "reference_blob": "bfcdcb6a61dec8a86b0b3a2441f44da7a9d6265d",
+      "indexed_from": 1,
+      "indexed_to": 3,
+      "reader_sha256": "b1683df1aa41e579b0ea05db7ca7826655555d89af7e4bcf180ba4886e0108aa",
+      "reader_length": 2684,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 26,
+        "end": 380,
+        "detected_from": 1,
+        "verse": 3,
+        "letters": 91,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17582417582417587,
+        "drop": 0.8241758241758241,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "5804a0465b1f6912cba820d5e036cb983b3ce492d0145b9bdacb5df432f13118"
+      },
+      "headings": [
+        "The Advantages of Wisdom."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 25,
+          "text": "The Advantages of Wisdom."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ECC.10.4-11:21:425320:11071",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-ecclesiastes-2026-11-08/authors/matthew-henry/ECC/10.json",
+      "source_blob": "61f5d212cbdec2defb2cf61a01cce234a743e27e",
+      "source_record_sha256": "9875f16bee54c67d57be25e51a7c2b7ef65ad77ba5fb4b59f0d815e5dcdf7753",
+      "projection_blob": "715b437d667f21f487978c12f4042039e9682c9b",
+      "reference_blob": "bfcdcb6a61dec8a86b0b3a2441f44da7a9d6265d",
+      "indexed_from": 4,
+      "indexed_to": 11,
+      "reader_sha256": "1b2174409006cd261d4d0f7258d982a7a43c46e081d0d64df42764be0c0bacaf",
+      "reader_length": 9206,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 803,
+        "detected_from": 4,
+        "verse": 11,
+        "letters": 63,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19047619047619047,
+        "drop": 0.8095238095238095,
+        "prefix": 0.9866666666666667,
+        "reconstruction_ok": true,
+        "slice_sha256": "7d10393ca777af28435e99ab988d338b60ea3db34b86625756fc7dc948ae43f0"
+      },
+      "headings": [
+        "Mutual Duties of Princes and Subjects."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 38,
+          "text": "Mutual Duties of Princes and Subjects."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ECC.10.12-15:21:436391:7126",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-ecclesiastes-2026-11-08/authors/matthew-henry/ECC/10.json",
+      "source_blob": "61f5d212cbdec2defb2cf61a01cce234a743e27e",
+      "source_record_sha256": "9b6f0d52ceb48c53a9a21b3030fff66aa4044868ddf2976682626a8348394316",
+      "projection_blob": "715b437d667f21f487978c12f4042039e9682c9b",
+      "reference_blob": "bfcdcb6a61dec8a86b0b3a2441f44da7a9d6265d",
+      "indexed_from": 12,
+      "indexed_to": 15,
+      "reader_sha256": "fac7edb6c2ba4999dc850e886b477777f61ad0b0f0d1bf86c8e7a6906b24f3f6",
+      "reader_length": 5575,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 31,
+        "end": 451,
+        "detected_from": 12,
+        "verse": 15,
+        "letters": 78,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17948717948717952,
+        "drop": 0.8205128205128205,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "15fa5370bc204fdf7280f5aa870b79d6a1d18f856bf19bcf17ddb2966d2f722d"
+      },
+      "headings": [
+        "The Contemptibleness of Folly."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "The Contemptibleness of Folly."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ECC.10.16-20:21:443517:9981",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-ecclesiastes-2026-11-08/authors/matthew-henry/ECC/10.json",
+      "source_blob": "61f5d212cbdec2defb2cf61a01cce234a743e27e",
+      "source_record_sha256": "11c78ef974361acbcad78959c23c12209a2450dffa9bdc057bdd61a29b640498",
+      "projection_blob": "715b437d667f21f487978c12f4042039e9682c9b",
+      "reference_blob": "bfcdcb6a61dec8a86b0b3a2441f44da7a9d6265d",
+      "indexed_from": 16,
+      "indexed_to": 20,
+      "reader_sha256": "fd459eae4bc737e9a81d1263417531c4ecf935d04841752d1ea30b4b5347603c",
+      "reader_length": 8044,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 643,
+        "detected_from": 16,
+        "verse": 20,
+        "letters": 138,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1594202898550725,
+        "drop": 0.8405797101449275,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "462d2031676d196b7434ebffaf6c5e6a02dcad3e69aec9106407a4b35bf186a4"
+      },
+      "headings": [
+        "Mutual Duties of Princes and Subjects."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 38,
+          "text": "Mutual Duties of Princes and Subjects."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ECC.11.1-6:21:454173:17674",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-ecclesiastes-2026-11-08/authors/matthew-henry/ECC/11.json",
+      "source_blob": "55957901cd479b37bb2aeccf20c6722a2c3ed9df",
+      "source_record_sha256": "9c5875a5c36d5bf5ea572f456080ace3d7134571c2ae7b714027001234f1643d",
+      "projection_blob": "715b437d667f21f487978c12f4042039e9682c9b",
+      "reference_blob": "550492e79d7c809d2618c19bd36768add69fae8c",
+      "indexed_from": 1,
+      "indexed_to": 6,
+      "reader_sha256": "1357a18f060ff916a79f78ff88a514407db96944a46c5ab8ae8593a4fce0e038",
+      "reader_length": 14333,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 73,
+        "end": 887,
+        "detected_from": 1,
+        "verse": 6,
+        "letters": 142,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22535211267605637,
+        "drop": 0.7746478873239436,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "6cc1530514e84bd4e899c6d27b633d8555bf2b86e307d20274911ca5f9a57291"
+      },
+      "headings": [
+        "The Obligations to Be Liberal; Answers to Objections against Liberality."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 72,
+          "text": "The Obligations to Be Liberal; Answers to Objections against Liberality."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ECC.11.7-10:21:471847:13159",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-ecclesiastes-2026-11-08/authors/matthew-henry/ECC/11.json",
+      "source_blob": "55957901cd479b37bb2aeccf20c6722a2c3ed9df",
+      "source_record_sha256": "ec6e1ce1993568f00d77c3b66fabe82569779a3104d3343eb869213aa8972b61",
+      "projection_blob": "715b437d667f21f487978c12f4042039e9682c9b",
+      "reference_blob": "550492e79d7c809d2618c19bd36768add69fae8c",
+      "indexed_from": 7,
+      "indexed_to": 10,
+      "reader_sha256": "fe97cd8a06a9a7d39b30eaddd8523ede6736c04ec5446dacee964cfece988771",
+      "reader_length": 10855,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 52,
+        "end": 641,
+        "detected_from": 7,
+        "verse": 10,
+        "letters": 88,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.25,
+        "drop": 0.75,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e2c533716f20b5e0ca9ca24b41e066b0359d09870b4da3390a6784494a255720"
+      },
+      "headings": [
+        "A Caution to the Young; Exhortation to Early Piety."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 51,
+          "text": "A Caution to the Young; Exhortation to Early Piety."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ECC.12.1-7:21:486398:23300",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-ecclesiastes-2026-11-08/authors/matthew-henry/ECC/12.json",
+      "source_blob": "8f4bd143a5354c974887600d9d8b83c786016335",
+      "source_record_sha256": "63047e29a33bcf95207ca05e28dd88a0522c11fb8d349f115a7c77da6b56a9e3",
+      "projection_blob": "715b437d667f21f487978c12f4042039e9682c9b",
+      "reference_blob": "70121193a7afe29ea970e4da78c2813d8d6892e1",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "7a62020796ae34354f338055d6eb1338b7862f8eca665f7bbef6bfc0d5e0898e",
+      "reader_length": 18820,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 50,
+        "end": 1209,
+        "detected_from": 1,
+        "verse": 7,
+        "letters": 78,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2435897435897436,
+        "drop": 0.7564102564102564,
+        "prefix": 0.9929577464788732,
+        "reconstruction_ok": true,
+        "slice_sha256": "81eb595865f26cc1cc8cc77fa9c3737cc86cb75b62edfd3d8fc8e57d45e74cb1"
+      },
+      "headings": [
+        "The Infirmities of Old Age; The Effects of Death."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 49,
+          "text": "The Infirmities of Old Age; The Effects of Death."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ECC.12.8-12:21:509698:14049",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-ecclesiastes-2026-11-08/authors/matthew-henry/ECC/12.json",
+      "source_blob": "8f4bd143a5354c974887600d9d8b83c786016335",
+      "source_record_sha256": "9a8fe1aac1289a411432bd8a9bda9d6b77b27851a6c86872fda0a6c13e7608a6",
+      "projection_blob": "715b437d667f21f487978c12f4042039e9682c9b",
+      "reference_blob": "70121193a7afe29ea970e4da78c2813d8d6892e1",
+      "indexed_from": 8,
+      "indexed_to": 12,
+      "reader_sha256": "74921caf52c9ac8ce9eafa7976fd175fbcf64059a7e5fd68f8140fabb93a45ba",
+      "reader_length": 10958,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 29,
+        "end": 614,
+        "detected_from": 8,
+        "verse": 12,
+        "letters": 97,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15463917525773196,
+        "drop": 0.845360824742268,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "aa48d346ac64d20ab5087acd45ffc7ec17d0628064857764940eea418bc9238d"
+      },
+      "headings": [
+        "The Conclusion of the Whole."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "The Conclusion of the Whole."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ECC.12.13-14:21:523747:5477",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-ecclesiastes-2026-11-08/authors/matthew-henry/ECC/12.json",
+      "source_blob": "8f4bd143a5354c974887600d9d8b83c786016335",
+      "source_record_sha256": "dc0b2f11514bfee4ee5fc18de408314d0565871401a1d05cf9d8121b66f28306",
+      "projection_blob": "715b437d667f21f487978c12f4042039e9682c9b",
+      "reference_blob": "70121193a7afe29ea970e4da78c2813d8d6892e1",
+      "indexed_from": 13,
+      "indexed_to": 14,
+      "reader_sha256": "81fe290ae1da5f000ff20d6bbd020b379da4b2ca61057dcba7ba272befc3ff2a",
+      "reader_length": 4099,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 29,
+        "end": 269,
+        "detected_from": 13,
+        "verse": 14,
+        "letters": 89,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1573033707865169,
+        "drop": 0.8426966292134831,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "edd1611e868839a91a84a2852aa6461f94f17349a704ea95c96c70775f60fe2d"
+      },
+      "headings": [
+        "The Conclusion of the Whole."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "The Conclusion of the Whole."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,344 @@
+{
+  "schema_version": "1.0.0",
+  "book": "HAB",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "reference_commit": "bba00aeebafa96b9c02d2c8ddeb92c231ddec8e4",
+  "algorithm": "curve-35-v1",
+  "offsets": "UTF-16, end exclusive, trimmed projected reader text",
+  "rows": [
+    {
+      "id": "sword:mhc:HAB.1.1-4:35:230:11804",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-habakkuk-2026-11-11/authors/matthew-henry/HAB/1.json",
+      "source_blob": "f99385eb719c2f705702492e23fbded62435ac20",
+      "source_record_sha256": "55f1d1fd223ea2ef036b00b362feba48a5261c5766771ba398a6020e8634e4d8",
+      "projection_blob": "a6872467b35fac07812c1d879868983ec39e8315",
+      "reference_blob": "0f95167ee62c1f9046c7ff07792efdbe475030c7",
+      "indexed_from": 1,
+      "indexed_to": 4,
+      "reader_sha256": "7cf52c115e55a3e539875dba6274f93d5fff65ee560ced84f978f5a3d98381d7",
+      "reader_length": 6548,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 478,
+        "detected_from": 1,
+        "verse": 4,
+        "letters": 123,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1382113821138211,
+        "drop": 0.8617886178861789,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "6e9306bdbaad43c242b73e013e87f9f7d60f8e6d46cfeeab652c0b1dbddbc7f0"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:HAB.1.5-11:35:12034:13545",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-habakkuk-2026-11-11/authors/matthew-henry/HAB/1.json",
+      "source_blob": "f99385eb719c2f705702492e23fbded62435ac20",
+      "source_record_sha256": "e93ce1df6f7383da34c67269aec58be4f01c05a72d3626d5235a555eee437efd",
+      "projection_blob": "a6872467b35fac07812c1d879868983ec39e8315",
+      "reference_blob": "0f95167ee62c1f9046c7ff07792efdbe475030c7",
+      "indexed_from": 5,
+      "indexed_to": 11,
+      "reader_sha256": "29bcfcbc57d92551de92f700e851cf47c5cb63618fcef5227bf8b0a401287458",
+      "reader_length": 11084,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 1075,
+        "detected_from": 5,
+        "verse": 11,
+        "letters": 79,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.189873417721519,
+        "drop": 0.810126582278481,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "9712864371e022fca83950cbed02dff9290906886016678c16e88935b7b3ce93"
+      },
+      "headings": [
+        "Judgment Predicted. ( b. c. 600.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "Judgment Predicted. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HAB.1.12-17:35:25579:18940",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-habakkuk-2026-11-11/authors/matthew-henry/HAB/1.json",
+      "source_blob": "f99385eb719c2f705702492e23fbded62435ac20",
+      "source_record_sha256": "37faad1bcc9f021e409f0d130e5dbfe3b8d3a8d7262cd1e063bd289e416e3d43",
+      "projection_blob": "a6872467b35fac07812c1d879868983ec39e8315",
+      "reference_blob": "0f95167ee62c1f9046c7ff07792efdbe475030c7",
+      "indexed_from": 12,
+      "indexed_to": 17,
+      "reader_sha256": "af94d391ffa9f422966774f0d8db459164b8145c0371d84bbd5739722448cc91",
+      "reader_length": 15210,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 59,
+        "end": 947,
+        "detected_from": 12,
+        "verse": 17,
+        "letters": 69,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2028985507246377,
+        "drop": 0.7971014492753623,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "44770f5779b3e3f792be6ae6e0ebc9e3ac610fb8e3a73427bc8ee50df7c3d1c5"
+      },
+      "headings": [
+        "The Prophet's Plea; The Prophet's Complaint. ( b. c. 600.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 52,
+          "text": "The Prophet's Plea; The Prophet's Complaint. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HAB.2.1-4:35:46146:12927",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-habakkuk-2026-11-11/authors/matthew-henry/HAB/2.json",
+      "source_blob": "7273fdc4f56ec242ff8e426d0f928dff5883fd9d",
+      "source_record_sha256": "44fd1b01ca85d776ab7d21ce8e76ffffe3aee7c9aecce91715b125d5fb152bd6",
+      "projection_blob": "a6872467b35fac07812c1d879868983ec39e8315",
+      "reference_blob": "c0d0fe06a4e84d4ac948e6e96def8744db42b404",
+      "indexed_from": 1,
+      "indexed_to": 4,
+      "reader_sha256": "097d8ea4ab166942bf48374fd1c10c8962419f33a07c1c25d595e49ab19faf3e",
+      "reader_length": 10466,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 53,
+        "end": 590,
+        "detected_from": 1,
+        "verse": 4,
+        "letters": 74,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16216216216216217,
+        "drop": 0.8378378378378378,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "0583e4767170d5d6b1e3cde9a55d2d29bb9fe5e121d3971c999f4fc9ea80926c"
+      },
+      "headings": [
+        "Waiting upon God; The People Directed. ( b. c. 600.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 46,
+          "text": "Waiting upon God; The People Directed. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HAB.2.5-14:35:59073:20695",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-habakkuk-2026-11-11/authors/matthew-henry/HAB/2.json",
+      "source_blob": "7273fdc4f56ec242ff8e426d0f928dff5883fd9d",
+      "source_record_sha256": "df67abb719e93fdb41cd702694e6bbf71ba2bb2672603b80ce54e78f7246a461",
+      "projection_blob": "a6872467b35fac07812c1d879868983ec39e8315",
+      "reference_blob": "c0d0fe06a4e84d4ac948e6e96def8744db42b404",
+      "indexed_from": 5,
+      "indexed_to": 14,
+      "reader_sha256": "f469b46c373a4387b6cbabf69c094a472f7a7a16bcff78edbccf8b146880cdab",
+      "reader_length": 16401,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 67,
+        "end": 1504,
+        "detected_from": 5,
+        "verse": 14,
+        "letters": 81,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2098765432098766,
+        "drop": 0.7901234567901234,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c1a6cf721e10e2501d273c379194f425b73448b35158106f455374f2c67ed6ed"
+      },
+      "headings": [
+        "Judgment Predicted; Judgment of the King of Babylon. ( b. c. 600.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 60,
+          "text": "Judgment Predicted; Judgment of the King of Babylon. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HAB.2.15-20:35:79768:15822",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-habakkuk-2026-11-11/authors/matthew-henry/HAB/2.json",
+      "source_blob": "7273fdc4f56ec242ff8e426d0f928dff5883fd9d",
+      "source_record_sha256": "7d416d64179897f7b0636637110287594e7bc66b8504ee984fbe1d8e24c09dcc",
+      "projection_blob": "a6872467b35fac07812c1d879868983ec39e8315",
+      "reference_blob": "c0d0fe06a4e84d4ac948e6e96def8744db42b404",
+      "indexed_from": 15,
+      "indexed_to": 20,
+      "reader_sha256": "1000f7f451129e8511ec4e9acd5afb50929e422d58c07fe9d1e4c4972988eecd",
+      "reader_length": 12406,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 1031,
+        "detected_from": 15,
+        "verse": 20,
+        "letters": 61,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2295081967213115,
+        "drop": 0.7704918032786885,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f2e194dee6a131b2cf98d1846f24bfe84b9662254e03f8df639d80fe8336967e"
+      },
+      "headings": [
+        "Judgment Predicted. ( b. c. 600.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "Judgment Predicted. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HAB.3.1-2:35:97576:6656",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-habakkuk-2026-11-11/authors/matthew-henry/HAB/3.json",
+      "source_blob": "aa41b364e0ac688917817d3f421ff698e3095582",
+      "source_record_sha256": "c8e02fb24e0677cf5999c4380bd6691827490b19eee9e0f3eac0dabf9237bb9b",
+      "projection_blob": "a6872467b35fac07812c1d879868983ec39e8315",
+      "reference_blob": "a0b123707da5332545d18cbc75dd892216d75fe8",
+      "indexed_from": 1,
+      "indexed_to": 2,
+      "reader_sha256": "73cb193fe850ece26c9d7e653ad4f66cbe505198f5ac11c2dbc3dcee5df25d5a",
+      "reader_length": 5204,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 255,
+        "detected_from": 1,
+        "verse": 2,
+        "letters": 123,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1869918699186992,
+        "drop": 0.8130081300813008,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "703ff826ea0d3aa623da5a0b11bfda8e812b6d72eeee01a55e39a2bd8142bfb0"
+      },
+      "headings": [
+        "The Prophet's Prayer. ( b. c. 600.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "The Prophet's Prayer. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HAB.3.3-15:35:104232:22471",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-habakkuk-2026-11-11/authors/matthew-henry/HAB/3.json",
+      "source_blob": "aa41b364e0ac688917817d3f421ff698e3095582",
+      "source_record_sha256": "53afe92d8e706f3ab80f90eea09bec2a7630f260891fa29a097141be9b6b8686",
+      "projection_blob": "a6872467b35fac07812c1d879868983ec39e8315",
+      "reference_blob": "a0b123707da5332545d18cbc75dd892216d75fe8",
+      "indexed_from": 3,
+      "indexed_to": 15,
+      "reader_sha256": "765e25ff486af04f026777580534c08044ef2441570ec4b12070bc7a2cbe70bb",
+      "reader_length": 16828,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 62,
+        "end": 1812,
+        "detected_from": 3,
+        "verse": 15,
+        "letters": 68,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16176470588235292,
+        "drop": 0.8382352941176471,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "d6b64f0bd117bfc62c0e491a23a07a1cd5e9b3dbc990ff0a18d4db2e63fbf838"
+      },
+      "headings": [
+        "The Divine Majesty; Wonders Wrought for Israel. ( b. c. 600.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 55,
+          "text": "The Divine Majesty; Wonders Wrought for Israel. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HAB.3.16-19:35:126703:11065",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-habakkuk-2026-11-11/authors/matthew-henry/HAB/3.json",
+      "source_blob": "aa41b364e0ac688917817d3f421ff698e3095582",
+      "source_record_sha256": "7bdb4f1c3190c9ca655cf7dd2b033380d0aafd04325f0ce138f596ccfa7e8f1b",
+      "projection_blob": "a6872467b35fac07812c1d879868983ec39e8315",
+      "reference_blob": "a0b123707da5332545d18cbc75dd892216d75fe8",
+      "indexed_from": 16,
+      "indexed_to": 19,
+      "reader_sha256": "cf15f141b358cb4299f8250b0bc11fe1742d56f4e5e6b0f9d853f35729f78145",
+      "reader_length": 8693,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 57,
+        "end": 783,
+        "detected_from": 16,
+        "verse": 19,
+        "letters": 132,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1742424242424242,
+        "drop": 0.8257575757575758,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2707b389528302e73b5468e901a077612c98a49de8c9a7513c55b3c51c22efcf"
+      },
+      "headings": [
+        "The Conquest of Canaan; Devout Confidence. ( b. c. 600.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 50,
+          "text": "The Conquest of Canaan; Devout Confidence. ( b. c."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2754 @@
+{
+  "schema_version": "1.0.0",
+  "book": "1KI",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "reference_commit": "bba00aeebafa96b9c02d2c8ddeb92c231ddec8e4",
+  "algorithm": "curve-35-v1",
+  "offsets": "UTF-16, end exclusive, trimmed projected reader text",
+  "rows": [
+    {
+      "id": "sword:mhc:1KI.1.1-4:11:239:9995",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/1.json",
+      "source_blob": "8522e0b6c67d3233f21be737c0dae3e5139c50a6",
+      "source_record_sha256": "bf958d0b202826a7dd9a897fed4c1bd35ceec900769708c4dedc1e85cbea943e",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "19b7a2ac4696157b44ca6efce29a7e6eda197e33",
+      "indexed_from": 1,
+      "indexed_to": 4,
+      "reader_sha256": "87f5f18b1f5ae700f43a4d32df82bb9970f28b84d4656613521fc8ad0c8a64e0",
+      "reader_length": 3645,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "First Kings",
+        "Introduction. ( b. c. 1015.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 20,
+          "text": "Introduction. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.1.5-10:11:10234:8006",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/1.json",
+      "source_blob": "8522e0b6c67d3233f21be737c0dae3e5139c50a6",
+      "source_record_sha256": "9cbb0e4308dc1aed914996dd611b040da81a855256bac9ae9feec7fd071917f3",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "19b7a2ac4696157b44ca6efce29a7e6eda197e33",
+      "indexed_from": 5,
+      "indexed_to": 10,
+      "reader_sha256": "016bdc7e8092d7c656be035307f909b2b8811562d9bef2f181429dd320a79328",
+      "reader_length": 6572,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 35,
+        "end": 925,
+        "detected_from": 5,
+        "verse": 10,
+        "letters": 75,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21333333333333337,
+        "drop": 0.7866666666666666,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "eea412b4e590a6295980e62bd8bbe94536de905a7366f8d2b181a3dd8161f162"
+      },
+      "headings": [
+        "Adonijah's Ambition. ( b. c. 1015.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "Adonijah's Ambition. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.1.11-31:11:18240:18056",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/1.json",
+      "source_blob": "8522e0b6c67d3233f21be737c0dae3e5139c50a6",
+      "source_record_sha256": "bf82bd0078d534d6efeebc1fb271f741dd5dbf73e6f53cb4a86edd17d929671e",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "19b7a2ac4696157b44ca6efce29a7e6eda197e33",
+      "indexed_from": 11,
+      "indexed_to": 31,
+      "reader_sha256": "6a089c17321989271b4b373b3bb2af8e204430ca431a3013df017e1fa5515a31",
+      "reader_length": 14982,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 3154,
+        "detected_from": 11,
+        "verse": 31,
+        "letters": 99,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2222222222222222,
+        "drop": 0.7777777777777778,
+        "prefix": 0.9910714285714286,
+        "reconstruction_ok": true,
+        "slice_sha256": "a6294fcaf6ceb00ead2fe37aad4ea9933bd9adbe2363fac64d16186a8da6279d"
+      },
+      "headings": [
+        "David Makes Solomon King. ( b. c. 1015.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "David Makes Solomon King. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.1.32-40:11:36296:8660",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/1.json",
+      "source_blob": "8522e0b6c67d3233f21be737c0dae3e5139c50a6",
+      "source_record_sha256": "56bf18242f7e3072a9ded19ae2b7ca5ab92e74c7616c4ad948963d73e950b4e0",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "19b7a2ac4696157b44ca6efce29a7e6eda197e33",
+      "indexed_from": 32,
+      "indexed_to": 40,
+      "reader_sha256": "72723b388127eacb6dc3cde5af5ec320f9c95131c68dacbd98be492e3d0c54a9",
+      "reader_length": 6947,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 42,
+        "end": 1441,
+        "detected_from": 32,
+        "verse": 40,
+        "letters": 114,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1578947368421053,
+        "drop": 0.8421052631578947,
+        "prefix": 0.9920634920634921,
+        "reconstruction_ok": true,
+        "slice_sha256": "a9c2ec2ec5e969d1c7c290d789fedfd6fae7043bdc7e4cbfe4d734bec61214f7"
+      },
+      "headings": [
+        "Solomon Declared Successor. ( b. c. 1015.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "Solomon Declared Successor. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.1.41-53:11:44956:11189",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/1.json",
+      "source_blob": "8522e0b6c67d3233f21be737c0dae3e5139c50a6",
+      "source_record_sha256": "a6b90b7378e15225e38df9f54ff7edd5a76cf53d6688faa644907ab0bb706ca5",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "19b7a2ac4696157b44ca6efce29a7e6eda197e33",
+      "indexed_from": 41,
+      "indexed_to": 53,
+      "reader_sha256": "ca6dc06fbed4cc60cbe3a35dc16bd3674ea0d8e6d567678d01f6f16a01edd280",
+      "reader_length": 8724,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 2086,
+        "detected_from": 41,
+        "verse": 53,
+        "letters": 122,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19672131147540983,
+        "drop": 0.8032786885245902,
+        "prefix": 0.983739837398374,
+        "reconstruction_ok": true,
+        "slice_sha256": "13eb93b7d1ff23a2d221b7536cb6d070177353acccc8dcb172ef1136f7efe1f6"
+      },
+      "headings": [
+        "Solomon Proclaimed. ( b. c. 1015.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 26,
+          "text": "Solomon Proclaimed. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.2.1-11:11:57706:12886",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/2.json",
+      "source_blob": "3fe2fa917989aa294de5ca738b0ae28386566900",
+      "source_record_sha256": "53c5e3f2b5a25795d5baff053156c5e8804b9a454ba5dcd83e5198859df709e4",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "da6d6f989ddd3fe9ebeb2ee477756b18d3628bd6",
+      "indexed_from": 1,
+      "indexed_to": 11,
+      "reader_sha256": "782476302727d1f5c115ad7dfbcb362cf005d1aca1e771ad25349c629b3bcd93",
+      "reader_length": 10451,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 62,
+        "end": 2068,
+        "detected_from": 1,
+        "verse": 11,
+        "letters": 119,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19327731092436973,
+        "drop": 0.8067226890756303,
+        "prefix": 0.9836065573770492,
+        "reconstruction_ok": true,
+        "slice_sha256": "f27d5c16baed60a9084e87c095a720b523dbe7b0ad7fdfd8b78278f3e2990b70"
+      },
+      "headings": [
+        "David's Dying Charge; David's Death and Burial. ( b. c. 1015.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 54,
+          "text": "David's Dying Charge; David's Death and Burial. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.2.12-25:11:70592:12263",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/2.json",
+      "source_blob": "3fe2fa917989aa294de5ca738b0ae28386566900",
+      "source_record_sha256": "ac3fa8070c9117800029426cc8d50a65dad52a93ad52ef3b29e8fdb7601a5e7d",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "da6d6f989ddd3fe9ebeb2ee477756b18d3628bd6",
+      "indexed_from": 12,
+      "indexed_to": 25,
+      "reader_sha256": "5d91124e83e2334d22317f67f9b4209613e983cd857e187e83426a240f460dbb",
+      "reader_length": 10284,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 66,
+        "end": 2071,
+        "detected_from": 12,
+        "verse": 25,
+        "letters": 78,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2564102564102564,
+        "drop": 0.7435897435897436,
+        "prefix": 0.9933333333333333,
+        "reconstruction_ok": true,
+        "slice_sha256": "37a76ad1de3459261a9b829a8ba975afc19343536815a8e67d8b8444a0caaab6"
+      },
+      "headings": [
+        "Adonijah's Impudent Request; Adonijah Put to Death. ( b. c. 1015.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 58,
+          "text": "Adonijah's Impudent Request; Adonijah Put to Death. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.2.26-34:11:82855:12554",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/2.json",
+      "source_blob": "3fe2fa917989aa294de5ca738b0ae28386566900",
+      "source_record_sha256": "324456691eda1e58ed707b9c42444b8a3fcee3d5f5640cd64d91a7a77db4712a",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "da6d6f989ddd3fe9ebeb2ee477756b18d3628bd6",
+      "indexed_from": 26,
+      "indexed_to": 34,
+      "reader_sha256": "8bbbf50229391656d41834c8c0789e2aec67ac879fb23e9fc1805e3338557939",
+      "reader_length": 10679,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 33,
+        "end": 1976,
+        "detected_from": 26,
+        "verse": 34,
+        "letters": 97,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1649484536082474,
+        "drop": 0.8350515463917526,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e7fed70cfadbd89bfaf0b335a88a88fe5fc186f7a2b3e54e8865807083306b51"
+      },
+      "headings": [
+        "Joab Put to Death. ( b. c. 1015.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 25,
+          "text": "Joab Put to Death. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.2.35-46:11:95409:9488",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/2.json",
+      "source_blob": "3fe2fa917989aa294de5ca738b0ae28386566900",
+      "source_record_sha256": "7ffc53fb7caa421ccb8b470516c98b8b06bc3d7dbd7d0b3dd9e5c2b1ce3c108f",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "da6d6f989ddd3fe9ebeb2ee477756b18d3628bd6",
+      "indexed_from": 35,
+      "indexed_to": 46,
+      "reader_sha256": "5e5478d019a9833b0e08fbdb715438e424d8355147eea2ebdaab689492f551fb",
+      "reader_length": 7863,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 35,
+        "end": 1974,
+        "detected_from": 35,
+        "verse": 46,
+        "letters": 122,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19672131147540983,
+        "drop": 0.8032786885245902,
+        "prefix": 0.991304347826087,
+        "reconstruction_ok": true,
+        "slice_sha256": "a722486792f3afa9b704b85b3c9ca05758ab470835a93d8340aaa274d2ab2647"
+      },
+      "headings": [
+        "Shimei's Punishment. ( b. c. 1014.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "Shimei's Punishment. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.3.1-4:11:105964:6395",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/3.json",
+      "source_blob": "34af5f374595f8347f543d43ae3599e81a0a0523",
+      "source_record_sha256": "90535ce1a0ea40d49f314e4cd8feca2363b51244eb89f6400891827ed9e511d0",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "d8c3a79b744f8bed7a52a93cde632067289d364c",
+      "indexed_from": 1,
+      "indexed_to": 4,
+      "reader_sha256": "d86ca2ab88d5ee1e50663034b9b0805757fb5c9cbff82fa32f1385a5f5512be6",
+      "reader_length": 4899,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 50,
+        "end": 694,
+        "detected_from": 1,
+        "verse": 4,
+        "letters": 116,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18965517241379315,
+        "drop": 0.8103448275862069,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "5208e2103551d7d635dfc88833f592442d3564eb590a15357d2f13600454d89b"
+      },
+      "headings": [
+        "Solomon Marries Pharaoh's Daughter. ( b. c. 1014.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 42,
+          "text": "Solomon Marries Pharaoh's Daughter. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.3.5-15:11:112359:15920",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/3.json",
+      "source_blob": "34af5f374595f8347f543d43ae3599e81a0a0523",
+      "source_record_sha256": "8698609ee0e4468d00ae82a0d807aa4117af42d9eebd426f0764edecfecfe004",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "d8c3a79b744f8bed7a52a93cde632067289d364c",
+      "indexed_from": 5,
+      "indexed_to": 15,
+      "reader_sha256": "346b6b988f5def372f29d75dfb01ed7c8f7c34f136d2970568380f95fe81a8a4",
+      "reader_length": 12648,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 43,
+        "end": 1966,
+        "detected_from": 5,
+        "verse": 15,
+        "letters": 176,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17045454545454541,
+        "drop": 0.8295454545454546,
+        "prefix": 0.995850622406639,
+        "reconstruction_ok": true,
+        "slice_sha256": "090158bc128e8fe809e34d4b6010f3174a7058165b0486a5ef3d310c1ed498b5"
+      },
+      "headings": [
+        "God's Appearance to Solomon. ( b. c. 1014.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "God's Appearance to Solomon. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.3.16-28:11:128279:11112",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/3.json",
+      "source_blob": "34af5f374595f8347f543d43ae3599e81a0a0523",
+      "source_record_sha256": "467131b22b3ce77faaf3c4db5ef3cb36c3daebdb6c0902e35e6b98afb7cb115c",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "d8c3a79b744f8bed7a52a93cde632067289d364c",
+      "indexed_from": 16,
+      "indexed_to": 28,
+      "reader_sha256": "e71f313e950e0d8be59fbf600dbafc8862dfb8843eb684e12d26d2f713843f1c",
+      "reader_length": 9067,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 37,
+        "end": 1896,
+        "detected_from": 16,
+        "verse": 28,
+        "letters": 119,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19327731092436973,
+        "drop": 0.8067226890756303,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "07cf8d4e3438829189254eef47c9df63f8249544b4e09a8eb5f7ed222e3246a5"
+      },
+      "headings": [
+        "The Wisdom of Solomon. ( b. c. 1014.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "The Wisdom of Solomon. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.4.1-19:11:140857:8262",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/4.json",
+      "source_blob": "42e2fcce7dffdc53b8a47576900e2fa5fbbf089b",
+      "source_record_sha256": "670a7b1166a8ef11403ba0ac2e556ff0bb999a3c0cdccd91e310648150b47315",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "89e3c567f4b3a166ce8ebc55ef8da1ca68d557d0",
+      "indexed_from": 1,
+      "indexed_to": 19,
+      "reader_sha256": "bec223d640ade9058a13493d3b58c1013497b2e4872a45b6af1fd0ebe8dbcc2f",
+      "reader_length": 6039,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 1930,
+        "detected_from": 1,
+        "verse": 19,
+        "letters": 133,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20300751879699253,
+        "drop": 0.7969924812030075,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "50f5cc2bb8f8a308755dc0a0d291025edb3d25e6ebc0dda339d56bfb867fcf53"
+      },
+      "headings": [
+        "Solomon's Officers. ( b. c. 1014.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 26,
+          "text": "Solomon's Officers. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.4.20-28:11:149119:10891",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/4.json",
+      "source_blob": "42e2fcce7dffdc53b8a47576900e2fa5fbbf089b",
+      "source_record_sha256": "af19a181fa0b8960512c3aa898d94359701b6c61419687de60318988ade22764",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "89e3c567f4b3a166ce8ebc55ef8da1ca68d557d0",
+      "indexed_from": 20,
+      "indexed_to": 28,
+      "reader_sha256": "df82aa49a2a623bbca830a755dfb54a12c2c9af05da4c5821a2567bbc50c8203",
+      "reader_length": 8577,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 49,
+        "end": 1317,
+        "detected_from": 20,
+        "verse": 28,
+        "letters": 115,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20869565217391306,
+        "drop": 0.7913043478260869,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7e6274f0f900258a79974c8569f4053660bd571f1409d7895721f65482b25ab0"
+      },
+      "headings": [
+        "The Supply of Solomon's Household. ( b. c. 1014.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 41,
+          "text": "The Supply of Solomon's Household. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.4.29-34:11:160010:7766",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/4.json",
+      "source_blob": "42e2fcce7dffdc53b8a47576900e2fa5fbbf089b",
+      "source_record_sha256": "e7419e389eeeb034976d0382284adb83f25b47591ead075015b4fdaa08b0d12a",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "89e3c567f4b3a166ce8ebc55ef8da1ca68d557d0",
+      "indexed_from": 29,
+      "indexed_to": 34,
+      "reader_sha256": "e55c38ca76542b3b22ff2ee1082423c2530583672f7a5a166a6aeb48cff086db",
+      "reader_length": 5991,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 50,
+        "end": 853,
+        "detected_from": 29,
+        "verse": 34,
+        "letters": 93,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16129032258064513,
+        "drop": 0.8387096774193549,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "d32cd86467ea200770da6837f1ddb9baee5a9edc78e5a92b738c7f9138cf04a5"
+      },
+      "headings": [
+        "Solomon's Distinguished Reputation. ( b. c. 1014.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 42,
+          "text": "Solomon's Distinguished Reputation. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.5.1-9:11:169025:13640",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/5.json",
+      "source_blob": "e8e480419d32cdde1c431c0cbd603aab52cdc3ea",
+      "source_record_sha256": "3826a6fcb778598757cd6c5893292920db1308396969388d635ad93d7644335a",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "6bcca2d47c64845cb72e67f3efe611ddbfe1e374",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "c43ab9d05359ddc3136a4080e53e60ea343dced0320f5673aeec336b25454ca3",
+      "reader_length": 10657,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 46,
+        "end": 1757,
+        "detected_from": 1,
+        "verse": 9,
+        "letters": 228,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1885964912280702,
+        "drop": 0.8114035087719298,
+        "prefix": 0.9876543209876543,
+        "reconstruction_ok": true,
+        "slice_sha256": "0beefea1ced02002867ec4f12cb9955ee284239f229ebb9a988173004353c3cd"
+      },
+      "headings": [
+        "Solomon's Agreement with Hiram. ( b. c. 1014.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 38,
+          "text": "Solomon's Agreement with Hiram. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.5.10-18:11:182665:6012",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/5.json",
+      "source_blob": "e8e480419d32cdde1c431c0cbd603aab52cdc3ea",
+      "source_record_sha256": "da914d6f1fcad94d2e50da1bb9965c7076cf98851c87048d63cbad13a45eeb54",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "6bcca2d47c64845cb72e67f3efe611ddbfe1e374",
+      "indexed_from": 10,
+      "indexed_to": 18,
+      "reader_sha256": "de282136d209f337742424257c17d4361b6fc3de8865d53a4977947a273870a0",
+      "reader_length": 4541,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1160,
+        "detected_from": 10,
+        "verse": 18,
+        "letters": 109,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1651376146788991,
+        "drop": 0.8348623853211009,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "0820ef7471d11b95f8fc1beac49f02f15f422f37844b8b265059667891e4d7a8"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1KI.6.1-10:11:190693:8980",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/6.json",
+      "source_blob": "22c1d30bc6193e772989c57e18e1c42acfd55910",
+      "source_record_sha256": "3727dc0f3b80b1c1c3ffa2962bbe96efaa5ca20c0add02150a6c7edec2ac8872",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "f2ceaa838293494c951f0c1b5850b2dfe47ca9b1",
+      "indexed_from": 1,
+      "indexed_to": 10,
+      "reader_sha256": "4c0ffff6588d291415de32c2c364f5afd6ebdb14a90b076eace0103e5632199b",
+      "reader_length": 6804,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 42,
+        "end": 1765,
+        "detected_from": 1,
+        "verse": 10,
+        "letters": 94,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.25531914893617025,
+        "drop": 0.7446808510638298,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7559b6c203a2c86c4583e106df2292f29d64ab864e1251ba7ae77bff4ee2d68f"
+      },
+      "headings": [
+        "The Building of the Temple. ( b. c. 1011.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "The Building of the Temple. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.6.11-14:11:199673:3591",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/6.json",
+      "source_blob": "22c1d30bc6193e772989c57e18e1c42acfd55910",
+      "source_record_sha256": "a779d82aed664cc068c68f1305e7d7705d602f710900439bb9b5a4f3e8451fd2",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "f2ceaa838293494c951f0c1b5850b2dfe47ca9b1",
+      "indexed_from": 11,
+      "indexed_to": 14,
+      "reader_sha256": "7b4d755073beae0db70e26647d4974cc3db5af4d16e8bd97f8aee50f2764d6f4",
+      "reader_length": 2945,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 427,
+        "detected_from": 11,
+        "verse": 14,
+        "letters": 35,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.08571428571428574,
+        "drop": 0.9142857142857143,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2bd65874417c283b61bb2adf33e641edaaf29919294f9f6db8e60441622afacb"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1KI.6.15-38:11:203264:12433",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/6.json",
+      "source_blob": "22c1d30bc6193e772989c57e18e1c42acfd55910",
+      "source_record_sha256": "f4c62ee5c2d30c34aed2aa70560ac2676dfe0015349f46173182fa0f97193221",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "f2ceaa838293494c951f0c1b5850b2dfe47ca9b1",
+      "indexed_from": 15,
+      "indexed_to": 38,
+      "reader_sha256": "3a1d1e5bf183d786db3a60d937ebebd6ae73967475d07afbc1726699272b3de5",
+      "reader_length": 9071,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 3288,
+        "detected_from": 15,
+        "verse": 38,
+        "letters": 161,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1925465838509317,
+        "drop": 0.8074534161490683,
+        "prefix": 0.9885057471264368,
+        "reconstruction_ok": true,
+        "slice_sha256": "0b55360e575f3a6decc091eca6f5a2b5e8fc1883b16cc577a7cd052a8f9b393c"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1KI.7.1-12:11:216929:8331",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/7.json",
+      "source_blob": "4a07916a58b3c403cac7d08ccf8479d579c2244e",
+      "source_record_sha256": "f77750494fd8f8ec4f1bb268c4dfa8b4d15a81ddd68d899a508fbe1125c0b817",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "26905096f44e0c7ae3864c3b921cdcab8aca5ce3",
+      "indexed_from": 1,
+      "indexed_to": 12,
+      "reader_sha256": "c83a01202776540deb855059109db2fe9c0bc6d7b9f5ba3bdc2187ea2f2e9871",
+      "reader_length": 6045,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 42,
+        "end": 1792,
+        "detected_from": 1,
+        "verse": 12,
+        "letters": 137,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1897810218978102,
+        "drop": 0.8102189781021898,
+        "prefix": 0.9933774834437086,
+        "reconstruction_ok": true,
+        "slice_sha256": "7be0a591cd2561510bcf5ed6cd4171c9128d88398ef6317163bf47f16a8ab29e"
+      },
+      "headings": [
+        "The Building of the Temple. ( b. c. 1004.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "The Building of the Temple. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.7.13-47:11:225260:16670",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/7.json",
+      "source_blob": "4a07916a58b3c403cac7d08ccf8479d579c2244e",
+      "source_record_sha256": "c40c8c15382ce4aa943265feed925425b77ec1d598e6f0a9c4ab34f39b6dc9bb",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "26905096f44e0c7ae3864c3b921cdcab8aca5ce3",
+      "indexed_from": 13,
+      "indexed_to": 47,
+      "reader_sha256": "27407862b139dc3408e5684619331b6c4352f623caf64e21bceb7b01751a499e",
+      "reader_length": 12668,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 5408,
+        "detected_from": 13,
+        "verse": 47,
+        "letters": 101,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15841584158415845,
+        "drop": 0.8415841584158416,
+        "prefix": 0.9913793103448276,
+        "reconstruction_ok": true,
+        "slice_sha256": "0c74d153a49ec029a8a34212470828b54d9723d9665977c552bc9d949cf91adc"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1KI.7.48-51:11:241930:3328",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/7.json",
+      "source_blob": "4a07916a58b3c403cac7d08ccf8479d579c2244e",
+      "source_record_sha256": "77a13f6d9e614c321755bb519afb977b9bf4c7c66c3cdd17238464f69dcbbfc6",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "26905096f44e0c7ae3864c3b921cdcab8aca5ce3",
+      "indexed_from": 48,
+      "indexed_to": 51,
+      "reader_sha256": "5d3f52d79408b4aae7f6fc4f28d918ae3c2a8bd4f385fdda99048a9f1754d269",
+      "reader_length": 2459,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 805,
+        "detected_from": 48,
+        "verse": 51,
+        "letters": 198,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19696969696969702,
+        "drop": 0.803030303030303,
+        "prefix": 0.9913793103448276,
+        "reconstruction_ok": true,
+        "slice_sha256": "fb2869f2e6f233e8230f8fb6900e94e03cca322392b16d309003ad63fca30311"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1KI.8.1-11:11:247068:10520",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/8.json",
+      "source_blob": "2a5e241f1da601ce286063fd8420cfea71a1740d",
+      "source_record_sha256": "c28efd3fc0ce5feb22a97992d7283838d813113b3de5390fe2b2b7809b3ff52e",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "597b8612dcdc41dc6499060e6906732adf081158",
+      "indexed_from": 1,
+      "indexed_to": 11,
+      "reader_sha256": "95fbcc28c44c72a46779d91a9e48a4ffca8b6cdb59deff027608e8e1212d87f9",
+      "reader_length": 8445,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 44,
+        "end": 1834,
+        "detected_from": 1,
+        "verse": 11,
+        "letters": 102,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16666666666666663,
+        "drop": 0.8333333333333334,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "4b437bf516cb4749ddb9f4ebcd717c8e4402eb883925d1191f53847b0015c63c"
+      },
+      "headings": [
+        "The Dedication of the Temple. ( b. c. 1003.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 36,
+          "text": "The Dedication of the Temple. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.8.12-21:11:257588:10837",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/8.json",
+      "source_blob": "2a5e241f1da601ce286063fd8420cfea71a1740d",
+      "source_record_sha256": "b32a8d7015b83bd51b5f96b80dafa2f84461be02bd452b24fb623b19753de463",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "597b8612dcdc41dc6499060e6906732adf081158",
+      "indexed_from": 12,
+      "indexed_to": 21,
+      "reader_sha256": "7f8727881398a3ec09565bcf10fe4c62a2382cd691532279e7c7d6ec7be2c7f8",
+      "reader_length": 8365,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1436,
+        "detected_from": 12,
+        "verse": 21,
+        "letters": 121,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2148760330578512,
+        "drop": 0.7851239669421488,
+        "prefix": 0.9861111111111112,
+        "reconstruction_ok": true,
+        "slice_sha256": "5005f81c2b910ae147d91e7cebdf7cd5a9f9fda7c128afccec7bc9b03aea7873"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1KI.8.22-53:11:268425:33250",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/8.json",
+      "source_blob": "2a5e241f1da601ce286063fd8420cfea71a1740d",
+      "source_record_sha256": "d98372668f510e0316d7ecc57c13bef93d1b6c3b0b0d1b4dcd455f8a3eb950a1",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "597b8612dcdc41dc6499060e6906732adf081158",
+      "indexed_from": 22,
+      "indexed_to": 53,
+      "reader_sha256": "419a452525b42bdc475703749ee1eee3bc65928a1cb66f9fe4d0fc53723454dd",
+      "reader_length": 26043,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 32,
+        "end": 6017,
+        "detected_from": 22,
+        "verse": 53,
+        "letters": 160,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1875,
+        "drop": 0.8125,
+        "prefix": 0.9941520467836258,
+        "reconstruction_ok": true,
+        "slice_sha256": "233d4c34d16d66ab79b7227b56d7672d7d85a4328f7e032549c44661977cbcde"
+      },
+      "headings": [
+        "Solomon's Prayer. ( b. c. 1003.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 24,
+          "text": "Solomon's Prayer. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.8.54-61:11:301675:8326",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/8.json",
+      "source_blob": "2a5e241f1da601ce286063fd8420cfea71a1740d",
+      "source_record_sha256": "9e5811da45295fa78fdaf6a5be84bf54b59326b5223d2894a3c0b30361140baa",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "597b8612dcdc41dc6499060e6906732adf081158",
+      "indexed_from": 54,
+      "indexed_to": 61,
+      "reader_sha256": "aee3c97eefa67577fd171d44d898543bf7531dc9585caed50e0860bfc566363d",
+      "reader_length": 6339,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 54,
+        "end": 1315,
+        "detected_from": 54,
+        "verse": 61,
+        "letters": 101,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19801980198019797,
+        "drop": 0.801980198019802,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "cc63158229187f6cdb75a07b44c905c23bed102ee047713fedac1610cbde46c8"
+      },
+      "headings": [
+        "Solomon Blesses and Exhorts the People. ( b. c. 1003.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 46,
+          "text": "Solomon Blesses and Exhorts the People. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.8.62-66:11:310001:5059",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/8.json",
+      "source_blob": "2a5e241f1da601ce286063fd8420cfea71a1740d",
+      "source_record_sha256": "e083cac050f133b198f52cad59b9d4ec895ea1a74e3ab711e62515b2b8dfcc8e",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "597b8612dcdc41dc6499060e6906732adf081158",
+      "indexed_from": 62,
+      "indexed_to": 66,
+      "reader_sha256": "fd1cae607600b2af72c32cb25462cba3db65c4c1058ee4595db8e6d271c288a3",
+      "reader_length": 3992,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 43,
+        "end": 1140,
+        "detected_from": 62,
+        "verse": 66,
+        "letters": 169,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21301775147928992,
+        "drop": 0.7869822485207101,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "faaee9bc1f8228dae9df4a7af29c311b112f678b0981c21a57356fea66422f4a"
+      },
+      "headings": [
+        "Solomon Holds a Great Feast. ( b. c. 1003.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "Solomon Holds a Great Feast. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.9.1-9:11:315818:8759",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/9.json",
+      "source_blob": "eb1484445d8b558b20c077d1e61c17ca4307b579",
+      "source_record_sha256": "c0d69879e0c487bda7b7fa5f445f27a1d1bf8cdcf7032458499664e6784b9038",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "4b658cb0412cf8f1daf05afe2040a871abc6ea8d",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "09b4bd1c6e1466b49016adf9f5f94fa1aa567b035e0f1ad6fcab279addf17f7c",
+      "reader_length": 6952,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 1771,
+        "detected_from": 1,
+        "verse": 9,
+        "letters": 206,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1601941747572816,
+        "drop": 0.8398058252427184,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "88376bc122a834489c56d08e685e1f25fe9e429244159faec33e79659e9e358d"
+      },
+      "headings": [
+        "God's Answer to Solomon. ( b. c. 1001.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 31,
+          "text": "God's Answer to Solomon. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.9.10-14:11:324577:4882",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/9.json",
+      "source_blob": "eb1484445d8b558b20c077d1e61c17ca4307b579",
+      "source_record_sha256": "24fec2a7b96b024792e739b26e4836687b0e2e074336b6b057606d8fcf2781c6",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "4b658cb0412cf8f1daf05afe2040a871abc6ea8d",
+      "indexed_from": 10,
+      "indexed_to": 14,
+      "reader_sha256": "bbdec410ea6f47452fc2ffc39e60791a1186fe9197e31eddd7495b843dc4d90e",
+      "reader_length": 3897,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 33,
+        "end": 660,
+        "detected_from": 10,
+        "verse": 14,
+        "letters": 42,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.11904761904761907,
+        "drop": 0.8809523809523809,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "d78e00d3ba03b844836476b3cb65aefadd59ab8e65007270f5cf85755733370c"
+      },
+      "headings": [
+        "Solomon and Hiram. ( b. c. 1001.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 25,
+          "text": "Solomon and Hiram. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.9.15-28:11:329459:11504",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/9.json",
+      "source_blob": "eb1484445d8b558b20c077d1e61c17ca4307b579",
+      "source_record_sha256": "cb31dccbb0cce8c14db4c25150efc14bb5eb51936ff67c573eb16e36b1f7b713",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "4b658cb0412cf8f1daf05afe2040a871abc6ea8d",
+      "indexed_from": 15,
+      "indexed_to": 28,
+      "reader_sha256": "b7bdf1f1b7c2dc7c7a07bc43025514e621d506b9166a2a3b305f8a97edafe1a5",
+      "reader_length": 9134,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 55,
+        "end": 2162,
+        "detected_from": 15,
+        "verse": 28,
+        "letters": 94,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15957446808510634,
+        "drop": 0.8404255319148937,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "4cd985168fa380e474de121b2d7d225b85d1db843116c77c1b24dd06d12e77e9"
+      },
+      "headings": [
+        "Solomon's Buildings; Solomon's Greatness. ( b. c. 991.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 48,
+          "text": "Solomon's Buildings; Solomon's Greatness. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.10.1-13:11:343203:15488",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/10.json",
+      "source_blob": "2bc0435435a941b3bd2f085ccb7d8c2c92fa42fc",
+      "source_record_sha256": "fc3c2ac2c2b57d0f50052199a56393aa766c0d7f27ff77d2078409ccc53feb3f",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "a77aea2a34a567d17af7acd8677fc1239e2d5f77",
+      "indexed_from": 1,
+      "indexed_to": 13,
+      "reader_sha256": "6c56954f446fd68d74014f6e17960341eb9e857e2e054df20342cfc0a2a5d3e2",
+      "reader_length": 12702,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 42,
+        "end": 2174,
+        "detected_from": 1,
+        "verse": 13,
+        "letters": 162,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2222222222222222,
+        "drop": 0.7777777777777778,
+        "prefix": 0.9941176470588236,
+        "reconstruction_ok": true,
+        "slice_sha256": "4dd21e63ec731cd3affaade0ce36668ec8c665fa06a5251d19aaf404dd5be630"
+      },
+      "headings": [
+        "Visit of the Queen of Sheba. ( b. c. 990.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "Visit of the Queen of Sheba. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.10.14-29:11:358691:11650",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/10.json",
+      "source_blob": "2bc0435435a941b3bd2f085ccb7d8c2c92fa42fc",
+      "source_record_sha256": "9a61e42ba7b8c93a6c2ba86b0f4fe537fa31c983f445aebc1fca54bc8e54341c",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "a77aea2a34a567d17af7acd8677fc1239e2d5f77",
+      "indexed_from": 14,
+      "indexed_to": 29,
+      "reader_sha256": "7cf17c5120a59f9f4b0c254800a8463e4390b8fc37cfb92b5b3dbce0b87668ea",
+      "reader_length": 9190,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 31,
+        "end": 2372,
+        "detected_from": 14,
+        "verse": 29,
+        "letters": 176,
+        "full_verse": true,
+        "score": 0.9886363636363636,
+        "after": 0.19886363636363635,
+        "drop": 0.7897727272727273,
+        "prefix": 0.9886363636363636,
+        "reconstruction_ok": true,
+        "slice_sha256": "0de10caeb3db2d237c3bf983468971864e9192a9aa5cefc1e6126a4033db8dfd"
+      },
+      "headings": [
+        "Solomon's Wealth. ( b. c. 990.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 24,
+          "text": "Solomon's Wealth. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.11.1-8:11:371857:12727",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/11.json",
+      "source_blob": "8172a07f8203dfaea8250383018b03aef2488500",
+      "source_record_sha256": "534ddbe69431111de1bd5c497773542ab6e55a4a1c87065295b76f0189eeff9b",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "2e4035a021eaa4bcdde527fcac7095308b842195",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "c7c78e63257ddfaf5b1a08c8ec5244c7aca5dceb5b5eddfca159c9fc2c556425",
+      "reader_length": 10394,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 49,
+        "end": 1242,
+        "detected_from": 1,
+        "verse": 8,
+        "letters": 80,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1875,
+        "drop": 0.8125,
+        "prefix": 0.9926470588235294,
+        "reconstruction_ok": true,
+        "slice_sha256": "668f73dc8ffcf5cf53422995a629491d839816c5cc5d230a8d1ce07fb597ed1e"
+      },
+      "headings": [
+        "Solomon's Defection and Degeneracy. ( b. c. 983.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 42,
+          "text": "Solomon's Defection and Degeneracy. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.11.9-13:11:384584:7754",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/11.json",
+      "source_blob": "8172a07f8203dfaea8250383018b03aef2488500",
+      "source_record_sha256": "00750b6d2389eb62fb4ac5ef3957e247aeb4bdda7cf7ab14f9c4f30ab7ff33a0",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "2e4035a021eaa4bcdde527fcac7095308b842195",
+      "indexed_from": 9,
+      "indexed_to": 13,
+      "reader_sha256": "32f0dd82a955ed7efc095c77c60b99c2abd5149aa64b6023cbb660f439f34964",
+      "reader_length": 6055,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 48,
+        "end": 830,
+        "detected_from": 9,
+        "verse": 13,
+        "letters": 121,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17355371900826444,
+        "drop": 0.8264462809917356,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "054b2506bd1ace6ee1f9ca4547bf866922e19695e76104289d7783dedf34588e"
+      },
+      "headings": [
+        "God's Displeasure against Solomon. ( b. c. 983.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 41,
+          "text": "God's Displeasure against Solomon. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.11.14-25:11:392338:9008",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/11.json",
+      "source_blob": "8172a07f8203dfaea8250383018b03aef2488500",
+      "source_record_sha256": "83821ba08c80d2e358ad7040eb3456d81f3b534f4e6cb97f6eeacabe00faa6bc",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "2e4035a021eaa4bcdde527fcac7095308b842195",
+      "indexed_from": 14,
+      "indexed_to": 25,
+      "reader_sha256": "8e819d88a09c1d4d9230b36b24b57a9e9925a7616e7b4518ab2c0030aad2b66f",
+      "reader_length": 7514,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 1856,
+        "detected_from": 14,
+        "verse": 25,
+        "letters": 113,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1327433628318584,
+        "drop": 0.8672566371681416,
+        "prefix": 0.9939393939393939,
+        "reconstruction_ok": true,
+        "slice_sha256": "1daa2fa3d7bb35f892903893f155e441fa13c4f7ccd831c89b0d343dd899f03c"
+      },
+      "headings": [
+        "Solomon's Adversaries. ( b. c. 980.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "Solomon's Adversaries. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.11.26-40:11:401346:13227",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/11.json",
+      "source_blob": "8172a07f8203dfaea8250383018b03aef2488500",
+      "source_record_sha256": "24d83affe89bc30bbc7032a3d3161b3db884344aa85181e5df9e1e1596367e5a",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "2e4035a021eaa4bcdde527fcac7095308b842195",
+      "indexed_from": 26,
+      "indexed_to": 40,
+      "reader_sha256": "68a1649d6a8a19de98a20bfc24bec1513397755330b642e9f2e7fbe7ca7a1c2d",
+      "reader_length": 10611,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 44,
+        "end": 2614,
+        "detected_from": 26,
+        "verse": 40,
+        "letters": 125,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19199999999999995,
+        "drop": 0.808,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "5100b077ed879f4d6e6e2f481084578cf15482ceb191a8babfb9d0314e5e8038"
+      },
+      "headings": [
+        "Jeroboam's Promotion Foretold. ( b. c. 977.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 37,
+          "text": "Jeroboam's Promotion Foretold. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.11.41-43:11:414573:2093",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/11.json",
+      "source_blob": "8172a07f8203dfaea8250383018b03aef2488500",
+      "source_record_sha256": "c4a41ba08dd6e2d3dac8300ecbdf3d7746994b623768faee4e27fb9d1d3da3cc",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "2e4035a021eaa4bcdde527fcac7095308b842195",
+      "indexed_from": 41,
+      "indexed_to": 43,
+      "reader_sha256": "a9033983fbb2742228d141908832c642540a1ee4f5bf1b90447317526c5b6c52",
+      "reader_length": 1517,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 35,
+        "end": 382,
+        "detected_from": 41,
+        "verse": 43,
+        "letters": 100,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16000000000000003,
+        "drop": 0.84,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "6328babce2bc08dd91f868497ded3b0634f2d7df575d9432d767144e3d432f4c"
+      },
+      "headings": [
+        "The Death of Solomon. ( b. c. 975.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "The Death of Solomon. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.12.1-15:11:418074:13674",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/12.json",
+      "source_blob": "6e01cede6da0a9050f8a5532f8deaeb903e8ff87",
+      "source_record_sha256": "677f656c7448197b33deb885ed349a96f8f8dd20028d2a96779404ea1466a8ce",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "4000d1cbf1eff0e0b1d92d1ee8e3ed438a61e0f9",
+      "indexed_from": 1,
+      "indexed_to": 15,
+      "reader_sha256": "d0f7072c18d7d8fb66aa8307e2904ed84bee3eac910d73c2117d8c246075072e",
+      "reader_length": 11890,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 2472,
+        "detected_from": 1,
+        "verse": 15,
+        "letters": 155,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18709677419354842,
+        "drop": 0.8129032258064516,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "0c6d32098b91dca210876c05c99967d99532f3117226ddc2b57f3eb9c3bef044"
+      },
+      "headings": [
+        "The Folly of Rehoboam. ( b. c. 975.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "The Folly of Rehoboam. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.12.16-24:11:431748:9256",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/12.json",
+      "source_blob": "6e01cede6da0a9050f8a5532f8deaeb903e8ff87",
+      "source_record_sha256": "1995f58c1e01070c03d6f37749efdc35ffcb14f3f38c37b37c1bdf6754718077",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "4000d1cbf1eff0e0b1d92d1ee8e3ed438a61e0f9",
+      "indexed_from": 16,
+      "indexed_to": 24,
+      "reader_sha256": "fed4c32d36ff43d42702ea1bc1dd0fafa04d7a7dbfc0a85cf572fe3373f1c62f",
+      "reader_length": 7671,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 1682,
+        "detected_from": 16,
+        "verse": 24,
+        "letters": 206,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20873786407766992,
+        "drop": 0.7912621359223301,
+        "prefix": 0.9953703703703703,
+        "reconstruction_ok": true,
+        "slice_sha256": "5ed01d55c692e53f95950fb3d23b94aa75c71bca21291a954a21cdffe0e0a6e3"
+      },
+      "headings": [
+        "Revolt of the Ten Tribes. ( b. c. 975.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "Revolt of the Ten Tribes. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.12.25-33:11:441004:13290",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/12.json",
+      "source_blob": "6e01cede6da0a9050f8a5532f8deaeb903e8ff87",
+      "source_record_sha256": "756ebcedf9a0c908cfd66e4e88a6c6168347dccfd49a585a57285c6b85fdc294",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "4000d1cbf1eff0e0b1d92d1ee8e3ed438a61e0f9",
+      "indexed_from": 25,
+      "indexed_to": 33,
+      "reader_sha256": "dba316202827b4c30832259e48f8e867c4c8bbf357a727406bd968d6f5d7153f",
+      "reader_length": 11096,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 1520,
+        "detected_from": 25,
+        "verse": 33,
+        "letters": 199,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20603015075376885,
+        "drop": 0.7939698492462312,
+        "prefix": 0.989010989010989,
+        "reconstruction_ok": true,
+        "slice_sha256": "e207e22d4e4a2beff52898f294d435c6d710b1a00e147b12e0bef9dd7b34cd83"
+      },
+      "headings": [
+        "Jeroboam's Idolatry. ( b. c. 975.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "Jeroboam's Idolatry. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.13.1-10:11:456269:13087",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/13.json",
+      "source_blob": "5c3b38c83d0c4ae32d95eb8bcfe5cc74dd700582",
+      "source_record_sha256": "58af0bddf2e1a4a6d254bcebea73079fde7499bfce22e0f1e9c3894613e2f738",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "8d229b21e3147ea29294bc84836a4685bfda3778",
+      "indexed_from": 1,
+      "indexed_to": 10,
+      "reader_sha256": "2c90c496cb51b1e67fda8844c9872e5cc7733a88e80da6bc9064770831f9b76d",
+      "reader_length": 10907,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 75,
+        "end": 1898,
+        "detected_from": 1,
+        "verse": 10,
+        "letters": 58,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15517241379310343,
+        "drop": 0.8448275862068966,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "d83da17cbf906f71c81e86789452facbdc0bdd852c316fd31147271a1995d698"
+      },
+      "headings": [
+        "A Prophet Sent to Jeroboam; the Withering of Jeroboam's Hand. ( b. c. 974.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 68,
+          "text": "A Prophet Sent to Jeroboam; the Withering of Jeroboam's Hand. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.13.11-22:11:469356:9191",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/13.json",
+      "source_blob": "5c3b38c83d0c4ae32d95eb8bcfe5cc74dd700582",
+      "source_record_sha256": "88b9dc881246a9136c2ffa8b50185d4fdebf6c3600dc13d7ec5632068c4fb84b",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "8d229b21e3147ea29294bc84836a4685bfda3778",
+      "indexed_from": 11,
+      "indexed_to": 22,
+      "reader_sha256": "48b6ac2fb81f808d8a709c79687ffad062739d0bc0e233869efc2efce7915dc0",
+      "reader_length": 7514,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 35,
+        "end": 1826,
+        "detected_from": 11,
+        "verse": 22,
+        "letters": 157,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17834394904458595,
+        "drop": 0.821656050955414,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "cec5e98e9d86800a39daa1d21a76a166c8224187b4291c3a04aeb429e41d52a4"
+      },
+      "headings": [
+        "The Prophet Deceived. ( b. c. 974.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "The Prophet Deceived. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.13.23-34:11:478547:12068",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/13.json",
+      "source_blob": "5c3b38c83d0c4ae32d95eb8bcfe5cc74dd700582",
+      "source_record_sha256": "f7894267ee5b413bbfe4325f5f811ec1f3d98c9a3ea18fb936c031fbe59408a2",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "8d229b21e3147ea29294bc84836a4685bfda3778",
+      "indexed_from": 23,
+      "indexed_to": 34,
+      "reader_sha256": "a877f923d7162495dbadfbd1273b3ac87cbd604e00e54f3e951c3a441d7b20f4",
+      "reader_length": 9804,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 41,
+        "end": 2081,
+        "detected_from": 23,
+        "verse": 34,
+        "letters": 95,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1473684210526316,
+        "drop": 0.8526315789473684,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "da8ff6bad676825b0217c55f11a861826785bbdf7c9337be2e65f4d3b8654d8c"
+      },
+      "headings": [
+        "The Deceived Prophet Slain. ( b. c. 974.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "The Deceived Prophet Slain. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.14.1-6:11:491893:10268",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/14.json",
+      "source_blob": "0760805dcdae7e27dd76a264f4e967be54e576c3",
+      "source_record_sha256": "54ea2b59fe6b05b728cd8014aaaf30d810d494bbe75367e1292c338d1034c395",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "c5dc1daae3505941249a5a5059127e0ab4711b8e",
+      "indexed_from": 1,
+      "indexed_to": 6,
+      "reader_sha256": "89e427e49663554f98da991946091dac5d9daf0cc0deb964047f51f15d88aaaf",
+      "reader_length": 8454,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 62,
+        "end": 1118,
+        "detected_from": 1,
+        "verse": 6,
+        "letters": 161,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1863354037267081,
+        "drop": 0.8136645962732919,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "cb4fe350254f145781a9931836e886b8a70d34d2c43ef08cfe0e49390035e9fe"
+      },
+      "headings": [
+        "Abijah's Sickness; the Prophet Ahijah Consulted. ( b. c. 960.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 55,
+          "text": "Abijah's Sickness; the Prophet Ahijah Consulted. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.14.7-20:11:502161:14770",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/14.json",
+      "source_blob": "0760805dcdae7e27dd76a264f4e967be54e576c3",
+      "source_record_sha256": "d375fd53d4d53817b23310a8d55d88596d86713a56c9af0b7ca1d7e5aff35cd2",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "c5dc1daae3505941249a5a5059127e0ab4711b8e",
+      "indexed_from": 7,
+      "indexed_to": 20,
+      "reader_sha256": "e9fded48b300ca10a539050a99480a967fc2481959e946d127961c97db3fa8f6",
+      "reader_length": 11655,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 82,
+        "end": 2465,
+        "detected_from": 7,
+        "verse": 20,
+        "letters": 106,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18867924528301883,
+        "drop": 0.8113207547169812,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "6f8bc565f268c5189a86106c6aa930d668085e4e1fa7eed0a3b1d8a2a314ad16"
+      },
+      "headings": [
+        "The Ruin of Jeroboam's House Foretold; Abijah's Character and Death. ( b. c. 960.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 75,
+          "text": "The Ruin of Jeroboam's House Foretold; Abijah's Character and Death. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.14.21-31:11:516931:9207",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/14.json",
+      "source_blob": "0760805dcdae7e27dd76a264f4e967be54e576c3",
+      "source_record_sha256": "3d78d14d8323e7543478fbb7519d0601c19c085c949c9909ab2f287cc5256573",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "c5dc1daae3505941249a5a5059127e0ab4711b8e",
+      "indexed_from": 21,
+      "indexed_to": 31,
+      "reader_sha256": "4a4e42ca8ec8d86b5d9f3f0006fae95fee132891761835ea0495244cb18e2870",
+      "reader_length": 7067,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 44,
+        "end": 1766,
+        "detected_from": 21,
+        "verse": 31,
+        "letters": 142,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1619718309859155,
+        "drop": 0.8380281690140845,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "57af96dc8bddf79c45a29c2f760d5dbb769b02c5f54425ad3ab3015922d0e447"
+      },
+      "headings": [
+        "Rehoboam's Disgrace and Death. ( b. c. 960.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 37,
+          "text": "Rehoboam's Disgrace and Death. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.15.1-8:11:526800:7539",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/15.json",
+      "source_blob": "800c4074578f1a37c0c1127ea328ca579fbb044a",
+      "source_record_sha256": "ba83a4f361678145ae92cb4553db289565ec58804b9cb81abbe7cd24a7b86158",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "e0ab132afa29f68bf904473eaef6c9ccfe9a955a",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "8beb8c835d789e179add020ff6ec0592a16f876c66bc6516ffc6f648ef0593dd",
+      "reader_length": 5849,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 29,
+        "end": 1094,
+        "detected_from": 1,
+        "verse": 8,
+        "letters": 89,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1685393258426966,
+        "drop": 0.8314606741573034,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "269cc33d9bea56dcf30195d4e34d5ce940b0a641698e9638a44d79bdd215afa5"
+      },
+      "headings": [
+        "Abijam's Reign. ( b. c. 958.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 22,
+          "text": "Abijam's Reign. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.15.9-24:11:534339:14489",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/15.json",
+      "source_blob": "800c4074578f1a37c0c1127ea328ca579fbb044a",
+      "source_record_sha256": "a929fdfaff0b92b578ad9ea2dd2472b77f4ed924d774c4ab9c6d0b9dad37e7f0",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "e0ab132afa29f68bf904473eaef6c9ccfe9a955a",
+      "indexed_from": 9,
+      "indexed_to": 24,
+      "reader_sha256": "84879d465e0096064e5fb882c1aad42a6742251e75b1a72284c5d7ccd78b0a57",
+      "reader_length": 11763,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 26,
+        "end": 2562,
+        "detected_from": 9,
+        "verse": 24,
+        "letters": 113,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17699115044247793,
+        "drop": 0.8230088495575221,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "90fb8ce1c039a54a3f99cd3d86d9b9f1bd20f8452d2bc2bf3a3a7483d13c1d41"
+      },
+      "headings": [
+        "Asa's Reign. ( b. c. 914.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 19,
+          "text": "Asa's Reign. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.15.25-34:11:548828:5800",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/15.json",
+      "source_blob": "800c4074578f1a37c0c1127ea328ca579fbb044a",
+      "source_record_sha256": "6af5f40cffd614f1b8a63679906a6b58b1863122184647f3c2d789a30bf45fe4",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "e0ab132afa29f68bf904473eaef6c9ccfe9a955a",
+      "indexed_from": 25,
+      "indexed_to": 34,
+      "reader_sha256": "9d742bec744a319d0fbad16bf2af7565f6274789af11511124527a8f157a5b30",
+      "reader_length": 4541,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 44,
+        "end": 1478,
+        "detected_from": 25,
+        "verse": 34,
+        "letters": 95,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1578947368421053,
+        "drop": 0.8421052631578947,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "d3dcc186efb53adfbc3050d80adfc22d985e19a180869ac42f8448ac371ac502"
+      },
+      "headings": [
+        "The Reign of Nadab and Baasha. ( b. c. 954.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 37,
+          "text": "The Reign of Nadab and Baasha. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.16.1-14:11:555907:13447",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/16.json",
+      "source_blob": "8878c5be460438ab5c99e40bd2e4be672029e94c",
+      "source_record_sha256": "a1215d5b56ce0d88f1d327e6d0732b9f0592f5b30664e0928c4d29db5c632f00",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "74877f2b9d46f46d6498e2eff57bd0a587ee70d4",
+      "indexed_from": 1,
+      "indexed_to": 14,
+      "reader_sha256": "343bcfaab3b97fe9635b42fda029f3f1e542ba7e41e89c40f643d21fec96c7b2",
+      "reader_length": 10478,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 47,
+        "end": 2282,
+        "detected_from": 1,
+        "verse": 14,
+        "letters": 99,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2222222222222222,
+        "drop": 0.7777777777777778,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "961b8c21023784414d7240512f76fb3319a1b08a95a5acf4d7c837a64d310a82"
+      },
+      "headings": [
+        "Ruin of Baasha's Family Foretold. ( b. c. 931.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 40,
+          "text": "Ruin of Baasha's Family Foretold. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.16.15-28:11:569354:10009",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/16.json",
+      "source_blob": "8878c5be460438ab5c99e40bd2e4be672029e94c",
+      "source_record_sha256": "216f507c5e7eb9a155abe74bd1096b77d49595d040aac0428269e97f8db05363",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "74877f2b9d46f46d6498e2eff57bd0a587ee70d4",
+      "indexed_from": 15,
+      "indexed_to": 28,
+      "reader_sha256": "ce000e9e205f0c1fcb4bd0483da01990cc117a7a4297c5421807fa3c32e1b060",
+      "reader_length": 8040,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 43,
+        "end": 2124,
+        "detected_from": 15,
+        "verse": 28,
+        "letters": 76,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22368421052631582,
+        "drop": 0.7763157894736842,
+        "prefix": 0.9914529914529915,
+        "reconstruction_ok": true,
+        "slice_sha256": "fc3b1804e4a2713ee1795880cb7df3d9013a880d167993800afb0b1bf40e86e5"
+      },
+      "headings": [
+        "Zimri's Death; Reign of Omri. ( b. c. 929.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 36,
+          "text": "Zimri's Death; Reign of Omri. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.16.29-34:11:579363:7342",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/16.json",
+      "source_blob": "8878c5be460438ab5c99e40bd2e4be672029e94c",
+      "source_record_sha256": "9760d574c36606c99e0b63ef80483b088fc7d7f46f95a0ce8e76601f734f1e6e",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "74877f2b9d46f46d6498e2eff57bd0a587ee70d4",
+      "indexed_from": 29,
+      "indexed_to": 34,
+      "reader_sha256": "21302654f16901586cd4e6aab529b3385c2396141019d65c253a77fa8474e207",
+      "reader_length": 5916,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 27,
+        "end": 1014,
+        "detected_from": 29,
+        "verse": 34,
+        "letters": 188,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20744680851063835,
+        "drop": 0.7925531914893617,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ac3985bffbe937bdbc6f541ac4508f78bd03b36de8f03c2b8ab14d5ef1cd27ba"
+      },
+      "headings": [
+        "Ahab's Reign. ( b. c. 925.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 20,
+          "text": "Ahab's Reign. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.17.1-7:11:588613:14808",
+      "chapter": 17,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/17.json",
+      "source_blob": "7df7852745c0313188ca07e28006f6910d4f4ce0",
+      "source_record_sha256": "9f0e2e4e088c8d271754374a8deca96153ed8561be3c2a07ec2a26e34d3c0781",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "0863389bf76a377e51d01050926487e9f6708a18",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "058587b08a53964c6f3396250d6f316d927abed6e197b40347ce18ac77264acc",
+      "reader_length": 12129,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 60,
+        "end": 884,
+        "detected_from": 1,
+        "verse": 7,
+        "letters": 79,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15189873417721522,
+        "drop": 0.8481012658227848,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "5e858978d92e20ab5c8a42702de279f4dad60ed8e38cbc3244536398aabbb798"
+      },
+      "headings": [
+        "Elijah's First Prophecy; Elijah Fed by Ravens. ( b. c. 910.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 53,
+          "text": "Elijah's First Prophecy; Elijah Fed by Ravens. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.17.8-16:11:603421:14368",
+      "chapter": 17,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/17.json",
+      "source_blob": "7df7852745c0313188ca07e28006f6910d4f4ce0",
+      "source_record_sha256": "38690d70b469967f120365a6ea8d8c67a1658d5582a65a1105fbb6d66ab5b410",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "0863389bf76a377e51d01050926487e9f6708a18",
+      "indexed_from": 8,
+      "indexed_to": 16,
+      "reader_sha256": "ffb655e66f518a538b0a661c788e22c6fe05e226932ea7891ab0e1da8f9323f1",
+      "reader_length": 11637,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 37,
+        "end": 1416,
+        "detected_from": 8,
+        "verse": 16,
+        "letters": 101,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20792079207920788,
+        "drop": 0.7920792079207921,
+        "prefix": 0.9943502824858758,
+        "reconstruction_ok": true,
+        "slice_sha256": "39f28c9d3d8799c3b52ce6cdab17bb8e96b3ceebc3b6e00fb5e7bf5df5d77318"
+      },
+      "headings": [
+        "The Widow of Zarephath. ( b. c. 908.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "The Widow of Zarephath. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.17.17-24:11:617789:9984",
+      "chapter": 17,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/17.json",
+      "source_blob": "7df7852745c0313188ca07e28006f6910d4f4ce0",
+      "source_record_sha256": "4f0c7576b33165d03b6db56e375e9be3289baa4b545ab960e3a3525f981795b0",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "0863389bf76a377e51d01050926487e9f6708a18",
+      "indexed_from": 17,
+      "indexed_to": 24,
+      "reader_sha256": "3b243005d059e8f726c4dc6bb70d2c0af92c362f6155113cc92bea630e7a08b0",
+      "reader_length": 8108,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 47,
+        "end": 1230,
+        "detected_from": 17,
+        "verse": 24,
+        "letters": 97,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.134020618556701,
+        "drop": 0.865979381443299,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c7dbf8c51b17f31343c6c1c62347bdc5e5d34b76c1bbb3e582333e8db525997e"
+      },
+      "headings": [
+        "The Widow's Child Raised to Life. ( b. c. 908.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 40,
+          "text": "The Widow's Child Raised to Life. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.18.1-16:11:629460:19738",
+      "chapter": 18,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/18.json",
+      "source_blob": "61906d46f0b6f10063ebebc7bbc8d81691a8ae51",
+      "source_record_sha256": "2909f0f248f46cec74b3cc38a056c2f727956c0069a36d33f0519c7736ed342b",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "6ea72b0003cc8bc96ede29697ed297f21a5115b7",
+      "indexed_from": 1,
+      "indexed_to": 16,
+      "reader_sha256": "83451bcec819b33a0df085a12914c8ca4d92360d36bc96be0032cde673b10a95",
+      "reader_length": 15575,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 72,
+        "end": 2249,
+        "detected_from": 1,
+        "verse": 16,
+        "letters": 56,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.125,
+        "drop": 0.875,
+        "prefix": 0.9846153846153847,
+        "reconstruction_ok": true,
+        "slice_sha256": "e1b8197b0848c1c4b3010980a3108f8d5b501b243260dd45fe304d45ed3caa20"
+      },
+      "headings": [
+        "The Character of Obadiah; Elijah's Interview with Obadiah. ( b. c. 906.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 65,
+          "text": "The Character of Obadiah; Elijah's Interview with Obadiah. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.18.17-20:11:649198:4956",
+      "chapter": 18,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/18.json",
+      "source_blob": "61906d46f0b6f10063ebebc7bbc8d81691a8ae51",
+      "source_record_sha256": "a0bd8a8020876cecf63aa0859d3d729917f6ddb32f0a298590c939b60dde6a1d",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "6ea72b0003cc8bc96ede29697ed297f21a5115b7",
+      "indexed_from": 17,
+      "indexed_to": 20,
+      "reader_sha256": "1d03942d70abe4d276f3a789ad4f1acb757e7604d4d30d201665d9e9e1ade4b7",
+      "reader_length": 4102,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 43,
+        "end": 615,
+        "detected_from": 17,
+        "verse": 20,
+        "letters": 81,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.13580246913580252,
+        "drop": 0.8641975308641975,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "113e7fc89465c83a18cc2419a5a26ff4535f55bd90806afff9d4324b89803a1b"
+      },
+      "headings": [
+        "Elijah's Interview with Ahab. ( b. c. 906.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 36,
+          "text": "Elijah's Interview with Ahab. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.18.21-40:11:654154:30378",
+      "chapter": 18,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/18.json",
+      "source_blob": "61906d46f0b6f10063ebebc7bbc8d81691a8ae51",
+      "source_record_sha256": "76c119320ee2b8319b6656d2a6ed1d7117e9787fc0b1217d91cf55d05bc8fd38",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "6ea72b0003cc8bc96ede29697ed297f21a5115b7",
+      "indexed_from": 21,
+      "indexed_to": 40,
+      "reader_sha256": "9f865f77d15c283825a95f653e887a6e0c5a5a7e53717c2f212bad7105a9a793",
+      "reader_length": 24020,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 87,
+        "end": 3582,
+        "detected_from": 21,
+        "verse": 40,
+        "letters": 134,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19402985074626866,
+        "drop": 0.8059701492537313,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "4f6a55046297e59c26067b472e84f1e1ad33cf451e7c8f0bce9ad3adb7ddcef1"
+      },
+      "headings": [
+        "Elijah's Trial of the False Prophets; the Destruction of Baal's Prophets. ( b. c. 906.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 80,
+          "text": "Elijah's Trial of the False Prophets; the Destruction of Baal's Prophets. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.18.41-46:11:684532:7061",
+      "chapter": 18,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/18.json",
+      "source_blob": "61906d46f0b6f10063ebebc7bbc8d81691a8ae51",
+      "source_record_sha256": "3a8944a4d3d2c8b42386b1c4a715be5c08f4324854bbc4124161391cf36c243b",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "6ea72b0003cc8bc96ede29697ed297f21a5115b7",
+      "indexed_from": 41,
+      "indexed_to": 46,
+      "reader_sha256": "eabd177abc074d2a19521ba91a6e34db8814faf648b1368bc46d5be68d4c9763",
+      "reader_length": 5463,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 953,
+        "detected_from": 41,
+        "verse": 46,
+        "letters": 89,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.202247191011236,
+        "drop": 0.797752808988764,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e8136bb15096da3802a44066422457f7c81d82ca9cebabec286f68c2b46261a5"
+      },
+      "headings": [
+        "Rain Sent on the Land. ( b. c. 906.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "Rain Sent on the Land. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.19.1-8:11:693116:13164",
+      "chapter": 19,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/19.json",
+      "source_blob": "2ed6ab59a0b0a778f1b3fd680f9460022d930933",
+      "source_record_sha256": "5284f39d143c027e180b698b07f48eb3783e61b72b1486e2d3d2fb66d5657281",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "9174a7d31d50a88278614c98f1fe8ad039a73d3f",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "0cbcde67dd3d46a6b1fa508de9ccb6e51696729cffe4382ca58bcb0332584af5",
+      "reader_length": 11252,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 43,
+        "end": 1252,
+        "detected_from": 1,
+        "verse": 8,
+        "letters": 102,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17647058823529416,
+        "drop": 0.8235294117647058,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "627b5d3ff837ac7f55d46d53ab0ad6a7d8fcd50b8af79da710a867fb2101ea8f"
+      },
+      "headings": [
+        "Elijah's Flight from Jezebel. ( b. c. 906.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 36,
+          "text": "Elijah's Flight from Jezebel. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.19.9-18:11:706280:20510",
+      "chapter": 19,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/19.json",
+      "source_blob": "2ed6ab59a0b0a778f1b3fd680f9460022d930933",
+      "source_record_sha256": "97b7071d0d9d78033409ba4238d12ece7a912b72e83a854839b2dadbd529784e",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "9174a7d31d50a88278614c98f1fe8ad039a73d3f",
+      "indexed_from": 9,
+      "indexed_to": 18,
+      "reader_sha256": "6f81a4e5e8438bd37f75206c2e00d64f51b8e736e1bc2f99119ba29b44150891",
+      "reader_length": 16096,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 41,
+        "end": 1942,
+        "detected_from": 9,
+        "verse": 18,
+        "letters": 105,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22857142857142854,
+        "drop": 0.7714285714285715,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "4d7c86017c70347240660f88ec3bf755acf2af326c7a4e84521de41fcc38379d"
+      },
+      "headings": [
+        "Elijah's Converse with God. ( b. c. 906.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "Elijah's Converse with God. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.19.19-21:11:726790:6018",
+      "chapter": 19,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/19.json",
+      "source_blob": "2ed6ab59a0b0a778f1b3fd680f9460022d930933",
+      "source_record_sha256": "0ca94424775bb9c76a7a2ae639434f94535ea4056d2a88baf84b8b1cfc970bbf",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "9174a7d31d50a88278614c98f1fe8ad039a73d3f",
+      "indexed_from": 19,
+      "indexed_to": 21,
+      "reader_sha256": "450e01d8e14f8e471d249edfaf97efc3fd25db0cf6c9e9996c68b804f3e5c72f",
+      "reader_length": 4933,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 33,
+        "end": 672,
+        "detected_from": 19,
+        "verse": 21,
+        "letters": 181,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18232044198895025,
+        "drop": 0.8176795580110497,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ccbf348aa33d344393fd7e6cf70815c2a858ea24aef263f96d75791762c5542d"
+      },
+      "headings": [
+        "The Call of Elisha. ( b. c. 901.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 26,
+          "text": "The Call of Elisha. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.20.1-11:11:734758:11530",
+      "chapter": 20,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/20.json",
+      "source_blob": "5bcdfb93328c9df94c35d21f890eaddf6a6313d6",
+      "source_record_sha256": "1e3c4bdfb1b80c11f7f876399bdd9093fbe6f21bcda4fe6109184db91f78781c",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "8a4229597c8aae814929e58230c4ef9d109dab4f",
+      "indexed_from": 1,
+      "indexed_to": 11,
+      "reader_sha256": "00452675abb9f1cf1897e426bcc2368412075b421500ea1c75d4270fec9cf0be",
+      "reader_length": 9514,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 42,
+        "end": 1862,
+        "detected_from": 1,
+        "verse": 11,
+        "letters": 104,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14423076923076927,
+        "drop": 0.8557692307692307,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "da40154810fc1a5771d5b1981dba0a897a6ea7aa95ec0b9d6950b32742a6b5ee"
+      },
+      "headings": [
+        "Ben-hadad's Insolent Demand. ( b. c. 900.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "Ben-hadad's Insolent Demand. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.20.12-21:11:746288:9972",
+      "chapter": 20,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/20.json",
+      "source_blob": "5bcdfb93328c9df94c35d21f890eaddf6a6313d6",
+      "source_record_sha256": "958de67d2e7ac31c0838502d90e9e4342d7366b57017ca623d727915683f18c5",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "8a4229597c8aae814929e58230c4ef9d109dab4f",
+      "indexed_from": 12,
+      "indexed_to": 21,
+      "reader_sha256": "5e5f3746d95b7e221e93546c7018118cf26ba9d18d5b49c3c05a95b1f2f7ae1f",
+      "reader_length": 7833,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 33,
+        "end": 1674,
+        "detected_from": 12,
+        "verse": 21,
+        "letters": 89,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1573033707865169,
+        "drop": 0.8426966292134831,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "0247fdd825eef0e502978d9ba8dcbd0e564c1753ef3c6685ac49f70c1ef51fd0"
+      },
+      "headings": [
+        "Ben-hadad's Defeat. ( b. c. 900.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 26,
+          "text": "Ben-hadad's Defeat. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.20.22-30:11:756260:10183",
+      "chapter": 20,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/20.json",
+      "source_blob": "5bcdfb93328c9df94c35d21f890eaddf6a6313d6",
+      "source_record_sha256": "e119e74882eba6d0612872be676a8318c977e9f8d15b531bfe564f7887ee96cb",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "8a4229597c8aae814929e58230c4ef9d109dab4f",
+      "indexed_from": 22,
+      "indexed_to": 30,
+      "reader_sha256": "4ded0670b79497e3ea1f316ed7000dff39700839f0d3475db7dc8963848c295c",
+      "reader_length": 8070,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 1832,
+        "detected_from": 22,
+        "verse": 30,
+        "letters": 146,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18493150684931503,
+        "drop": 0.815068493150685,
+        "prefix": 0.9938271604938271,
+        "reconstruction_ok": true,
+        "slice_sha256": "94bd2c4315f7bc4811be656072fcfe3e0739e91cd098472b269208c18955de9c"
+      },
+      "headings": [
+        "Ahab's Folly Reproved. ( b. c. 900.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "Ahab's Folly Reproved. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.20.31-43:11:766443:16002",
+      "chapter": 20,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/20.json",
+      "source_blob": "5bcdfb93328c9df94c35d21f890eaddf6a6313d6",
+      "source_record_sha256": "62fce864bc0030600f8310cf41c52dda17b06596a374e02469950a22b073ed4b",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "8a4229597c8aae814929e58230c4ef9d109dab4f",
+      "indexed_from": 31,
+      "indexed_to": 43,
+      "reader_sha256": "85951ee8c1b5ad33303886bf142b431664b758e9b5ba7e3933ee15d6d61ea3b5",
+      "reader_length": 13008,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 2510,
+        "detected_from": 31,
+        "verse": 43,
+        "letters": 66,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.12121212121212122,
+        "drop": 0.8787878787878788,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "bb0b1aad08b8e70772c118fc5198ffffe7415c587220d611738ad664a9aa653d"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1KI.21.1-4:11:783499:6299",
+      "chapter": 21,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/21.json",
+      "source_blob": "0268d4e4fe43e70d420955349fcc4457bbde5ea3",
+      "source_record_sha256": "4088ccf58b5156ba3a0a717687ee28b6ba8cbb14674bbca9615c494789dd317f",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "b9cfc074b818e7e3be3816a1cc7f5aed1f7f22f6",
+      "indexed_from": 1,
+      "indexed_to": 4,
+      "reader_sha256": "715da0828e64af276e99b6c85282e2fb28c0168baa3e21102530bb97989eb675",
+      "reader_length": 5537,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 48,
+        "end": 845,
+        "detected_from": 1,
+        "verse": 4,
+        "letters": 212,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18867924528301883,
+        "drop": 0.8113207547169812,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "4e7968bb5e569015eb9ba1ffb3852f8989efe6a3a27d57941e2036550de32d83"
+      },
+      "headings": [
+        "Naboth's Vineyard Refused to Ahab. ( b. c. 899.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 41,
+          "text": "Naboth's Vineyard Refused to Ahab. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.21.5-16:11:789798:15455",
+      "chapter": 21,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/21.json",
+      "source_blob": "0268d4e4fe43e70d420955349fcc4457bbde5ea3",
+      "source_record_sha256": "8be5082fab5c40e0f2031bfc27ae92858c274e639af36c3bc8aac7d61c7dbea1",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "b9cfc074b818e7e3be3816a1cc7f5aed1f7f22f6",
+      "indexed_from": 5,
+      "indexed_to": 16,
+      "reader_sha256": "4dedf2160db3ac88c48da2ce0815223f49f4b749cfa68557e30029760b74ad28",
+      "reader_length": 12798,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 41,
+        "end": 2072,
+        "detected_from": 5,
+        "verse": 16,
+        "letters": 121,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14876033057851235,
+        "drop": 0.8512396694214877,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "1bfb4c79a539ff24e69b28d5f4a1e4cd7f046cf4f75c2cba4a788b211d9795cb"
+      },
+      "headings": [
+        "Naboth Murdered by Jezebel. ( b. c. 899.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "Naboth Murdered by Jezebel. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.21.17-29:11:805253:14900",
+      "chapter": 21,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/21.json",
+      "source_blob": "0268d4e4fe43e70d420955349fcc4457bbde5ea3",
+      "source_record_sha256": "2d9793d92cd3e7254395fd6c4bdb2f361b453f0d8e692983cdde7b517b249e29",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "b9cfc074b818e7e3be3816a1cc7f5aed1f7f22f6",
+      "indexed_from": 17,
+      "indexed_to": 29,
+      "reader_sha256": "a9a4ccf1383abd226703a16358257a4bed3223f161473dc9e32e133aa0f3b492",
+      "reader_length": 11540,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 35,
+        "end": 1994,
+        "detected_from": 17,
+        "verse": 29,
+        "letters": 145,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16551724137931034,
+        "drop": 0.8344827586206897,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "38fd17ef96263753347ad09e6f35fc7ece8821620f7ab95a0e3f0288c1852854"
+      },
+      "headings": [
+        "Ahab's Doom Foretold. ( b. c. 899.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "Ahab's Doom Foretold. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.22.1-14:11:822279:15377",
+      "chapter": 22,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/22.json",
+      "source_blob": "891905df8a48373bdfb989c180e52e4182b50597",
+      "source_record_sha256": "528fc7b0658f57df388e60980ee4c8079d756c909f66f460bec4f17ba025389d",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "1fd6ed16ae1b3767d668179d9e1f6880a408ceca",
+      "indexed_from": 1,
+      "indexed_to": 14,
+      "reader_sha256": "a959bec3749e75a531092637295fd21eee16f044980d1fdd672e7cbe291d76dd",
+      "reader_length": 12501,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 45,
+        "end": 2223,
+        "detected_from": 1,
+        "verse": 14,
+        "letters": 65,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16923076923076918,
+        "drop": 0.8307692307692308,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f247d41f825854af8abe9dc90e5a9ed5671843d441b94a43ac8bd8d670bf7e65"
+      },
+      "headings": [
+        "Jehoshaphat's League with Ahab. ( b. c. 897.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 38,
+          "text": "Jehoshaphat's League with Ahab. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.22.15-28:11:837656:15861",
+      "chapter": 22,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/22.json",
+      "source_blob": "891905df8a48373bdfb989c180e52e4182b50597",
+      "source_record_sha256": "58490c32aaa7211e76999f9283fa8d341a1f309be7ef6331bffcf16f951ebc74",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "1fd6ed16ae1b3767d668179d9e1f6880a408ceca",
+      "indexed_from": 15,
+      "indexed_to": 28,
+      "reader_sha256": "c1c4d7c9fa4d785d97c0fcb15b75095cba891e3cb278a5047b62cf76a9ef085b",
+      "reader_length": 12850,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 35,
+        "end": 2181,
+        "detected_from": 15,
+        "verse": 28,
+        "letters": 98,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18367346938775508,
+        "drop": 0.8163265306122449,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "92fd26cab22e0f3c9149bde0960fa5aaa5f1c88a33b5f55a1b36c7d740bc7dec"
+      },
+      "headings": [
+        "Micaiah's Prediction. ( b. c. 897.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "Micaiah's Prediction. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.22.29-40:11:853517:11994",
+      "chapter": 22,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/22.json",
+      "source_blob": "891905df8a48373bdfb989c180e52e4182b50597",
+      "source_record_sha256": "e1255cab041bbc46faaa32d2b3e6ceb26f5831547046b7803d6bdec797f21498",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "1fd6ed16ae1b3767d668179d9e1f6880a408ceca",
+      "indexed_from": 29,
+      "indexed_to": 40,
+      "reader_sha256": "0ce170a26f4030f8199e1f49f45642dee71425f9bf601f98511ce379fe443313",
+      "reader_length": 9831,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 27,
+        "end": 1916,
+        "detected_from": 29,
+        "verse": 40,
+        "letters": 58,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15517241379310343,
+        "drop": 0.8448275862068966,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "718abba941db5f61e8d513d35e231511129df212f84a987d7c3fdf4213062519"
+      },
+      "headings": [
+        "Ahab's Death. ( b. c. 897.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 20,
+          "text": "Ahab's Death. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1KI.22.41-53:11:865511:8265",
+      "chapter": 22,
+      "source_path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/matthew-henry/1KI/22.json",
+      "source_blob": "891905df8a48373bdfb989c180e52e4182b50597",
+      "source_record_sha256": "20532d9db2be734a7f21d1e833fba098a04070ea06c1da6adf8d49c53b2093db",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17",
+      "reference_blob": "1fd6ed16ae1b3767d668179d9e1f6880a408ceca",
+      "indexed_from": 41,
+      "indexed_to": 53,
+      "reader_sha256": "6de1fc01f75b8154b14b2450f53de78423e552859a6b5605aa39d2e5f4d0e270",
+      "reader_length": 6562,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 1820,
+        "detected_from": 41,
+        "verse": 53,
+        "letters": 101,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14851485148514854,
+        "drop": 0.8514851485148515,
+        "prefix": 0.9921259842519685,
+        "reconstruction_ok": true,
+        "slice_sha256": "ca954662ec233d21d0ab82d4163df1969aa607d6c91e29ab54124f3a6d62c934"
+      },
+      "headings": [
+        "Jehoshaphat's Death. ( b. c. 897.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "Jehoshaphat's Death. (b. c."
+        }
+      ]
+    }
+  ]
+}

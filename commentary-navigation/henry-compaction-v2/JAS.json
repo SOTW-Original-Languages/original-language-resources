@@ -1,0 +1,504 @@
+{
+  "schema_version": "1.0.0",
+  "book": "JAS",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "reference_commit": "bba00aeebafa96b9c02d2c8ddeb92c231ddec8e4",
+  "algorithm": "curve-35-v1",
+  "offsets": "UTF-16, end exclusive, trimmed projected reader text",
+  "rows": [
+    {
+      "id": "sword:mhc:JAS.1.1-1:20:223:8968",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-james-2026-11-15/authors/matthew-henry/JAS/1.json",
+      "source_blob": "8acbb7e64c50a54196bc3f8d63f41e458ea3b086",
+      "source_record_sha256": "09c0242229897197eb84f370015568b536ce50705d9cbeb987b1d79d796d595c",
+      "projection_blob": "014eb52d28476493c3b48f2cb4f1b9bd370dfbcc",
+      "reference_blob": "7c5cca5278c272db0eae4c395ce6b07b2e122bd8",
+      "indexed_from": 1,
+      "indexed_to": 1,
+      "reader_sha256": "c3d55fc5aaf826dcbb836de0a3fef01a0d0a69bc6e3fdd583df4b36632009aad",
+      "reader_length": 4286,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 25,
+        "end": 140,
+        "detected_from": 1,
+        "verse": 1,
+        "letters": 89,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2359550561797753,
+        "drop": 0.7640449438202247,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "185fe3ed685b3e3aaaa4fe5572cd31f9328b2467fd870b0e90e49067cbf2abf4"
+      },
+      "headings": [
+        "Inscription. ( a. d. 61.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 19,
+          "text": "Inscription. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JAS.1.2-12:20:9191:18658",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-james-2026-11-15/authors/matthew-henry/JAS/1.json",
+      "source_blob": "8acbb7e64c50a54196bc3f8d63f41e458ea3b086",
+      "source_record_sha256": "33f5e9e84a871ebdc771498a827ab0d2a46321be7e0cdb93ad6842414eb47827",
+      "projection_blob": "014eb52d28476493c3b48f2cb4f1b9bd370dfbcc",
+      "reference_blob": "7c5cca5278c272db0eae4c395ce6b07b2e122bd8",
+      "indexed_from": 2,
+      "indexed_to": 12,
+      "reader_sha256": "5847fc02b19b03d4afb8da05118d1897a74ee1010da7e4917f96a035529e63d1",
+      "reader_length": 16022,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 65,
+        "end": 1202,
+        "detected_from": 2,
+        "verse": 12,
+        "letters": 122,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2213114754098361,
+        "drop": 0.7786885245901639,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2d0a0f2fdb377373933b67eb426a1a1d026a4a16ad03690b06538b89c4074e91"
+      },
+      "headings": [
+        "Necessity of Faith and Patience; Evil of Indecision. ( a. d. 61.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 59,
+          "text": "Necessity of Faith and Patience; Evil of Indecision. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JAS.1.13-18:20:27849:12523",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-james-2026-11-15/authors/matthew-henry/JAS/1.json",
+      "source_blob": "8acbb7e64c50a54196bc3f8d63f41e458ea3b086",
+      "source_record_sha256": "91e220ac0bae595f979a7ec69008bd7a9be55efdfec268daf6ef53c4ad4c8909",
+      "projection_blob": "014eb52d28476493c3b48f2cb4f1b9bd370dfbcc",
+      "reference_blob": "7c5cca5278c272db0eae4c395ce6b07b2e122bd8",
+      "indexed_from": 13,
+      "indexed_to": 18,
+      "reader_sha256": "d73a369bd1cf54fed7499d2c9cf65844791f4463a977b3f846325f35fdd7292d",
+      "reader_length": 10877,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 42,
+        "end": 663,
+        "detected_from": 13,
+        "verse": 18,
+        "letters": 85,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17647058823529416,
+        "drop": 0.8235294117647058,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "489c30e9f54a7e7d984aaef28078be11470a712eb0141bd77611b72d5d194c55"
+      },
+      "headings": [
+        "Procedure and Results of Sin. ( a. d. 61.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 36,
+          "text": "Procedure and Results of Sin. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JAS.1.19-27:20:40372:23928",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-james-2026-11-15/authors/matthew-henry/JAS/1.json",
+      "source_blob": "8acbb7e64c50a54196bc3f8d63f41e458ea3b086",
+      "source_record_sha256": "b979aac8b7d7b831ed2cba860d816197c70dbb6c1e5385cd034b6d7bccf610b7",
+      "projection_blob": "014eb52d28476493c3b48f2cb4f1b9bd370dfbcc",
+      "reference_blob": "7c5cca5278c272db0eae4c395ce6b07b2e122bd8",
+      "indexed_from": 19,
+      "indexed_to": 27,
+      "reader_sha256": "2cd770a56231045b2d76b8ecac6e1edcb4c151ea3dac19de02ed2ca1620c892f",
+      "reader_length": 20574,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 88,
+        "end": 1171,
+        "detected_from": 19,
+        "verse": 27,
+        "letters": 134,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.23880597014925375,
+        "drop": 0.7611940298507462,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "1d85521f378985564f704897858707152634287c2f708115e6d3bd000e01483d"
+      },
+      "headings": [
+        "On Suppressing Corrupt Affections; The Duty of Hearers; Practical Religion. ( a. d. 61.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 82,
+          "text": "On Suppressing Corrupt Affections; The Duty of Hearers; Practical Religion. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JAS.2.1-7:20:65256:13531",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-james-2026-11-15/authors/matthew-henry/JAS/2.json",
+      "source_blob": "55a8680e9ed6815976f2a957d137b007db839e9f",
+      "source_record_sha256": "ca79b260255d12af5c8c35d11d3f9fb3c41dbefff046a5b2ac9a35025037896d",
+      "projection_blob": "014eb52d28476493c3b48f2cb4f1b9bd370dfbcc",
+      "reference_blob": "9e174fe5cd8353c2441387e6248b841747353010",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "407bba357ed744ffa051eaa711b4a4d47a39f394d53e050fb44d6bb16d74ad40",
+      "reader_length": 11877,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 65,
+        "end": 895,
+        "detected_from": 1,
+        "verse": 7,
+        "letters": 53,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.13207547169811318,
+        "drop": 0.8679245283018868,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "07e38c73be7b3b62a4e712e40c4816986dc3fc9de1700351e8b27df02e51ced6"
+      },
+      "headings": [
+        "Regard Due to Poor Christians; Partiality Condemned. ( a. d. 61.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 59,
+          "text": "Regard Due to Poor Christians; Partiality Condemned. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JAS.2.8-13:20:78787:10980",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-james-2026-11-15/authors/matthew-henry/JAS/2.json",
+      "source_blob": "55a8680e9ed6815976f2a957d137b007db839e9f",
+      "source_record_sha256": "9b7e53db51e784165482bb266574b742a8ee4a3c96f8008223e1ed85ab804378",
+      "projection_blob": "014eb52d28476493c3b48f2cb4f1b9bd370dfbcc",
+      "reference_blob": "9e174fe5cd8353c2441387e6248b841747353010",
+      "indexed_from": 8,
+      "indexed_to": 13,
+      "reader_sha256": "bf1a369f988feb391c5b621ad7b6506bceade5ddf60a2dd5f87a2edcee3e031c",
+      "reader_length": 9600,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 31,
+        "end": 685,
+        "detected_from": 8,
+        "verse": 13,
+        "letters": 87,
+        "full_verse": true,
+        "score": 0.9885057471264368,
+        "after": 0.1954022988505747,
+        "drop": 0.7931034482758621,
+        "prefix": 0.9885057471264368,
+        "reconstruction_ok": true,
+        "slice_sha256": "e0dc332938fe7f6448d7f00af76b7a56342ac9ff1c2783e930604681b10ddb71"
+      },
+      "headings": [
+        "The Christian Law. ( a. d. 61.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 25,
+          "text": "The Christian Law. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JAS.2.14-26:20:89767:22369",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-james-2026-11-15/authors/matthew-henry/JAS/2.json",
+      "source_blob": "55a8680e9ed6815976f2a957d137b007db839e9f",
+      "source_record_sha256": "d055c731c8db9809959b01990425afae3fd13de1c7bf0ff6f1ac380fc07be401",
+      "projection_blob": "014eb52d28476493c3b48f2cb4f1b9bd370dfbcc",
+      "reference_blob": "9e174fe5cd8353c2441387e6248b841747353010",
+      "indexed_from": 14,
+      "indexed_to": 26,
+      "reader_sha256": "a83777ab412c1801a52d64b6513a2ee31a62016aa2233157cca2247114ff1806",
+      "reader_length": 19068,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 29,
+        "end": 1375,
+        "detected_from": 14,
+        "verse": 26,
+        "letters": 63,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19047619047619047,
+        "drop": 0.8095238095238095,
+        "prefix": 0.98,
+        "reconstruction_ok": true,
+        "slice_sha256": "76fbcf39b12369ae778c987e9c444157832ff126013b62b1200888b7ff961e28"
+      },
+      "headings": [
+        "Faith and Works. ( a. d. 61.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 23,
+          "text": "Faith and Works. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JAS.3.1-12:20:112831:15535",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-james-2026-11-15/authors/matthew-henry/JAS/3.json",
+      "source_blob": "98103c81b7662a591f968c9eb4a2d449cab4a675",
+      "source_record_sha256": "2a962464891098c80253209c342a090d134673c7253d4c89e1f3ca3ad827a4e1",
+      "projection_blob": "014eb52d28476493c3b48f2cb4f1b9bd370dfbcc",
+      "reference_blob": "9f16c52213be2bd05fb66c0fe10bccd1c5f82eb5",
+      "indexed_from": 1,
+      "indexed_to": 12,
+      "reader_sha256": "991d16f83eb8123d7026e6d5e5b82aede14e4a119873ce9368503d356530b2be",
+      "reader_length": 13341,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 38,
+        "end": 1476,
+        "detected_from": 1,
+        "verse": 12,
+        "letters": 95,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1578947368421053,
+        "drop": 0.8421052631578947,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "6b29c24ba30a6e0316e06916b065248cb42d09a5b4a9899aa7de3e3c3668d02a"
+      },
+      "headings": [
+        "Government of the Tongue. ( a. d. 61.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "Government of the Tongue. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JAS.3.13-18:20:128366:10689",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-james-2026-11-15/authors/matthew-henry/JAS/3.json",
+      "source_blob": "98103c81b7662a591f968c9eb4a2d449cab4a675",
+      "source_record_sha256": "14c97fdb0338f78e8851baabeeac6f3dc2d9b0b16b446e5c5d3489e6cbda29b3",
+      "projection_blob": "014eb52d28476493c3b48f2cb4f1b9bd370dfbcc",
+      "reference_blob": "9f16c52213be2bd05fb66c0fe10bccd1c5f82eb5",
+      "indexed_from": 13,
+      "indexed_to": 18,
+      "reader_sha256": "21a9771bb6cb372ea10a51262ba8577aee32967e8fa2f3dfffe88518b6b83c3a",
+      "reader_length": 9262,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 674,
+        "detected_from": 13,
+        "verse": 18,
+        "letters": 58,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1724137931034483,
+        "drop": 0.8275862068965517,
+        "prefix": 0.9902912621359223,
+        "reconstruction_ok": true,
+        "slice_sha256": "d38fc59499ecb0e92e70cef1d4e806e23a402f2fe9916d44b8a56c41193fb51e"
+      },
+      "headings": [
+        "Properties of Wisdom. ( a. d. 61.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "Properties of Wisdom. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JAS.4.1-10:20:139947:21696",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-james-2026-11-15/authors/matthew-henry/JAS/4.json",
+      "source_blob": "25a32cd43ca269f4541f5ee25780779c787b8c71",
+      "source_record_sha256": "35492e961d5c61cda4a30955ebcd8098111bf057933bfe03c9b10ccd9daec860",
+      "projection_blob": "014eb52d28476493c3b48f2cb4f1b9bd370dfbcc",
+      "reference_blob": "af8000dca1bcfa91014935bd2ac04804ae8c163d",
+      "indexed_from": 1,
+      "indexed_to": 10,
+      "reader_sha256": "1300542b7ee7c1228e091243a00b1c7fbe82ff90f4ebc75d44d4c2597c9e4408",
+      "reader_length": 18893,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 76,
+        "end": 1166,
+        "detected_from": 1,
+        "verse": 10,
+        "letters": 54,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16666666666666663,
+        "drop": 0.8333333333333334,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7754b1cabfdad06411c59397efca77a6ee66eed92c0ed579b259e8ceac52ea99"
+      },
+      "headings": [
+        "Origin of War and Contention; Against Pride; Submission to God. ( a. d. 61.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 70,
+          "text": "Origin of War and Contention; Against Pride; Submission to God. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JAS.4.11-17:20:161643:16764",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-james-2026-11-15/authors/matthew-henry/JAS/4.json",
+      "source_blob": "25a32cd43ca269f4541f5ee25780779c787b8c71",
+      "source_record_sha256": "2ceb3fd09e27e21996385ed0d4af3ba403bcbe5127b90aa2e3ecc76c6fed828e",
+      "projection_blob": "014eb52d28476493c3b48f2cb4f1b9bd370dfbcc",
+      "reference_blob": "af8000dca1bcfa91014935bd2ac04804ae8c163d",
+      "indexed_from": 11,
+      "indexed_to": 17,
+      "reader_sha256": "20f3304d031c79a0cc4bbed68f0c46adf607612d5038646643d284ce84d45826",
+      "reader_length": 14496,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 66,
+        "end": 913,
+        "detected_from": 11,
+        "verse": 17,
+        "letters": 58,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22413793103448276,
+        "drop": 0.7758620689655172,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c6d6f9af9d7a2b1a3f453cc3607ad8bb680bcb2b58d807ecd11d021c9a816d8c"
+      },
+      "headings": [
+        "Caution against Slander; Caution against Presumption. ( a. d. 61.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 60,
+          "text": "Caution against Slander; Caution against Presumption. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JAS.5.1-11:20:179695:22919",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-james-2026-11-15/authors/matthew-henry/JAS/5.json",
+      "source_blob": "0ab7d565f390adfdac688a23029a9e6d13c3b854",
+      "source_record_sha256": "706dafdadeb14bddf602791c114b3f38195d4d2617e872aede88112b3abc264d",
+      "projection_blob": "014eb52d28476493c3b48f2cb4f1b9bd370dfbcc",
+      "reference_blob": "2e1f9928ba1b0c868601fee8fe1cb93acf6d0a4f",
+      "indexed_from": 1,
+      "indexed_to": 11,
+      "reader_sha256": "95c7a0842a6f595704cc2d30bf5a9b9ff204fdedca114b12789027eb8056a1da",
+      "reader_length": 19849,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 72,
+        "end": 1495,
+        "detected_from": 1,
+        "verse": 11,
+        "letters": 128,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1484375,
+        "drop": 0.8515625,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "bba19fc8e7d91aa3c292dd088639cd13e99d32d2a395aa3224a47c104590b247"
+      },
+      "headings": [
+        "Warnings to the Rich; Motives to Patience under Affliction. ( a. d. 61.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 66,
+          "text": "Warnings to the Rich; Motives to Patience under Affliction. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JAS.5.12-20:20:202614:26593",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-james-2026-11-15/authors/matthew-henry/JAS/5.json",
+      "source_blob": "0ab7d565f390adfdac688a23029a9e6d13c3b854",
+      "source_record_sha256": "03f67e50052dd4482b9a97a1f3dd1ada0cf24e0d140c414cd0891f553563108b",
+      "projection_blob": "014eb52d28476493c3b48f2cb4f1b9bd370dfbcc",
+      "reference_blob": "2e1f9928ba1b0c868601fee8fe1cb93acf6d0a4f",
+      "indexed_from": 12,
+      "indexed_to": 20,
+      "reader_sha256": "674dc4ade6c75e2a2bdbb401be9cb5fe81ea6373334dbb3a0574a4f9423b4407",
+      "reader_length": 23287,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 104,
+        "end": 1296,
+        "detected_from": 12,
+        "verse": 20,
+        "letters": 111,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1711711711711712,
+        "drop": 0.8288288288288288,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "baf2eae784c95d39a88f6be34baad5b1bb500cfc773b24c22ba38caa7e0a49fc"
+      },
+      "headings": [
+        "Caution against Swearing; Profaneness Condemned; Confession and Prayer; Efficacy of Prayer. ( a. d. 61.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 98,
+          "text": "Caution against Swearing; Profaneness Condemned; Confession and Prayer; Efficacy of Prayer. (a. d."
+        }
+      ]
+    }
+  ]
+}

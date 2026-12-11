@@ -1,0 +1,694 @@
+{
+  "schema_version": "1.0.0",
+  "book": "EPH",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "reference_commit": "bba00aeebafa96b9c02d2c8ddeb92c231ddec8e4",
+  "algorithm": "curve-35-v1",
+  "offsets": "UTF-16, end exclusive, trimmed projected reader text",
+  "rows": [
+    {
+      "id": "sword:mhc:EPH.1.1-2:10:228:7854",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-ephesians-2026-11-13/authors/matthew-henry/EPH/1.json",
+      "source_blob": "d840c06fdde0efe9bbc9e1fc5bd466b8926dcca4",
+      "source_record_sha256": "1ff2cafc2375171aabff0a750b2daf867994c626ff6d8a18aa534c5c1a993562",
+      "projection_blob": "b3a41fd2b2cbf9bb8f292e5521f2d37c4e992478",
+      "reference_blob": "d6fd9d1f947db83a84b052c876447bb9765007ac",
+      "indexed_from": 1,
+      "indexed_to": 2,
+      "reader_sha256": "f59f69b7b44e96972b2153341769a399a8debf2f974ae8eb3910b3a4445315d0",
+      "reader_length": 3782,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 27,
+        "end": 238,
+        "detected_from": 1,
+        "verse": 2,
+        "letters": 61,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16393442622950816,
+        "drop": 0.8360655737704918,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7c95b2828004cb45f9f4a1f0ee6cb6389e75b1599c67ca633c8ca6d0e6cc92d6"
+      },
+      "headings": [
+        "Introduction. ( a. d. 61.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 21,
+          "text": "Introduction. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EPH.1.3-14:10:8082:17748",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-ephesians-2026-11-13/authors/matthew-henry/EPH/1.json",
+      "source_blob": "d840c06fdde0efe9bbc9e1fc5bd466b8926dcca4",
+      "source_record_sha256": "39c4034736137661ec58b62082516e2cb47ce22cf53571a3217b369babab106b",
+      "projection_blob": "b3a41fd2b2cbf9bb8f292e5521f2d37c4e992478",
+      "reference_blob": "d6fd9d1f947db83a84b052c876447bb9765007ac",
+      "indexed_from": 3,
+      "indexed_to": 14,
+      "reader_sha256": "4d7339723dc5bef1754a71dd7499828303f7ad1b87552c582c77f492fd87d593",
+      "reader_length": 15282,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 45,
+        "end": 1546,
+        "detected_from": 3,
+        "verse": 14,
+        "letters": 98,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19387755102040816,
+        "drop": 0.8061224489795918,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "4d720afc77736f68b5ddefa7f59400a310be798b1571219a3f72cbef399b9616"
+      },
+      "headings": [
+        "Praise for Spiritual Blessings. ( a. d. 61.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 39,
+          "text": "Praise for Spiritual Blessings. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EPH.1.15-23:10:25830:13482",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-ephesians-2026-11-13/authors/matthew-henry/EPH/1.json",
+      "source_blob": "d840c06fdde0efe9bbc9e1fc5bd466b8926dcca4",
+      "source_record_sha256": "50ec65cf89d66f5f83b71aad080cbeb1a41eac56cd7a4922a5ecbdf80cfcf95c",
+      "projection_blob": "b3a41fd2b2cbf9bb8f292e5521f2d37c4e992478",
+      "reference_blob": "d6fd9d1f947db83a84b052c876447bb9765007ac",
+      "indexed_from": 15,
+      "indexed_to": 23,
+      "reader_sha256": "11e7e919466e4855703cbcc333d812852b283a08d7b01df981a023d051c4f1eb",
+      "reader_length": 11394,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 35,
+        "end": 1088,
+        "detected_from": 15,
+        "verse": 23,
+        "letters": 48,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20833333333333337,
+        "drop": 0.7916666666666666,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a7711a2f495ff0ee3cdcda025a3007e71d892e2acf77d857a5c50fce2c85bd46"
+      },
+      "headings": [
+        "The Apostle's Prayer. ( a. d. 61.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "The Apostle's Prayer. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EPH.2.1-3:10:40697:5976",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-ephesians-2026-11-13/authors/matthew-henry/EPH/2.json",
+      "source_blob": "958a16f114d7eab5d11c72938128bddea2501809",
+      "source_record_sha256": "a88f7f93419d77cbe92f2898e43318bdbd5b40ad3350c22e473615ab9be27236",
+      "projection_blob": "b3a41fd2b2cbf9bb8f292e5521f2d37c4e992478",
+      "reference_blob": "2d30482ad3bae092ff31906748e8cd449c0b4aaa",
+      "indexed_from": 1,
+      "indexed_to": 3,
+      "reader_sha256": "dd5f38d9a220672a39d82bbdef58c128015ea59f7e08dd8669ea230686f9ffa9",
+      "reader_length": 5132,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 47,
+        "end": 494,
+        "detected_from": 1,
+        "verse": 3,
+        "letters": 154,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17532467532467533,
+        "drop": 0.8246753246753247,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "814086634af59fc3f7511c7c3e883bdfebffd5392705d88e9e93847dfc1d92d7"
+      },
+      "headings": [
+        "State of the Ephesians by Nature. ( a. d. 61.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 41,
+          "text": "State of the Ephesians by Nature. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EPH.2.4-10:10:46673:8878",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-ephesians-2026-11-13/authors/matthew-henry/EPH/2.json",
+      "source_blob": "958a16f114d7eab5d11c72938128bddea2501809",
+      "source_record_sha256": "e7be5b3258be28ac2d8587e8230e56f1a47223324f0b99fc556eeefd07501900",
+      "projection_blob": "b3a41fd2b2cbf9bb8f292e5521f2d37c4e992478",
+      "reference_blob": "2d30482ad3bae092ff31906748e8cd449c0b4aaa",
+      "indexed_from": 4,
+      "indexed_to": 10,
+      "reader_sha256": "90bc6a24233c96fd578eb4223b08fe3a0ffc7943ad469edcb37941c77a4fb648",
+      "reader_length": 7389,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 50,
+        "end": 711,
+        "detected_from": 4,
+        "verse": 10,
+        "letters": 103,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2038834951456311,
+        "drop": 0.7961165048543689,
+        "prefix": 0.9896907216494846,
+        "reconstruction_ok": true,
+        "slice_sha256": "2d62cf1f1a5337db1581e90745ed97b60e8ed7a2f5f5c1ff7fefa283640d76af"
+      },
+      "headings": [
+        "The Change Wrought in the Ephesians. ( a. d. 61.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 44,
+          "text": "The Change Wrought in the Ephesians. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EPH.2.11-13:10:55551:5609",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-ephesians-2026-11-13/authors/matthew-henry/EPH/2.json",
+      "source_blob": "958a16f114d7eab5d11c72938128bddea2501809",
+      "source_record_sha256": "786ee6057a4b3caca8e2188d341b2ab67423c94354361679b8bb6b71de182cd5",
+      "projection_blob": "b3a41fd2b2cbf9bb8f292e5521f2d37c4e992478",
+      "reference_blob": "2d30482ad3bae092ff31906748e8cd449c0b4aaa",
+      "indexed_from": 11,
+      "indexed_to": 13,
+      "reader_sha256": "f9087a9ba9edcf03fee7d2a4a9a74e0ba64797cb37b84b1655a31e64069c83ff",
+      "reader_length": 4825,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 65,
+        "end": 514,
+        "detected_from": 11,
+        "verse": 13,
+        "letters": 72,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2222222222222222,
+        "drop": 0.7777777777777778,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "9b19c4dd5a295965a0c8753887555290a3fcb0e6d489c99006a5716a1475a602"
+      },
+      "headings": [
+        "The Miserable Condition of the Ephesians by Nature. ( a. d. 61.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 59,
+          "text": "The Miserable Condition of the Ephesians by Nature. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EPH.2.14-22:10:61160:9068",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-ephesians-2026-11-13/authors/matthew-henry/EPH/2.json",
+      "source_blob": "958a16f114d7eab5d11c72938128bddea2501809",
+      "source_record_sha256": "eaced00243fb558b2c213394558fd4de57a952fb337daa72dffe46137fe6eda0",
+      "projection_blob": "b3a41fd2b2cbf9bb8f292e5521f2d37c4e992478",
+      "reference_blob": "2d30482ad3bae092ff31906748e8cd449c0b4aaa",
+      "indexed_from": 14,
+      "indexed_to": 22,
+      "reader_sha256": "bcf2bf8c243a26edd6262ec7151acecb90c3da36d641e3c7eba9773fac0e1b25",
+      "reader_length": 7628,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 45,
+        "end": 992,
+        "detected_from": 14,
+        "verse": 22,
+        "letters": 66,
+        "full_verse": true,
+        "score": 0.9848484848484849,
+        "after": 0.1515151515151515,
+        "drop": 0.8333333333333334,
+        "prefix": 0.9848484848484849,
+        "reconstruction_ok": true,
+        "slice_sha256": "ed19830509729567e289c8a23cf8ee6856c03b3181b44fb0181333442f783320"
+      },
+      "headings": [
+        "The Union of Jews and Gentiles. ( a. d. 61.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 39,
+          "text": "The Union of Jews and Gentiles. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EPH.3.1-13:10:71297:19517",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-ephesians-2026-11-13/authors/matthew-henry/EPH/3.json",
+      "source_blob": "72f13bbef19ced5d774bf8615ee471014376b1c2",
+      "source_record_sha256": "c2c4aba41d1932a01462feea4b63b970b87dcad7c702a853030effda5aa79d1e",
+      "projection_blob": "b3a41fd2b2cbf9bb8f292e5521f2d37c4e992478",
+      "reference_blob": "fb9b5fd3ecb632f40101b61f6af945f8a4cd62ad",
+      "indexed_from": 1,
+      "indexed_to": 13,
+      "reader_sha256": "645c5b5d93f7a99e08c2ca7351a431ad623749494841453b572df561d414d144",
+      "reader_length": 16680,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 103,
+        "end": 1518,
+        "detected_from": 1,
+        "verse": 13,
+        "letters": 68,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17647058823529416,
+        "drop": 0.8235294117647058,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7eb91e926b4b2d495db9b55928ecebfec6e953f7b614896ee6e6f70f2340289f"
+      },
+      "headings": [
+        "The Apostle's Sufferings; Paul's Appointment as an Apostle; Paul's Labours as an Apostle. ( a. d. 61.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 97,
+          "text": "The Apostle's Sufferings; Paul's Appointment as an Apostle; Paul's Labours as an Apostle. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EPH.3.14-21:10:90814:12659",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-ephesians-2026-11-13/authors/matthew-henry/EPH/3.json",
+      "source_blob": "72f13bbef19ced5d774bf8615ee471014376b1c2",
+      "source_record_sha256": "34a2fad6f7f557269d90fe8620826eabe963f61255a53b997850eda962a7ffaf",
+      "projection_blob": "b3a41fd2b2cbf9bb8f292e5521f2d37c4e992478",
+      "reference_blob": "fb9b5fd3ecb632f40101b61f6af945f8a4cd62ad",
+      "indexed_from": 14,
+      "indexed_to": 21,
+      "reader_sha256": "2165e80bb3ae447ede1e4608d38d1dedd45685ba16fda37f82d2279e359c3cb1",
+      "reader_length": 10843,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 35,
+        "end": 832,
+        "detected_from": 14,
+        "verse": 21,
+        "letters": 74,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20270270270270274,
+        "drop": 0.7972972972972973,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "8cd83f1d0755107173fe45501a36a76c65768be972bea6b63cb47a6ccab6da87"
+      },
+      "headings": [
+        "The Apostle's Prayer. ( a. d. 61.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "The Apostle's Prayer. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EPH.4.1-1:10:105606:2240",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-ephesians-2026-11-13/authors/matthew-henry/EPH/4.json",
+      "source_blob": "2bb6b76541130f578b0e4d36be79188815f9a2cf",
+      "source_record_sha256": "013a9a739434689c68d2bc02271fce0cccf1b674d3b77682f3fb2d30eee03f4d",
+      "projection_blob": "b3a41fd2b2cbf9bb8f292e5521f2d37c4e992478",
+      "reference_blob": "16ab433dab202451c2e1e14b0de526e568fab855",
+      "indexed_from": 1,
+      "indexed_to": 1,
+      "reader_sha256": "e143a19454b41ad262d1bd2726d824200646236b18f5485d5d9a58b0bf192ccc",
+      "reader_length": 1879,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 35,
+        "end": 149,
+        "detected_from": 1,
+        "verse": 1,
+        "letters": 89,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1910112359550562,
+        "drop": 0.8089887640449438,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "1ec0dfdc7f991a8c000c9141d02ffdb046d4b968598e3f9d34b36c330edc759f"
+      },
+      "headings": [
+        "Consistency Enforced. ( a. d. 61.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "Consistency Enforced. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EPH.4.2-16:10:107846:27171",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-ephesians-2026-11-13/authors/matthew-henry/EPH/4.json",
+      "source_blob": "2bb6b76541130f578b0e4d36be79188815f9a2cf",
+      "source_record_sha256": "3d68f4b5e9ac91c293ce06655795480d582c5b556ee19ec366dc9a179659bb3b",
+      "projection_blob": "b3a41fd2b2cbf9bb8f292e5521f2d37c4e992478",
+      "reference_blob": "16ab433dab202451c2e1e14b0de526e568fab855",
+      "indexed_from": 2,
+      "indexed_to": 16,
+      "reader_sha256": "2fb2a852cf5b3ab8c7e597dcc3989b024958744b4d3c8d76fa120dec5e10fbbe",
+      "reader_length": 23449,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 57,
+        "end": 1728,
+        "detected_from": 2,
+        "verse": 16,
+        "letters": 186,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17741935483870963,
+        "drop": 0.8225806451612904,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "bc229f01a6ea2e0e97c3e6691a67472a504d8581ac7bff0af1af795fc525d9ab"
+      },
+      "headings": [
+        "Exhortation to Unity; Persuasives to Unity. ( a. d. 61.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 51,
+          "text": "Exhortation to Unity; Persuasives to Unity. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EPH.4.17-32:10:135017:24069",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-ephesians-2026-11-13/authors/matthew-henry/EPH/4.json",
+      "source_blob": "2bb6b76541130f578b0e4d36be79188815f9a2cf",
+      "source_record_sha256": "06bc721aa3f978abf779ae42032a5b6d3959e5a5224d6d70fe78abbfa2308a9a",
+      "projection_blob": "b3a41fd2b2cbf9bb8f292e5521f2d37c4e992478",
+      "reference_blob": "16ab433dab202451c2e1e14b0de526e568fab855",
+      "indexed_from": 17,
+      "indexed_to": 32,
+      "reader_sha256": "57f4bf3819c30803f4499414a84763a5e9437a8d4574aace2dcaa95eaeb30ce9",
+      "reader_length": 20831,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 100,
+        "end": 1746,
+        "detected_from": 17,
+        "verse": 32,
+        "letters": 93,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19354838709677424,
+        "drop": 0.8064516129032258,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "9ecf996bacd84624f205e50b040e85f7c849664f544ec0d684a012903c9d5444"
+      },
+      "headings": [
+        "Exhortation to Purity and Holiness; Cautions against Sin; Against Grieving the Spirit. ( a. d. 61.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 94,
+          "text": "Exhortation to Purity and Holiness; Cautions against Sin; Against Grieving the Spirit. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EPH.5.1-2:10:159942:4265",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-ephesians-2026-11-13/authors/matthew-henry/EPH/5.json",
+      "source_blob": "1a4e0c0d43abd23a43ba3e475e68d1322059875e",
+      "source_record_sha256": "d94907b5c6caef03b47d2ad9947009e72c4e7b4b5afe830ba00ccfb24607eea9",
+      "projection_blob": "b3a41fd2b2cbf9bb8f292e5521f2d37c4e992478",
+      "reference_blob": "e6ce713070a20f5685e8a1f21833d02ec7e85e20",
+      "indexed_from": 1,
+      "indexed_to": 2,
+      "reader_sha256": "14e85d21796699cfb03fe942ff250ae8bf16047949c5bfa48a9fd0e1bfd8f7ad",
+      "reader_length": 3670,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 237,
+        "detected_from": 1,
+        "verse": 2,
+        "letters": 111,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16216216216216217,
+        "drop": 0.8378378378378378,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "18bfaf4adf43afc7bcc886faa7a637dcea39a02a699a8412f69a5cea06c18269"
+      },
+      "headings": [
+        "Cautions against Impurity. ( a. d. 61.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "Cautions against Impurity. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EPH.5.3-20:10:164207:27848",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-ephesians-2026-11-13/authors/matthew-henry/EPH/5.json",
+      "source_blob": "1a4e0c0d43abd23a43ba3e475e68d1322059875e",
+      "source_record_sha256": "1c860ff6122b2d3d7b2b2716a205c43ff4a5349697cc85be27cc0005e7a2b675",
+      "projection_blob": "b3a41fd2b2cbf9bb8f292e5521f2d37c4e992478",
+      "reference_blob": "e6ce713070a20f5685e8a1f21833d02ec7e85e20",
+      "indexed_from": 3,
+      "indexed_to": 20,
+      "reader_sha256": "245d47b31f76ecd8760b13c85271d7e046220d5995c93870d2da21fa62c13e5c",
+      "reader_length": 24212,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 68,
+        "end": 1734,
+        "detected_from": 3,
+        "verse": 20,
+        "letters": 78,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16666666666666663,
+        "drop": 0.8333333333333334,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "eb45f9d170a3d938b001d2aa205e1c82fc20e53cdb0554ea95f4d9937b365192"
+      },
+      "headings": [
+        "Preservatives from Impurity; Cautions and Admonitions. ( a. d. 61.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 62,
+          "text": "Preservatives from Impurity; Cautions and Admonitions. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EPH.5.21-33:10:192055:13179",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-ephesians-2026-11-13/authors/matthew-henry/EPH/5.json",
+      "source_blob": "1a4e0c0d43abd23a43ba3e475e68d1322059875e",
+      "source_record_sha256": "51241d14c016b83392ca87162cf7c0f742b792a7abce5f306b772566252d599e",
+      "projection_blob": "b3a41fd2b2cbf9bb8f292e5521f2d37c4e992478",
+      "reference_blob": "e6ce713070a20f5685e8a1f21833d02ec7e85e20",
+      "indexed_from": 21,
+      "indexed_to": 33,
+      "reader_sha256": "13c1624d9b12d70ced15b729addde5ece75211523ee0c74a8495d852ba2d5980",
+      "reader_length": 11072,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 43,
+        "end": 1336,
+        "detected_from": 21,
+        "verse": 33,
+        "letters": 105,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.23809523809523814,
+        "drop": 0.7619047619047619,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c43b5f774d3a9be779fe4ecfe426dbcedd007f2b10b1f32166e2efffa529d339"
+      },
+      "headings": [
+        "Duties of Husbands and Wives. ( a. d. 61.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 37,
+          "text": "Duties of Husbands and Wives. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EPH.6.1-9:10:206257:14625",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-ephesians-2026-11-13/authors/matthew-henry/EPH/6.json",
+      "source_blob": "0159c4417a84e4ccc0f72f293f1e088066ed9ba1",
+      "source_record_sha256": "831b6481747493d579847a5ede165b0c54d09ad44ca3521ab3e84ef12e0dc2dc",
+      "projection_blob": "b3a41fd2b2cbf9bb8f292e5521f2d37c4e992478",
+      "reference_blob": "1155da1aa3dc3de42d1d9806a33ce5f6725f48c6",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "5baaaa4b79544d4eaf6a037681aa84e117e88d31bf5abc18c6daadc870252d3c",
+      "reader_length": 12614,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 75,
+        "end": 1007,
+        "detected_from": 1,
+        "verse": 9,
+        "letters": 128,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21875,
+        "drop": 0.78125,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "8e9e3912b55f8a39b15defb0a8c17003d684bb8833fb5024add12a85c8f0256e"
+      },
+      "headings": [
+        "Duties of Children to Parents; Duties of Servants to Masters. ( a. d. 61.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 69,
+          "text": "Duties of Children to Parents; Duties of Servants to Masters. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EPH.6.10-18:10:220882:19226",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-ephesians-2026-11-13/authors/matthew-henry/EPH/6.json",
+      "source_blob": "0159c4417a84e4ccc0f72f293f1e088066ed9ba1",
+      "source_record_sha256": "4041528b29681c68888f66a6b829087bffddbd2f5fb4ad3fa8b4e6601770252d",
+      "projection_blob": "b3a41fd2b2cbf9bb8f292e5521f2d37c4e992478",
+      "reference_blob": "1155da1aa3dc3de42d1d9806a33ce5f6725f48c6",
+      "indexed_from": 10,
+      "indexed_to": 18,
+      "reader_sha256": "b61316938da93d8ff2d674da0fab19549e001d265d12bc497edb01a5b698f60e",
+      "reader_length": 16406,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 1056,
+        "detected_from": 10,
+        "verse": 18,
+        "letters": 118,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1694915254237288,
+        "drop": 0.8305084745762712,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "73764c861a61be345730047b2a0c5a4692ef87d6fe1a42434df327030376887e"
+      },
+      "headings": [
+        "The Spiritual Warfare. ( a. d. 61.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "The Spiritual Warfare. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EPH.6.19-24:10:240108:7474",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-ephesians-2026-11-13/authors/matthew-henry/EPH/6.json",
+      "source_blob": "0159c4417a84e4ccc0f72f293f1e088066ed9ba1",
+      "source_record_sha256": "f9f0703be152042da71d9ed8d1fdc49ee22b1f6f7aa5c5da57c2af74e8cb4306",
+      "projection_blob": "b3a41fd2b2cbf9bb8f292e5521f2d37c4e992478",
+      "reference_blob": "1155da1aa3dc3de42d1d9806a33ce5f6725f48c6",
+      "indexed_from": 19,
+      "indexed_to": 24,
+      "reader_sha256": "22ad0003becd260d457651eccae3a7862dff431f7c3dca347613f950fb77d4e4",
+      "reader_length": 6217,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 29,
+        "end": 702,
+        "detected_from": 19,
+        "verse": 24,
+        "letters": 59,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1694915254237288,
+        "drop": 0.8305084745762712,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c3ba0ec8d010e60e1d489ef73d2d89189ea39e2992bdc5a169e985d9c1a5908c"
+      },
+      "headings": [
+        "The Conclusion. ( a. d. 61.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 23,
+          "text": "The Conclusion. ( a. d."
+        }
+      ]
+    }
+  ]
+}

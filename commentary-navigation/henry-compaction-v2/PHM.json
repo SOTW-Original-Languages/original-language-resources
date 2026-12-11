@@ -1,0 +1,86 @@
+{
+  "schema_version": "1.0.0",
+  "book": "PHM",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "reference_commit": "bba00aeebafa96b9c02d2c8ddeb92c231ddec8e4",
+  "algorithm": "curve-35-v1",
+  "offsets": "UTF-16, end exclusive, trimmed projected reader text",
+  "rows": [
+    {
+      "id": "sword:mhc:PHM.1.1-7:18:398:24015",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-philemon-2026-11-14/authors/matthew-henry/PHM/1.json",
+      "source_blob": "49eb6a4953d32a369755b3a0f67dccd3ce9862f9",
+      "source_record_sha256": "5c43dbb5968410b3ef5746f2baf43ce777c6fd8eef86ac541cf06263c7a403d6",
+      "projection_blob": "09a0067294fc950356575e7bd79b8bbca3650313",
+      "reference_blob": "cf52cf8065590de9356d7aed1251e87c53321508",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "66380e3e079ce2ef1492d03c216da1466e76561446047568352ff4ee700351a2",
+      "reader_length": 15163,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 67,
+        "end": 759,
+        "detected_from": 1,
+        "verse": 7,
+        "letters": 92,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18478260869565222,
+        "drop": 0.8152173913043478,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "14355ed5587513836b70ff7cd84e5b6265cfb76b589e76b61ca4773bd1085216"
+      },
+      "headings": [
+        "Apostolic Salutations; Gratitude on Philemon's Behalf. ( a. d. 62.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 61,
+          "text": "Apostolic Salutations; Gratitude on Philemon's Behalf. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:PHM.1.8-25:18:24413:42780",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-philemon-2026-11-14/authors/matthew-henry/PHM/1.json",
+      "source_blob": "49eb6a4953d32a369755b3a0f67dccd3ce9862f9",
+      "source_record_sha256": "65cbd56a4e78ae4ce588bcab4dc8115f23683c503843abd07b812c422a5716c1",
+      "projection_blob": "09a0067294fc950356575e7bd79b8bbca3650313",
+      "reference_blob": "cf52cf8065590de9356d7aed1251e87c53321508",
+      "indexed_from": 8,
+      "indexed_to": 25,
+      "reader_sha256": "29e5065105437396b5aba7e0f5d888da2384b65c714fb87aee41507e362d9931",
+      "reader_length": 34908,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 58,
+        "end": 1752,
+        "detected_from": 8,
+        "verse": 25,
+        "letters": 48,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14583333333333337,
+        "drop": 0.8541666666666666,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e4ae8e06290d2b44bbe13a1491a02c24f8ff560b455834f7c2d5f6fbef77f979"
+      },
+      "headings": [
+        "The Apostle's Plea for Onesimus; Salutations. ( a. d. 62.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 52,
+          "text": "The Apostle's Plea for Onesimus; Salutations. (a. d."
+        }
+      ]
+    }
+  ]
+}

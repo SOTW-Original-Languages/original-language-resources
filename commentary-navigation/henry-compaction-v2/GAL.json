@@ -1,0 +1,686 @@
+{
+  "schema_version": "1.0.0",
+  "book": "GAL",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "reference_commit": "bba00aeebafa96b9c02d2c8ddeb92c231ddec8e4",
+  "algorithm": "curve-35-v1",
+  "offsets": "UTF-16, end exclusive, trimmed projected reader text",
+  "rows": [
+    {
+      "id": "sword:mhc:GAL.1.1-5:9:228:13609",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-galatians-2026-11-12/authors/matthew-henry/GAL/1.json",
+      "source_blob": "c6a25a7f170fd7e0df1e78dbd60055460ef85951",
+      "source_record_sha256": "77f07439f3ce62b504cf1ad9d6a6ca28d40a1f4f37eeb28eb9108a4a67537d3a",
+      "projection_blob": "ce61c56652a6b5d1493fd6943344c9217e0bb0c0",
+      "reference_blob": "831c9838f0915d4e1bb3d8b9af97ce8c0498bb89",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "dd138ac94c5597fb870e793eb579e3a763378a1d305d915b6dcd4cb686f77dc0",
+      "reader_length": 7974,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 451,
+        "detected_from": 1,
+        "verse": 5,
+        "letters": 31,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19354838709677424,
+        "drop": 0.8064516129032258,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b32985b2c3ee23378c78bffbd0534d8f143fead89ee6aa9c12aa68a3275bd46d"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:GAL.1.6-9:9:13837:6066",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-galatians-2026-11-12/authors/matthew-henry/GAL/1.json",
+      "source_blob": "c6a25a7f170fd7e0df1e78dbd60055460ef85951",
+      "source_record_sha256": "b992e755ab48bb84e1af17789d0de549360522020e4e30ca0807f0458f173c1f",
+      "projection_blob": "ce61c56652a6b5d1493fd6943344c9217e0bb0c0",
+      "reference_blob": "831c9838f0915d4e1bb3d8b9af97ce8c0498bb89",
+      "indexed_from": 6,
+      "indexed_to": 9,
+      "reader_sha256": "3688292134772daefebea44b9fa692c1bf34ce96db59f2b164ba12452b88735c",
+      "reader_length": 5371,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 55,
+        "end": 538,
+        "detected_from": 6,
+        "verse": 9,
+        "letters": 101,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.13861386138613863,
+        "drop": 0.8613861386138614,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c1c6decf252519c358c88aafe0d093e44b80af94664578e04e3b15124dc275a7"
+      },
+      "headings": [
+        "The Apostle's Concern at Their Defection. ( a. d. 56.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 49,
+          "text": "The Apostle's Concern at Their Defection. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:GAL.1.10-24:9:19903:13364",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-galatians-2026-11-12/authors/matthew-henry/GAL/1.json",
+      "source_blob": "c6a25a7f170fd7e0df1e78dbd60055460ef85951",
+      "source_record_sha256": "19e4c47f70a94a5a5af49d638d6367bf6640a8e0241e483863bbe2692ebd6adc",
+      "projection_blob": "ce61c56652a6b5d1493fd6943344c9217e0bb0c0",
+      "reference_blob": "831c9838f0915d4e1bb3d8b9af97ce8c0498bb89",
+      "indexed_from": 10,
+      "indexed_to": 24,
+      "reader_sha256": "3afaec84efff85452992594fab0091926e5bc30cf95b067d33908ae8308eca1a",
+      "reader_length": 11644,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 38,
+        "end": 1528,
+        "detected_from": 10,
+        "verse": 24,
+        "letters": 23,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17391304347826086,
+        "drop": 0.8260869565217391,
+        "prefix": 0.9661016949152542,
+        "reconstruction_ok": true,
+        "slice_sha256": "1a3682bca0e95eb78190962ec8daf802606e4efc62c960f64518cf6682b0f47f"
+      },
+      "headings": [
+        "The Apostle's Integrity. ( a. d. 56.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "The Apostle's Integrity. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:GAL.2.1-10:9:34579:15978",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-galatians-2026-11-12/authors/matthew-henry/GAL/2.json",
+      "source_blob": "62e9a04eb08eb77c4c65b83c94532b47e666546c",
+      "source_record_sha256": "cf9d4f71bb0720b6f5b0dd103f95fe6711cccd1e375ba7755f39c3b05353c7d3",
+      "projection_blob": "ce61c56652a6b5d1493fd6943344c9217e0bb0c0",
+      "reference_blob": "8f1a734121c53ed026c7e47974d90c101ea14fa0",
+      "indexed_from": 1,
+      "indexed_to": 10,
+      "reader_sha256": "7feb531bf7af1613581a045c855926c691c8290258a31517ceca76c0aa38fdda",
+      "reader_length": 14014,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 72,
+        "end": 1548,
+        "detected_from": 1,
+        "verse": 10,
+        "letters": 71,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15492957746478875,
+        "drop": 0.8450704225352113,
+        "prefix": 0.9883720930232558,
+        "reconstruction_ok": true,
+        "slice_sha256": "4d8a41501c4a6125c959443d4ad5f72be6bbe570a77ef61d80e59e7536f82aa8"
+      },
+      "headings": [
+        "Paul's Journey to Jerusalem; Paul's Decision and Fidelity. ( a. d. 56.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 66,
+          "text": "Paul's Journey to Jerusalem; Paul's Decision and Fidelity. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:GAL.2.11-21:9:50557:17373",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-galatians-2026-11-12/authors/matthew-henry/GAL/2.json",
+      "source_blob": "62e9a04eb08eb77c4c65b83c94532b47e666546c",
+      "source_record_sha256": "e961edfad90fd18e2408a6d3f55eed9132ed5aa99e51980fe48c5fd0d5968a2b",
+      "projection_blob": "ce61c56652a6b5d1493fd6943344c9217e0bb0c0",
+      "reference_blob": "8f1a734121c53ed026c7e47974d90c101ea14fa0",
+      "indexed_from": 11,
+      "indexed_to": 21,
+      "reader_sha256": "228d52c517e7f7f81980b07dc7420c15d94ebb4a7cd3719f757a7d753396d4cc",
+      "reader_length": 15278,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 37,
+        "end": 1654,
+        "detected_from": 11,
+        "verse": 21,
+        "letters": 80,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1875,
+        "drop": 0.8125,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "5cb01d157ae67c1047b079ce604e20e0a93fc8394f319c5cb192ff4a7308d866"
+      },
+      "headings": [
+        "Peter Reproved by Paul. ( a. d. 56.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 31,
+          "text": "Peter Reproved by Paul. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:GAL.3.1-5:9:69045:7989",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-galatians-2026-11-12/authors/matthew-henry/GAL/3.json",
+      "source_blob": "e19361242e579c3c9f765991b323c27810d6675d",
+      "source_record_sha256": "8efc3658b4dd578331a813a2baf74ba2eb09b20092cb5e1e72bc5914bd4cd9f3",
+      "projection_blob": "ce61c56652a6b5d1493fd6943344c9217e0bb0c0",
+      "reference_blob": "6a05d2f22077508b153165be503e3566cef18110",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "d85bcbc8cc4b299c94ed49c47da18cf4ce67224c0e7f5eb0a0da848ef4eb0645",
+      "reader_length": 6916,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 37,
+        "end": 612,
+        "detected_from": 1,
+        "verse": 5,
+        "letters": 114,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21052631578947367,
+        "drop": 0.7894736842105263,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "bbdc146c9f8e224fc08c208f6bae6199ed70542930f3b30367c153973e024ece"
+      },
+      "headings": [
+        "Justification by Faith. ( a. d. 56.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 31,
+          "text": "Justification by Faith. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:GAL.3.6-18:9:77034:13049",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-galatians-2026-11-12/authors/matthew-henry/GAL/3.json",
+      "source_blob": "e19361242e579c3c9f765991b323c27810d6675d",
+      "source_record_sha256": "0245893d15b1d6b10e0c1982cc535daa39e2fe7bd0ed8508940e404426013a49",
+      "projection_blob": "ce61c56652a6b5d1493fd6943344c9217e0bb0c0",
+      "reference_blob": "6a05d2f22077508b153165be503e3566cef18110",
+      "indexed_from": 6,
+      "indexed_to": 18,
+      "reader_sha256": "963471f56e01aa206d7a67737318a9eb2fa08a59b7598c651165a5bb91ea6460",
+      "reader_length": 10786,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 37,
+        "end": 1715,
+        "detected_from": 6,
+        "verse": 18,
+        "letters": 78,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.23076923076923073,
+        "drop": 0.7692307692307693,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b25e0528e23e7c0bba5610545c228fb62332ce03f3264ae69acfb233d5c73794"
+      },
+      "headings": [
+        "Justification by Faith. ( a. d. 56.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 31,
+          "text": "Justification by Faith. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:GAL.3.19-29:9:90083:20022",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-galatians-2026-11-12/authors/matthew-henry/GAL/3.json",
+      "source_blob": "e19361242e579c3c9f765991b323c27810d6675d",
+      "source_record_sha256": "9e9ed7649f18c5954d73c60a304ffee3dd4a72ded3ca0bc5935079fc5807225b",
+      "projection_blob": "ce61c56652a6b5d1493fd6943344c9217e0bb0c0",
+      "reference_blob": "6a05d2f22077508b153165be503e3566cef18110",
+      "indexed_from": 19,
+      "indexed_to": 29,
+      "reader_sha256": "d0e06b56d9c025430c56840a4b386108432c92e59330fb022f21d605ecad6a70",
+      "reader_length": 16916,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 62,
+        "end": 1270,
+        "detected_from": 19,
+        "verse": 29,
+        "letters": 66,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18181818181818177,
+        "drop": 0.8181818181818182,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "085582d2f4be86130d441c8d06d25d313925c747118826d3e4aecc20896ef795"
+      },
+      "headings": [
+        "Design of the Law; The True Children of Abraham. ( a. d. 56.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 56,
+          "text": "Design of the Law; The True Children of Abraham. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:GAL.4.1-7:9:111641:8936",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-galatians-2026-11-12/authors/matthew-henry/GAL/4.json",
+      "source_blob": "33188af6664e2ccaee7320cd96b1ab356ab463a7",
+      "source_record_sha256": "c107381850e811c4e366619a047f577d20842f32de5dc314b987972b57989b57",
+      "projection_blob": "ce61c56652a6b5d1493fd6943344c9217e0bb0c0",
+      "reference_blob": "b1adf8c2d9babbac01c125293a2adee23104839b",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "02b573cab7b8eebfdc74c40d9bef6a7ac258f5531e33015d3483d88168d4e097",
+      "reader_length": 7655,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 716,
+        "detected_from": 1,
+        "verse": 7,
+        "letters": 74,
+        "full_verse": true,
+        "score": 0.9864864864864865,
+        "after": 0.16216216216216217,
+        "drop": 0.8243243243243243,
+        "prefix": 0.9864864864864865,
+        "reconstruction_ok": true,
+        "slice_sha256": "da8f493169b46919fb8256d78837fff7cfd7d3f75518cb3742532c6e7148bfe5"
+      },
+      "headings": [
+        "The Redemption by Christ. ( a. d. 56.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "The Redemption by Christ. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:GAL.4.8-11:9:120577:6392",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-galatians-2026-11-12/authors/matthew-henry/GAL/4.json",
+      "source_blob": "33188af6664e2ccaee7320cd96b1ab356ab463a7",
+      "source_record_sha256": "09e39bfb82158c8b6c8d1dc15d0ebac98ca3c1aa2149c44b976949245e41bb09",
+      "projection_blob": "ce61c56652a6b5d1493fd6943344c9217e0bb0c0",
+      "reference_blob": "b1adf8c2d9babbac01c125293a2adee23104839b",
+      "indexed_from": 8,
+      "indexed_to": 11,
+      "reader_sha256": "3cd3e98d2a91b08853094af02c02f29331872d11700c7dab81b42710cac67532",
+      "reader_length": 5626,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 421,
+        "detected_from": 8,
+        "verse": 11,
+        "letters": 50,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.12,
+        "drop": 0.88,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "d22f5a359f3ffaebddf9469161ab697f735c57c92634b864dc83eefc27a70911"
+      },
+      "headings": [
+        "Affectionate Remonstrance. ( a. d. 56.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "Affectionate Remonstrance. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:GAL.4.12-16:9:126969:7169",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-galatians-2026-11-12/authors/matthew-henry/GAL/4.json",
+      "source_blob": "33188af6664e2ccaee7320cd96b1ab356ab463a7",
+      "source_record_sha256": "ef463dcd727bcd306036046b32f7445d0e9f79ba23027a96735271b6ada68e20",
+      "projection_blob": "ce61c56652a6b5d1493fd6943344c9217e0bb0c0",
+      "reference_blob": "b1adf8c2d9babbac01c125293a2adee23104839b",
+      "indexed_from": 12,
+      "indexed_to": 16,
+      "reader_sha256": "72fbc7bcf2a653f69ddc038f6fe13eb782a0ffe70ad4816a9e2ae18d2e6e00fa",
+      "reader_length": 6130,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 589,
+        "detected_from": 12,
+        "verse": 16,
+        "letters": 50,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.28,
+        "drop": 0.72,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "d107d81ee877655c03330e6e0a2b897e4c0962a4fb1aa70d5a4ba14974e4ac56"
+      },
+      "headings": [
+        "Affectionate Remonstrance. ( a. d. 56.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "Affectionate Remonstrance. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:GAL.4.17-18:9:134138:4023",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-galatians-2026-11-12/authors/matthew-henry/GAL/4.json",
+      "source_blob": "33188af6664e2ccaee7320cd96b1ab356ab463a7",
+      "source_record_sha256": "eab5bc0664a5deb6ce4cc0477ec70395a0abe3e49cd4217d9570f3d73e163d92",
+      "projection_blob": "ce61c56652a6b5d1493fd6943344c9217e0bb0c0",
+      "reference_blob": "b1adf8c2d9babbac01c125293a2adee23104839b",
+      "indexed_from": 17,
+      "indexed_to": 18,
+      "reader_sha256": "1c4c53cbca0cb0d2df8a1c364ea7122b3b69113a265d03eac512a16ea062f92a",
+      "reader_length": 3494,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 248,
+        "detected_from": 17,
+        "verse": 18,
+        "letters": 81,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14814814814814814,
+        "drop": 0.8518518518518519,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "4a4e6fae11863aa15c6a228f58758164c5f6a0cf366c8d74f638d14dfac54f91"
+      },
+      "headings": [
+        "Affectionate Remonstrance. ( a. d. 56.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "Affectionate Remonstrance. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:GAL.4.19-20:9:138161:4396",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-galatians-2026-11-12/authors/matthew-henry/GAL/4.json",
+      "source_blob": "33188af6664e2ccaee7320cd96b1ab356ab463a7",
+      "source_record_sha256": "8a58e03079a70954318c886aa6c89162736eccf9ce98a795d817558e7dfde3f9",
+      "projection_blob": "ce61c56652a6b5d1493fd6943344c9217e0bb0c0",
+      "reference_blob": "b1adf8c2d9babbac01c125293a2adee23104839b",
+      "indexed_from": 19,
+      "indexed_to": 20,
+      "reader_sha256": "77bbe7902f8e00bff6f875fd62c016c390842ea64754f7ad45a716f003a36556",
+      "reader_length": 3896,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 220,
+        "detected_from": 19,
+        "verse": 20,
+        "letters": 67,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.11940298507462688,
+        "drop": 0.8805970149253731,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "721ae548ff4f653e3ff4f641a2b79205d3ed399d115c755725e198cd78fa9330"
+      },
+      "headings": [
+        "Affectionate Remonstrance. ( a. d. 56.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "Affectionate Remonstrance. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:GAL.4.21-31:9:142557:7330",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-galatians-2026-11-12/authors/matthew-henry/GAL/4.json",
+      "source_blob": "33188af6664e2ccaee7320cd96b1ab356ab463a7",
+      "source_record_sha256": "c116b8d0f4fcac89ff6ad42581fbfc7066d649d54cfb686e6bde10851e3b84dd",
+      "projection_blob": "ce61c56652a6b5d1493fd6943344c9217e0bb0c0",
+      "reference_blob": "b1adf8c2d9babbac01c125293a2adee23104839b",
+      "indexed_from": 21,
+      "indexed_to": 31,
+      "reader_sha256": "4d169db12c8fdce83d2aa6ec59351d78bbf102449ea2f12df69b25a30d08aa79",
+      "reader_length": 5922,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 1234,
+        "detected_from": 21,
+        "verse": 31,
+        "letters": 56,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.25,
+        "drop": 0.75,
+        "prefix": 0.9929078014184397,
+        "reconstruction_ok": true,
+        "slice_sha256": "7e17c6bfd157a02faa649ffda61172c5d68edb04e42115b5cbe350c36246c61d"
+      },
+      "headings": [
+        "Affectionate Remonstrance. ( a. d. 56.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "Affectionate Remonstrance. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:GAL.5.1-12:9:151329:28068",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-galatians-2026-11-12/authors/matthew-henry/GAL/5.json",
+      "source_blob": "2535c18f59740a5d4958aa75c2e648bdd85c633d",
+      "source_record_sha256": "8dbe280cbb5fb1ca413aeede69b4682a668988e1d1fff57983b86688e5db5787",
+      "projection_blob": "ce61c56652a6b5d1493fd6943344c9217e0bb0c0",
+      "reference_blob": "aa435395f5eee4a44b606a5387c651782a09fba8",
+      "indexed_from": 1,
+      "indexed_to": 12,
+      "reader_sha256": "61d7f93ee39396f1e3d49de0aea39ad02f252f29fbb0ba0895470d7f20397602",
+      "reader_length": 25366,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 71,
+        "end": 1187,
+        "detected_from": 1,
+        "verse": 12,
+        "letters": 39,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.23076923076923073,
+        "drop": 0.7692307692307693,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "0573a0f2ee5a0e6a3c8829249110f43b5f8f90feec4b07ce625015b88e619ac5"
+      },
+      "headings": [
+        "Exhortation to Stedfastness; Persuasives to Stedfastness. ( a. d. 56.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 65,
+          "text": "Exhortation to Stedfastness; Persuasives to Stedfastness. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:GAL.5.13-26:9:179397:23560",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-galatians-2026-11-12/authors/matthew-henry/GAL/5.json",
+      "source_blob": "2535c18f59740a5d4958aa75c2e648bdd85c633d",
+      "source_record_sha256": "4fb4e776b42fb08bd2a349992aaed8c594341d9859eb279f9054d128c875919a",
+      "projection_blob": "ce61c56652a6b5d1493fd6943344c9217e0bb0c0",
+      "reference_blob": "aa435395f5eee4a44b606a5387c651782a09fba8",
+      "indexed_from": 13,
+      "indexed_to": 26,
+      "reader_sha256": "8587f77e4714434dff1bc2df0d7e715c5d85387bc85e54cd45be5ca6d592ae1f",
+      "reader_length": 20239,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 107,
+        "end": 1541,
+        "detected_from": 13,
+        "verse": 26,
+        "letters": 65,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15384615384615385,
+        "drop": 0.8461538461538461,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ed084278ac675941d4af2304a1936416fbeec35d062ff375f4770ad61d834b6a"
+      },
+      "headings": [
+        "Practical Godliness Enforced; Works of the Flesh and of the Spirit; The Fruits of the Spirit. ( a. d. 56.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 101,
+          "text": "Practical Godliness Enforced; Works of the Flesh and of the Spirit; The Fruits of the Spirit. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:GAL.6.1-10:9:204096:25080",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-galatians-2026-11-12/authors/matthew-henry/GAL/6.json",
+      "source_blob": "da7ddb690133a66132fef6d33f60f4dc8a74fc24",
+      "source_record_sha256": "204c7df77d124b48f5623142b034880169ef753b18248dbc64e9ce63a523ec45",
+      "projection_blob": "ce61c56652a6b5d1493fd6943344c9217e0bb0c0",
+      "reference_blob": "bf472922247bb165bf6ea4ff0d590eb6e7869846",
+      "indexed_from": 1,
+      "indexed_to": 10,
+      "reader_sha256": "8b5bee60f2e270ce1b09c6838e94270f6539a030591be2ce859992192cba5ad8",
+      "reader_length": 21899,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 94,
+        "end": 1110,
+        "detected_from": 1,
+        "verse": 10,
+        "letters": 94,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19148936170212771,
+        "drop": 0.8085106382978723,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "bf1e796ccf23b49dbeff6c2c37b85c0025e558d63a17933f01d70cb7bdc058aa"
+      },
+      "headings": [
+        "Tenderness in Reproving; Self-Examination; Spiritual Mindedness and Beneficence. ( a. d. 56.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 88,
+          "text": "Tenderness in Reproving; Self-Examination; Spiritual Mindedness and Beneficence. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:GAL.6.11-18:9:229176:18773",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-galatians-2026-11-12/authors/matthew-henry/GAL/6.json",
+      "source_blob": "da7ddb690133a66132fef6d33f60f4dc8a74fc24",
+      "source_record_sha256": "66c3300a4d7e4d46a418c0ae2a63ba17daed6ac77a6cb929a41414c43c217969",
+      "projection_blob": "ce61c56652a6b5d1493fd6943344c9217e0bb0c0",
+      "reference_blob": "bf472922247bb165bf6ea4ff0d590eb6e7869846",
+      "indexed_from": 11,
+      "indexed_to": 18,
+      "reader_sha256": "639a7f591c41ca938014c3ffb86d72382e223bf6150c2627f90bc4831892404c",
+      "reader_length": 16584,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 103,
+        "end": 992,
+        "detected_from": 11,
+        "verse": 18,
+        "letters": 56,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1964285714285714,
+        "drop": 0.8035714285714286,
+        "prefix": 0.9919354838709677,
+        "reconstruction_ok": true,
+        "slice_sha256": "16c67415e2532f106940d6f817362355c24e9b4710413eaed66007de4bdfe829"
+      },
+      "headings": [
+        "Character of Seducing Teachers; Efficacy of the Cross of Christ; Apostolical Benediction. ( a. d. 56.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 97,
+          "text": "Character of Seducing Teachers; Efficacy of the Cross of Christ; Apostolical Benediction. ( a. d."
+        }
+      ]
+    }
+  ]
+}

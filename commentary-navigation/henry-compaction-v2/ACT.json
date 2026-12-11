@@ -1,0 +1,3928 @@
+{
+  "schema_version": "1.0.0",
+  "book": "ACT",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "reference_commit": "bba00aeebafa96b9c02d2c8ddeb92c231ddec8e4",
+  "algorithm": "curve-35-v1",
+  "offsets": "UTF-16, end exclusive, trimmed projected reader text",
+  "rows": [
+    {
+      "id": "sword:mhc:ACT.1.1-5:5:226:56357",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/1.json",
+      "source_blob": "17b862910d6a0ecddb5e86aea80425d7165fc788",
+      "source_record_sha256": "7d142fb26871abb42e497408047a6eadeb09395d9055441347798ba2f7f9a3f7",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "d80096f450df449aa04d32e78ff3a26961e2e47d",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "a98e7f4ebb4c9cab980ba2d8a81eb5cde068747ff2526ac4cf17dc2fb747d1d3",
+      "reader_length": 16131,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 695,
+        "detected_from": 1,
+        "verse": 5,
+        "letters": 81,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.0864197530864198,
+        "drop": 0.9135802469135802,
+        "prefix": 0.9928571428571429,
+        "reconstruction_ok": true,
+        "slice_sha256": "c9d25c5ffb4ba2323171f872cd578ab98579a9e3b5f99f475aa5b07fce61a33c"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:ACT.1.6-11:5:56583:24515",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/1.json",
+      "source_blob": "17b862910d6a0ecddb5e86aea80425d7165fc788",
+      "source_record_sha256": "c11432400f5b59a6514a84ca6e729a479482fbcae8831804863e657b33d572ae",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "d80096f450df449aa04d32e78ff3a26961e2e47d",
+      "indexed_from": 6,
+      "indexed_to": 11,
+      "reader_sha256": "bac5b88fc9c0bfe64614bac8227e062b8b34850907aeb26ad7e1ae3c4c58f551",
+      "reader_length": 19638,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 66,
+        "end": 955,
+        "detected_from": 6,
+        "verse": 11,
+        "letters": 149,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17449664429530198,
+        "drop": 0.825503355704698,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2fb8a54210fe6c8517657d242fba2ef2256d77e25b67fb822f0a1eb8ef59507f"
+      },
+      "headings": [
+        "Christ's Address to His Apostles; Christ's Ascension into Heaven."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 65,
+          "text": "Christ's Address to His Apostles; Christ's Ascension into Heaven."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.1.12-14:5:81098:9078",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/1.json",
+      "source_blob": "17b862910d6a0ecddb5e86aea80425d7165fc788",
+      "source_record_sha256": "791afe992380c720b29ea1bca67cd535fdba8b2eda5d4e5754251f6a6aaf6bdb",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "d80096f450df449aa04d32e78ff3a26961e2e47d",
+      "indexed_from": 12,
+      "indexed_to": 14,
+      "reader_sha256": "2bda83c084c40fe8f314e01c46a93874940dd97035d6f3cb9c83daabef29be79",
+      "reader_length": 7104,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 27,
+        "end": 523,
+        "detected_from": 12,
+        "verse": 14,
+        "letters": 106,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2075471698113207,
+        "drop": 0.7924528301886793,
+        "prefix": 0.989247311827957,
+        "reconstruction_ok": true,
+        "slice_sha256": "943caff081641fe2e66d75adcb117a2693707e82ca2b6763b80c8bd874ceeaff"
+      },
+      "headings": [
+        "The Apostles in Jerusalem."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 26,
+          "text": "The Apostles in Jerusalem."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.1.15-26:5:90176:23353",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/1.json",
+      "source_blob": "17b862910d6a0ecddb5e86aea80425d7165fc788",
+      "source_record_sha256": "29b2844111784a66f8052a4e24530c3cb8250bf85a8f47618406f3c096aad3b6",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "d80096f450df449aa04d32e78ff3a26961e2e47d",
+      "indexed_from": 15,
+      "indexed_to": 26,
+      "reader_sha256": "ec7d1ac51c52b3ee9dd79d106cff90df9eea20b8a9baf203379fd2324dcb3e3e",
+      "reader_length": 18589,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 55,
+        "end": 1628,
+        "detected_from": 15,
+        "verse": 26,
+        "letters": 87,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1839080459770115,
+        "drop": 0.8160919540229885,
+        "prefix": 0.9891304347826086,
+        "reconstruction_ok": true,
+        "slice_sha256": "5713341588d5eba9890cc1cd36bf6aa361876e422f0dd4167b5edc5336897e86"
+      },
+      "headings": [
+        "The Death of Judas; Matthias Elected to Be an Apostle."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 54,
+          "text": "The Death of Judas; Matthias Elected to Be an Apostle."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.2.1-4:5:115509:20321",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/2.json",
+      "source_blob": "57bc7fe6ef5c464fddf5eacd1304d122d5178a29",
+      "source_record_sha256": "96ccef4897c8cd6f8655abd9f0c57757a9fc2cfb355626d24616ba3be35b2ef2",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "03d7805a8193d106313a2dffec7aa9e165f8df82",
+      "indexed_from": 1,
+      "indexed_to": 4,
+      "reader_sha256": "470dd3ed9f6835705460e0b310b873d173100ccd8779e6a0d36d31669c4c7b9f",
+      "reader_length": 16834,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 435,
+        "detected_from": 1,
+        "verse": 4,
+        "letters": 95,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2210526315789474,
+        "drop": 0.7789473684210526,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a50faca2ce79b4f7679de4ca4dbe163acd131985a263d3a1060ca198922c3993"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:ACT.2.5-13:5:135830:11064",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/2.json",
+      "source_blob": "57bc7fe6ef5c464fddf5eacd1304d122d5178a29",
+      "source_record_sha256": "1a60a49c3b2e16a55fd96b042a43970fdf29a6a04b16318b2cc19e2e06770cdf",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "03d7805a8193d106313a2dffec7aa9e165f8df82",
+      "indexed_from": 5,
+      "indexed_to": 13,
+      "reader_sha256": "3d3f8ae41046c76ff86d20d639326d07bd6107aa5f1581fae22552e365a99b56",
+      "reader_length": 9038,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 22,
+        "end": 920,
+        "detected_from": 5,
+        "verse": 13,
+        "letters": 41,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.09756097560975607,
+        "drop": 0.9024390243902439,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "afcd1eecaac064ab9406fbb1e9b3e6b439cfeff48b6020ef2931ae0ca9d3abe8"
+      },
+      "headings": [
+        "The Day of Pentecost."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 21,
+          "text": "The Day of Pentecost."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.2.14-36:5:146894:47511",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/2.json",
+      "source_blob": "57bc7fe6ef5c464fddf5eacd1304d122d5178a29",
+      "source_record_sha256": "e51bcb7cda7e01faf20fe3f645ddab7023b62027333696cb23c6323110de999f",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "03d7805a8193d106313a2dffec7aa9e165f8df82",
+      "indexed_from": 14,
+      "indexed_to": 36,
+      "reader_sha256": "7ce63bef0c711694c7093976e6f7a5d81546dcf8c1e091e9ed1e40c773085fdf",
+      "reader_length": 37261,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 29,
+        "end": 2941,
+        "detected_from": 14,
+        "verse": 36,
+        "letters": 108,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17592592592592593,
+        "drop": 0.8240740740740741,
+        "prefix": 0.9882352941176471,
+        "reconstruction_ok": true,
+        "slice_sha256": "5ee08e13c540aa6c84ba6cd5f7bd26b8050048d95d780767be22975247c36e67"
+      },
+      "headings": [
+        "Peter's Sermon at Jerusalem."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "Peter's Sermon at Jerusalem."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.2.37-41:5:194405:19896",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/2.json",
+      "source_blob": "57bc7fe6ef5c464fddf5eacd1304d122d5178a29",
+      "source_record_sha256": "ce6410e336ec355a874d9e907ba24534e8b58857447105eb004e1eb10d719438",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "03d7805a8193d106313a2dffec7aa9e165f8df82",
+      "indexed_from": 37,
+      "indexed_to": 41,
+      "reader_sha256": "40a5ce2fab07c88f7433850a8ed571fc07c6ed5c59631a0e7eb31b26f9a3ce7e",
+      "reader_length": 15868,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 29,
+        "end": 726,
+        "detected_from": 37,
+        "verse": 41,
+        "letters": 103,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15533980582524276,
+        "drop": 0.8446601941747572,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e1cf328272f5a580f9870b8a7d8769b123375b40d4817450f4801b81b41f261e"
+      },
+      "headings": [
+        "Peter's Sermon at Jerusalem."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "Peter's Sermon at Jerusalem."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.2.42-47:5:214301:16520",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/2.json",
+      "source_blob": "57bc7fe6ef5c464fddf5eacd1304d122d5178a29",
+      "source_record_sha256": "c6a08d07a9790f0f87a131cae682597cc4bd98c34a8b61c75cdfc95e87357fe7",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "03d7805a8193d106313a2dffec7aa9e165f8df82",
+      "indexed_from": 42,
+      "indexed_to": 47,
+      "reader_sha256": "21b903ad51d5492bd0836fae94f5ffcc7384371c357ebcfd88d3718a4723df88",
+      "reader_length": 13133,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 33,
+        "end": 676,
+        "detected_from": 42,
+        "verse": 47,
+        "letters": 92,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1630434782608695,
+        "drop": 0.8369565217391305,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "6c7250c3cbdc902dad246f49a666720edd981c001b66d370b510e548862efd6c"
+      },
+      "headings": [
+        "The Fellowship of the Disciples."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "The Fellowship of the Disciples."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.3.1-11:5:232013:22791",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/3.json",
+      "source_blob": "f9169d5f0671b837f188fc226f9cd41f8d0ad2f8",
+      "source_record_sha256": "be74bd1704a664578b2069c40a483d467554f9d5e782e889896d230fdb40b678",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "b8faaafd7b58d7e2d2a0ad7c6d2783ca353bcddc",
+      "indexed_from": 1,
+      "indexed_to": 11,
+      "reader_sha256": "0a34ae713c22d8fb965dd9027c4301516a54371889f9a50292327a714ec2d1a2",
+      "reader_length": 19449,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1251,
+        "detected_from": 1,
+        "verse": 11,
+        "letters": 122,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1885245901639344,
+        "drop": 0.8114754098360656,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "701b3cb9ae7da5238610456358203505ec5057c6438d0ed7c2a8e8325fe1114b"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:ACT.3.12-26:5:254804:43949",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/3.json",
+      "source_blob": "f9169d5f0671b837f188fc226f9cd41f8d0ad2f8",
+      "source_record_sha256": "77fb49dab00b0ac9d49a0a27ff4114b04153585258c79015f3d3b697eb2119ba",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "b8faaafd7b58d7e2d2a0ad7c6d2783ca353bcddc",
+      "indexed_from": 12,
+      "indexed_to": 26,
+      "reader_sha256": "275ea18d15905f907c5446dbccd40a83e70c70c0d3ab6bd03d716b07fa267690",
+      "reader_length": 36253,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 43,
+        "end": 2181,
+        "detected_from": 12,
+        "verse": 26,
+        "letters": 100,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.09999999999999998,
+        "drop": 0.9,
+        "prefix": 0.9901960784313726,
+        "reconstruction_ok": true,
+        "slice_sha256": "6c3b504c4d294483833da39eccfd5bbac108387f97097971383a13eef916f747"
+      },
+      "headings": [
+        "Peter's Address after Healing the Cripple."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 42,
+          "text": "Peter's Address after Healing the Cripple."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.4.1-4:5:300706:7162",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/4.json",
+      "source_blob": "20be3dc6c9553541bdcdd5f4d454c472b8504451",
+      "source_record_sha256": "f9bf7d396d6304a3f83bce2bd07c1612001df5394e189ce663d812ac4d608516",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "c459057befbb1272027fc508813cdf13a6da3b52",
+      "indexed_from": 1,
+      "indexed_to": 4,
+      "reader_sha256": "0a23677ecb73288bd0e27b8e35f92187c307acb5f844c4354dc3e03943b8b34d",
+      "reader_length": 5800,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 421,
+        "detected_from": 1,
+        "verse": 4,
+        "letters": 82,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1707317073170732,
+        "drop": 0.8292682926829268,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "1037de9d8d08957dd8438c0e97d7a7464aee3899682cf6254573b3d9dfa53e3d"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:ACT.4.5-14:5:307868:22911",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/4.json",
+      "source_blob": "20be3dc6c9553541bdcdd5f4d454c472b8504451",
+      "source_record_sha256": "b6c1db3ee18a6b410662ce8957269bb237bfc57386951f03507269bda72114c6",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "c459057befbb1272027fc508813cdf13a6da3b52",
+      "indexed_from": 5,
+      "indexed_to": 14,
+      "reader_sha256": "3953a8ac9c4773661f1c073fd9deb65cec1fbde09d2e0846d3dd4e4d28299c22",
+      "reader_length": 19311,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 46,
+        "end": 1333,
+        "detected_from": 5,
+        "verse": 14,
+        "letters": 76,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1578947368421053,
+        "drop": 0.8421052631578947,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7db94fcc770f709817c5e009eee4ce32dfb8bfb3adb3b22d2a419fc0cc98e341"
+      },
+      "headings": [
+        "Peter and John Examined before the Sanhedrim."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 45,
+          "text": "Peter and John Examined before the Sanhedrim."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.4.15-22:5:330779:16087",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/4.json",
+      "source_blob": "20be3dc6c9553541bdcdd5f4d454c472b8504451",
+      "source_record_sha256": "b434616ae4493af227331f69f1bf71758081841796a2c5569155a9e2e425394e",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "c459057befbb1272027fc508813cdf13a6da3b52",
+      "indexed_from": 15,
+      "indexed_to": 22,
+      "reader_sha256": "bce0c2df2368d7fd82804ce97c78008cc4dd8ef797d405bc6d78d45800ce81b0",
+      "reader_length": 13178,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 1011,
+        "detected_from": 15,
+        "verse": 22,
+        "letters": 65,
+        "full_verse": true,
+        "score": 0.9846153846153847,
+        "after": 0.15384615384615385,
+        "drop": 0.8307692307692308,
+        "prefix": 0.9846153846153847,
+        "reconstruction_ok": true,
+        "slice_sha256": "dfa8b59ac863d12389cd21443022117501173fb3ed86c0cf00d1a87964935568"
+      },
+      "headings": [
+        "The Resolution of Peter and John."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "The Resolution of Peter and John."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.4.23-31:5:346866:26281",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/4.json",
+      "source_blob": "20be3dc6c9553541bdcdd5f4d454c472b8504451",
+      "source_record_sha256": "0efac48f8dc4e72ab08f1e40383e56498a0831d2be8e68f578d4ac7633f8f475",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "c459057befbb1272027fc508813cdf13a6da3b52",
+      "indexed_from": 23,
+      "indexed_to": 31,
+      "reader_sha256": "0e26e332deb0d505ac7791cb62bde87d8a144b11427a5f40a89990fef5c139a8",
+      "reader_length": 21294,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 73,
+        "end": 1282,
+        "detected_from": 23,
+        "verse": 31,
+        "letters": 139,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2302158273381295,
+        "drop": 0.7697841726618705,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e783af7b16bc9acf8797ee0741b9edc203d6e724954f9ab2ece5cd21fdacfd8b"
+      },
+      "headings": [
+        "The Apostles Return to Their Company; The Devout Appeal of the Apostles."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 72,
+          "text": "The Apostles Return to Their Company; The Devout Appeal of the Apostles."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.4.32-37:5:373147:16401",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/4.json",
+      "source_blob": "20be3dc6c9553541bdcdd5f4d454c472b8504451",
+      "source_record_sha256": "2fd64de6d13ed33ae57b553a63bf0ea3878106160dbaa9643d9cc46e7904f929",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "c459057befbb1272027fc508813cdf13a6da3b52",
+      "indexed_from": 32,
+      "indexed_to": 37,
+      "reader_sha256": "cf1c389ceb4f9e7a0be98d05a8185562c81722beda726b726872efe6fbcabfae",
+      "reader_length": 13254,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 63,
+        "end": 889,
+        "detected_from": 32,
+        "verse": 37,
+        "letters": 60,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2666666666666667,
+        "drop": 0.7333333333333333,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "8955f8e9de1fa41ec1a810197ee1d2b21bc736ea93d5e1c8124a3f11e7a8dc42"
+      },
+      "headings": [
+        "The Prosperity of the Church; The Liberality of the Disciples."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 62,
+          "text": "The Prosperity of the Church; The Liberality of the Disciples."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.5.1-11:5:391053:32147",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/5.json",
+      "source_blob": "a917bad7aab65f50f26ea22beee34bcfece1afe8",
+      "source_record_sha256": "b328499e1380d87657d4552c81b662681aa2d8284b96935c087bcf639ae03fd8",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "c34f7ac02f26880d1e0d16e24671f51241915c7c",
+      "indexed_from": 1,
+      "indexed_to": 11,
+      "reader_sha256": "a0d1a77649ce0ff737c238627374bc496737720ef0b7ea809b3af8c143af7184",
+      "reader_length": 27232,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1404,
+        "detected_from": 1,
+        "verse": 11,
+        "letters": 63,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19047619047619047,
+        "drop": 0.8095238095238095,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "52654b8ae8261776d04f76b40fde9694c89385a50a7542e6790f122a2fea306f"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:ACT.5.12-16:5:423200:9289",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/5.json",
+      "source_blob": "a917bad7aab65f50f26ea22beee34bcfece1afe8",
+      "source_record_sha256": "771e962583572e9045c8c8bb1d0f07d6041363c3edb74b4fae7d6f1e0862ddfa",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "c34f7ac02f26880d1e0d16e24671f51241915c7c",
+      "indexed_from": 12,
+      "indexed_to": 16,
+      "reader_sha256": "4d15f4f4b3b68880bf7e25d1dbedc3c87a5cdffc5924d60dbe8fa10721c9f475",
+      "reader_length": 7853,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 28,
+        "end": 699,
+        "detected_from": 12,
+        "verse": 16,
+        "letters": 141,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18439716312056742,
+        "drop": 0.8156028368794326,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "4a8d32ba5165501de6cc9843f79828df5d1b9070d5aaf6356936367b71269a53"
+      },
+      "headings": [
+        "The Progress of the Gospel."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "The Progress of the Gospel."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.5.17-25:5:432489:19255",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/5.json",
+      "source_blob": "a917bad7aab65f50f26ea22beee34bcfece1afe8",
+      "source_record_sha256": "b82f802a48a48cff9efc7f3497051bda17454eec09f07ad596cd54e177923018",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "c34f7ac02f26880d1e0d16e24671f51241915c7c",
+      "indexed_from": 17,
+      "indexed_to": 25,
+      "reader_sha256": "6fbcf34377630d39f639b47f8a2264a1341c296b2577a4b855eb707d2cac8267",
+      "reader_length": 16561,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 95,
+        "end": 1283,
+        "detected_from": 17,
+        "verse": 25,
+        "letters": 99,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18181818181818177,
+        "drop": 0.8181818181818182,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "5cba5e0650a5ece68054fa4e87dec1c5072dab4d4a4597673cea6bb90de8bd72"
+      },
+      "headings": [
+        "The Apostles Imprisoned; The Apostles Released by an Angel; The Disappointment of the Council."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 94,
+          "text": "The Apostles Imprisoned; The Apostles Released by an Angel; The Disappointment of the Council."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.5.26-42:5:451744:39507",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/5.json",
+      "source_blob": "a917bad7aab65f50f26ea22beee34bcfece1afe8",
+      "source_record_sha256": "ad9ea1d86e87e57e69f7a40caa6fc09ad09b989a87ed00a8764da824fe1deb46",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "c34f7ac02f26880d1e0d16e24671f51241915c7c",
+      "indexed_from": 26,
+      "indexed_to": 42,
+      "reader_sha256": "16e38c78f1ac0a9fddbe7f94919dd2d6625104121cf039348a48a0354c53aa90",
+      "reader_length": 33859,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 86,
+        "end": 2347,
+        "detected_from": 26,
+        "verse": 42,
+        "letters": 74,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20270270270270274,
+        "drop": 0.7972972972972973,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "89b81990a0f5845b9bc8ef82e10f123e57d5bffd5be3515ec099f8dcfa4d82cf"
+      },
+      "headings": [
+        "The Seizing of the Apostles; The Examination of the Apostles; The Advice of Gamaliel."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 85,
+          "text": "The Seizing of the Apostles; The Examination of the Apostles; The Advice of Gamaliel."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.6.1-7:5:492436:30153",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/6.json",
+      "source_blob": "b032f8535bc490fa3a7fe0802705b67bec2f8dc2",
+      "source_record_sha256": "b85b0d05e4390672d7e4890d24b6579d57f9a32136e6e57dc62cb346c2f4358a",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "ecfc20dbf2c7478d8f824d195edfe81677f48320",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "acf00b7a623b7752b9ee348f52f1c9a01d17da7ef3a145993b34587732493bce",
+      "reader_length": 25116,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1046,
+        "detected_from": 1,
+        "verse": 7,
+        "letters": 128,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1953125,
+        "drop": 0.8046875,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "0ce165f95e4a88289bb0d0431a9914390846935503c350a68f1b714103e3bb58"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:ACT.6.8-15:5:522589:21906",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/6.json",
+      "source_blob": "b032f8535bc490fa3a7fe0802705b67bec2f8dc2",
+      "source_record_sha256": "a62880f79c1d526018d9dd78dd5f4c16cece375f55f4c7be5000a9b4e85a483c",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "ecfc20dbf2c7478d8f824d195edfe81677f48320",
+      "indexed_from": 8,
+      "indexed_to": 15,
+      "reader_sha256": "f9fd5183e234eb81410f70f3e3479322b8a2502188e2ec3c9c64c58012f8e1dc",
+      "reader_length": 18844,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 19,
+        "end": 1005,
+        "detected_from": 8,
+        "verse": 15,
+        "letters": 84,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16666666666666663,
+        "drop": 0.8333333333333334,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "4e8532cae8b3da6677039579991302aba2d1ebdd9156160e8534a9a0c5d5ad9c"
+      },
+      "headings": [
+        "Stephen's Address."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 18,
+          "text": "Stephen's Address."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.7.1-16:5:546788:25036",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/7.json",
+      "source_blob": "2c27f77640f6005b9de5f7e03c70cd52f940d0a0",
+      "source_record_sha256": "f560eab0915022f1921c6b2978989bf8d3c4f18137483849eb7e812becfc21fc",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "37e73f0ce91501bf31dbf552ea7e9b7fc7b8775b",
+      "indexed_from": 1,
+      "indexed_to": 16,
+      "reader_sha256": "c5fdf1b3cd613eda31ef572a2a5dc2092c57f4125501ec1fa1f55dda2148c177",
+      "reader_length": 19728,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 2080,
+        "detected_from": 1,
+        "verse": 16,
+        "letters": 113,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15929203539823011,
+        "drop": 0.8407079646017699,
+        "prefix": 0.9888888888888889,
+        "reconstruction_ok": true,
+        "slice_sha256": "eba0c237593b1cfc0d327623233eba441437e684bc78474c0cdc73a1428e2f32"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:ACT.7.17-29:5:571824:15667",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/7.json",
+      "source_blob": "2c27f77640f6005b9de5f7e03c70cd52f940d0a0",
+      "source_record_sha256": "e6d011a6d8a867aca1942420ac41bf568e9bf26ac6ac07b34fcf421b5a4859f0",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "37e73f0ce91501bf31dbf552ea7e9b7fc7b8775b",
+      "indexed_from": 17,
+      "indexed_to": 29,
+      "reader_sha256": "d0f3e4af0cd2e85ea240ec36d9dcc812aa2aa1f0335e4228494929cff9493af3",
+      "reader_length": 13172,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 19,
+        "end": 1435,
+        "detected_from": 17,
+        "verse": 29,
+        "letters": 76,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19736842105263153,
+        "drop": 0.8026315789473685,
+        "prefix": 0.9919354838709677,
+        "reconstruction_ok": true,
+        "slice_sha256": "b57f0b69bb212507da13550eb7cb0fac4faea96c7da89d4943fc68944bd85648"
+      },
+      "headings": [
+        "Stephen's Address."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 18,
+          "text": "Stephen's Address."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.7.30-41:5:587491:22878",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/7.json",
+      "source_blob": "2c27f77640f6005b9de5f7e03c70cd52f940d0a0",
+      "source_record_sha256": "ea6374b72560d332a98a3ce6d68bf05d385b7419b9ed07e32f07bc31d64f501b",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "37e73f0ce91501bf31dbf552ea7e9b7fc7b8775b",
+      "indexed_from": 30,
+      "indexed_to": 41,
+      "reader_sha256": "04cde9f5255330aa3307f2b864fdadd8480a9247e29ada0b4a0892f8713c87a1",
+      "reader_length": 18908,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 19,
+        "end": 1793,
+        "detected_from": 30,
+        "verse": 41,
+        "letters": 93,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.25806451612903225,
+        "drop": 0.7419354838709677,
+        "prefix": 0.9908256880733946,
+        "reconstruction_ok": true,
+        "slice_sha256": "b8c8ec73ec8048cfa369111adbe72da9651f2fcf86ad4f06c7630af392395332"
+      },
+      "headings": [
+        "Stephen's Address."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 18,
+          "text": "Stephen's Address."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.7.42-50:5:610369:14574",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/7.json",
+      "source_blob": "2c27f77640f6005b9de5f7e03c70cd52f940d0a0",
+      "source_record_sha256": "394d4ed8e513ddcd182f389a0336b0690b8de54e333d41ac4763103439778865",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "37e73f0ce91501bf31dbf552ea7e9b7fc7b8775b",
+      "indexed_from": 42,
+      "indexed_to": 50,
+      "reader_sha256": "5f9ffec2a2c11a6d20ff5d5ab84cbda440cba5f659745797175fe0bbcdea8295",
+      "reader_length": 11682,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 19,
+        "end": 1141,
+        "detected_from": 42,
+        "verse": 50,
+        "letters": 31,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22580645161290325,
+        "drop": 0.7741935483870968,
+        "prefix": 0.96,
+        "reconstruction_ok": true,
+        "slice_sha256": "2f7533b7930d87b8e24ceb01597fe355750a0419988a5d2a0bd098d511864e57"
+      },
+      "headings": [
+        "Stephen's Address."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 18,
+          "text": "Stephen's Address."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.7.51-53:5:624943:9945",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/7.json",
+      "source_blob": "2c27f77640f6005b9de5f7e03c70cd52f940d0a0",
+      "source_record_sha256": "77943e757e0f56822f40c54b44b4323dcd7669f44ea2402dd7b753ac4ca23a9b",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "37e73f0ce91501bf31dbf552ea7e9b7fc7b8775b",
+      "indexed_from": 51,
+      "indexed_to": 53,
+      "reader_sha256": "b17b084d3a9aafd5c5bba921317061f8dab72f9f1eca2afe7ee5cd766bb0325d",
+      "reader_length": 8301,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 19,
+        "end": 411,
+        "detected_from": 51,
+        "verse": 53,
+        "letters": 61,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14754098360655743,
+        "drop": 0.8524590163934426,
+        "prefix": 0.9932885906040269,
+        "reconstruction_ok": true,
+        "slice_sha256": "efe6e7ede8b826654b643f8aee1b417513f52e85a314d4da16eae182a5f37725"
+      },
+      "headings": [
+        "Stephen's Address."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 18,
+          "text": "Stephen's Address."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.7.54-60:5:634888:28979",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/7.json",
+      "source_blob": "2c27f77640f6005b9de5f7e03c70cd52f940d0a0",
+      "source_record_sha256": "83f1ae79b112f37b01be62bc1f3a55ba92612d46559fc4c1f46083c7827fc3b9",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "37e73f0ce91501bf31dbf552ea7e9b7fc7b8775b",
+      "indexed_from": 54,
+      "indexed_to": 60,
+      "reader_sha256": "5d4e24a9afd3d002e58f4b2fdb33d81edc1a0b3d426d31aa02de06a6cca39cee",
+      "reader_length": 24148,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 45,
+        "end": 855,
+        "detected_from": 54,
+        "verse": 60,
+        "letters": 100,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15000000000000002,
+        "drop": 0.85,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "811a265856aef5c8fe17ea31a1a95c762e9b416172e1cbfdf9369079c039d14e"
+      },
+      "headings": [
+        "Stephen's Martyrdom; Stephen's Dying Prayer."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 44,
+          "text": "Stephen's Martyrdom; Stephen's Dying Prayer."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.8.1-3:5:665919:10211",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/8.json",
+      "source_blob": "9041683ebb990d12428dc568c01c8daf65ad1b6a",
+      "source_record_sha256": "b2a2761f85be697bfc953cf32f220f1bca57f423d3acc08114318bbdb804eb9d",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "3ce52f137a8b75abe6e458daf64fbd4004194880",
+      "indexed_from": 1,
+      "indexed_to": 3,
+      "reader_sha256": "8a01e6eca3e9030a1123b0577affe87ecd239b7e18753fb307a129395860bfaf",
+      "reader_length": 8426,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 441,
+        "detected_from": 1,
+        "verse": 3,
+        "letters": 95,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.25263157894736843,
+        "drop": 0.7473684210526316,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "3da173804ea95fb773b9d2ab9e7e9051083a73084727eb4734f7bbe78806f0dc"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:ACT.8.4-13:5:676130:23161",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/8.json",
+      "source_blob": "9041683ebb990d12428dc568c01c8daf65ad1b6a",
+      "source_record_sha256": "252bc205b72e3367aaf53d093f1716068aa61dbb72ddb5a238dd7d475a4db28b",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "3ce52f137a8b75abe6e458daf64fbd4004194880",
+      "indexed_from": 4,
+      "indexed_to": 13,
+      "reader_sha256": "9cc59e17664a1b0ed0b3bfbb352bb5e79971d81087b63d921cdf4193fd85ee50",
+      "reader_length": 18696,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 47,
+        "end": 1215,
+        "detected_from": 4,
+        "verse": 13,
+        "letters": 121,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15702479338842978,
+        "drop": 0.8429752066115702,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2483cbd06754c4cdc31955536b2ec6c7e975525833d04c144c3a105e7d16e104"
+      },
+      "headings": [
+        "The Spreading of the Gospel; Philip's Success."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 46,
+          "text": "The Spreading of the Gospel; Philip's Success."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.8.14-25:5:699291:23558",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/8.json",
+      "source_blob": "9041683ebb990d12428dc568c01c8daf65ad1b6a",
+      "source_record_sha256": "a9812b248128c81dca7e8b3d4946514517d189243c3dafa4c93a979544a7dd98",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "3ce52f137a8b75abe6e458daf64fbd4004194880",
+      "indexed_from": 14,
+      "indexed_to": 25,
+      "reader_sha256": "637113af34bff3f423ae8062e14ec33324b6112a090bd1937b6bd564cff69f43",
+      "reader_length": 19524,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 28,
+        "end": 1360,
+        "detected_from": 14,
+        "verse": 25,
+        "letters": 122,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1885245901639344,
+        "drop": 0.8114754098360656,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7f5c1ee0a69ef115c7be4f3d67201bb5cef9a1f17c5fbef5afc7a6bce1322c02"
+      },
+      "headings": [
+        "The Account of Simon Magus."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "The Account of Simon Magus."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.8.26-40:5:722849:31677",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/8.json",
+      "source_blob": "9041683ebb990d12428dc568c01c8daf65ad1b6a",
+      "source_record_sha256": "2494e87a5a57b0ee0bc88a0ed3c1a9e53764cc629820cc249fba06f8711bd276",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "3ce52f137a8b75abe6e458daf64fbd4004194880",
+      "indexed_from": 26,
+      "indexed_to": 40,
+      "reader_sha256": "cd07204c81d55620d53337d6f0834bfbeef7aebe6fd92532bf5f1247b0698211",
+      "reader_length": 26262,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 26,
+        "end": 1993,
+        "detected_from": 26,
+        "verse": 40,
+        "letters": 85,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21176470588235297,
+        "drop": 0.788235294117647,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2fab855ad53fee88acc05192fc3e22cd5e4b20f6da671272e000b79244ca10ac"
+      },
+      "headings": [
+        "Philip and the Ethiopian."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 25,
+          "text": "Philip and the Ethiopian."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.9.1-9:5:756205:37507",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/9.json",
+      "source_blob": "24e18602524fbce56cb35e4ddbec69fa5d108a17",
+      "source_record_sha256": "6cb0a222b68aa49cd495315d562bce5b81cfc22d5f5f7b886f4ec969d81b375a",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "9a3d4b01d16b334695e2d8115ccad84e75fccbd7",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "e31d76f2f22cf51a4d11917779c6a4b6646ec8150992608788121cb857837734",
+      "reader_length": 31023,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1113,
+        "detected_from": 1,
+        "verse": 9,
+        "letters": 53,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.13207547169811318,
+        "drop": 0.8679245283018868,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "90a121fa6e42ad4de420de7dd609d170aeb8f843d5cc0ae19ed9d60479c4cb03"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:ACT.9.10-22:5:793712:26798",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/9.json",
+      "source_blob": "24e18602524fbce56cb35e4ddbec69fa5d108a17",
+      "source_record_sha256": "aa9c3fde7846aacf6245fa8ec153bc4af05f672443639287ae69329b36322878",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "9a3d4b01d16b334695e2d8115ccad84e75fccbd7",
+      "indexed_from": 10,
+      "indexed_to": 22,
+      "reader_sha256": "14f55493d4110438c12c06eeb4c944e7e2434ca9bb343b697f5dd3aa751a42ab",
+      "reader_length": 22364,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 123,
+        "end": 1953,
+        "detected_from": 10,
+        "verse": 22,
+        "letters": 100,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14,
+        "drop": 0.86,
+        "prefix": 0.9818181818181818,
+        "reconstruction_ok": true,
+        "slice_sha256": "07c5203a7d889310b0dc4422a41596332d7d3044e093a43fe8904bc3b66801ca"
+      },
+      "headings": [
+        "Ananias Sent to Saul; Ananias Restores Saul's Sight; Saul Associates with the Disciples; Saul Preaches Christ at Damascus."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 122,
+          "text": "Ananias Sent to Saul; Ananias Restores Saul's Sight; Saul Associates with the Disciples; Saul Preaches Christ at Damascus."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.9.23-31:5:820510:16198",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/9.json",
+      "source_blob": "24e18602524fbce56cb35e4ddbec69fa5d108a17",
+      "source_record_sha256": "28ad93e07e6d54e4c8e40dcd39c7cc020aa5c58eb14993a2487ebee060781e81",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "9a3d4b01d16b334695e2d8115ccad84e75fccbd7",
+      "indexed_from": 23,
+      "indexed_to": 31,
+      "reader_sha256": "25f4d6de546e17c178373eeef69b3a1a28b0db3aa085aa1181b3d9d84d6effe5",
+      "reader_length": 13329,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 88,
+        "end": 1190,
+        "detected_from": 23,
+        "verse": 31,
+        "letters": 145,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1448275862068965,
+        "drop": 0.8551724137931035,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f2acd1b0ad18149f4fd5b0fac91bd76dfa2f560dd5a909c0be124fd07942d7b7"
+      },
+      "headings": [
+        "The Jews Plot to Kill Saul; Saul Is Received by the Apostles; Prosperity of the Church."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 87,
+          "text": "The Jews Plot to Kill Saul; Saul Is Received by the Apostles; Prosperity of the Church."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.9.32-35:5:836708:5916",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/9.json",
+      "source_blob": "24e18602524fbce56cb35e4ddbec69fa5d108a17",
+      "source_record_sha256": "10b318b5f2fee4f438daa979746ca209d9a3d59e3f4299991ea5c101ea1030bd",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "9a3d4b01d16b334695e2d8115ccad84e75fccbd7",
+      "indexed_from": 32,
+      "indexed_to": 35,
+      "reader_sha256": "6ebaaee21f5ee7ffd8d9ddb3dd4a81d4bd783878b7c334bff139891fbb39fbf9",
+      "reader_length": 4539,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 19,
+        "end": 442,
+        "detected_from": 32,
+        "verse": 35,
+        "letters": 54,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.11111111111111116,
+        "drop": 0.8888888888888888,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "10c0eac14e77fddad8afa71ec228e33feb13a39aa4bdcbf481fe63266e041cf6"
+      },
+      "headings": [
+        "The Cure of Æneas."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 18,
+          "text": "The Cure of Æneas."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.9.36-43:5:842624:19144",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/9.json",
+      "source_blob": "24e18602524fbce56cb35e4ddbec69fa5d108a17",
+      "source_record_sha256": "8ef437b63ca0125f32eb2d83977a121aff1ba7e50458a979df13361335e992cd",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "9a3d4b01d16b334695e2d8115ccad84e75fccbd7",
+      "indexed_from": 36,
+      "indexed_to": 43,
+      "reader_sha256": "be8938889421cd751f8de07d51bca04bee9b8b437b1caf0d8a3b1361f64a354f",
+      "reader_length": 15399,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 24,
+        "end": 1160,
+        "detected_from": 36,
+        "verse": 43,
+        "letters": 62,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14516129032258063,
+        "drop": 0.8548387096774194,
+        "prefix": 0.9941176470588236,
+        "reconstruction_ok": true,
+        "slice_sha256": "8128a14afd9ed827b46834db251474114e0875d6937c5c0dd9a938afdcef27d2"
+      },
+      "headings": [
+        "Tabitha Raised to Life."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 23,
+          "text": "Tabitha Raised to Life."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.10.1-8:5:863448:17722",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/10.json",
+      "source_blob": "2fa3683d875fa6914678210c5c09617454d9f3a0",
+      "source_record_sha256": "b0efbc490671cc0d449d07505b92af9eb8aa7ffc77c2c59aad70d7b806fd7d83",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "27ddc9e9fe1dd9124174b7eab16b97b29f3b5d2a",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "1d0d1e5e69244da1935aceca77a52fc2798d41667caeb569e009876bfada33dc",
+      "reader_length": 14866,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 948,
+        "detected_from": 1,
+        "verse": 8,
+        "letters": 59,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2033898305084746,
+        "drop": 0.7966101694915254,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "66a5db554ab5be74129bb5d57d83b63736032dae35b1379b8a8f3ecd4e49d7c9"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:ACT.10.9-18:5:881170:16494",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/10.json",
+      "source_blob": "2fa3683d875fa6914678210c5c09617454d9f3a0",
+      "source_record_sha256": "69c9864a558c7cfa17962b2f7d698b9017b49f93686b43618e3b3315d8470d96",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "27ddc9e9fe1dd9124174b7eab16b97b29f3b5d2a",
+      "indexed_from": 9,
+      "indexed_to": 18,
+      "reader_sha256": "e22f7149bcd98a095e55822579e105cfcfc9668cfc4ff55451bd7bcdd91171b5",
+      "reader_length": 13976,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 16,
+        "end": 1146,
+        "detected_from": 9,
+        "verse": 18,
+        "letters": 65,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16923076923076918,
+        "drop": 0.8307692307692308,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "269ab77a20af4eb4d9c57e50658de06193a1dadd11696282916f4daaaa6b518a"
+      },
+      "headings": [
+        "Peter's Vision."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 15,
+          "text": "Peter's Vision."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.10.19-33:5:897664:26468",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/10.json",
+      "source_blob": "2fa3683d875fa6914678210c5c09617454d9f3a0",
+      "source_record_sha256": "6e343e9416ff28c0abd738a5e3f213b2a06214ab7f7eac19a0590643265312d5",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "27ddc9e9fe1dd9124174b7eab16b97b29f3b5d2a",
+      "indexed_from": 19,
+      "indexed_to": 33,
+      "reader_sha256": "0934452f23e6100c11152b7dec1756147ef452b61cf1e583250743e824b1a4f6",
+      "reader_length": 21956,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 99,
+        "end": 2184,
+        "detected_from": 19,
+        "verse": 33,
+        "letters": 145,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2551724137931034,
+        "drop": 0.7448275862068966,
+        "prefix": 0.9939024390243902,
+        "reconstruction_ok": true,
+        "slice_sha256": "9191481b6820726a2fa9eeeb569a0c684fae4786040b5b7b439d6e09ffcf9a39"
+      },
+      "headings": [
+        "Peter Directed to Go to Cornelius; Peter Goes to Cornelius; Interview between Peter and Cornelius."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 98,
+          "text": "Peter Directed to Go to Cornelius; Peter Goes to Cornelius; Interview between Peter and Cornelius."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.10.34-43:5:924132:25389",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/10.json",
+      "source_blob": "2fa3683d875fa6914678210c5c09617454d9f3a0",
+      "source_record_sha256": "c757158c36ed2b44d54283dfcbc6e5a15049b792b6c1eacad99e8c11a5429b1b",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "27ddc9e9fe1dd9124174b7eab16b97b29f3b5d2a",
+      "indexed_from": 34,
+      "indexed_to": 43,
+      "reader_sha256": "8787e4743ed7e43be594b6b8b0a8acb4be11843b785ea8817c0365b588ffa7ae",
+      "reader_length": 20936,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 42,
+        "end": 1251,
+        "detected_from": 34,
+        "verse": 43,
+        "letters": 98,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15306122448979587,
+        "drop": 0.8469387755102041,
+        "prefix": 0.9767441860465116,
+        "reconstruction_ok": true,
+        "slice_sha256": "34ba77de2423cd3707bc25f8c42b33ade456591cbed5e9d53368bef0cafcf2f0"
+      },
+      "headings": [
+        "Peter Preaches in the House of Cornelius."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 41,
+          "text": "Peter Preaches in the House of Cornelius."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.10.44-48:5:949521:8958",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/10.json",
+      "source_blob": "2fa3683d875fa6914678210c5c09617454d9f3a0",
+      "source_record_sha256": "f77294a0bb94fd131ec4349f7cf72b9f406e267d003be2f026601de99df87931",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "27ddc9e9fe1dd9124174b7eab16b97b29f3b5d2a",
+      "indexed_from": 44,
+      "indexed_to": 48,
+      "reader_sha256": "2bfe4ded9eaf34ed1e93bd5239c5976dd80c4ab9d538e6d83af64a04e64905e6",
+      "reader_length": 7511,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 30,
+        "end": 595,
+        "detected_from": 44,
+        "verse": 48,
+        "letters": 83,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20481927710843373,
+        "drop": 0.7951807228915663,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b462872581cb79798462ca872f163b36beac18ce53b09a953ed1a6a895d75eee"
+      },
+      "headings": [
+        "The Effect of Peter's Sermon."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "The Effect of Peter's Sermon."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.11.1-18:5:959609:22950",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/11.json",
+      "source_blob": "828d062474c7c2826de3ac97b280e6087457cb32",
+      "source_record_sha256": "458822a2594d2e89699d2c547a4a73add37c180d4be5ddd941625384f55d18d0",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "5d092f7fcb0da9d16c9f6b87659307f70ba2a767",
+      "indexed_from": 1,
+      "indexed_to": 18,
+      "reader_sha256": "f6c9d24b85162038b0b794de5022dc7472d7e295f5eba476b779f375f964f814",
+      "reader_length": 19454,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 2071,
+        "detected_from": 1,
+        "verse": 18,
+        "letters": 116,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.24137931034482762,
+        "drop": 0.7586206896551724,
+        "prefix": 0.9912280701754386,
+        "reconstruction_ok": true,
+        "slice_sha256": "07f8633d0c4db2618a9544218bea7857c0e24b1d57fee77feb6a9981e93b9558"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:ACT.11.19-26:5:982559:25528",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/11.json",
+      "source_blob": "828d062474c7c2826de3ac97b280e6087457cb32",
+      "source_record_sha256": "3bd5b2f22656ace23b2db1702ca42f5c91032081040f8da7f91692b065e5f16d",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "5d092f7fcb0da9d16c9f6b87659307f70ba2a767",
+      "indexed_from": 19,
+      "indexed_to": 26,
+      "reader_sha256": "efd9bf325f7efc5c1ee8db958977079cad7f282768368e6c891f5df190eaecda",
+      "reader_length": 21119,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 87,
+        "end": 1206,
+        "detected_from": 19,
+        "verse": 26,
+        "letters": 176,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1875,
+        "drop": 0.8125,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "3a3a766e26a14add737c97574f866e476cf03e9919eddf937e454fa9ef789382"
+      },
+      "headings": [
+        "The Gospel Preached at Antioch; Success of the Gospel at Antioch; Barnabas at Antioch."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 86,
+          "text": "The Gospel Preached at Antioch; Success of the Gospel at Antioch; Barnabas at Antioch."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.11.27-30:5:1008087:12848",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/11.json",
+      "source_blob": "828d062474c7c2826de3ac97b280e6087457cb32",
+      "source_record_sha256": "b0880e533e25ac8234fda4644b0befafebfe448ae9d3632c1d6670783ce28df4",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "5d092f7fcb0da9d16c9f6b87659307f70ba2a767",
+      "indexed_from": 27,
+      "indexed_to": 30,
+      "reader_sha256": "13b0dd4b5ffb9128ef3ea94de38284991dddf2b4957a540ccb3a2926d7737400",
+      "reader_length": 10128,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 19,
+        "end": 479,
+        "detected_from": 27,
+        "verse": 30,
+        "letters": 63,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17460317460317465,
+        "drop": 0.8253968253968254,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ece38c3552bf5dde532efab094e6930adca9ff0f341111d5176f40fbae71f4bd"
+      },
+      "headings": [
+        "Primitive Charity."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 18,
+          "text": "Primitive Charity."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.12.1-4:5:1022010:12792",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/12.json",
+      "source_blob": "33a9e4df53253293ae537a8d80b4b439dbf5f4eb",
+      "source_record_sha256": "d22c136b4c1afed1124d8f9ce08292cd04c2a7b122c93d4fcef3704ac313e468",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "9477302c0b3f3a607e76362f044640d0f15ea38d",
+      "indexed_from": 1,
+      "indexed_to": 4,
+      "reader_sha256": "07aae9b35523326ddd3f5c71dbd62e046ac6eb026aa0fcb0a1fee51a6223f579",
+      "reader_length": 10872,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 453,
+        "detected_from": 1,
+        "verse": 4,
+        "letters": 139,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16546762589928055,
+        "drop": 0.8345323741007195,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "6283492c75cdc59ec3e50d28c337adf0f3433a0f12d9233bd209a8ecc26b400f"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:ACT.12.5-19:5:1034802:39426",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/12.json",
+      "source_blob": "33a9e4df53253293ae537a8d80b4b439dbf5f4eb",
+      "source_record_sha256": "80c8c57d72949352e7b2abebddcd847163406500155978818caac7b1801fed75",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "9477302c0b3f3a607e76362f044640d0f15ea38d",
+      "indexed_from": 5,
+      "indexed_to": 19,
+      "reader_sha256": "49e3e4e8e548a2fd5a998a67e33d6ab452d275ebdb81f3234be0cb1ec7fc178e",
+      "reader_length": 33042,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 38,
+        "end": 2389,
+        "detected_from": 5,
+        "verse": 19,
+        "letters": 143,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18181818181818177,
+        "drop": 0.8181818181818182,
+        "prefix": 0.9947089947089947,
+        "reconstruction_ok": true,
+        "slice_sha256": "18e766e767958b3e6b154b5dea9b399f3375801040e6480f824369ee6d67ad96"
+      },
+      "headings": [
+        "Peter's Imprisonment and Deliverance."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 37,
+          "text": "Peter's Imprisonment and Deliverance."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.12.20-25:5:1074228:17831",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/12.json",
+      "source_blob": "33a9e4df53253293ae537a8d80b4b439dbf5f4eb",
+      "source_record_sha256": "23f8bf9a1052b2203d412acec545891eda9e00bd5f030e74f91142813bbb0231",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "9477302c0b3f3a607e76362f044640d0f15ea38d",
+      "indexed_from": 20,
+      "indexed_to": 25,
+      "reader_sha256": "cdd23e5433495956be6438aca673c5feb2a8faf3d9e352e35c737b18fbc68b34",
+      "reader_length": 15056,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 20,
+        "end": 769,
+        "detected_from": 20,
+        "verse": 25,
+        "letters": 110,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19090909090909092,
+        "drop": 0.8090909090909091,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7a9abc045321a908a785a4887b58b80431538efb893a98f69adb2906e2cda60d"
+      },
+      "headings": [
+        "The Death of Herod."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 19,
+          "text": "The Death of Herod."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.13.1-3:5:1094540:11790",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/13.json",
+      "source_blob": "6af16dd53d0c99381715ff44ec4364cdea93d47e",
+      "source_record_sha256": "d41d6f5d208a666ffe100455228c05770ad09026975975a7a6dcfebe3682bb41",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "dbe1e446a43eda9af5953c02aa4c752f451ecb5a",
+      "indexed_from": 1,
+      "indexed_to": 3,
+      "reader_sha256": "1b075dbe361f4e4a7f65db454b200828bc8d1dfce6936ce9276a81f125899c54",
+      "reader_length": 9789,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 454,
+        "detected_from": 1,
+        "verse": 3,
+        "letters": 68,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22058823529411764,
+        "drop": 0.7794117647058824,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "9460e00e27950af0d2fbcde78136cd6f624f35ee0484fa0a552b9de91f91b142"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:ACT.13.4-13:5:1106330:20361",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/13.json",
+      "source_blob": "6af16dd53d0c99381715ff44ec4364cdea93d47e",
+      "source_record_sha256": "5a02bd829d9c53f8c62892d71f3e6862fb44af4a72027a48845f8e35c7400740",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "dbe1e446a43eda9af5953c02aa4c752f451ecb5a",
+      "indexed_from": 4,
+      "indexed_to": 13,
+      "reader_sha256": "87f00f44d5b0d79f87998c74bc7649fb9baf39758254eeadb36deeeed6821a02",
+      "reader_length": 16326,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 30,
+        "end": 1414,
+        "detected_from": 4,
+        "verse": 13,
+        "letters": 109,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14678899082568808,
+        "drop": 0.8532110091743119,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "d9151c5db9beae8d8e08817d1f74faf302497bfddb9d45ee5229fe15eadb8100"
+      },
+      "headings": [
+        "Elymas Struck with Blindness."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "Elymas Struck with Blindness."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.13.14-41:5:1126691:61097",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/13.json",
+      "source_blob": "6af16dd53d0c99381715ff44ec4364cdea93d47e",
+      "source_record_sha256": "1190ede19018d0a44b5bacb85fe998abe23128c8da11ba7287d7334c1d8786e9",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "dbe1e446a43eda9af5953c02aa4c752f451ecb5a",
+      "indexed_from": 14,
+      "indexed_to": 41,
+      "reader_sha256": "decb14c369ca2550e77b897acdc02ee0b614539c8e36329b80f2a8ca249958b1",
+      "reader_length": 48797,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 28,
+        "end": 3598,
+        "detected_from": 14,
+        "verse": 41,
+        "letters": 116,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14655172413793105,
+        "drop": 0.853448275862069,
+        "prefix": 0.9926470588235294,
+        "reconstruction_ok": true,
+        "slice_sha256": "4eefe2defadf7d8e6bd2b6c9b840028d9f146e92739bd0521c50516a0cc31b26"
+      },
+      "headings": [
+        "Paul at Antioch in Pisidia."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "Paul at Antioch in Pisidia."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.13.42-52:5:1187788:34066",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/13.json",
+      "source_blob": "6af16dd53d0c99381715ff44ec4364cdea93d47e",
+      "source_record_sha256": "f7e34a4856159a90088a8c7ccfcc7bbceb09901e332203fca654ade1ed8ae613",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "dbe1e446a43eda9af5953c02aa4c752f451ecb5a",
+      "indexed_from": 42,
+      "indexed_to": 52,
+      "reader_sha256": "64c39abeaed49ee5bd3a840064e9cfddbf9936277fa08c6eee3b676061c1e214",
+      "reader_length": 28700,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 28,
+        "end": 1532,
+        "detected_from": 42,
+        "verse": 52,
+        "letters": 51,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.23529411764705888,
+        "drop": 0.7647058823529411,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "fe6cbb71650aae0a43105643667d95ac72a75b93dce53ad490321ce7c570da99"
+      },
+      "headings": [
+        "Paul at Antioch in Pisidia."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "Paul at Antioch in Pisidia."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.14.1-7:5:1223529:15035",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/14.json",
+      "source_blob": "ef1dc0ed3014f7658da66d8395696ff5eab9523c",
+      "source_record_sha256": "22ede87caf202ebab615d1c3935a016ad46bb6fcfa54723115b4b7576e51d85a",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "656531c447f243d539c129a81928ce62c808f927",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "235f9e4677178071cb0877ad1e22dfaaa724d5d27e444370eb6ca9eed84f3f88",
+      "reader_length": 12600,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 863,
+        "detected_from": 1,
+        "verse": 7,
+        "letters": 29,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.31034482758620685,
+        "drop": 0.6896551724137931,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "87465fb8e6341bb5f949a7beb420b2fe6e9271f2046af71a1b545387e3ccf819"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:ACT.14.8-18:5:1238564:30281",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/14.json",
+      "source_blob": "ef1dc0ed3014f7658da66d8395696ff5eab9523c",
+      "source_record_sha256": "4002ab87001d36d81f2f3413b44169fb14a31655af2c363132a62c4f60fa6af7",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "656531c447f243d539c129a81928ce62c808f927",
+      "indexed_from": 8,
+      "indexed_to": 18,
+      "reader_sha256": "6693d29c5bfe67f09f93d2605c622ddd1afef14f7be2591cf9b41f31981eba95",
+      "reader_length": 23805,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 60,
+        "end": 1487,
+        "detected_from": 8,
+        "verse": 18,
+        "letters": 83,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1807228915662651,
+        "drop": 0.8192771084337349,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ce3ea6dacf5fb944643606e14e6eac2d0de76cf86e9f99ef58063d2673834365"
+      },
+      "headings": [
+        "The Lame Man Healed at Lystra; Paul and Barnabas at Lystra."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 59,
+          "text": "The Lame Man Healed at Lystra; Paul and Barnabas at Lystra."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.14.19-28:5:1268845:23833",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/14.json",
+      "source_blob": "ef1dc0ed3014f7658da66d8395696ff5eab9523c",
+      "source_record_sha256": "d8a8367230a55f3108f7f4e00b5e8ef5b6f285527d7a01273b7a77508ba89bdb",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "656531c447f243d539c129a81928ce62c808f927",
+      "indexed_from": 19,
+      "indexed_to": 28,
+      "reader_sha256": "6fcb08ed5a2eb8d3068ccb2764b2baecec148d5b6299cbb87695112062d7faf4",
+      "reader_length": 19594,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 95,
+        "end": 1350,
+        "detected_from": 19,
+        "verse": 28,
+        "letters": 41,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19512195121951215,
+        "drop": 0.8048780487804879,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "069622d3c8188b8b0697c2f5a1f8c6db140f5d241cb5e7fb1eca892a495d26c0"
+      },
+      "headings": [
+        "Paul Stoned at Lystra; The Disciples Exhorted and Encouraged; Paul and Barnabas Ordain Elders."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 94,
+          "text": "Paul Stoned at Lystra; The Disciples Exhorted and Encouraged; Paul and Barnabas Ordain Elders."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.15.1-5:5:1295575:16673",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/15.json",
+      "source_blob": "5ec59041cd8e1f6fad4a95f36dd7dc54585febb1",
+      "source_record_sha256": "d6aaedf89f766c927563c9bbd3165ff1d74a6681a43acbf16750ebb21f9a87c6",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "b9d660ba2900c1f687b5473259c15f8808010e77",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "aae3a688c0ae3a13600e639c612ed160e06c46539bc3a645971f74fe513915c8",
+      "reader_length": 14663,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 888,
+        "detected_from": 1,
+        "verse": 5,
+        "letters": 130,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17692307692307696,
+        "drop": 0.823076923076923,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2cd886fb55b11b8c96ca74bbc8b9c3867ba2d72cab0583eee6cbf7cc50aaa502"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:ACT.15.6-21:5:1312248:34991",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/15.json",
+      "source_blob": "5ec59041cd8e1f6fad4a95f36dd7dc54585febb1",
+      "source_record_sha256": "ab9f82fdc48f835d4195216981b8a0d8d30d191840af673fb784d1d54a1206df",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "b9d660ba2900c1f687b5473259c15f8808010e77",
+      "indexed_from": 6,
+      "indexed_to": 21,
+      "reader_sha256": "b8ee535d6651aba66c4853741b3b92f9f198dc0de000aafe8f749c4a8dd939d4",
+      "reader_length": 28393,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 26,
+        "end": 1929,
+        "detected_from": 6,
+        "verse": 21,
+        "letters": 88,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15909090909090906,
+        "drop": 0.8409090909090909,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "61fff61a25d66e76141db4e9b65624d6f8afabc843759033f7cd560a02eb0340"
+      },
+      "headings": [
+        "The Council at Jerusalem."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 25,
+          "text": "The Council at Jerusalem."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.15.22-35:5:1347239:27047",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/15.json",
+      "source_blob": "5ec59041cd8e1f6fad4a95f36dd7dc54585febb1",
+      "source_record_sha256": "164a9be8d8e6b3e35e92821b732c724e824b2702e1746ea9b4a48ffbfa19ca9b",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "b9d660ba2900c1f687b5473259c15f8808010e77",
+      "indexed_from": 22,
+      "indexed_to": 35,
+      "reader_sha256": "89dea3fddf24ba60a3529a28417cb0582c5be088f08493aa729f729c2fdd767f",
+      "reader_length": 22606,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 69,
+        "end": 1856,
+        "detected_from": 22,
+        "verse": 35,
+        "letters": 91,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17582417582417587,
+        "drop": 0.8241758241758241,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2bd990112e9991d45447a6a7dc8d96175797fa76dfc31001b6a010563766e736"
+      },
+      "headings": [
+        "Decision of the Council at Jerusalem; The Publication of the Decree."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 68,
+          "text": "Decision of the Council at Jerusalem; The Publication of the Decree."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.15.36-41:5:1374286:16882",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/15.json",
+      "source_blob": "5ec59041cd8e1f6fad4a95f36dd7dc54585febb1",
+      "source_record_sha256": "198edbb530c463f0b0fd6eaead3cc119231eb5712d9c55f5dba422b4a5204f74",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "b9d660ba2900c1f687b5473259c15f8808010e77",
+      "indexed_from": 36,
+      "indexed_to": 41,
+      "reader_sha256": "603e8f01a56ed2dfb3f0634747ee038fd93f7be165fe63d85ce505befc1350e0",
+      "reader_length": 14482,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 719,
+        "detected_from": 36,
+        "verse": 41,
+        "letters": 52,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21153846153846156,
+        "drop": 0.7884615384615384,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a28d1efbd8be7d1d66e8eddc026e03edc0ae817a43160702eb409acdc5192bf4"
+      },
+      "headings": [
+        "Disagreement between Paul and Barnabas."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 39,
+          "text": "Disagreement between Paul and Barnabas."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.16.1-5:5:1392967:10120",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/16.json",
+      "source_blob": "1287eb190386cc88530f1ed5211d02118cb95b46",
+      "source_record_sha256": "b570cd73bbd256812a116cca09986a7b767ce0be6cb55294bf6ceb5575c8b77f",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "81bfea9829ae2d762656218edd0e6c74bdd8c48a",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "d1bc1e1720e7702e80afd6e7961a9ca2e96b3aed5958d6592fd624bc2db902da",
+      "reader_length": 8759,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 673,
+        "detected_from": 1,
+        "verse": 5,
+        "letters": 66,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19696969696969702,
+        "drop": 0.803030303030303,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "289fbb9583d0fb4ae446c6f607aa7933104021b688400ca304f7e437342de850"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:ACT.16.6-15:5:1403087:29907",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/16.json",
+      "source_blob": "1287eb190386cc88530f1ed5211d02118cb95b46",
+      "source_record_sha256": "f471065cfb4ff8e078fcd8fb777e8e001d4016c8bca03c30d192d40c1e586a43",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "81bfea9829ae2d762656218edd0e6c74bdd8c48a",
+      "indexed_from": 6,
+      "indexed_to": 15,
+      "reader_sha256": "fc1f166723e82ca2c2266f68a150d44b256b31ad43926efb22133e5fd3b7522e",
+      "reader_length": 25537,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 54,
+        "end": 1454,
+        "detected_from": 6,
+        "verse": 15,
+        "letters": 139,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17985611510791366,
+        "drop": 0.8201438848920863,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "65a0633b34cbf69d1a7297d6442938c9ed6791b873caa01bcc43fbd915d5d769"
+      },
+      "headings": [
+        "Paul Invited into Macedonia; The Conversion of Lydia."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 53,
+          "text": "Paul Invited into Macedonia; The Conversion of Lydia."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.16.16-24:5:1432994:19811",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/16.json",
+      "source_blob": "1287eb190386cc88530f1ed5211d02118cb95b46",
+      "source_record_sha256": "109a1faf33839f04c465ec2470657472fe56694da6f34c4ecadda6e46a7fe6a5",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "81bfea9829ae2d762656218edd0e6c74bdd8c48a",
+      "indexed_from": 16,
+      "indexed_to": 24,
+      "reader_sha256": "982ca49844990637a5d559e89e230b502dbc1fb05bbf10f8dc8724ae7e2d3bef",
+      "reader_length": 16457,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 58,
+        "end": 1247,
+        "detected_from": 16,
+        "verse": 24,
+        "letters": 87,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14942528735632188,
+        "drop": 0.8505747126436781,
+        "prefix": 0.9907407407407407,
+        "reconstruction_ok": true,
+        "slice_sha256": "1a20500e3227d93c4d56c3679a7e6f944baac86811b14edd38e5c70de94bfedb"
+      },
+      "headings": [
+        "The Expulsion of an Evil Spirit; Persecution of Philippi."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 57,
+          "text": "The Expulsion of an Evil Spirit; Persecution of Philippi."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.16.25-34:5:1452805:30582",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/16.json",
+      "source_blob": "1287eb190386cc88530f1ed5211d02118cb95b46",
+      "source_record_sha256": "dbbd63d206b400ff6d38046ef661407351e0656b21cc5fc3f76c79f555949cd5",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "81bfea9829ae2d762656218edd0e6c74bdd8c48a",
+      "indexed_from": 25,
+      "indexed_to": 34,
+      "reader_sha256": "8ede08fd5801adeee0097f8076b02d355b574f11d7c0c8c9ce6925742ac0a620",
+      "reader_length": 26014,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 63,
+        "end": 1206,
+        "detected_from": 25,
+        "verse": 34,
+        "letters": 94,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14893617021276595,
+        "drop": 0.851063829787234,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f5a66fe7cd0b492bda823ff3ebd4f1d9a9c4c1564462f50fe7ad9bd06d3bd51a"
+      },
+      "headings": [
+        "Paul and Silas in Prison; Conversion of the Philippian Jailer."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 62,
+          "text": "Paul and Silas in Prison; Conversion of the Philippian Jailer."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.16.35-40:5:1483387:14385",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/16.json",
+      "source_blob": "1287eb190386cc88530f1ed5211d02118cb95b46",
+      "source_record_sha256": "52e8f7ef03c8b7055870ad742d83a8bbb0dcd3418c638ae2db2be26209c14bc4",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "81bfea9829ae2d762656218edd0e6c74bdd8c48a",
+      "indexed_from": 35,
+      "indexed_to": 40,
+      "reader_sha256": "4024ecd681e1d3644908ea6daf993cc4750a6f55ec3d08f65cf766d10cac9185",
+      "reader_length": 11785,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 25,
+        "end": 822,
+        "detected_from": 35,
+        "verse": 40,
+        "letters": 111,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21621621621621623,
+        "drop": 0.7837837837837838,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e824891007206ea8bd4b1fc6434e1ec267d30ecc0a84f45cc88bf24241ca0874"
+      },
+      "headings": [
+        "Paul and Silas Released."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 24,
+          "text": "Paul and Silas Released."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.17.1-9:5:1499204:23539",
+      "chapter": 17,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/17.json",
+      "source_blob": "372ee79ef54c6369d68ad2df47a02a54c677a163",
+      "source_record_sha256": "5834872cd402cb6a80785e133ed81d21f6a02608a282f6731e02d4324fc306cc",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "f2de181a57c96c1f5868fcdea77c39376796c959",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "54a4459c30a39293c3d0b60fa291cccfab526924e373d45a871844f4e72af13e",
+      "reader_length": 20618,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1241,
+        "detected_from": 1,
+        "verse": 9,
+        "letters": 60,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18333333333333335,
+        "drop": 0.8166666666666667,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "60923ab52db3c61c1351f138c239454d53326116d2c348d113dca96198980bde"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:ACT.17.10-15:5:1522743:15029",
+      "chapter": 17,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/17.json",
+      "source_blob": "372ee79ef54c6369d68ad2df47a02a54c677a163",
+      "source_record_sha256": "836cea79ece65eccb4986693ba13c6c2a36e1d8a3b8df79354bd2a3e4333731f",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "f2de181a57c96c1f5868fcdea77c39376796c959",
+      "indexed_from": 10,
+      "indexed_to": 15,
+      "reader_sha256": "824a27f0ab407508ddeca3f720e2bd38dea5d90eb6588e476b112042048a34d0",
+      "reader_length": 12768,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 44,
+        "end": 896,
+        "detected_from": 10,
+        "verse": 15,
+        "letters": 127,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21259842519685035,
+        "drop": 0.7874015748031497,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "0b0e8eb727cfd3ac19c2dc941808dd30d65979f9354e6cd8f9349e781d9012c2"
+      },
+      "headings": [
+        "The Noble Bereans; Paul and Silas at Berea."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 43,
+          "text": "The Noble Bereans; Paul and Silas at Berea."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.17.16-21:5:1537772:16724",
+      "chapter": 17,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/17.json",
+      "source_blob": "372ee79ef54c6369d68ad2df47a02a54c677a163",
+      "source_record_sha256": "7e6cb7a79dc0ddf76daebba594d24d5900e68c629f7feefc97dc3863a74d80fa",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "f2de181a57c96c1f5868fcdea77c39376796c959",
+      "indexed_from": 16,
+      "indexed_to": 21,
+      "reader_sha256": "ca2b99d2a91eb23fd346a61eb268d8d8c881c24e0a4b99bccedd048272a79196",
+      "reader_length": 14220,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 16,
+        "end": 894,
+        "detected_from": 16,
+        "verse": 21,
+        "letters": 106,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.23584905660377353,
+        "drop": 0.7641509433962265,
+        "prefix": 0.9948717948717949,
+        "reconstruction_ok": true,
+        "slice_sha256": "757ab3554d20a4a544f07b8cabed6828a6e57e300ce1291ed0367a6a8a6513f1"
+      },
+      "headings": [
+        "Paul at Athens."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 15,
+          "text": "Paul at Athens."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.17.22-31:5:1554496:39144",
+      "chapter": 17,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/17.json",
+      "source_blob": "372ee79ef54c6369d68ad2df47a02a54c677a163",
+      "source_record_sha256": "58b9eadccbea2db2bbb0f55d3a076a035e211b09d49c5bf4a4f5fbc41772fa5c",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "f2de181a57c96c1f5868fcdea77c39376796c959",
+      "indexed_from": 22,
+      "indexed_to": 31,
+      "reader_sha256": "e1a46f35a1df8a78d1601a366b3c92f74cc0ee5c72aa5a8026fdf3f5bf87f0d8",
+      "reader_length": 31835,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 16,
+        "end": 1494,
+        "detected_from": 22,
+        "verse": 31,
+        "letters": 166,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2168674698795181,
+        "drop": 0.7831325301204819,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c908624c42885a0fd3d1027052d1ac0eb84fbcdf65f015c589925a9e9884a465"
+      },
+      "headings": [
+        "Paul at Athens."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 15,
+          "text": "Paul at Athens."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.17.32-34:5:1593640:5558",
+      "chapter": 17,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/17.json",
+      "source_blob": "372ee79ef54c6369d68ad2df47a02a54c677a163",
+      "source_record_sha256": "bf7340192effaed2fd98635d19181c6583edc3954c5834cb1159241492cc8082",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "f2de181a57c96c1f5868fcdea77c39376796c959",
+      "indexed_from": 32,
+      "indexed_to": 34,
+      "reader_sha256": "cf70464d31536f2e46194d3bc68f550d3122d09f34d0fa1512b7d6a19d50f7bb",
+      "reader_length": 4575,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 16,
+        "end": 327,
+        "detected_from": 32,
+        "verse": 34,
+        "letters": 116,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18103448275862066,
+        "drop": 0.8189655172413793,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "33c1fd7210489c9a107ad81483d71ff1c502ae34fc5b42f5e88f85b67ef7b6bd"
+      },
+      "headings": [
+        "Paul at Athens."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 15,
+          "text": "Paul at Athens."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.18.1-6:5:1600561:14939",
+      "chapter": 18,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/18.json",
+      "source_blob": "a6df900f934cc4818a7eeb9ee048af7a3b7a8286",
+      "source_record_sha256": "d99b110c794b4b9772ee14148414faf2ed9d27ec610dc210da7b5b2f11912e87",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "6c3979159f953c91fff28cbe93876cfbfab119e4",
+      "indexed_from": 1,
+      "indexed_to": 6,
+      "reader_sha256": "499b3be251dab71f48534f9a3f64d6cac65afe98f4e976a10a96e4f7c5e65c3e",
+      "reader_length": 11933,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 794,
+        "detected_from": 1,
+        "verse": 6,
+        "letters": 144,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19444444444444442,
+        "drop": 0.8055555555555556,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7eedea2fc2f8be33e04aa13a881d3a4dd99801f6ed701d54068f953a85762d74"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:ACT.18.7-11:5:1615500:12100",
+      "chapter": 18,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/18.json",
+      "source_blob": "a6df900f934cc4818a7eeb9ee048af7a3b7a8286",
+      "source_record_sha256": "519ea535f4c389ef146e588312a92ca009973e674c37ed7f64f8fabe9ae0b8ab",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "6c3979159f953c91fff28cbe93876cfbfab119e4",
+      "indexed_from": 7,
+      "indexed_to": 11,
+      "reader_sha256": "181f5abd7456a818e92b5cca6bb923d9d1f8dfb1043818b87618251f2b0a26c3",
+      "reader_length": 10022,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 21,
+        "end": 618,
+        "detected_from": 7,
+        "verse": 11,
+        "letters": 65,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18461538461538463,
+        "drop": 0.8153846153846154,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7f35f5b50ca7a8fac9082e5775206b1fbdb78e8afd1d9c906f054b8f6cb32850"
+      },
+      "headings": [
+        "Paul Visits Corinth."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 20,
+          "text": "Paul Visits Corinth."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.18.12-17:5:1627600:11496",
+      "chapter": 18,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/18.json",
+      "source_blob": "a6df900f934cc4818a7eeb9ee048af7a3b7a8286",
+      "source_record_sha256": "14f66f18cd7498d5ca811f4cbba1c3d41b8bec8ac904890ce52cc9e35d8a4cc1",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "6c3979159f953c91fff28cbe93876cfbfab119e4",
+      "indexed_from": 12,
+      "indexed_to": 17,
+      "reader_sha256": "a09e93798263f3d8e4a11e13971cd3e0abafcb2a8a369ea124ca5f804a26c893",
+      "reader_length": 9474,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 21,
+        "end": 733,
+        "detected_from": 12,
+        "verse": 17,
+        "letters": 121,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20661157024793386,
+        "drop": 0.7933884297520661,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "68efc4ccb9ac881a1c26f23b3b77e9a25699baf364368475cd09942132764e97"
+      },
+      "headings": [
+        "Paul Visits Corinth."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 20,
+          "text": "Paul Visits Corinth."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.18.18-23:5:1639096:13603",
+      "chapter": 18,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/18.json",
+      "source_blob": "a6df900f934cc4818a7eeb9ee048af7a3b7a8286",
+      "source_record_sha256": "e58db8bda3db1460ef76778b917429baa6f4d0ca41c4e5fa4c52d58f081ed504",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "6c3979159f953c91fff28cbe93876cfbfab119e4",
+      "indexed_from": 18,
+      "indexed_to": 23,
+      "reader_sha256": "b90d273c337a316f8fd70751392f9c9e681f5481b8bfd9571d6b27ac226d0699",
+      "reader_length": 11331,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 871,
+        "detected_from": 18,
+        "verse": 23,
+        "letters": 119,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2100840336134454,
+        "drop": 0.7899159663865546,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "d3438a43ca49ca5a896cda45f34fc67be2d6222759897f2f371a72a3d59e5925"
+      },
+      "headings": [
+        "Paul's Visit to Ephesus and Jerusalem."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 38,
+          "text": "Paul's Visit to Ephesus and Jerusalem."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.18.24-28:5:1652699:19300",
+      "chapter": 18,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/18.json",
+      "source_blob": "a6df900f934cc4818a7eeb9ee048af7a3b7a8286",
+      "source_record_sha256": "9d74d3e94efe1507f0beb6f422853b253ddc536d023bbfc73efebf9b12dfd81f",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "6c3979159f953c91fff28cbe93876cfbfab119e4",
+      "indexed_from": 24,
+      "indexed_to": 28,
+      "reader_sha256": "806b54e307e46fdb6b340bc4321953a594d518a722f6a1d3a616b9d19661143c",
+      "reader_length": 16310,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 26,
+        "end": 780,
+        "detected_from": 24,
+        "verse": 28,
+        "letters": 85,
+        "full_verse": true,
+        "score": 0.9764705882352941,
+        "after": 0.14117647058823535,
+        "drop": 0.8352941176470587,
+        "prefix": 0.9764705882352941,
+        "reconstruction_ok": true,
+        "slice_sha256": "cd89b07388d895d75af1dc3499267c6757f1956883f66526bcd0329d91c52da6"
+      },
+      "headings": [
+        "The Character of Apollos."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 25,
+          "text": "The Character of Apollos."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.19.1-7:5:1673995:14610",
+      "chapter": 19,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/19.json",
+      "source_blob": "9d6285c03daa85fa8dd97d2e519c10e2b3d39f72",
+      "source_record_sha256": "c30167c1f011c4f12546ee41fe82d7e18afc3910294d5fabb421d7171c953130",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "ae2944616c2d8955b347383067ff68790fb19039",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "f41f2ab33814cab8cc922a1601649eb01588890fac123e89e1d434114ff80645",
+      "reader_length": 12360,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 816,
+        "detected_from": 1,
+        "verse": 7,
+        "letters": 27,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.03703703703703709,
+        "drop": 0.9629629629629629,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "41b69b948f918fbcadad3b3c28200b77ea436679580ae23cb7ff792f56e9778a"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:ACT.19.8-12:5:1688605:16192",
+      "chapter": 19,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/19.json",
+      "source_blob": "9d6285c03daa85fa8dd97d2e519c10e2b3d39f72",
+      "source_record_sha256": "98e9afc31ab352a4c4a9da2bc1ef4afa707235b86be9e1910377761e34b593d8",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "ae2944616c2d8955b347383067ff68790fb19039",
+      "indexed_from": 8,
+      "indexed_to": 12,
+      "reader_sha256": "844964139e7e7b063e8824d805e24ca99cc11e9c0a13dc6c231fa3184f6db08b",
+      "reader_length": 13264,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 17,
+        "end": 718,
+        "detected_from": 8,
+        "verse": 12,
+        "letters": 120,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17500000000000004,
+        "drop": 0.825,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "27b3768f6dac10c60cd22f87c3967659ec84c833e6f431691b8a64cdedb18eb4"
+      },
+      "headings": [
+        "Paul at Ephesus."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 16,
+          "text": "Paul at Ephesus."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.19.13-20:5:1704797:16574",
+      "chapter": 19,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/19.json",
+      "source_blob": "9d6285c03daa85fa8dd97d2e519c10e2b3d39f72",
+      "source_record_sha256": "a7cd2e19a5bff8115c1e6f7db4121440ef87f7be7f4fe5ae6857f8b2e5f98283",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "ae2944616c2d8955b347383067ff68790fb19039",
+      "indexed_from": 13,
+      "indexed_to": 20,
+      "reader_sha256": "f80b5bc63dbb397b08c7f69fe7c6fece13d7296684335063f350a36c499429bc",
+      "reader_length": 14026,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 31,
+        "end": 1015,
+        "detected_from": 13,
+        "verse": 20,
+        "letters": 38,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.10526315789473684,
+        "drop": 0.8947368421052632,
+        "prefix": 0.9814814814814815,
+        "reconstruction_ok": true,
+        "slice_sha256": "cb02c6007065c46209fc8f08de59c56b81e48e16262a51c745de9fdcae5ca647"
+      },
+      "headings": [
+        "The Disgrace of the Exorcists."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "The Disgrace of the Exorcists."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.19.21-41:5:1721371:36719",
+      "chapter": 19,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/19.json",
+      "source_blob": "9d6285c03daa85fa8dd97d2e519c10e2b3d39f72",
+      "source_record_sha256": "24398294544d8949232f4afad4d479497e367ac85958aa992282a1df0bb1813e",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "ae2944616c2d8955b347383067ff68790fb19039",
+      "indexed_from": 21,
+      "indexed_to": 41,
+      "reader_sha256": "c0cc0fc165deecfc47ba971701436117346a74b3b408dab543f42acae50e6f96",
+      "reader_length": 30548,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 23,
+        "end": 3002,
+        "detected_from": 21,
+        "verse": 41,
+        "letters": 44,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.13636363636363635,
+        "drop": 0.8636363636363636,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "1cbd5433f4b2991366616c70a5624094939c2efd9f46062772e369c8c6148572"
+      },
+      "headings": [
+        "The Tumult at Ephesus."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 22,
+          "text": "The Tumult at Ephesus."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.20.1-6:5:1759332:10271",
+      "chapter": 20,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/20.json",
+      "source_blob": "8915076e1f8ce9f979d5c945203f606782fde67e",
+      "source_record_sha256": "2a20dde7087c81ace5a69df6ef979f5999be9af22cafc4b4a7492fcc817c1935",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "8c7400cd321d7b62d0d9eb697a1280aa3448b2e7",
+      "indexed_from": 1,
+      "indexed_to": 6,
+      "reader_sha256": "3a2465b2df4f7a110c50f8b1b254757c80ecaea5e8112ee01a53f97902edc114",
+      "reader_length": 8035,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 740,
+        "detected_from": 1,
+        "verse": 6,
+        "letters": 109,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17431192660550454,
+        "drop": 0.8256880733944955,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "9a950ff8040c4488f768089a53d137e9d013d407f104ea6b87d12d14ad2754eb"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:ACT.20.7-12:5:1769603:14279",
+      "chapter": 20,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/20.json",
+      "source_blob": "8915076e1f8ce9f979d5c945203f606782fde67e",
+      "source_record_sha256": "209fbfc116b2159e11169bd9ea54f76638f22b1eb04e9c48d9164ebb7e8e34b1",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "8c7400cd321d7b62d0d9eb697a1280aa3448b2e7",
+      "indexed_from": 7,
+      "indexed_to": 12,
+      "reader_sha256": "2e087da059ce73fe64e9b92fbb7abd4eca24c5b388118e89fbe2ea079f0daf67",
+      "reader_length": 12073,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 50,
+        "end": 855,
+        "detected_from": 7,
+        "verse": 12,
+        "letters": 56,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1607142857142857,
+        "drop": 0.8392857142857143,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "87dffcaaad62412303f4748684b221195d8c74a1c4c1edf57009b966fcdb5165"
+      },
+      "headings": [
+        "Paul Preaches at Troas; The Recovery of Eutychus."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 49,
+          "text": "Paul Preaches at Troas; The Recovery of Eutychus."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.20.13-16:5:1783882:5890",
+      "chapter": 20,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/20.json",
+      "source_blob": "8915076e1f8ce9f979d5c945203f606782fde67e",
+      "source_record_sha256": "fb9e46dbc7b9caddd1d30ebd100f9c7a6d4f0e498ad84390f6e620eb3189423e",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "8c7400cd321d7b62d0d9eb697a1280aa3448b2e7",
+      "indexed_from": 13,
+      "indexed_to": 16,
+      "reader_sha256": "214398d2682c1173f36ef74e932da6d9b5774c7dee367b29e21486aa47cc1559",
+      "reader_length": 4750,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 18,
+        "end": 580,
+        "detected_from": 13,
+        "verse": 16,
+        "letters": 135,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22962962962962963,
+        "drop": 0.7703703703703704,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ebeeb3662c22392fa759398654610252594ce0e0bce46d69b7fa1da71c2a7b14"
+      },
+      "headings": [
+        "Paul on a Voyage."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 17,
+          "text": "Paul on a Voyage."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.20.17-35:5:1789772:59636",
+      "chapter": 20,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/20.json",
+      "source_blob": "8915076e1f8ce9f979d5c945203f606782fde67e",
+      "source_record_sha256": "f01f2c638384c09642581e4b96fb63d9b7f94c35bcc55b07ad1adb0867c35d74",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "8c7400cd321d7b62d0d9eb697a1280aa3448b2e7",
+      "indexed_from": 17,
+      "indexed_to": 35,
+      "reader_sha256": "494fbb8830c9390d90fc8da48dccf5fb61dc926fd56b34e26f5919395c9b4ba7",
+      "reader_length": 51206,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 41,
+        "end": 2433,
+        "detected_from": 17,
+        "verse": 35,
+        "letters": 142,
+        "full_verse": true,
+        "score": 0.9929577464788732,
+        "after": 0.19718309859154926,
+        "drop": 0.795774647887324,
+        "prefix": 0.9811320754716981,
+        "reconstruction_ok": true,
+        "slice_sha256": "86031d195cc0f594745188b8340db72ab9b89210a9999848ca8488c1ba299210"
+      },
+      "headings": [
+        "Paul's Address to the Elders of Ephesus."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 40,
+          "text": "Paul's Address to the Elders of Ephesus."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.20.36-38:5:1849408:8592",
+      "chapter": 20,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/20.json",
+      "source_blob": "8915076e1f8ce9f979d5c945203f606782fde67e",
+      "source_record_sha256": "50ff7359b386b38ba453ef9013ebd83c0752fc4e95a9c17166bb0ec188b9f110",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "8c7400cd321d7b62d0d9eb697a1280aa3448b2e7",
+      "indexed_from": 36,
+      "indexed_to": 38,
+      "reader_sha256": "5b66c705fed1f789e8662a4a7417bb2429d498c28313d5a055a1845c9496972d",
+      "reader_length": 7343,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 43,
+        "end": 320,
+        "detected_from": 36,
+        "verse": 38,
+        "letters": 103,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1456310679611651,
+        "drop": 0.8543689320388349,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7d68e40d777d89d79ce3f70bd0df4b236c598d85013dae9fbd6e07356f7ff709"
+      },
+      "headings": [
+        "Paul Takes Leave of the Elders of Ephesus."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 42,
+          "text": "Paul Takes Leave of the Elders of Ephesus."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.21.1-7:5:1860577:12253",
+      "chapter": 21,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/21.json",
+      "source_blob": "de85e87f44250b7c50d7f08f3c40163d92696384",
+      "source_record_sha256": "98ff0ff7a88e908d2dd19a2835914d7b116a76823591f9ec4b0c2d059d975596",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "dfcff806efb365b71529dceeaa3785e942061b3d",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "70b74a2f3b962c79b45cf4491f145036da5195abc40977969f4d9a10a6643c92",
+      "reader_length": 9705,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 978,
+        "detected_from": 1,
+        "verse": 7,
+        "letters": 97,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18556701030927836,
+        "drop": 0.8144329896907216,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "36b0c0dd28f0250d008c1248a4727ff45a73d0147a9a2170a21f30ff0dfa7267"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:ACT.21.8-14:5:1872830:17675",
+      "chapter": 21,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/21.json",
+      "source_blob": "de85e87f44250b7c50d7f08f3c40163d92696384",
+      "source_record_sha256": "bdb17efc0df0fe9bdb0570c2ce71d5de2a0a7f757b6c2061048294f36e7acfb4",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "dfcff806efb365b71529dceeaa3785e942061b3d",
+      "indexed_from": 8,
+      "indexed_to": 14,
+      "reader_sha256": "e4831175851199792cd6267a747188acdd13239b89908f66de8465a24535897e",
+      "reader_length": 14558,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 79,
+        "end": 1045,
+        "detected_from": 8,
+        "verse": 14,
+        "letters": 64,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1875,
+        "drop": 0.8125,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "955be283d326e108e187eacec0331a9ef59bd9d05490705c2b30d05a6eeccb9d"
+      },
+      "headings": [
+        "The Prophecy of Agabus; Paul's Adherence to His Resolution to Visit Jerusalem."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 78,
+          "text": "The Prophecy of Agabus; Paul's Adherence to His Resolution to Visit Jerusalem."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.21.15-26:5:1890505:26540",
+      "chapter": 21,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/21.json",
+      "source_blob": "de85e87f44250b7c50d7f08f3c40163d92696384",
+      "source_record_sha256": "d98c9ee85ecff19eee15f97440762a0a762e520d2d52ff53518df394e7b3464a",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "dfcff806efb365b71529dceeaa3785e942061b3d",
+      "indexed_from": 15,
+      "indexed_to": 26,
+      "reader_sha256": "ade2910b3041a304d12a86bbeb5eb9bb6b46f6d7d76f6abda237c799035d0a2d",
+      "reader_length": 22974,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 64,
+        "end": 1866,
+        "detected_from": 15,
+        "verse": 26,
+        "letters": 175,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20571428571428574,
+        "drop": 0.7942857142857143,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "d27cb551be53e2f1764d50348afd723ff644f7fe30dfb06129b6db9251c88ec9"
+      },
+      "headings": [
+        "Paul's Visit to Jerusalem; Paul's Conformity to the Jewish Law."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 63,
+          "text": "Paul's Visit to Jerusalem; Paul's Conformity to the Jewish Law."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.21.27-40:5:1917045:28793",
+      "chapter": 21,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/21.json",
+      "source_blob": "de85e87f44250b7c50d7f08f3c40163d92696384",
+      "source_record_sha256": "c64ba6eda50b9d5d267d4367fed545d27e16f081e20f2ee07f910bcd0b8ba083",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "dfcff806efb365b71529dceeaa3785e942061b3d",
+      "indexed_from": 27,
+      "indexed_to": 40,
+      "reader_sha256": "f23d64e8a94821029cb039ff4b0ab47e7e2be4f93417ac07e6e551f5f8e631c2",
+      "reader_length": 24342,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 52,
+        "end": 2129,
+        "detected_from": 27,
+        "verse": 40,
+        "letters": 152,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1907894736842105,
+        "drop": 0.8092105263157895,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a48c05adb156d48151c200f8cd7397fb3ea288416aa72610ce4d0c950497dd78"
+      },
+      "headings": [
+        "Paul Seized in the Temple; The Tumult at Jerusalem."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 51,
+          "text": "Paul Seized in the Temple; The Tumult at Jerusalem."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.22.1-2:5:1948210:4910",
+      "chapter": 22,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/22.json",
+      "source_blob": "5a1abb5a3f76b7dbf68e34a1f0fa15c552e0c466",
+      "source_record_sha256": "ab54b7633b35140d6fa0d8c0dbbcafd7fe364599a2f131a2717f50db2c11f741",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "aa21b1250283ba45b887a7c4bf9149ca980ec9e7",
+      "indexed_from": 1,
+      "indexed_to": 2,
+      "reader_sha256": "ae376a4d857e4085f4a74b8ebb4a31f41dd4de3725bc0bd1198a616d279f97de",
+      "reader_length": 3869,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 186,
+        "detected_from": 1,
+        "verse": 2,
+        "letters": 82,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1707317073170732,
+        "drop": 0.8292682926829268,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "df83b960cee15bb07a0adbace4eae8db8f8ae022d30aa781994356851979002b"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:ACT.22.3-21:5:1953120:36444",
+      "chapter": 22,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/22.json",
+      "source_blob": "5a1abb5a3f76b7dbf68e34a1f0fa15c552e0c466",
+      "source_record_sha256": "9e8ef78a241f57a42dd659ebe782e5b512aa87c3596988d29991bba4177dc4dc",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "aa21b1250283ba45b887a7c4bf9149ca980ec9e7",
+      "indexed_from": 3,
+      "indexed_to": 21,
+      "reader_sha256": "4d5b4cc9a6c843559ce4bb2d55e8a83f3692519246d36bfeb901cb3b7d2cb23c",
+      "reader_length": 31230,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 22,
+        "end": 2565,
+        "detected_from": 3,
+        "verse": 21,
+        "letters": 60,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16666666666666663,
+        "drop": 0.8333333333333334,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2bf387aa96879746d5d7d5b1d60389223d8ed699932934593934cc43d4734e70"
+      },
+      "headings": [
+        "Paul's First Defence."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 21,
+          "text": "Paul's First Defence."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.22.22-30:5:1989564:18113",
+      "chapter": 22,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/22.json",
+      "source_blob": "5a1abb5a3f76b7dbf68e34a1f0fa15c552e0c466",
+      "source_record_sha256": "674d3e69be3a05df436bccfd8e3d755b0aaa2218f705960cfabd0902dd6f0afe",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "aa21b1250283ba45b887a7c4bf9149ca980ec9e7",
+      "indexed_from": 22,
+      "indexed_to": 30,
+      "reader_sha256": "0d94658e79fab804ccc868e0463e65bcb609a617e7ef02f069220bc6660c6961",
+      "reader_length": 15363,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 22,
+        "end": 1354,
+        "detected_from": 22,
+        "verse": 30,
+        "letters": 189,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1428571428571429,
+        "drop": 0.8571428571428571,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a25da294b6b07e12dac5eaa5bc4bba950bebef9f008872704b6e07738f3b0e7a"
+      },
+      "headings": [
+        "Paul's First Defence."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 21,
+          "text": "Paul's First Defence."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.23.1-5:5:2009719:17037",
+      "chapter": 23,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/23.json",
+      "source_blob": "3a57bee28a9b853cc09d78bb91ce4ef4384613a1",
+      "source_record_sha256": "9a176abf59d91a6274c8bb16a5702251cbfa9f7fb68223c8de6f912bb2f99462",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "f131806f1f522159f63cc9263acc786065449f48",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "4a23a99163b01f040e8a543c7220518c9aba365ba9af01805b58a7cbcc0dc2d0",
+      "reader_length": 13726,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 592,
+        "detected_from": 1,
+        "verse": 5,
+        "letters": 106,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18867924528301883,
+        "drop": 0.8113207547169812,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "13c749615901f0460c90edf193d2654edc5412b1a07257af5f2d4b996e898b6a"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:ACT.23.6-11:5:2026756:20316",
+      "chapter": 23,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/23.json",
+      "source_blob": "3a57bee28a9b853cc09d78bb91ce4ef4384613a1",
+      "source_record_sha256": "a5e186a08e5bd448c795cf6c2e86a5ab1eb6a6723615cbca102fe639d2f0cac7",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "f131806f1f522159f63cc9263acc786065449f48",
+      "indexed_from": 6,
+      "indexed_to": 11,
+      "reader_sha256": "e27601a1df6c098a567cb2ffd35c6b426e68744bf9f3d45a1fc9d4fc6e8835fe",
+      "reader_length": 17578,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 23,
+        "end": 1119,
+        "detected_from": 6,
+        "verse": 11,
+        "letters": 129,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20155038759689925,
+        "drop": 0.7984496124031008,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "8d129cf651022d3452f080f4a35ceb4b75cf05a39441404cefe29b37b700ce32"
+      },
+      "headings": [
+        "Paul's Second Defence."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 22,
+          "text": "Paul's Second Defence."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.23.12-35:5:2047072:34994",
+      "chapter": 23,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/23.json",
+      "source_blob": "3a57bee28a9b853cc09d78bb91ce4ef4384613a1",
+      "source_record_sha256": "d7c70e825919471e78cb4f28c2b31d5d758324c21341cf666f896bebdd8a12d1",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "f131806f1f522159f63cc9263acc786065449f48",
+      "indexed_from": 12,
+      "indexed_to": 35,
+      "reader_sha256": "51cadbbfd0769a27a12e438a2194ea0a35548578fbbd1b5dfda8724d4e7033e1",
+      "reader_length": 29003,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 47,
+        "end": 3361,
+        "detected_from": 12,
+        "verse": 35,
+        "letters": 92,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18478260869565222,
+        "drop": 0.8152173913043478,
+        "prefix": 0.9902912621359223,
+        "reconstruction_ok": true,
+        "slice_sha256": "2fdea3a245369163a189a60f027235d190f11333738a303a1ccd8e675c9f7cfc"
+      },
+      "headings": [
+        "A Conspiracy against Paul; Paul Sent to Felix."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 46,
+          "text": "A Conspiracy against Paul; Paul Sent to Felix."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.24.1-9:5:2084421:23562",
+      "chapter": 24,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/24.json",
+      "source_blob": "f1b651b87c4e25b956a4ed7ee3101b04fd5fddff",
+      "source_record_sha256": "129dcf6f73401d1d50994fa424be055e2ce0a3fadf9b42fcc5c4a9f4bd2742b6",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "2420ea58582c6ee97a1d0b194e2042b3dc063995",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "126961befb85b43e2129bc02f1d0bd64b181b3e3c131358fb68467b46bf35574",
+      "reader_length": 20108,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1130,
+        "detected_from": 1,
+        "verse": 9,
+        "letters": 49,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18367346938775508,
+        "drop": 0.8163265306122449,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "59a843a8d79302e4ac9445fa35a293ccc0dd00701ad69a623b3c213d92e20c00"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:ACT.24.10-21:5:2107983:27364",
+      "chapter": 24,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/24.json",
+      "source_blob": "f1b651b87c4e25b956a4ed7ee3101b04fd5fddff",
+      "source_record_sha256": "cff46b1f2453e4da9da12f456d987fab44474f6d82b13402b09c09a91f460cf4",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "2420ea58582c6ee97a1d0b194e2042b3dc063995",
+      "indexed_from": 10,
+      "indexed_to": 21,
+      "reader_sha256": "8aa3c1132ca8c1c48c42744062b6ad9434246122540c1727a0ddf404bcbad556",
+      "reader_length": 23422,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 22,
+        "end": 1514,
+        "detected_from": 10,
+        "verse": 21,
+        "letters": 115,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19130434782608696,
+        "drop": 0.808695652173913,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7e6967d9f389aee2c18445d987e698c0e956a7ead10bb327c36efbd749b01fe8"
+      },
+      "headings": [
+        "Paul's Third Defence."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 21,
+          "text": "Paul's Third Defence."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.24.22-27:5:2135347:23177",
+      "chapter": 24,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/24.json",
+      "source_blob": "f1b651b87c4e25b956a4ed7ee3101b04fd5fddff",
+      "source_record_sha256": "8a128027057818b91c31af5b459970d297d0732ddb3c71a7d9710b41ece7f6fd",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "2420ea58582c6ee97a1d0b194e2042b3dc063995",
+      "indexed_from": 22,
+      "indexed_to": 27,
+      "reader_sha256": "aab8328ca3128427589544699c0743107a5bcc4b5b509aeb4ad2f4e456540bc2",
+      "reader_length": 20233,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 67,
+        "end": 1034,
+        "detected_from": 22,
+        "verse": 27,
+        "letters": 96,
+        "full_verse": true,
+        "score": 0.9895833333333334,
+        "after": 0.22916666666666663,
+        "drop": 0.7604166666666667,
+        "prefix": 0.9895833333333334,
+        "reconstruction_ok": true,
+        "slice_sha256": "58389b5da47bfc9c87d52b0fd86cc37e20a65fe15f6e34fcf37f5b62de6181f8"
+      },
+      "headings": [
+        "Paul Converses with Felix; Felix Trembles; Paul's Trial Adjourned."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 66,
+          "text": "Paul Converses with Felix; Felix Trembles; Paul's Trial Adjourned."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.25.1-12:5:2160316:22003",
+      "chapter": 25,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/25.json",
+      "source_blob": "667d26b680834bca95db5b91ece0e4b357fc4fbc",
+      "source_record_sha256": "4c6abb029a222cbc1f26b4ad043ec9f4ab35daed42e7992f34ce1bca751d5f36",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "93f5eac7bbc0737602871d3d85f3f060e11d4a0f",
+      "indexed_from": 1,
+      "indexed_to": 12,
+      "reader_sha256": "413cec42374b07be9872a6fb87957a4589690e7fa814d412ca4e1bf45d77c30b",
+      "reader_length": 19005,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1651,
+        "detected_from": 1,
+        "verse": 12,
+        "letters": 95,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.13684210526315788,
+        "drop": 0.8631578947368421,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7ea4655fd426875de41fd3dac19c213aba14943f80655427e008ad2b7d4a9424"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:ACT.25.13-27:5:2182319:27273",
+      "chapter": 25,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/25.json",
+      "source_blob": "667d26b680834bca95db5b91ece0e4b357fc4fbc",
+      "source_record_sha256": "fdaa898511c10865afac232c10feabf400c259e7ffa9dd2b0957636677def493",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "93f5eac7bbc0737602871d3d85f3f060e11d4a0f",
+      "indexed_from": 13,
+      "indexed_to": 27,
+      "reader_sha256": "06b0d1885c9e6937209c9671b38c77b49109336fdb41b6536ec76c72f29121bd",
+      "reader_length": 22551,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 58,
+        "end": 2336,
+        "detected_from": 13,
+        "verse": 27,
+        "letters": 87,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1954022988505747,
+        "drop": 0.8045977011494253,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "84d4a510bb694c3410e1bee8c647e7066902976c7897f00e203df43167ed9d1a"
+      },
+      "headings": [
+        "Agrippa's Visit to Festus; Paul Arraigned before Agrippa."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 57,
+          "text": "Agrippa's Visit to Festus; Paul Arraigned before Agrippa."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.26.1-11:5:2212287:29880",
+      "chapter": 26,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/26.json",
+      "source_blob": "7320ed148b2200f81430ac767f52180f7c95d046",
+      "source_record_sha256": "06753d7145261e66f9a28454d75c9c5284385483f65dc1b0156e7f2a66979f0e",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "2a5ab34ba8d13851311b0e60ba5040fa3a2a9f21",
+      "indexed_from": 1,
+      "indexed_to": 11,
+      "reader_sha256": "0cdef130bc39fb56f7833e289145cbfbeddda35b18102110191882b448d2537e",
+      "reader_length": 25208,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1479,
+        "detected_from": 1,
+        "verse": 11,
+        "letters": 131,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20610687022900764,
+        "drop": 0.7938931297709924,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "86d3d0d205a4ee056e3ea6919c9f79bf68e0eb1a047bfc55646f9e7f4a524c2d"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:ACT.26.12-23:5:2242167:32800",
+      "chapter": 26,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/26.json",
+      "source_blob": "7320ed148b2200f81430ac767f52180f7c95d046",
+      "source_record_sha256": "f972b3f737c467542385eef405542e3d4ce686e4771ac65c68df07bb627e0603",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "2a5ab34ba8d13851311b0e60ba5040fa3a2a9f21",
+      "indexed_from": 12,
+      "indexed_to": 23,
+      "reader_sha256": "eaadba0a2e43fba081de02323e4bc53528b7bcc1008ecd3d44c4cf2f2df97385",
+      "reader_length": 27446,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 22,
+        "end": 1773,
+        "detected_from": 12,
+        "verse": 23,
+        "letters": 119,
+        "full_verse": true,
+        "score": 0.9915966386554622,
+        "after": 0.16806722689075626,
+        "drop": 0.823529411764706,
+        "prefix": 0.9915966386554622,
+        "reconstruction_ok": true,
+        "slice_sha256": "b6bbebe22177812fe96dcbc941b93f8e7784da58715a2d9e0961f86946ab4d01"
+      },
+      "headings": [
+        "Paul's Fifth Defence."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 21,
+          "text": "Paul's Fifth Defence."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.26.24-32:5:2274967:21073",
+      "chapter": 26,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/26.json",
+      "source_blob": "7320ed148b2200f81430ac767f52180f7c95d046",
+      "source_record_sha256": "9249d72ce03e7c2420bbcf01000812b69231008ddcdc5dba7da8df95e2420cf6",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "2a5ab34ba8d13851311b0e60ba5040fa3a2a9f21",
+      "indexed_from": 24,
+      "indexed_to": 32,
+      "reader_sha256": "49858842067f205e947ea0eff2b71eaf5a6d7dd009f9809e78d7b6bddeb871c8",
+      "reader_length": 18207,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 22,
+        "end": 1089,
+        "detected_from": 24,
+        "verse": 32,
+        "letters": 84,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16666666666666663,
+        "drop": 0.8333333333333334,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "d5c7c79515970f1dede6ecdff4b6ff142a21f61418ce4c90173c33bdd50ea00c"
+      },
+      "headings": [
+        "Paul's Fifth Defence."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 21,
+          "text": "Paul's Fifth Defence."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.27.1-11:5:2297772:14441",
+      "chapter": 27,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/27.json",
+      "source_blob": "835711707f27056e77468a598728fc0d3b4c6b50",
+      "source_record_sha256": "3314cf40d40301fb4c71d57d565c9ffb5ad965532e0095fb09cb9c1b3d15bbc1",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "1d806596d26bd835924527fae540301dbb2f3f74",
+      "indexed_from": 1,
+      "indexed_to": 11,
+      "reader_sha256": "69a331b2c5358c6033e0516678492546bca431d0c8ce9f484a54eb75813f1a8d",
+      "reader_length": 12254,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1430,
+        "detected_from": 1,
+        "verse": 11,
+        "letters": 101,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18811881188118806,
+        "drop": 0.8118811881188119,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "41b39d01630bc93a0d91ebc6f81a0b345fdaa72349409ac9599ca0baf18cf30b"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:ACT.27.12-20:5:2312213:13783",
+      "chapter": 27,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/27.json",
+      "source_blob": "835711707f27056e77468a598728fc0d3b4c6b50",
+      "source_record_sha256": "7ca55fdad219838792c7c5f7857d86708c7c8fa657f8ed909a04a559fbe9c210",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "1d806596d26bd835924527fae540301dbb2f3f74",
+      "indexed_from": 12,
+      "indexed_to": 20,
+      "reader_sha256": "cfd79d7c4757115b808346aa18c3384e77c1249193b467ae86910ee8eca64227",
+      "reader_length": 11579,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 28,
+        "end": 1150,
+        "detected_from": 12,
+        "verse": 20,
+        "letters": 109,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17431192660550454,
+        "drop": 0.8256880733944955,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "33b4030d6516d1a99e1241d0580c8cf985a0f36a7d410d7e16dc5e1d411b87ef"
+      },
+      "headings": [
+        "Paul's Voyage towards Rome."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "Paul's Voyage towards Rome."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.27.21-44:5:2325996:46847",
+      "chapter": 27,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/27.json",
+      "source_blob": "835711707f27056e77468a598728fc0d3b4c6b50",
+      "source_record_sha256": "bef97a2fe29135a6be41b3cb49d4d26edf48f101121b9a477f1285bd6e541a7d",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "1d806596d26bd835924527fae540301dbb2f3f74",
+      "indexed_from": 21,
+      "indexed_to": 44,
+      "reader_sha256": "b4223e9ad829dc19f00fd89fa32ac11fe9264d2c3f9a7ed70a087125e12765e2",
+      "reader_length": 39813,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 28,
+        "end": 3093,
+        "detected_from": 21,
+        "verse": 44,
+        "letters": 97,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19587628865979378,
+        "drop": 0.8041237113402062,
+        "prefix": 0.99,
+        "reconstruction_ok": true,
+        "slice_sha256": "5037aab114d262423b4712a7cd200ee8720cf8c121e6f9a6c1103b1936cb100f"
+      },
+      "headings": [
+        "Paul's Voyage towards Rome."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "Paul's Voyage towards Rome."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.28.1-10:5:2375446:23210",
+      "chapter": 28,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/28.json",
+      "source_blob": "b081ce2a3ca72d0d994c1ad47b17b49e2911c961",
+      "source_record_sha256": "f1bb2beb06f08e56655e533772fba73f3a4459976bf61a986c792d4a363e4f4c",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "afc65ed08e0d104ca763273c51d5644f6826247e",
+      "indexed_from": 1,
+      "indexed_to": 10,
+      "reader_sha256": "95c3bd4ab8b3286453ced09c0095e70b013e275842165f4524300c7892188983",
+      "reader_length": 20017,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1384,
+        "detected_from": 1,
+        "verse": 10,
+        "letters": 89,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1910112359550562,
+        "drop": 0.8089887640449438,
+        "prefix": 0.9921259842519685,
+        "reconstruction_ok": true,
+        "slice_sha256": "df9adfdb6af4e6f69c6fc12522264d0dd286f9cfd8858758cee6b0dad86fa4a6"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:ACT.28.11-16:5:2398656:15861",
+      "chapter": 28,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/28.json",
+      "source_blob": "b081ce2a3ca72d0d994c1ad47b17b49e2911c961",
+      "source_record_sha256": "ab66ca194bca43fee391842205660e3b2a906d204b8d77127abd34ba13611cf7",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "afc65ed08e0d104ca763273c51d5644f6826247e",
+      "indexed_from": 11,
+      "indexed_to": 16,
+      "reader_sha256": "f81e24bfdb2d04f8fd00614b9f48afd918ad45aa30469aa5c9e3c1ad59c6d997",
+      "reader_length": 13698,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 14,
+        "end": 782,
+        "detected_from": 11,
+        "verse": 16,
+        "letters": 131,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20610687022900764,
+        "drop": 0.7938931297709924,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "0657eab2ca1ae5dc9db1ad63315febd0f8fced840d8afb405eec31b2211ec722"
+      },
+      "headings": [
+        "Paul at Rome."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 13,
+          "text": "Paul at Rome."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.28.17-22:5:2414517:13099",
+      "chapter": 28,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/28.json",
+      "source_blob": "b081ce2a3ca72d0d994c1ad47b17b49e2911c961",
+      "source_record_sha256": "f17f9f6ddd35b7857a078704d0fef476c8fa0fe4a80283b864746874f925e6ba",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "afc65ed08e0d104ca763273c51d5644f6826247e",
+      "indexed_from": 17,
+      "indexed_to": 22,
+      "reader_sha256": "733472176df8278723f74b895f2bd7a9b5f0b7c7def13e3c84afda3cb4053bd3",
+      "reader_length": 11544,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 14,
+        "end": 988,
+        "detected_from": 17,
+        "verse": 22,
+        "letters": 99,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.202020202020202,
+        "drop": 0.797979797979798,
+        "prefix": 0.991869918699187,
+        "reconstruction_ok": true,
+        "slice_sha256": "2229579ec6057bddd23b30dc4285e0f02280bf313e3a6163d8975e54469af9da"
+      },
+      "headings": [
+        "Paul at Rome."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 13,
+          "text": "Paul at Rome."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.28.23-29:5:2427616:22100",
+      "chapter": 28,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/28.json",
+      "source_blob": "b081ce2a3ca72d0d994c1ad47b17b49e2911c961",
+      "source_record_sha256": "d26c4d0351df8010471b66018f26ad44770421c0d0fdee5a9e0a77a8a1ed8d7e",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "afc65ed08e0d104ca763273c51d5644f6826247e",
+      "indexed_from": 23,
+      "indexed_to": 29,
+      "reader_sha256": "f7dc7b6e59c1252fea6f3bc879d8914311aaeb8956ae5aa9f83be6d25f0e60cb",
+      "reader_length": 19025,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 14,
+        "end": 1116,
+        "detected_from": 23,
+        "verse": 29,
+        "letters": 76,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.13157894736842102,
+        "drop": 0.868421052631579,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f7c889e75d8728740c7904aa77961184395ac8272af9f20a1cd6855967b3003e"
+      },
+      "headings": [
+        "Paul at Rome."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 13,
+          "text": "Paul at Rome."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ACT.28.30-31:5:2449716:13202",
+      "chapter": 28,
+      "source_path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/28.json",
+      "source_blob": "b081ce2a3ca72d0d994c1ad47b17b49e2911c961",
+      "source_record_sha256": "b1f698a31f075835d530bb5c1ee0281a229eb554ba440926ba9277953794f775",
+      "projection_blob": "05dbd022af2696a9c606979e479ba9f9ae5284ae",
+      "reference_blob": "afc65ed08e0d104ca763273c51d5644f6826247e",
+      "indexed_from": 30,
+      "indexed_to": 31,
+      "reader_sha256": "fb688a6f693b7e14d8f25c4d75e768752e41ace8cc194f33a4fe2c12cb41f045",
+      "reader_length": 11319,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 33,
+        "end": 271,
+        "detected_from": 30,
+        "verse": 31,
+        "letters": 111,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22522522522522526,
+        "drop": 0.7747747747747747,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e66df794cd983fb097f74c7f7a804d4fbae2c7f1566b0fd7d9fa0fbee1271ecf"
+      },
+      "headings": [
+        "Paul Preaches Two Years at Rome."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "Paul Preaches Two Years at Rome."
+        }
+      ]
+    }
+  ]
+}

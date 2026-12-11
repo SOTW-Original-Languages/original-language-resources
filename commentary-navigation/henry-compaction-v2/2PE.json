@@ -1,0 +1,491 @@
+{
+  "schema_version": "1.0.0",
+  "book": "2PE",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "reference_commit": "bba00aeebafa96b9c02d2c8ddeb92c231ddec8e4",
+  "algorithm": "curve-35-v1",
+  "offsets": "UTF-16, end exclusive, trimmed projected reader text",
+  "rows": [
+    {
+      "id": "sword:mhc:2PE.1.1-4:22:234:14862",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-second-peter-2026-11-15/authors/matthew-henry/2PE/1.json",
+      "source_blob": "fbecb78189b9e733d326bb95d689c0b42d9b5649",
+      "source_record_sha256": "7449e7adc8cc99f08e91a0b011e7fcd52d882270a21f24a7cf27a3ffacd2230b",
+      "projection_blob": "962cd9bdbf75435e5bdf62d513081fa416b5d663",
+      "reference_blob": "32026060fcf67230ca77c6bb326372421340a019",
+      "indexed_from": 1,
+      "indexed_to": 4,
+      "reader_sha256": "fa8771ce427362cf0e704d4ceaeffb46dfaf4842e480cae3a273919504cb750b",
+      "reader_length": 9797,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 41,
+        "end": 670,
+        "detected_from": 1,
+        "verse": 4,
+        "letters": 153,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.196078431372549,
+        "drop": 0.803921568627451,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "6d273f68f3f841a63028430db1317fd5f11738743dab44df54f7eb27d3c5094c"
+      },
+      "headings": [
+        "The Felicity of the Church. ( a. d. 67.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "The Felicity of the Church. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2PE.1.5-11:22:15096:15713",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-second-peter-2026-11-15/authors/matthew-henry/2PE/1.json",
+      "source_blob": "fbecb78189b9e733d326bb95d689c0b42d9b5649",
+      "source_record_sha256": "8cb9dad1e5dc1702a7029b7a7ee7245612fc135c320320bfe503b4e71bc8ec66",
+      "projection_blob": "962cd9bdbf75435e5bdf62d513081fa416b5d663",
+      "reference_blob": "32026060fcf67230ca77c6bb326372421340a019",
+      "indexed_from": 5,
+      "indexed_to": 11,
+      "reader_sha256": "d095fdfd0fd89df6e8b20b5ba0c39ae118a62c044429f17aa534266f39e65b4f",
+      "reader_length": 13318,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 59,
+        "end": 854,
+        "detected_from": 5,
+        "verse": 11,
+        "letters": 104,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15384615384615385,
+        "drop": 0.8461538461538461,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "d5462bf40171da1955bc6e45be0bb1cf854e7faf5484a178d4fb8b8eb6a27b4b"
+      },
+      "headings": [
+        "Spiritual Diligence; Advancement in Holiness. ( a. d. 67.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 53,
+          "text": "Spiritual Diligence; Advancement in Holiness. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2PE.1.12-15:22:30809:5679",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-second-peter-2026-11-15/authors/matthew-henry/2PE/1.json",
+      "source_blob": "fbecb78189b9e733d326bb95d689c0b42d9b5649",
+      "source_record_sha256": "ab8805aa07d6a310c186acbf196cba89f69fc848394498963aadde89dd9f4f76",
+      "projection_blob": "962cd9bdbf75435e5bdf62d513081fa416b5d663",
+      "reference_blob": "32026060fcf67230ca77c6bb326372421340a019",
+      "indexed_from": 12,
+      "indexed_to": 15,
+      "reader_sha256": "9b92f83e3a3683e0b9e9dfb5287a2b2d23c4e4dbed5fc29a1def1f1a95f60bcb",
+      "reader_length": 5009,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 505,
+        "detected_from": 12,
+        "verse": 15,
+        "letters": 87,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1724137931034483,
+        "drop": 0.8275862068965517,
+        "prefix": 0.9876543209876543,
+        "reconstruction_ok": true,
+        "slice_sha256": "48080b69599381cf26a1c129b8b2402158c093328c7d3ccb34bed51eb311fed3"
+      },
+      "headings": [
+        "Spiritual Exertions. ( a. d. 67.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "Spiritual Exertions. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2PE.1.16-18:22:36488:7316",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-second-peter-2026-11-15/authors/matthew-henry/2PE/1.json",
+      "source_blob": "fbecb78189b9e733d326bb95d689c0b42d9b5649",
+      "source_record_sha256": "f99ee4ea01c971ca81078acac0f81d399545085ba0e6a79524cd1a892ed35470",
+      "projection_blob": "962cd9bdbf75435e5bdf62d513081fa416b5d663",
+      "reference_blob": "32026060fcf67230ca77c6bb326372421340a019",
+      "indexed_from": 16,
+      "indexed_to": 18,
+      "reader_sha256": "8947d088179ad9cbee2aaed43be26f1857651f1f989a337a30328c879ef6f5f1",
+      "reader_length": 6514,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 37,
+        "end": 466,
+        "detected_from": 16,
+        "verse": 18,
+        "letters": 69,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1594202898550725,
+        "drop": 0.8405797101449275,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a4ccf9059f56ffc43dc5b47ff6054803cc452ef54cbe4b8da69719ef3c8b1d45"
+      },
+      "headings": [
+        "Evidence of the Gospel. ( a. d. 67.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 31,
+          "text": "Evidence of the Gospel. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2PE.1.19-21:22:43804:11587",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-second-peter-2026-11-15/authors/matthew-henry/2PE/1.json",
+      "source_blob": "fbecb78189b9e733d326bb95d689c0b42d9b5649",
+      "source_record_sha256": "535058ba4c51fedd3716c08528e94f6902c6bd6dc465212ba3df935ff83d7b02",
+      "projection_blob": "962cd9bdbf75435e5bdf62d513081fa416b5d663",
+      "reference_blob": "32026060fcf67230ca77c6bb326372421340a019",
+      "indexed_from": 19,
+      "indexed_to": 21,
+      "reader_sha256": "d7ccd44919971ed082949a6059f68ced768afb83df213c1d401b725e00df69a1",
+      "reader_length": 10204,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 44,
+        "end": 451,
+        "detected_from": 19,
+        "verse": 21,
+        "letters": 93,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16129032258064513,
+        "drop": 0.8387096774193549,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b50b269f77f881a34120c826027b865dcbd3b1c296b954d71069d67d31788550"
+      },
+      "headings": [
+        "Inspiration of the Scriptures. ( a. d. 67.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 38,
+          "text": "Inspiration of the Scriptures. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2PE.2.1-6:22:56480:4666",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-second-peter-2026-11-15/authors/matthew-henry/2PE/2.json",
+      "source_blob": "60b2e007ad3a9bae436c4e8a78f015478058eb76",
+      "source_record_sha256": "27688ddd8d3b2b01f6cdca7c99a62a84c96eccb8a9029025b050cd3942be3519",
+      "projection_blob": "962cd9bdbf75435e5bdf62d513081fa416b5d663",
+      "reference_blob": "eb214514616c218d98ee4ee9da57e233b97d38ce",
+      "indexed_from": 1,
+      "indexed_to": 6,
+      "reader_sha256": "e5a401f422f920c13a18c596e79ef4f1895f42e776ccfcfc9d8d56f26e06b6de",
+      "reader_length": 4081,
+      "status": "NO_CAPITAL_TRANSITION",
+      "range": null,
+      "headings": [
+        "False Prophets and Corrupt Leaders. ( a. d. 67.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 43,
+          "text": "False Prophets and Corrupt Leaders. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2PE.2.7-9:22:67535:3988",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-second-peter-2026-11-15/authors/matthew-henry/2PE/2.json",
+      "source_blob": "60b2e007ad3a9bae436c4e8a78f015478058eb76",
+      "source_record_sha256": "1ef65ee672d937f6fbc5bc6f06ab9a598087ee88d6f991638e0ad13ec8ed1e28",
+      "projection_blob": "962cd9bdbf75435e5bdf62d513081fa416b5d663",
+      "reference_blob": "eb214514616c218d98ee4ee9da57e233b97d38ce",
+      "indexed_from": 7,
+      "indexed_to": 9,
+      "reader_sha256": "34d8560793060df33fc053f59a43acc878a01b18d0d8d728afe08268bf6e4cfd",
+      "reader_length": 3574,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 31,
+        "end": 377,
+        "detected_from": 7,
+        "verse": 9,
+        "letters": 103,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.27184466019417475,
+        "drop": 0.7281553398058253,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "6b51f3047bbc80aaa9a3b76397c19c66f8157385b1223175936e4024cf60f9c6"
+      },
+      "headings": [
+        "Divine Judgments. ( a. d. 67.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 25,
+          "text": "Divine Judgments. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2PE.2.10-22:22:71523:22560",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-second-peter-2026-11-15/authors/matthew-henry/2PE/2.json",
+      "source_blob": "60b2e007ad3a9bae436c4e8a78f015478058eb76",
+      "source_record_sha256": "eb80ced0402c5f30d827d701b6c8aa1612bd98267571735c01af02a81c652299",
+      "projection_blob": "962cd9bdbf75435e5bdf62d513081fa416b5d663",
+      "reference_blob": "eb214514616c218d98ee4ee9da57e233b97d38ce",
+      "indexed_from": 10,
+      "indexed_to": 22,
+      "reader_sha256": "29a1a181d548978d7fa42d52fae7e0126709791a6394e109046aa8c07e237e8a",
+      "reader_length": 19867,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 29,
+        "end": 2140,
+        "detected_from": 10,
+        "verse": 22,
+        "letters": 125,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22399999999999998,
+        "drop": 0.776,
+        "prefix": 0.9923076923076923,
+        "reconstruction_ok": true,
+        "slice_sha256": "2bd0b9cd1583eb7a1192ea8b2a34a846d356999742fe8eb207d46be5f60800dc"
+      },
+      "headings": [
+        "False Teachers. ( a. d. 67.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 23,
+          "text": "False Teachers. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2PE.3.1-2:22:95121:2594",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-second-peter-2026-11-15/authors/matthew-henry/2PE/3.json",
+      "source_blob": "1b1eb8adaece526a05cabdf3f6d99c049c12ea5e",
+      "source_record_sha256": "b5996265205eaf8306e2a833347b35b0a7b43371b3fb30de5235b841470217d0",
+      "projection_blob": "962cd9bdbf75435e5bdf62d513081fa416b5d663",
+      "reference_blob": "44ed2f3a49260bda2520b156253fae7b7cd7068b",
+      "indexed_from": 1,
+      "indexed_to": 2,
+      "reader_sha256": "ef5ac6645e3b0095ae10d8b7fea99634f53c7c1582b12bf21cacf67ebc89cfd3",
+      "reader_length": 2166,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 79,
+        "end": 348,
+        "detected_from": 1,
+        "verse": 2,
+        "letters": 119,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2016806722689075,
+        "drop": 0.7983193277310925,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f233a0f1b2fe4c2e348b6d37e66540300df9dfde325ea33619806eb4ab875d21"
+      },
+      "headings": [
+        "Adhere to Words of the Prophets and Commandments of the Apostles. ( a. d. 67.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 73,
+          "text": "Adhere to Words of the Prophets and Commandments of the Apostles. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2PE.3.3-7:22:97715:19670",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-second-peter-2026-11-15/authors/matthew-henry/2PE/3.json",
+      "source_blob": "1b1eb8adaece526a05cabdf3f6d99c049c12ea5e",
+      "source_record_sha256": "cb970c15f3077d03fee35de46833fabe7f6411b470b8afc6a9b745001ba9c609",
+      "projection_blob": "962cd9bdbf75435e5bdf62d513081fa416b5d663",
+      "reference_blob": "44ed2f3a49260bda2520b156253fae7b7cd7068b",
+      "indexed_from": 3,
+      "indexed_to": 7,
+      "reader_sha256": "0e898a552343d3380c7b7463a442ead738aaae00e58fc960130139c67875594a",
+      "reader_length": 16883,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 63,
+        "end": 704,
+        "detected_from": 3,
+        "verse": 7,
+        "letters": 125,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19199999999999995,
+        "drop": 0.808,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "cc30c04192b768276b05d3658137731d5d4558e53f179b6dadda953abfd29c67"
+      },
+      "headings": [
+        "The Cavils of Infidels; Destruction of the World. ( a. d. 67.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 57,
+          "text": "The Cavils of Infidels; Destruction of the World. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2PE.3.8-8:22:117385:2541",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-second-peter-2026-11-15/authors/matthew-henry/2PE/3.json",
+      "source_blob": "1b1eb8adaece526a05cabdf3f6d99c049c12ea5e",
+      "source_record_sha256": "02ffbac66abfdd179f7b57fef051d01f119fab88b98cb8024733672e8113b616",
+      "projection_blob": "962cd9bdbf75435e5bdf62d513081fa416b5d663",
+      "reference_blob": "44ed2f3a49260bda2520b156253fae7b7cd7068b",
+      "indexed_from": 8,
+      "indexed_to": 8,
+      "reader_sha256": "c16d90cb38508d3ca6fe97931f0688f9b1e11c2da3fe5a839732f288d4dba75e",
+      "reader_length": 2085,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 37,
+        "end": 172,
+        "detected_from": 8,
+        "verse": 8,
+        "letters": 101,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19801980198019797,
+        "drop": 0.801980198019802,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f7df47b6e5ac1744ddf619338ec4253ecc32ce9d28156ff4d38671c1159da078"
+      },
+      "headings": [
+        "Conception of Eternity. ( a. d. 67.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 31,
+          "text": "Conception of Eternity. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2PE.3.9-10:22:119926:7932",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-second-peter-2026-11-15/authors/matthew-henry/2PE/3.json",
+      "source_blob": "1b1eb8adaece526a05cabdf3f6d99c049c12ea5e",
+      "source_record_sha256": "636ff44ccce0901f196d97fc9981300e79cda860d58524027d141e492755e9e7",
+      "projection_blob": "962cd9bdbf75435e5bdf62d513081fa416b5d663",
+      "reference_blob": "44ed2f3a49260bda2520b156253fae7b7cd7068b",
+      "indexed_from": 9,
+      "indexed_to": 10,
+      "reader_sha256": "f44f8be836a0a7f52a11a4187fb15274aec6059bb6784a160f6877aaadad3056",
+      "reader_length": 6711,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 461,
+        "detected_from": 9,
+        "verse": 10,
+        "letters": 182,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.23076923076923073,
+        "drop": 0.7692307692307693,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "20c6f6286c13920ace7c7d1bdba60546da3c9cd8181fe02bce6fb87cc4ff4edf"
+      },
+      "headings": [
+        "Destruction of the World. ( a. d. 67.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "Destruction of the World. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2PE.3.11-18:22:127858:21455",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-second-peter-2026-11-15/authors/matthew-henry/2PE/3.json",
+      "source_blob": "1b1eb8adaece526a05cabdf3f6d99c049c12ea5e",
+      "source_record_sha256": "c08819c8e8aa86a1af189737aa7cad5dce29642dcc7d03d17646d7bb12d63df6",
+      "projection_blob": "962cd9bdbf75435e5bdf62d513081fa416b5d663",
+      "reference_blob": "44ed2f3a49260bda2520b156253fae7b7cd7068b",
+      "indexed_from": 11,
+      "indexed_to": 18,
+      "reader_sha256": "5f65b849684f63ea1e7cf5ea2dcdcc451128b0148bb39d7248e7acb0a86273ef",
+      "reader_length": 18646,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 1268,
+        "detected_from": 11,
+        "verse": 18,
+        "letters": 94,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.13829787234042556,
+        "drop": 0.8617021276595744,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "9e1d4aaed0c96e6a0e5c13ff96e5a5dfef369e7471933c8db7c065a23c95f4e0"
+      },
+      "headings": [
+        "Solemn Exhortations. ( a. d. 67.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "Solemn Exhortations. ( a. d."
+        }
+      ]
+    }
+  ]
+}

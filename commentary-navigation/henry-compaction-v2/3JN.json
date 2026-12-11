@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0.0",
+  "book": "3JN",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "reference_commit": "bba00aeebafa96b9c02d2c8ddeb92c231ddec8e4",
+  "algorithm": "curve-35-v1",
+  "offsets": "UTF-16, end exclusive, trimmed projected reader text",
+  "rows": [
+    {
+      "id": "sword:mhc:3JN.1.1-2:25:405:5369",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-third-john-2026-11-15/authors/matthew-henry/3JN/1.json",
+      "source_blob": "9a19a8c8c91f69a481a407b2554d277f97a68858",
+      "source_record_sha256": "169add8541967a973d31ea53de5236c222ac0d0478ead1d2194fc107e5845a17",
+      "projection_blob": "a2cc750217ae5f9bfe371774dac054aa4f65f12b",
+      "reference_blob": "694ec75bc9bbec240a02c57e898fdf37de71bd1f",
+      "indexed_from": 1,
+      "indexed_to": 2,
+      "reader_sha256": "b248c79836feb1e5017887cf8b29f1aa6c37f4f892c7a4c7abac2e3aeac0613f",
+      "reader_length": 3069,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 209,
+        "detected_from": 1,
+        "verse": 2,
+        "letters": 83,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1807228915662651,
+        "drop": 0.8192771084337349,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7815c9e90cbe5423b51d7ba42f3807018ad1574a91f67d7a0cf2348e81dc3b2c"
+      },
+      "headings": [
+        "Salutation and Prayer. ( a. d. 90.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "Salutation and Prayer. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:3JN.1.3-8:25:5774:8093",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-third-john-2026-11-15/authors/matthew-henry/3JN/1.json",
+      "source_blob": "9a19a8c8c91f69a481a407b2554d277f97a68858",
+      "source_record_sha256": "fb23e559740059e5ac1b2afeb0d898cada19de20b0ac0e4377e9061a9db25983",
+      "projection_blob": "a2cc750217ae5f9bfe371774dac054aa4f65f12b",
+      "reference_blob": "694ec75bc9bbec240a02c57e898fdf37de71bd1f",
+      "indexed_from": 3,
+      "indexed_to": 8,
+      "reader_sha256": "94421c997c912f652dc17aad3015ea7fd999a2555e8164f6cd365ce53cbe3032",
+      "reader_length": 6768,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 37,
+        "end": 636,
+        "detected_from": 3,
+        "verse": 8,
+        "letters": 65,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.24615384615384617,
+        "drop": 0.7538461538461538,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "98dff04e947ca0bfa4f57205798d30991e760fbc3458e41dd1955c6e44fba7a1"
+      },
+      "headings": [
+        "The Character of Gaius. ( a. d. 90.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 31,
+          "text": "The Character of Gaius. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:3JN.1.9-11:25:13867:5546",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-third-john-2026-11-15/authors/matthew-henry/3JN/1.json",
+      "source_blob": "9a19a8c8c91f69a481a407b2554d277f97a68858",
+      "source_record_sha256": "05970d96ff418868a5b569606307744693470534e97ccd06a01fc35fea37f1d1",
+      "projection_blob": "a2cc750217ae5f9bfe371774dac054aa4f65f12b",
+      "reference_blob": "694ec75bc9bbec240a02c57e898fdf37de71bd1f",
+      "indexed_from": 9,
+      "indexed_to": 11,
+      "reader_sha256": "ba3012ee7f84c90ab3da0502b7d9e52075abaef2fa69371e729762d5c6d975f0",
+      "reader_length": 4401,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 42,
+        "end": 538,
+        "detected_from": 9,
+        "verse": 11,
+        "letters": 103,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.12621359223300976,
+        "drop": 0.8737864077669902,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "8555e0e9c6b14bea96a70bcf243a04ac85df33cbe9a78a61ac5cdacae0ab54cd"
+      },
+      "headings": [
+        "The Character of Diotrephes. ( a. d. 90.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 36,
+          "text": "The Character of Diotrephes. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:3JN.1.12-14:25:19413:3741",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-third-john-2026-11-15/authors/matthew-henry/3JN/1.json",
+      "source_blob": "9a19a8c8c91f69a481a407b2554d277f97a68858",
+      "source_record_sha256": "a65072cb77928227ea613c88759a1384919414f7a15f254c5725a4adc253fd35",
+      "projection_blob": "a2cc750217ae5f9bfe371774dac054aa4f65f12b",
+      "reference_blob": "694ec75bc9bbec240a02c57e898fdf37de71bd1f",
+      "indexed_from": 12,
+      "indexed_to": 14,
+      "reader_sha256": "5b570fe3edccaf4d20d87af5217525f28610c38c158e61f185d853b12ffc7af4",
+      "reader_length": 2880,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 68,
+        "end": 426,
+        "detected_from": 12,
+        "verse": 14,
+        "letters": 108,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14814814814814814,
+        "drop": 0.8518518518518519,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "41dc8283e324ede4ff9ff868822021a4eeb95f1086c7dbb1da62f10633139d29"
+      },
+      "headings": [
+        "The Character of Demetrius; Conclusion and Salutation. ( a. d. 90.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 62,
+          "text": "The Character of Demetrius; Conclusion and Salutation. ( a. d."
+        }
+      ]
+    }
+  ]
+}

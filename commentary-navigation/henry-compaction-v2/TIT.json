@@ -1,0 +1,301 @@
+{
+  "schema_version": "1.0.0",
+  "book": "TIT",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "reference_commit": "bba00aeebafa96b9c02d2c8ddeb92c231ddec8e4",
+  "algorithm": "curve-35-v1",
+  "offsets": "UTF-16, end exclusive, trimmed projected reader text",
+  "rows": [
+    {
+      "id": "sword:mhc:TIT.1.1-4:17:230:16040",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-titus-2026-11-14/authors/matthew-henry/TIT/1.json",
+      "source_blob": "a384d016af5806f936c9244d6648f083ec91b086",
+      "source_record_sha256": "1bab94791927b367ebc4331be491b5c09b43015054be6663f9ece2dddbf59a23",
+      "projection_blob": "63c9ad1bee6ddebe89ae20253efe1e6592ff8769",
+      "reference_blob": "6acb459ba799ac8f349c87a999a399c33fcdfd56",
+      "indexed_from": 1,
+      "indexed_to": 4,
+      "reader_sha256": "94387b573cbeb882bd6e93577481aa619ca8a27ae8b49b8e6b4541cfe2ab155b",
+      "reader_length": 9350,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 58,
+        "end": 576,
+        "detected_from": 1,
+        "verse": 4,
+        "letters": 101,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19801980198019797,
+        "drop": 0.801980198019802,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "bceac7feadb16bfe4106fa24c350c137ee84e151b0a36f950edca58b7585fce2"
+      },
+      "headings": [
+        "Introduction; The Apostle's Charge to Titus. ( a. d. 66.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 52,
+          "text": "Introduction; The Apostle's Charge to Titus. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:TIT.1.5-5:17:16270:10359",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-titus-2026-11-14/authors/matthew-henry/TIT/1.json",
+      "source_blob": "a384d016af5806f936c9244d6648f083ec91b086",
+      "source_record_sha256": "7c1fa6335115e41343f020242e6bb2c8804729f3ecb6178e128483864469da63",
+      "projection_blob": "63c9ad1bee6ddebe89ae20253efe1e6592ff8769",
+      "reference_blob": "6acb459ba799ac8f349c87a999a399c33fcdfd56",
+      "indexed_from": 5,
+      "indexed_to": 5,
+      "reader_sha256": "7e0f411725cb82d66b8c23d76d8ee3eb99221274b744ca8dfd08c2123f60b13e",
+      "reader_length": 8942,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 35,
+        "end": 194,
+        "detected_from": 5,
+        "verse": 5,
+        "letters": 123,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.39837398373983735,
+        "drop": 0.6016260162601627,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c6b115169c88c4f2613654e40e022a55dbf82d67545f84061ed46e6b20b8d3a5"
+      },
+      "headings": [
+        "Ordination of Elders. ( a. d. 66.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "Ordination of Elders. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:TIT.1.6-16:17:26629:29176",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-titus-2026-11-14/authors/matthew-henry/TIT/1.json",
+      "source_blob": "a384d016af5806f936c9244d6648f083ec91b086",
+      "source_record_sha256": "0e3cfc431aa605b1bed2db72008deb4790b94d7052d37f00baf99b385f74819f",
+      "projection_blob": "63c9ad1bee6ddebe89ae20253efe1e6592ff8769",
+      "reference_blob": "6acb459ba799ac8f349c87a999a399c33fcdfd56",
+      "indexed_from": 6,
+      "indexed_to": 16,
+      "reader_sha256": "5b8ffd1cad43b3ab2ad058de39a20fbf905da2e30fe3f73a8c182ef6231062d0",
+      "reader_length": 23954,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 77,
+        "end": 1349,
+        "detected_from": 6,
+        "verse": 16,
+        "letters": 105,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20952380952380956,
+        "drop": 0.7904761904761904,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "337bb7fbb5221959073bc990b41cbdfba6ca19667a96ad72c0b7eec05fa2ef02"
+      },
+      "headings": [
+        "The Qualifications of a Bishop; The Necessity of Sharp Reproof. ( a. d. 66.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 71,
+          "text": "The Qualifications of a Bishop; The Necessity of Sharp Reproof. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:TIT.2.1-10:17:56475:35033",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-titus-2026-11-14/authors/matthew-henry/TIT/2.json",
+      "source_blob": "6226acf0a979f6c88985f388d454aad0c96d655c",
+      "source_record_sha256": "1729f3f1b06c42658abae17c732aa0fbdd662058b01652a1763b57d7c871faa9",
+      "projection_blob": "63c9ad1bee6ddebe89ae20253efe1e6592ff8769",
+      "reference_blob": "4f1b0f85be9ac385de50e0f47bbf5a2681d7a183",
+      "indexed_from": 1,
+      "indexed_to": 10,
+      "reader_sha256": "53f3b8f352fce30ff2653113b22f318366830a9c6355836280e13c0076e1006d",
+      "reader_length": 29996,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 30,
+        "end": 1065,
+        "detected_from": 1,
+        "verse": 10,
+        "letters": 91,
+        "full_verse": true,
+        "score": 0.989010989010989,
+        "after": 0.18681318681318682,
+        "drop": 0.8021978021978022,
+        "prefix": 0.9777777777777777,
+        "reconstruction_ok": true,
+        "slice_sha256": "0b8c54e919846086ead3fc22119dd68f68c78beb8e197855e0e21eae639682e7"
+      },
+      "headings": [
+        "Relative Duties. ( a. d. 66.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 24,
+          "text": "Relative Duties. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:TIT.2.11-14:17:91508:23748",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-titus-2026-11-14/authors/matthew-henry/TIT/2.json",
+      "source_blob": "6226acf0a979f6c88985f388d454aad0c96d655c",
+      "source_record_sha256": "c3edafc1f6d96a9eb86882d76aa41a68d74fbe67d7fd8598e115eeba8d146bc6",
+      "projection_blob": "63c9ad1bee6ddebe89ae20253efe1e6592ff8769",
+      "reference_blob": "4f1b0f85be9ac385de50e0f47bbf5a2681d7a183",
+      "indexed_from": 11,
+      "indexed_to": 14,
+      "reader_sha256": "fb9b73d8d37832e8b12db69013b4f684d0d1bc0ae2b15f5be3e9037efca485b6",
+      "reader_length": 18996,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 110,
+        "end": 560,
+        "detected_from": 11,
+        "verse": 14,
+        "letters": 106,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.13207547169811318,
+        "drop": 0.8679245283018868,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "933ea391391da9e7dfd893d2eb5a96f015654cfaf1d8da5bf666629906ffa260"
+      },
+      "headings": [
+        "Nature and Design of the Gospel; The Holy Tendency of the Gospel; Nature of Christ's Redemption. ( a. d. 66.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 104,
+          "text": "Nature and Design of the Gospel; The Holy Tendency of the Gospel; Nature of Christ's Redemption. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:TIT.2.15-15:17:115256:5000",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-titus-2026-11-14/authors/matthew-henry/TIT/2.json",
+      "source_blob": "6226acf0a979f6c88985f388d454aad0c96d655c",
+      "source_record_sha256": "61fb1f4e7ffcf49fae1548d5b17b5f11dd9e0b8d4dd705014932b0c48f4caedf",
+      "projection_blob": "63c9ad1bee6ddebe89ae20253efe1e6592ff8769",
+      "reference_blob": "4f1b0f85be9ac385de50e0f47bbf5a2681d7a183",
+      "indexed_from": 15,
+      "indexed_to": 15,
+      "reader_sha256": "b5b15aabb4ac43cd04670c1bf671127b3382138216b9512128375071ddfbb94f",
+      "reader_length": 3940,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 44,
+        "end": 135,
+        "detected_from": 15,
+        "verse": 15,
+        "letters": 69,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21739130434782605,
+        "drop": 0.782608695652174,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e997db3d1012c915f39bab9a75cd2c8d6d6bc1bf35b81a20045dab79e1eb6d4b"
+      },
+      "headings": [
+        "Exhortation to Various Duties. ( a. d. 66.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 38,
+          "text": "Exhortation to Various Duties. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:TIT.3.1-8:17:120837:38398",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-titus-2026-11-14/authors/matthew-henry/TIT/3.json",
+      "source_blob": "f129bd94d277724d3463a3bac13f9d26fa631d0f",
+      "source_record_sha256": "4b45017f42efbd8b4203d3205ca651d1baeb66c98b4008e8f00a036c535fc2e1",
+      "projection_blob": "63c9ad1bee6ddebe89ae20253efe1e6592ff8769",
+      "reference_blob": "c4b41c928f46f073fddf99a906a86393215400ff",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "69f10f42bf90d3041b7270e898284f529841979c22362927a86edba146dc8ce6",
+      "reader_length": 32455,
+      "status": "NO_CONFIDENT_OPENING",
+      "range": null,
+      "headings": [
+        "Exhortations to Several Duties; Characteristics of an Unrenewed State; The Import and Origin of Salvation; Regeneration; Justification. ( a. d. 66.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 143,
+          "text": "Exhortations to Several Duties; Characteristics of an Unrenewed State; The Import and Origin of Salvation; Regeneration; Justification. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:TIT.3.9-15:17:159235:12614",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-titus-2026-11-14/authors/matthew-henry/TIT/3.json",
+      "source_blob": "f129bd94d277724d3463a3bac13f9d26fa631d0f",
+      "source_record_sha256": "6f336faa425753d089dc583aa9f9e9187d52de53340325464909499a065dfa6d",
+      "projection_blob": "63c9ad1bee6ddebe89ae20253efe1e6592ff8769",
+      "reference_blob": "c4b41c928f46f073fddf99a906a86393215400ff",
+      "indexed_from": 9,
+      "indexed_to": 15,
+      "reader_sha256": "f6994082b8c25df6bd2eb914c4a5684319fb68e4b266435c50b02a6e5579a867",
+      "reader_length": 10580,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 63,
+        "end": 792,
+        "detected_from": 9,
+        "verse": 15,
+        "letters": 76,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22368421052631582,
+        "drop": 0.7763157894736842,
+        "prefix": 0.9655172413793104,
+        "reconstruction_ok": true,
+        "slice_sha256": "2b7f769ab1247be559fd7f34d1b752d699ad2c6abbe9055f564bad0088454a7e"
+      },
+      "headings": [
+        "The Treatment of Heretics; Apostolic Benediction. ( a. d. 66.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 57,
+          "text": "The Treatment of Heretics; Apostolic Benediction. ( a. d."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "book": "OBA",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "reference_commit": "bba00aeebafa96b9c02d2c8ddeb92c231ddec8e4",
+  "algorithm": "curve-35-v1",
+  "offsets": "UTF-16, end exclusive, trimmed projected reader text",
+  "rows": [
+    {
+      "id": "sword:mhc:OBA.1.1-9:31:3617:17595",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-obadiah-2026-11-11/authors/matthew-henry/OBA/1.json",
+      "source_blob": "c340603b7f9f821d0d0da1279d287e9a08335f1c",
+      "source_record_sha256": "c84ec319c56587d64404b1b0a54fd4ef8a7fc241e6808f232f43fed3f438e28f",
+      "projection_blob": "9c3abb24a689909d859547e7f876dd0a01c24b4a",
+      "reference_blob": "68825471016b787aa8eb02d32f9389002a0da19b",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "49a64784b1f1a9b645f40c273b7aec32f305228f0103c72951ca9e4856322d3d",
+      "reader_length": 14104,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 32,
+        "end": 1403,
+        "detected_from": 1,
+        "verse": 9,
+        "letters": 94,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15957446808510634,
+        "drop": 0.8404255319148937,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "1ecc2a879daa1f70c321e996d27f6493f3745ea279bc1401f407fe58ca2f3f9b"
+      },
+      "headings": [
+        "The Doom of Edom. ( b. c. 587.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 25,
+          "text": "The Doom of Edom. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:OBA.1.10-16:31:21212:18160",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-obadiah-2026-11-11/authors/matthew-henry/OBA/1.json",
+      "source_blob": "c340603b7f9f821d0d0da1279d287e9a08335f1c",
+      "source_record_sha256": "56991c98bea2eb31d9c5fb923e5ee103b1f89f6d72117003ba6b844cc5140b31",
+      "projection_blob": "9c3abb24a689909d859547e7f876dd0a01c24b4a",
+      "reference_blob": "68825471016b787aa8eb02d32f9389002a0da19b",
+      "indexed_from": 10,
+      "indexed_to": 16,
+      "reader_sha256": "e04d3e65816cceb0a0b2dfab3558b5d158519b9e7329104f290242beee881953",
+      "reader_length": 14855,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 33,
+        "end": 1395,
+        "detected_from": 10,
+        "verse": 16,
+        "letters": 146,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1917808219178082,
+        "drop": 0.8082191780821918,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "3aa84919814f42b226f347e45ee52676a271863fd08ca66f9cebd3ee00691b35"
+      },
+      "headings": [
+        "The Guilt of Edom. ( b. c. 587.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 26,
+          "text": "The Guilt of Edom. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:OBA.1.17-21:31:39372:15389",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-obadiah-2026-11-11/authors/matthew-henry/OBA/1.json",
+      "source_blob": "c340603b7f9f821d0d0da1279d287e9a08335f1c",
+      "source_record_sha256": "7f7c045a1b7e0eb730687f1eb856b9e6472d64be0d5a62df0828bee4c3fb588d",
+      "projection_blob": "9c3abb24a689909d859547e7f876dd0a01c24b4a",
+      "reference_blob": "68825471016b787aa8eb02d32f9389002a0da19b",
+      "indexed_from": 17,
+      "indexed_to": 21,
+      "reader_sha256": "2fc49c924ce050fb96ac8399423a6f4691f0fb852ec2325347d077af7213590c",
+      "reader_length": 12142,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 44,
+        "end": 948,
+        "detected_from": 17,
+        "verse": 21,
+        "letters": 82,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.13414634146341464,
+        "drop": 0.8658536585365854,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b7b08b3bfd6c9932e36f03866f1c0ab3aa459559784a7b822d90576ba4c45ba2"
+      },
+      "headings": [
+        "Promises to Israel and Judah. ( b. c. 587.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 37,
+          "text": "Promises to Israel and Judah. ( b. c."
+        }
+      ]
+    }
+  ]
+}

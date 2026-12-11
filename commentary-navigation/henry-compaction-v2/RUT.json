@@ -1,0 +1,454 @@
+{
+  "schema_version": "1.0.0",
+  "book": "RUT",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "reference_commit": "bba00aeebafa96b9c02d2c8ddeb92c231ddec8e4",
+  "algorithm": "curve-35-v1",
+  "offsets": "UTF-16, end exclusive, trimmed projected reader text",
+  "rows": [
+    {
+      "id": "sword:mhc:RUT.1.1-5:8:229:15333",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-ruth-2026-11-05/authors/matthew-henry/RUT/1.json",
+      "source_blob": "30337d41ab5f5af4e13d7f056704d4ef3bb87791",
+      "source_record_sha256": "bcedf45b10eff369ba80585071573d41ed62b575cb8012fa90ed1070dc8ce5af",
+      "projection_blob": "ba7bad5d59b4b6e373ed89afafd5b34811b34df7",
+      "reference_blob": "09f06b631a18233ec32bc9388f7d7a3f1309a401",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "62a2060fc5dea8e0af0e9e911a231fceb13b8dfdf12b66c10ffc6f7f57fe1242",
+      "reader_length": 9493,
+      "status": "HEADING_OVERLAP",
+      "range": null,
+      "headings": [
+        "Ruth",
+        "Elimelech and Naomi; Death of Elimelech and His Sons. ( b. c. 1312.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 604,
+          "end": 609,
+          "text": "Ruth:"
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:RUT.1.6-18:8:15562:30970",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-ruth-2026-11-05/authors/matthew-henry/RUT/1.json",
+      "source_blob": "30337d41ab5f5af4e13d7f056704d4ef3bb87791",
+      "source_record_sha256": "e3829c0819330b6e1b21ddb9be4cfaae2e2ecedae883251c6c4fc54b67848cc4",
+      "projection_blob": "ba7bad5d59b4b6e373ed89afafd5b34811b34df7",
+      "reference_blob": "09f06b631a18233ec32bc9388f7d7a3f1309a401",
+      "indexed_from": 6,
+      "indexed_to": 18,
+      "reader_sha256": "290adb967ea4e9ed9117cee63dc8e048f2279ac2f2c0d18d5680fe3158a7e3bc",
+      "reader_length": 26495,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 99,
+        "end": 2044,
+        "detected_from": 6,
+        "verse": 18,
+        "letters": 73,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1643835616438356,
+        "drop": 0.8356164383561644,
+        "prefix": 0.9847328244274809,
+        "reconstruction_ok": true,
+        "slice_sha256": "5c89e309afb112d6f4ab204876925c8a8d46158dc8e59aec0a3cb038751e5fe7"
+      },
+      "headings": [
+        "Naomi Returns to Canaan; Naomi and Her Daughters-in-Law; Ruth's Constancy to Naomi. ( b. c. 1312.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 91,
+          "text": "Naomi Returns to Canaan; Naomi and Her Daughters-in-Law; Ruth's Constancy to Naomi. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:RUT.1.19-22:8:46532:9386",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-ruth-2026-11-05/authors/matthew-henry/RUT/1.json",
+      "source_blob": "30337d41ab5f5af4e13d7f056704d4ef3bb87791",
+      "source_record_sha256": "0856f4604d859713cc3b6a2191a10e68131449cbceefd84e3bfcbffaf4bd0089",
+      "projection_blob": "ba7bad5d59b4b6e373ed89afafd5b34811b34df7",
+      "reference_blob": "09f06b631a18233ec32bc9388f7d7a3f1309a401",
+      "indexed_from": 19,
+      "indexed_to": 22,
+      "reader_sha256": "9c77ff740f0720a9c4fada97d1378e4806b1b799b8aeb84b5ba23df57a9981a5",
+      "reader_length": 7515,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 47,
+        "end": 689,
+        "detected_from": 19,
+        "verse": 22,
+        "letters": 142,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18309859154929575,
+        "drop": 0.8169014084507042,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "910968b3df1e5f0c200aad5ab04d29926e70f2debacd3c76e045f09b1c13fd9e"
+      },
+      "headings": [
+        "Naomi's Reception at Bethlehem. ( b. c. 1312.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 39,
+          "text": "Naomi's Reception at Bethlehem. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:RUT.2.1-3:8:57101:8342",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-ruth-2026-11-05/authors/matthew-henry/RUT/2.json",
+      "source_blob": "f63c6e0c31930a0962d8cc3bae4a6664d92cab4c",
+      "source_record_sha256": "14c49d7ee809a4c435404a04839c074499b5fa07146406f229e3bae53e3864f7",
+      "projection_blob": "ba7bad5d59b4b6e373ed89afafd5b34811b34df7",
+      "reference_blob": "38bd4abf0ebb4c5ccc70c396dd556b8d00438d9b",
+      "indexed_from": 1,
+      "indexed_to": 3,
+      "reader_sha256": "d7def4e95d7d1e1c6074db90709f947f57ef3c51ff2bc6b4bc843cfeef3ef152",
+      "reader_length": 7217,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 42,
+        "end": 515,
+        "detected_from": 1,
+        "verse": 3,
+        "letters": 134,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.23134328358208955,
+        "drop": 0.7686567164179104,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7550edf38a0804c375ce0cc23f78b8feab31f669840385c623c9e808fe5fb388"
+      },
+      "headings": [
+        "Ruth in the Field of Boaz. ( b. c. 1312.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "Ruth in the Field of Boaz. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:RUT.2.4-16:8:65443:16766",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-ruth-2026-11-05/authors/matthew-henry/RUT/2.json",
+      "source_blob": "f63c6e0c31930a0962d8cc3bae4a6664d92cab4c",
+      "source_record_sha256": "98bfc7dc551872ed76f5d16341f208f88c23d9c5cec47df7a4325c261fd2a9c2",
+      "projection_blob": "ba7bad5d59b4b6e373ed89afafd5b34811b34df7",
+      "reference_blob": "38bd4abf0ebb4c5ccc70c396dd556b8d00438d9b",
+      "indexed_from": 4,
+      "indexed_to": 16,
+      "reader_sha256": "50a99743e58b7ce06b9ce7c48a31f859fd9be8f0b1647e4458067c0db9494324",
+      "reader_length": 13626,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 45,
+        "end": 2301,
+        "detected_from": 4,
+        "verse": 16,
+        "letters": 92,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18478260869565222,
+        "drop": 0.8152173913043478,
+        "prefix": 0.9956140350877193,
+        "reconstruction_ok": true,
+        "slice_sha256": "d5e6027d776664741885b5136ae84953d48c64da0c202ecbdd485ed07933d57f"
+      },
+      "headings": [
+        "The Kindness of Boaz to Ruth. ( b. c. 1312.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 37,
+          "text": "The Kindness of Boaz to Ruth. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:RUT.2.17-23:8:82209:12273",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-ruth-2026-11-05/authors/matthew-henry/RUT/2.json",
+      "source_blob": "f63c6e0c31930a0962d8cc3bae4a6664d92cab4c",
+      "source_record_sha256": "fcf42bd0092ad6b34290c3c48e4677c0f0b20d5ac1239595ea3aa7e9079f2abb",
+      "projection_blob": "ba7bad5d59b4b6e373ed89afafd5b34811b34df7",
+      "reference_blob": "38bd4abf0ebb4c5ccc70c396dd556b8d00438d9b",
+      "indexed_from": 17,
+      "indexed_to": 23,
+      "reader_sha256": "69015353da7e1b51aee2e51ab5fa729068b25ae505e226b029aa4d066d88dd28",
+      "reader_length": 10142,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 1243,
+        "detected_from": 17,
+        "verse": 23,
+        "letters": 106,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19811320754716977,
+        "drop": 0.8018867924528302,
+        "prefix": 0.9950980392156863,
+        "reconstruction_ok": true,
+        "slice_sha256": "ecf4c1e12cc50e67d7fab80855a7f5623f4b69110cdcc1135eb7ef9d2be323e6"
+      },
+      "headings": [
+        "Ruth's Report to Naomi. ( b. c. 1312.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 31,
+          "text": "Ruth's Report to Naomi. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:RUT.3.1-5:8:95648:9372",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-ruth-2026-11-05/authors/matthew-henry/RUT/3.json",
+      "source_blob": "b8c3d6f58a9d31cfdaa8ff407a57750c0a1e6218",
+      "source_record_sha256": "eb1361a958d98386405dd0161c4d74756e1bd15b1d465f0b5893c5c906a978c3",
+      "projection_blob": "ba7bad5d59b4b6e373ed89afafd5b34811b34df7",
+      "reference_blob": "53f373e2427d66a077f124c11185d25dd19fad5f",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "01502e60f37960835c612b1a5956e0634a16f326f1a3ba76b39121e975c2be50",
+      "reader_length": 8048,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 37,
+        "end": 740,
+        "detected_from": 1,
+        "verse": 5,
+        "letters": 47,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19148936170212771,
+        "drop": 0.8085106382978723,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7944cfa5bbda88d258754ec91a58a2caf9697c6780938672708457da4bc43b94"
+      },
+      "headings": [
+        "Ruth's Visit to Boaz. ( b. c. 1312.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "Ruth's Visit to Boaz. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:RUT.3.6-13:8:105020:12317",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-ruth-2026-11-05/authors/matthew-henry/RUT/3.json",
+      "source_blob": "b8c3d6f58a9d31cfdaa8ff407a57750c0a1e6218",
+      "source_record_sha256": "21bcf74ce8891377f5928e3823ff689d2798fa74631d54a70509e32ae1f7830e",
+      "projection_blob": "ba7bad5d59b4b6e373ed89afafd5b34811b34df7",
+      "reference_blob": "53f373e2427d66a077f124c11185d25dd19fad5f",
+      "indexed_from": 6,
+      "indexed_to": 13,
+      "reader_sha256": "2d1778c5727d2212e3fd05bda08cb05370e11aefbb1ba9886096b19f69890a56",
+      "reader_length": 10030,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 41,
+        "end": 1317,
+        "detected_from": 6,
+        "verse": 13,
+        "letters": 219,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20547945205479456,
+        "drop": 0.7945205479452054,
+        "prefix": 0.9935064935064936,
+        "reconstruction_ok": true,
+        "slice_sha256": "da0a76de34c1fa760d3d9d86a896776793432c94d82d4303621beff0f0e00d94"
+      },
+      "headings": [
+        "Ruth's Reception by Boaz. ( b. c. 1312.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "Ruth's Reception by Boaz. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:RUT.3.14-18:8:117337:6629",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-ruth-2026-11-05/authors/matthew-henry/RUT/3.json",
+      "source_blob": "b8c3d6f58a9d31cfdaa8ff407a57750c0a1e6218",
+      "source_record_sha256": "aa25c2b43ef24846f25226f49da2cc364f64cdbe0de0633026aab034f0723536",
+      "projection_blob": "ba7bad5d59b4b6e373ed89afafd5b34811b34df7",
+      "reference_blob": "53f373e2427d66a077f124c11185d25dd19fad5f",
+      "indexed_from": 14,
+      "indexed_to": 18,
+      "reader_sha256": "5c92e8526ecd4c725251e218fae721a0bb9c8285c15234279c8452f033591ced",
+      "reader_length": 5233,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 49,
+        "end": 791,
+        "detected_from": 14,
+        "verse": 18,
+        "letters": 120,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19999999999999996,
+        "drop": 0.8,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "00da34fc4dcd440cd3d38db4729e7144463abb8c8764fcc657ebb924634c4e31"
+      },
+      "headings": [
+        "Ruth Sent Back in Peace to Naomi. ( b. c. 1312.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 41,
+          "text": "Ruth Sent Back in Peace to Naomi. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:RUT.4.1-8:8:125520:11533",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-ruth-2026-11-05/authors/matthew-henry/RUT/4.json",
+      "source_blob": "f5869d6c00b57614d6cb0ea9e4583bd01e9d7c8f",
+      "source_record_sha256": "19683155b55131b1d8870835be3bf5767389014d70bfaa17516e933e92d7036c",
+      "projection_blob": "ba7bad5d59b4b6e373ed89afafd5b34811b34df7",
+      "reference_blob": "a634ba6e58c04ccf494f683ad453abc1041e307c",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "9055cf2372cc9c6fcf2c4324c7210eb901445684c71907e627e43e1d81e0e92e",
+      "reader_length": 9819,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 44,
+        "end": 1436,
+        "detected_from": 1,
+        "verse": 8,
+        "letters": 61,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19672131147540983,
+        "drop": 0.8032786885245902,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "09f8c9254a1c3637959e655ce3f25d5cd5bcc96716e6de3e5d8afa65dc291088"
+      },
+      "headings": [
+        "Ruth Refused by Her Kinsman. ( b. c. 1312.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 36,
+          "text": "Ruth Refused by Her Kinsman. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:RUT.4.9-12:8:137053:10256",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-ruth-2026-11-05/authors/matthew-henry/RUT/4.json",
+      "source_blob": "f5869d6c00b57614d6cb0ea9e4583bd01e9d7c8f",
+      "source_record_sha256": "4417c0069e0be02e7fda0a3918125b983bc2b4dcf30c0cca5d1421a384b32a0e",
+      "projection_blob": "ba7bad5d59b4b6e373ed89afafd5b34811b34df7",
+      "reference_blob": "a634ba6e58c04ccf494f683ad453abc1041e307c",
+      "indexed_from": 9,
+      "indexed_to": 12,
+      "reader_sha256": "480dc7d60278d4f706226e2c2778d4e3593109b08462ca43b30e76e0e33c2f23",
+      "reader_length": 8852,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 37,
+        "end": 906,
+        "detected_from": 9,
+        "verse": 12,
+        "letters": 108,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14814814814814814,
+        "drop": 0.8518518518518519,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "07045ec4cbff58a3595798b7b6fc0a62bd0987d342957be3c7afe8111b35f8dd"
+      },
+      "headings": [
+        "Ruth Married to Boaz. ( b. c. 1312.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "Ruth Married to Boaz. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:RUT.4.13-22:8:147309:6689",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-ruth-2026-11-05/authors/matthew-henry/RUT/4.json",
+      "source_blob": "f5869d6c00b57614d6cb0ea9e4583bd01e9d7c8f",
+      "source_record_sha256": "4d85d1536d73f0cafe9606a8055d5633439fb3117f3494a94f7373e7751315a3",
+      "projection_blob": "ba7bad5d59b4b6e373ed89afafd5b34811b34df7",
+      "reference_blob": "a634ba6e58c04ccf494f683ad453abc1041e307c",
+      "indexed_from": 13,
+      "indexed_to": 22,
+      "reader_sha256": "75ea959d0704a5611f6daf7bb192032b12e9130a540e6e0e8e08d8be62d81984",
+      "reader_length": 5248,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 71,
+        "end": 1044,
+        "detected_from": 13,
+        "verse": 22,
+        "letters": 35,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.08571428571428574,
+        "drop": 0.9142857142857143,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "feddf688fe73f723e68dc4ba6b3a82c34b672d7307ad475b57f0cd1cf2607948"
+      },
+      "headings": [
+        "The Pedigree of David; Naomi Comforted in Her Grandson. ( b. c. 1312.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 63,
+          "text": "The Pedigree of David; Naomi Comforted in Her Grandson. ( b. c."
+        }
+      ]
+    }
+  ]
+}

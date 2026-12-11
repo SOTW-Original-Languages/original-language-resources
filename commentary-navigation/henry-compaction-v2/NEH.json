@@ -1,0 +1,1087 @@
+{
+  "schema_version": "1.0.0",
+  "book": "NEH",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "reference_commit": "bba00aeebafa96b9c02d2c8ddeb92c231ddec8e4",
+  "algorithm": "curve-35-v1",
+  "offsets": "UTF-16, end exclusive, trimmed projected reader text",
+  "rows": [
+    {
+      "id": "sword:mhc:NEH.1.1-4:16:229:12788",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-nehemiah-2026-11-06/authors/matthew-henry/NEH/1.json",
+      "source_blob": "24a4e6ee7eb4cc9f8fd7e8f99176c1ffb30a110e",
+      "source_record_sha256": "1858b4398b859d6ded4af67d19cd5e42ea66f7c5842b2edbc43ff48a2b15a29a",
+      "projection_blob": "e68ec4aa74771c7dae8bc8b5617b11bd68d4c3f8",
+      "reference_blob": "98ea5d70427edecea01343b2b628a90b84171327",
+      "indexed_from": 1,
+      "indexed_to": 4,
+      "reader_sha256": "5203860313644f722e1a5a438a0cf855d921b3d667a48242eda95251b4e5d8e9",
+      "reader_length": 7057,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 693,
+        "detected_from": 1,
+        "verse": 4,
+        "letters": 113,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17699115044247793,
+        "drop": 0.8230088495575221,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "549504c9f95468aea5874d5a27ff055b1c22ff27dc4b67bc8edd496b5a84ecb9"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NEH.1.5-11:16:13017:9735",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-nehemiah-2026-11-06/authors/matthew-henry/NEH/1.json",
+      "source_blob": "24a4e6ee7eb4cc9f8fd7e8f99176c1ffb30a110e",
+      "source_record_sha256": "f1e378a4b85097f210ae7219a8ee17f99c9d5f55d00a8e69be51f39921e6f41d",
+      "projection_blob": "e68ec4aa74771c7dae8bc8b5617b11bd68d4c3f8",
+      "reference_blob": "98ea5d70427edecea01343b2b628a90b84171327",
+      "indexed_from": 5,
+      "indexed_to": 11,
+      "reader_sha256": "0a8be818dbef3b1ec171cd01c2b133faadb1bb4835be946bad874a647f4a5a28",
+      "reader_length": 7450,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 33,
+        "end": 1462,
+        "detected_from": 5,
+        "verse": 11,
+        "letters": 209,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19138755980861244,
+        "drop": 0.8086124401913876,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "95b06432c514cf02d1640853bf78109ad82c68ca75232e50a3811949519ae50a"
+      },
+      "headings": [
+        "Nehemiah's Prayer. ( b. c. 445.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 26,
+          "text": "Nehemiah's Prayer. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:NEH.2.1-8:16:23956:14433",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-nehemiah-2026-11-06/authors/matthew-henry/NEH/2.json",
+      "source_blob": "a9e72317d798420276fe4a9d5acc9181e542cc53",
+      "source_record_sha256": "19baeebea58fda41a4ea13fe4aaa45512538caf550ecfbf7e9715fe568b907e4",
+      "projection_blob": "e68ec4aa74771c7dae8bc8b5617b11bd68d4c3f8",
+      "reference_blob": "1ab6f4d0523415f9d0570de071218743b9c54fb1",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "ae61f844277a0cd46c9203a861df5a38b39c5c15d61be065a75e5267d673827e",
+      "reader_length": 12205,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1532,
+        "detected_from": 1,
+        "verse": 8,
+        "letters": 233,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19742489270386265,
+        "drop": 0.8025751072961373,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f1c17ccd69db97f8915e5676a1953757881ff9c4d4bbbca0c3dfbcc406c2e8dc"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NEH.2.9-20:16:38389:12005",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-nehemiah-2026-11-06/authors/matthew-henry/NEH/2.json",
+      "source_blob": "a9e72317d798420276fe4a9d5acc9181e542cc53",
+      "source_record_sha256": "b5bdb3db240c22cf9a88fa9823d730bfde2c7fdfbd4b26ab3e231781d35f8623",
+      "projection_blob": "e68ec4aa74771c7dae8bc8b5617b11bd68d4c3f8",
+      "reference_blob": "1ab6f4d0523415f9d0570de071218743b9c54fb1",
+      "indexed_from": 9,
+      "indexed_to": 20,
+      "reader_sha256": "96ee75b1620fe262fb4d5af278a2c07a5ae6e85b730a3c25ebdb06339f4a95df",
+      "reader_length": 9683,
+      "status": "UNEXPLAINED_PREFIX",
+      "range": null,
+      "headings": [
+        "Nehemiah's Journey to Jerusalem; the Malice of Sanballat, &amp;c. ( b. c. 445.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NEH.3.1-32:16:52304:16530",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-nehemiah-2026-11-06/authors/matthew-henry/NEH/3.json",
+      "source_blob": "e79066e0a398ef2e83da8aeae5ed0999b598ac46",
+      "source_record_sha256": "eab71c753450a55655e3b436f91449b9df9d65503204607a91d8fb02554628c5",
+      "projection_blob": "e68ec4aa74771c7dae8bc8b5617b11bd68d4c3f8",
+      "reference_blob": "296a2de64b0aefae05849c2e4b23e178a2075143",
+      "indexed_from": 1,
+      "indexed_to": 32,
+      "reader_sha256": "838a17c0c7728f7172a1ef0b993b027d2d91c0ed4d29a1869289b150b87f6ac7",
+      "reader_length": 12796,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 4977,
+        "detected_from": 1,
+        "verse": 32,
+        "letters": 83,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20481927710843373,
+        "drop": 0.7951807228915663,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e49e2181a2b3b8ff70e47eda411c8498b6580b761514c28378f4b2917b8a16d3"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NEH.4.1-6:16:70281:7110",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-nehemiah-2026-11-06/authors/matthew-henry/NEH/4.json",
+      "source_blob": "41355c7bdf0eed8d73c92ce2b8bccd67f5622c8e",
+      "source_record_sha256": "5f78ff9a901c40a7dbe75ce85e9a02dcf9c81f6c2909b08a4c7e879591a4f562",
+      "projection_blob": "e68ec4aa74771c7dae8bc8b5617b11bd68d4c3f8",
+      "reference_blob": "242e3ca48a541dcfb9bb9c2a35e59a00aebf1c81",
+      "indexed_from": 1,
+      "indexed_to": 6,
+      "reader_sha256": "b30fd128f68937f68257b364fddaba0aae83614a59ab3c8779b9f7a4d85adc9f",
+      "reader_length": 5587,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 934,
+        "detected_from": 1,
+        "verse": 6,
+        "letters": 90,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16666666666666663,
+        "drop": 0.8333333333333334,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "9c210e4ea1e83aa55ff47c101b641b9facc86b4afb909c7e5cb81b607c8c3ed4"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NEH.4.7-15:16:77391:11045",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-nehemiah-2026-11-06/authors/matthew-henry/NEH/4.json",
+      "source_blob": "41355c7bdf0eed8d73c92ce2b8bccd67f5622c8e",
+      "source_record_sha256": "921193c0d35fa840ae1d852991e12a1a79b3fa677c28c49727e903762e0de699",
+      "projection_blob": "e68ec4aa74771c7dae8bc8b5617b11bd68d4c3f8",
+      "reference_blob": "242e3ca48a541dcfb9bb9c2a35e59a00aebf1c81",
+      "indexed_from": 7,
+      "indexed_to": 15,
+      "reader_sha256": "54bdbdeec72b10754cef1d4e5463c90be50dbbaf4b49e450f23414db38d361d3",
+      "reader_length": 8931,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1515,
+        "detected_from": 7,
+        "verse": 15,
+        "letters": 139,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16546762589928055,
+        "drop": 0.8345323741007195,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "99ec9ee90ceb6ce80e0b6ade4671643659764aba1f9913eae949067b55f0d003"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NEH.4.16-23:16:88436:6768",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-nehemiah-2026-11-06/authors/matthew-henry/NEH/4.json",
+      "source_blob": "41355c7bdf0eed8d73c92ce2b8bccd67f5622c8e",
+      "source_record_sha256": "fa8db829039ff04cb69ec387b948c5260fe4c590bd7c0d6f761d2a8a2b165e49",
+      "projection_blob": "e68ec4aa74771c7dae8bc8b5617b11bd68d4c3f8",
+      "reference_blob": "242e3ca48a541dcfb9bb9c2a35e59a00aebf1c81",
+      "indexed_from": 16,
+      "indexed_to": 23,
+      "reader_sha256": "b42be6d53c6137381e37cdde1344871397e4a12235eb79d44741335d7cac4bda",
+      "reader_length": 5516,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 43,
+        "end": 1342,
+        "detected_from": 16,
+        "verse": 23,
+        "letters": 132,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21212121212121215,
+        "drop": 0.7878787878787878,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "385528000097b1d0a39095805c4adcde9fdd1c0d8ae799957bae3eff224180f6"
+      },
+      "headings": [
+        "The Precautions of Nehemiah. ( b. c. 445.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 36,
+          "text": "The Precautions of Nehemiah. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:NEH.5.1-5:16:96238:8010",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-nehemiah-2026-11-06/authors/matthew-henry/NEH/5.json",
+      "source_blob": "0c84b00e8c28457e81a4a573acaf17503b190a42",
+      "source_record_sha256": "42c52b659595a8971c1744525923a20222f6a6716521c0510780c5aab53d6cb5",
+      "projection_blob": "e68ec4aa74771c7dae8bc8b5617b11bd68d4c3f8",
+      "reference_blob": "628919be0f7199f267144937258a37069bf3c4f9",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "801708652ea0bc50b4b6e97c7b97a4f34544e7aa15c0ff22f17af4c374cdcbcd",
+      "reader_length": 6299,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 782,
+        "detected_from": 1,
+        "verse": 5,
+        "letters": 239,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18828451882845187,
+        "drop": 0.8117154811715481,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "4d83215499923ad5bd8eb1a1dd8bc7ed09d157928149cb0d687b35b089689fe0"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NEH.5.6-13:16:104248:12211",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-nehemiah-2026-11-06/authors/matthew-henry/NEH/5.json",
+      "source_blob": "0c84b00e8c28457e81a4a573acaf17503b190a42",
+      "source_record_sha256": "95d9f4b98c0d4ee94f1e8fe5f43c08d2b3c25edf0ba53938dba342f7283ab1a2",
+      "projection_blob": "e68ec4aa74771c7dae8bc8b5617b11bd68d4c3f8",
+      "reference_blob": "628919be0f7199f267144937258a37069bf3c4f9",
+      "indexed_from": 6,
+      "indexed_to": 13,
+      "reader_sha256": "3d21fa754bfe40b530454af3f5463eabc6d58e247dce5b1fdbeeb1f8b3a69261",
+      "reader_length": 9944,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 48,
+        "end": 1492,
+        "detected_from": 6,
+        "verse": 13,
+        "letters": 213,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17370892018779338,
+        "drop": 0.8262910798122066,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "cbe9ba2ad60c8bc29b79059fd853616a863aa9612b77e45431ced4611fa8e4b9"
+      },
+      "headings": [
+        "Grievances of the Poor Redressed. ( b. c. 445.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 41,
+          "text": "Grievances of the Poor Redressed. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:NEH.5.14-19:16:116459:8339",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-nehemiah-2026-11-06/authors/matthew-henry/NEH/5.json",
+      "source_blob": "0c84b00e8c28457e81a4a573acaf17503b190a42",
+      "source_record_sha256": "8453a79424b6b40f59b16c6d9bd4482fa23e55cd09bc18f815866113a761915f",
+      "projection_blob": "e68ec4aa74771c7dae8bc8b5617b11bd68d4c3f8",
+      "reference_blob": "628919be0f7199f267144937258a37069bf3c4f9",
+      "indexed_from": 14,
+      "indexed_to": 19,
+      "reader_sha256": "60b2a7a41949064b64a066d39b59bfcfdba65380586a185bf6d49864f3009c48",
+      "reader_length": 6703,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 42,
+        "end": 1194,
+        "detected_from": 14,
+        "verse": 19,
+        "letters": 63,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1428571428571429,
+        "drop": 0.8571428571428571,
+        "prefix": 0.9915966386554622,
+        "reconstruction_ok": true,
+        "slice_sha256": "5119712b3bbca6ea75dfa1f5186d67e2c0748ad310edfe2262976bee2ff59072"
+      },
+      "headings": [
+        "The Generosity of Nehemiah. ( b. c. 445.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "The Generosity of Nehemiah. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:NEH.6.1-9:16:126365:8944",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-nehemiah-2026-11-06/authors/matthew-henry/NEH/6.json",
+      "source_blob": "39ec32cffce213ab8e14a70b95f32bb8b950425b",
+      "source_record_sha256": "008c22646097b65eca51b993f54fd4a098003707de0f4910cbadc836f1aa3be5",
+      "projection_blob": "e68ec4aa74771c7dae8bc8b5617b11bd68d4c3f8",
+      "reference_blob": "aa517a4f3aac6ccc9b1990d3d49e6c782dad0bd6",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "9f370a230fa7d7506b9c15178d6fb418ea1e8d937ba188170c560afa2eba9426",
+      "reader_length": 7462,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1488,
+        "detected_from": 1,
+        "verse": 9,
+        "letters": 112,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1517857142857143,
+        "drop": 0.8482142857142857,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "9b2a5780d3d7b3d3cfbf52998416b288723120200d7b73b3028e686b9bc5b7d4"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NEH.6.10-14:16:135309:8961",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-nehemiah-2026-11-06/authors/matthew-henry/NEH/6.json",
+      "source_blob": "39ec32cffce213ab8e14a70b95f32bb8b950425b",
+      "source_record_sha256": "a92b48de8c29b9b8611c46bb705a48ee77d3c2e0c76e3ccfc04378cca3cb7297",
+      "projection_blob": "e68ec4aa74771c7dae8bc8b5617b11bd68d4c3f8",
+      "reference_blob": "aa517a4f3aac6ccc9b1990d3d49e6c782dad0bd6",
+      "indexed_from": 10,
+      "indexed_to": 14,
+      "reader_sha256": "dba96a811649027680d29b0f6fe27a924f8baf9de9429c2678d28568b3ab06b5",
+      "reader_length": 7241,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 951,
+        "detected_from": 10,
+        "verse": 14,
+        "letters": 134,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18656716417910446,
+        "drop": 0.8134328358208955,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "71748a34b5092227e2e76a9adc5f8e74a7a0bc1a6e1d61fc83edd70ec01c3b86"
+      },
+      "headings": [
+        "Shemaiah's Plot Defeated. ( b. c. 445.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "Shemaiah's Plot Defeated. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:NEH.6.15-19:16:144270:6196",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-nehemiah-2026-11-06/authors/matthew-henry/NEH/6.json",
+      "source_blob": "39ec32cffce213ab8e14a70b95f32bb8b950425b",
+      "source_record_sha256": "1403ea3105ee4463e9094fe1079a6a9ea2074a33ddaef57c714f04d99f55b1ba",
+      "projection_blob": "e68ec4aa74771c7dae8bc8b5617b11bd68d4c3f8",
+      "reference_blob": "aa517a4f3aac6ccc9b1990d3d49e6c782dad0bd6",
+      "indexed_from": 15,
+      "indexed_to": 19,
+      "reader_sha256": "4c5c8c313155d3f8943df667830b063b2e809575acdbecb2afdebd4754126f6a",
+      "reader_length": 4952,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 42,
+        "end": 790,
+        "detected_from": 15,
+        "verse": 19,
+        "letters": 91,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1648351648351648,
+        "drop": 0.8351648351648352,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "bbd09ae91791ad23bd6d285547444f877795bbb2dfa043d7429a5793c9b124a7"
+      },
+      "headings": [
+        "The Completion of the Wall. ( b. c. 445.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "The Completion of the Wall. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:NEH.7.1-4:16:151431:6009",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-nehemiah-2026-11-06/authors/matthew-henry/NEH/7.json",
+      "source_blob": "0c6be9b9c079795b7463c497cf2671cad2585d4d",
+      "source_record_sha256": "5e600ce594c7299e39c0839ff5137affa96941ecddc2807b2d87b1e52fe022f6",
+      "projection_blob": "e68ec4aa74771c7dae8bc8b5617b11bd68d4c3f8",
+      "reference_blob": "ae86547ac5e5362312b574851834ba2aaa90dbec",
+      "indexed_from": 1,
+      "indexed_to": 4,
+      "reader_sha256": "4e77862b3cc804c560f75366760e12308cd3c9528340ef8b980728594e51ab43",
+      "reader_length": 4925,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 662,
+        "detected_from": 1,
+        "verse": 4,
+        "letters": 78,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16666666666666663,
+        "drop": 0.8333333333333334,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c3ea040f6c8ff49e1c1bfbff8ae9cd92642825907a87bca85af5f5f664a81fb0"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NEH.7.5-73:16:157440:15311",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-nehemiah-2026-11-06/authors/matthew-henry/NEH/7.json",
+      "source_blob": "0c6be9b9c079795b7463c497cf2671cad2585d4d",
+      "source_record_sha256": "5d79b24d12ef275cd85c359876ae8a706d09daca06cf20243cf21b6eca5390b8",
+      "projection_blob": "e68ec4aa74771c7dae8bc8b5617b11bd68d4c3f8",
+      "reference_blob": "ae86547ac5e5362312b574851834ba2aaa90dbec",
+      "indexed_from": 5,
+      "indexed_to": 73,
+      "reader_sha256": "7b91aa36ffbc4ca068f57c78f68261b25706e5688eb8f6d0497f9c16ac8796d1",
+      "reader_length": 12122,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 44,
+        "end": 6394,
+        "detected_from": 5,
+        "verse": 73,
+        "letters": 176,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21590909090909094,
+        "drop": 0.7840909090909091,
+        "prefix": 0.972972972972973,
+        "reconstruction_ok": true,
+        "slice_sha256": "54a43a2d77438bed0db4a920803eda7c1358028b610211b4f6f78c63241791d7"
+      },
+      "headings": [
+        "The Register of the Captives. ( b. c. 445.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 37,
+          "text": "The Register of the Captives. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:NEH.8.1-8:16:173765:13152",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-nehemiah-2026-11-06/authors/matthew-henry/NEH/8.json",
+      "source_blob": "317ae98a001e271a4b28bee3fe1b428df8f0a643",
+      "source_record_sha256": "cadcd0d61f5a032c790a6438664879b7753c475ad8aab2bd5749c2ed2524af41",
+      "projection_blob": "e68ec4aa74771c7dae8bc8b5617b11bd68d4c3f8",
+      "reference_blob": "29870fba8b4b89f2b191d516eae1d63521f05f60",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "9ee620de503ce6dac20d580751815b0afe45a4638d22762bd034ae7c29742417",
+      "reader_length": 10654,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1628,
+        "detected_from": 1,
+        "verse": 8,
+        "letters": 92,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18478260869565222,
+        "drop": 0.8152173913043478,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "fed024e6102bc367b1398ddd7483941b0def4286a4f06d2812dc3c905e0cfd9d"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NEH.8.9-12:16:186917:8034",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-nehemiah-2026-11-06/authors/matthew-henry/NEH/8.json",
+      "source_blob": "317ae98a001e271a4b28bee3fe1b428df8f0a643",
+      "source_record_sha256": "de91431ac099d2e6ca8d824e015616f44ad42e4ed84a564dd832b2b66543c9bc",
+      "projection_blob": "e68ec4aa74771c7dae8bc8b5617b11bd68d4c3f8",
+      "reference_blob": "29870fba8b4b89f2b191d516eae1d63521f05f60",
+      "indexed_from": 9,
+      "indexed_to": 12,
+      "reader_sha256": "dbea1ac7a27cd7f251c747646389a59ef86c4e2ca4263618369d1e77c79a5729",
+      "reader_length": 6421,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 779,
+        "detected_from": 9,
+        "verse": 12,
+        "letters": 134,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.23880597014925375,
+        "drop": 0.7611940298507462,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "db346270f32de374b6466be59d0f4bd7f147b8ab57722b2281be6d769963df81"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NEH.8.13-18:16:194951:7926",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-nehemiah-2026-11-06/authors/matthew-henry/NEH/8.json",
+      "source_blob": "317ae98a001e271a4b28bee3fe1b428df8f0a643",
+      "source_record_sha256": "cea342ad80bb538cf37be395ad6bd826e631b447137b920cb063d1061e535c41",
+      "projection_blob": "e68ec4aa74771c7dae8bc8b5617b11bd68d4c3f8",
+      "reference_blob": "29870fba8b4b89f2b191d516eae1d63521f05f60",
+      "indexed_from": 13,
+      "indexed_to": 18,
+      "reader_sha256": "45eeadd96ecc4c26ca0ab3cb85ccacfc1a9ea7704fed4af09d52ce77c85b8bde",
+      "reader_length": 6518,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 37,
+        "end": 1356,
+        "detected_from": 13,
+        "verse": 18,
+        "letters": 154,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2142857142857143,
+        "drop": 0.7857142857142857,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ef28892a745c720872a166fadba6d850d8d6780de489a4f5ddc9f25863870ab6"
+      },
+      "headings": [
+        "The Joy of the People. ( b. c. 444.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "The Joy of the People. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:NEH.9.1-3:16:204131:4638",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-nehemiah-2026-11-06/authors/matthew-henry/NEH/9.json",
+      "source_blob": "80baf7719ed9bcb8749699ee142606ce010acc29",
+      "source_record_sha256": "101ba91110cf8f69349087e2540a9d7029fa55a127cfa556bbdbc011fe494ead",
+      "projection_blob": "e68ec4aa74771c7dae8bc8b5617b11bd68d4c3f8",
+      "reference_blob": "c6e3edc77d7b5b50d4c6a52f340f7eff452a2c9f",
+      "indexed_from": 1,
+      "indexed_to": 3,
+      "reader_sha256": "aa5694b57d2582cb045ad042e6d8057099539879a19144d7cd1f5896915f5558",
+      "reader_length": 3779,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 476,
+        "detected_from": 1,
+        "verse": 3,
+        "letters": 149,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20134228187919467,
+        "drop": 0.7986577181208053,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "48dc21492331025f22d51b1c2ad4c99f59fa2d42936d9c830f0004dadc6c0cb0"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NEH.9.4-38:16:208769:36616",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-nehemiah-2026-11-06/authors/matthew-henry/NEH/9.json",
+      "source_blob": "80baf7719ed9bcb8749699ee142606ce010acc29",
+      "source_record_sha256": "0ea6b96d6d461301b116b055af95c3937d7c91d1c1e681834bdb99de2803d749",
+      "projection_blob": "e68ec4aa74771c7dae8bc8b5617b11bd68d4c3f8",
+      "reference_blob": "c6e3edc77d7b5b50d4c6a52f340f7eff452a2c9f",
+      "indexed_from": 4,
+      "indexed_to": 38,
+      "reader_sha256": "7b8ce49124473a8d0bdd5b3763ca87a2a9b0aa675c453f41ca15d5a90de49385",
+      "reader_length": 29429,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 41,
+        "end": 7099,
+        "detected_from": 4,
+        "verse": 38,
+        "letters": 88,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1477272727272727,
+        "drop": 0.8522727272727273,
+        "prefix": 0.9938650306748467,
+        "reconstruction_ok": true,
+        "slice_sha256": "5b5811cc957920f5a7931a62ef00ebffbd605fee93b4cf488114138aa0ab9e0b"
+      },
+      "headings": [
+        "The Prayer of the Levites. ( b. c. 444.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "The Prayer of the Levites. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:NEH.10.1-31:16:246725:11599",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-nehemiah-2026-11-06/authors/matthew-henry/NEH/10.json",
+      "source_blob": "235c5a5d9559fffb987113dc48ee1f526ae3d607",
+      "source_record_sha256": "a4a4bb6bed3594ff297beb06721b9213b8f6857fc6ea937b7216d6c9157d725c",
+      "projection_blob": "e68ec4aa74771c7dae8bc8b5617b11bd68d4c3f8",
+      "reference_blob": "55ad2b3f71186ecdc7e9064c3515844df31236b8",
+      "indexed_from": 1,
+      "indexed_to": 31,
+      "reader_sha256": "8667d5f224ce650937185dbeffbf8cc74f0492319dd697043316df9e8869d9b3",
+      "reader_length": 9165,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1896,
+        "detected_from": 1,
+        "verse": 31,
+        "letters": 175,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18285714285714283,
+        "drop": 0.8171428571428572,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b07f8d9ead229cdd37dfcca9e6df204979ef63f9e4c3e7ff5c762c2233997113"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NEH.10.32-39:16:258324:9002",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-nehemiah-2026-11-06/authors/matthew-henry/NEH/10.json",
+      "source_blob": "235c5a5d9559fffb987113dc48ee1f526ae3d607",
+      "source_record_sha256": "f6f03dd28e8a6ffa8ded8a0e2c4a1f96d87a126dd4046e10c66cc6a34b2b2b21",
+      "projection_blob": "e68ec4aa74771c7dae8bc8b5617b11bd68d4c3f8",
+      "reference_blob": "55ad2b3f71186ecdc7e9064c3515844df31236b8",
+      "indexed_from": 32,
+      "indexed_to": 39,
+      "reader_sha256": "3a372252962de70bba34da02b3a52d671681957116b61d93768e78d42bc6eb4a",
+      "reader_length": 7187,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 43,
+        "end": 1922,
+        "detected_from": 32,
+        "verse": 39,
+        "letters": 226,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2168141592920354,
+        "drop": 0.7831858407079646,
+        "prefix": 0.9953917050691244,
+        "reconstruction_ok": true,
+        "slice_sha256": "8e5b4660490d59facd2ef95415f7ef388031a9b5548326f6c62732be5d84545a"
+      },
+      "headings": [
+        "The Renewal of Sacred Rites. ( b. c. 444.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 36,
+          "text": "The Renewal of Sacred Rites. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:NEH.11.1-19:16:268195:13436",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-nehemiah-2026-11-06/authors/matthew-henry/NEH/11.json",
+      "source_blob": "4829bb440e0aef6185cb4e40b055dbad4d8747ea",
+      "source_record_sha256": "fc760a12b876cfa568464b73929a144e27472027c41cfc2a68ba3a8de0ad2228",
+      "projection_blob": "e68ec4aa74771c7dae8bc8b5617b11bd68d4c3f8",
+      "reference_blob": "fd55538cdc8c3f2c6c07d106bdd126f7637d7197",
+      "indexed_from": 1,
+      "indexed_to": 19,
+      "reader_sha256": "3970a91ea2f7b40bd11febcc499071175b7d70144c9825e8c9180652318c1b5e",
+      "reader_length": 10847,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 2778,
+        "detected_from": 1,
+        "verse": 19,
+        "letters": 87,
+        "full_verse": true,
+        "score": 0.9885057471264368,
+        "after": 0.1839080459770115,
+        "drop": 0.8045977011494253,
+        "prefix": 0.9885057471264368,
+        "reconstruction_ok": true,
+        "slice_sha256": "0a4b059dd4dfd244c8e342971b0f31cfe569fdb7d0658a17e7a3ef1d6a674419"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NEH.11.20-36:16:281631:6451",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-nehemiah-2026-11-06/authors/matthew-henry/NEH/11.json",
+      "source_blob": "4829bb440e0aef6185cb4e40b055dbad4d8747ea",
+      "source_record_sha256": "56d95739b3e1fd2a8989e53602ceee8e8bd777734ffbd3819ff123d9f0009c4d",
+      "projection_blob": "e68ec4aa74771c7dae8bc8b5617b11bd68d4c3f8",
+      "reference_blob": "fd55538cdc8c3f2c6c07d106bdd126f7637d7197",
+      "indexed_from": 20,
+      "indexed_to": 36,
+      "reader_sha256": "8bddf20af0c983501713abda2f0d9167023aebc28018a334c9f1c559968c5531",
+      "reader_length": 4685,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 46,
+        "end": 1670,
+        "detected_from": 20,
+        "verse": 36,
+        "letters": 48,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.08333333333333337,
+        "drop": 0.9166666666666666,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "0affd0db6f1ec04ee9f29bb333c733bc36f91578fe9c98ccaf5d59b98ed24217"
+      },
+      "headings": [
+        "The Distribution of the People. ( b. c. 444.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 39,
+          "text": "The Distribution of the People. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:NEH.12.1-26:16:289071:7950",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-nehemiah-2026-11-06/authors/matthew-henry/NEH/12.json",
+      "source_blob": "2673cae1a53d927a785870500f083ec8ec0885e3",
+      "source_record_sha256": "836238113d1e65723fad581fcaa80a17286ff9e62a8ecddf439ff5c253b59caf",
+      "projection_blob": "e68ec4aa74771c7dae8bc8b5617b11bd68d4c3f8",
+      "reference_blob": "0466a0299ddb2a431cf6999c6ef38abe39408f67",
+      "indexed_from": 1,
+      "indexed_to": 26,
+      "reader_sha256": "13aba778054fe2111e9f89d9117a21704e9b80d0742116532b7bd8cb75f26ca3",
+      "reader_length": 6099,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 2102,
+        "detected_from": 1,
+        "verse": 26,
+        "letters": 116,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.24137931034482762,
+        "drop": 0.7586206896551724,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "60a66c2583efb0957a9c675738285edb282a305ac48905fc0c621ea867e87f20"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NEH.12.27-43:16:297021:10769",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-nehemiah-2026-11-06/authors/matthew-henry/NEH/12.json",
+      "source_blob": "2673cae1a53d927a785870500f083ec8ec0885e3",
+      "source_record_sha256": "5990b6e78ea84b63a44c7d02c397eca629c11ec4ace31d54dc7139c4bd95a744",
+      "projection_blob": "e68ec4aa74771c7dae8bc8b5617b11bd68d4c3f8",
+      "reference_blob": "0466a0299ddb2a431cf6999c6ef38abe39408f67",
+      "indexed_from": 27,
+      "indexed_to": 43,
+      "reader_sha256": "0be8c654086c9b23c98bf9ee4adf8a220b942eb40ea74a75c262f8dbb2e2f84d",
+      "reader_length": 8594,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 42,
+        "end": 2610,
+        "detected_from": 27,
+        "verse": 43,
+        "letters": 160,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18125000000000002,
+        "drop": 0.81875,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ce1c640087591bd3510bde9183c7328d7e7965e361d9b7ca69984288cdefeaf2"
+      },
+      "headings": [
+        "The Dedication of the Wall. ( b. c. 444.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "The Dedication of the Wall. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:NEH.12.44-47:16:307790:5541",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-nehemiah-2026-11-06/authors/matthew-henry/NEH/12.json",
+      "source_blob": "2673cae1a53d927a785870500f083ec8ec0885e3",
+      "source_record_sha256": "ebcfa16d910b251a24f13eff5beb86b83622a614f1ec1ba80a42a5fc7cb79d29",
+      "projection_blob": "e68ec4aa74771c7dae8bc8b5617b11bd68d4c3f8",
+      "reference_blob": "0466a0299ddb2a431cf6999c6ef38abe39408f67",
+      "indexed_from": 44,
+      "indexed_to": 47,
+      "reader_sha256": "eac6e3fa4e761f81522f39e6d9b45ff3ed417f71e0df62774af0504ce7ab520c",
+      "reader_length": 4482,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 52,
+        "end": 909,
+        "detected_from": 44,
+        "verse": 47,
+        "letters": 203,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19704433497536944,
+        "drop": 0.8029556650246306,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "101d3a7284c2830f0ca7c9f0489c5d9ea78fcb481fc759bddf57c40d85a248a0"
+      },
+      "headings": [
+        "The People's Attention to Their Duty. ( b. c. 444.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 45,
+          "text": "The People's Attention to Their Duty. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:NEH.13.1-9:16:314767:10655",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-nehemiah-2026-11-06/authors/matthew-henry/NEH/13.json",
+      "source_blob": "24d6557e5a966b7a6df74a2b65ca9753c79e0935",
+      "source_record_sha256": "c1f70c38f130ccd26b2d2a132817ef5a24b1b94756e1eba3bb301b4d89b351c8",
+      "projection_blob": "e68ec4aa74771c7dae8bc8b5617b11bd68d4c3f8",
+      "reference_blob": "b933574f34a4b9bf1b1788c1970d2e92377b94f5",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "bed8e86ae0a95c527295b308ff990bba2ec8389ec80bb3d0d511bcf930c48e5c",
+      "reader_length": 8550,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1503,
+        "detected_from": 1,
+        "verse": 9,
+        "letters": 125,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21599999999999997,
+        "drop": 0.784,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "678ff22a9b18738a935973a6c7e63f147481daa87aafb4711770a174acaa6f1b"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NEH.13.10-14:16:325422:7940",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-nehemiah-2026-11-06/authors/matthew-henry/NEH/13.json",
+      "source_blob": "24d6557e5a966b7a6df74a2b65ca9753c79e0935",
+      "source_record_sha256": "58875f909d6999657d5fa61d5457abe343d284e2d2dbd47a6c32780a296473fc",
+      "projection_blob": "e68ec4aa74771c7dae8bc8b5617b11bd68d4c3f8",
+      "reference_blob": "b933574f34a4b9bf1b1788c1970d2e92377b94f5",
+      "indexed_from": 10,
+      "indexed_to": 14,
+      "reader_sha256": "af3d18296ed6d6fdd24a5cf0166ef2ebf952a62f72a0230474183604258222d2",
+      "reader_length": 6367,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 32,
+        "end": 853,
+        "detected_from": 10,
+        "verse": 14,
+        "letters": 108,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18518518518518523,
+        "drop": 0.8148148148148148,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7b946f7f46e1aca6f0279828702aee96dcc773689adb6983c48e79f0af4c19d0"
+      },
+      "headings": [
+        "Abuses Rectified. ( b. c. 434.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 25,
+          "text": "Abuses Rectified. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:NEH.13.15-22:16:333362:11820",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-nehemiah-2026-11-06/authors/matthew-henry/NEH/13.json",
+      "source_blob": "24d6557e5a966b7a6df74a2b65ca9753c79e0935",
+      "source_record_sha256": "0c776faac07be9acaedb3178abcd8521e03e3884c0e2acb9a703971b4711cd55",
+      "projection_blob": "e68ec4aa74771c7dae8bc8b5617b11bd68d4c3f8",
+      "reference_blob": "b933574f34a4b9bf1b1788c1970d2e92377b94f5",
+      "indexed_from": 15,
+      "indexed_to": 22,
+      "reader_sha256": "f9bf557ffc6c7ad829d030a759d2460c911d28f2d9ff1a9f1c689a963506c009",
+      "reader_length": 9181,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 49,
+        "end": 1621,
+        "detected_from": 15,
+        "verse": 22,
+        "letters": 190,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1947368421052632,
+        "drop": 0.8052631578947368,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "9140bcffc911cc91fc28ccb31051697039da5618ef7bcb2a66f95234cc885303"
+      },
+      "headings": [
+        "The Charge Respecting the Sabbath. ( b. c. 434.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 42,
+          "text": "The Charge Respecting the Sabbath. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:NEH.13.23-31:16:345182:12439",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-nehemiah-2026-11-06/authors/matthew-henry/NEH/13.json",
+      "source_blob": "24d6557e5a966b7a6df74a2b65ca9753c79e0935",
+      "source_record_sha256": "5e7493d4e9271350b50bc2c767e227cd94188d6a4080c7e1fe30ac1c9a36c90f",
+      "projection_blob": "e68ec4aa74771c7dae8bc8b5617b11bd68d4c3f8",
+      "reference_blob": "b933574f34a4b9bf1b1788c1970d2e92377b94f5",
+      "indexed_from": 23,
+      "indexed_to": 31,
+      "reader_sha256": "5e6427aba97c49ec4083a1cedb18d04fecab95d01280ff4af435529ab3b80e08",
+      "reader_length": 9970,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 46,
+        "end": 1385,
+        "detected_from": 23,
+        "verse": 31,
+        "letters": 80,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17500000000000004,
+        "drop": 0.825,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "573559f85834b8e236e9425c16f7181a64fa1cefb89891f755bc94c1a0de299c"
+      },
+      "headings": [
+        "The Dismissal of Strange Wives. ( b. c. 434.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 39,
+          "text": "The Dismissal of Strange Wives. ( b. c."
+        }
+      ]
+    }
+  ]
+}

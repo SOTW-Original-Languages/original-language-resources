@@ -1,0 +1,1522 @@
+{
+  "schema_version": "1.0.0",
+  "book": "2SA",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "reference_commit": "bba00aeebafa96b9c02d2c8ddeb92c231ddec8e4",
+  "algorithm": "curve-35-v1",
+  "offsets": "UTF-16, end exclusive, trimmed projected reader text",
+  "rows": [
+    {
+      "id": "sword:mhc:2SA.1.1-10:10:239:15525",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/1.json",
+      "source_blob": "d41c6f729e61346172a5b0cd4f65cbcbfe320a86",
+      "source_record_sha256": "083c13c13fda979df23ff302b0455a0dd37ca4c43c7c952776f313317456137a",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "2a13171a16f7a9dade59cc496ef448524997d13c",
+      "indexed_from": 1,
+      "indexed_to": 10,
+      "reader_sha256": "1a10d566c9591875c54b23d56546c4641197ca9f8450866ddb1054b0d389249a",
+      "reader_length": 10041,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Second Samuel",
+        "David's Concern at Saul's Fate. ( b. c. 1055.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.1.11-16:10:15764:6185",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/1.json",
+      "source_blob": "d41c6f729e61346172a5b0cd4f65cbcbfe320a86",
+      "source_record_sha256": "e47c95248940d81b1d0f00f5bd6e04146d2dce824f5cd220f975fa8b57c4ae2d",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "2a13171a16f7a9dade59cc496ef448524997d13c",
+      "indexed_from": 11,
+      "indexed_to": 16,
+      "reader_sha256": "943dfa34b99e665c36c6115cb7c0d56c764e3b6b1813222b5ea7319fd04738ba",
+      "reader_length": 5029,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 786,
+        "detected_from": 11,
+        "verse": 16,
+        "letters": 107,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1869158878504673,
+        "drop": 0.8130841121495327,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "d7eb8c8a8e89a63c1481b7a58e0bf9a3dcbda4f5dad2fbbe66ce9fe02b5f9783"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.1.17-27:10:21949:16183",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/1.json",
+      "source_blob": "d41c6f729e61346172a5b0cd4f65cbcbfe320a86",
+      "source_record_sha256": "544f858af5bf14692591f5ddbf75e86b309b210b213aeca5c4a0f808dc75cecb",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "2a13171a16f7a9dade59cc496ef448524997d13c",
+      "indexed_from": 17,
+      "indexed_to": 27,
+      "reader_sha256": "0166e6bc98df7891fa2076d0ff7b8d2af0b6c02d5c07e37afaea5d57de412b48",
+      "reader_length": 13096,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "David's Lamentation for Jonathan. ( b. c. 1055.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.2.1-7:10:39782:10056",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/2.json",
+      "source_blob": "ff77d99f9a35142be428a6b8192a99ed97ddbb2c",
+      "source_record_sha256": "f7a93f84c329cb0ae4195ddf117d6575dd1b08d976a1d1154f062c638f19b2d5",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "7494015b37c7ad00cf0f6b7b641f1c2fc0a019be",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "e86f681bdf5ec872beb8a1a1b6c93dfacfa597e20b65d06a7c3b5754c25bd4b4",
+      "reader_length": 8020,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "David Made King at Hebron. ( b. c. 1053.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.2.8-17:10:49838:11186",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/2.json",
+      "source_blob": "ff77d99f9a35142be428a6b8192a99ed97ddbb2c",
+      "source_record_sha256": "0f89785b3c96293f040f4ce8e5850f41df43dd4420897f55fcff7fbbe114603f",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "7494015b37c7ad00cf0f6b7b641f1c2fc0a019be",
+      "indexed_from": 8,
+      "indexed_to": 17,
+      "reader_sha256": "6f3313b080a5c9f098159e34261f2b3f82dabca5c612637618fbdb678419ea95",
+      "reader_length": 9023,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "A Civil War in Israel. ( b. c. 1053.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.2.18-24:10:61024:6210",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/2.json",
+      "source_blob": "ff77d99f9a35142be428a6b8192a99ed97ddbb2c",
+      "source_record_sha256": "025bf4c0d1e536dae7083300090287614c16e5143fa3bace67642a59621cb568",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "7494015b37c7ad00cf0f6b7b641f1c2fc0a019be",
+      "indexed_from": 18,
+      "indexed_to": 24,
+      "reader_sha256": "81c722f9b9aa142880207d26d08d5bd828bef49642c8b5dd3233f1e1f7d4bd8a",
+      "reader_length": 5008,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Asahel Slain by Abner. ( b. c. 1053.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.2.25-32:10:67234:7384",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/2.json",
+      "source_blob": "ff77d99f9a35142be428a6b8192a99ed97ddbb2c",
+      "source_record_sha256": "206b2892f13b36c1c88f9f5f35a43e147cbddc946bef005cdf35a6b22fd17a41",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "7494015b37c7ad00cf0f6b7b641f1c2fc0a019be",
+      "indexed_from": 25,
+      "indexed_to": 32,
+      "reader_sha256": "51a2688fa7f2d19e713d0fcbf0cfb77422da509b975376bd71c48e7f76bd8326",
+      "reader_length": 6129,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1220,
+        "detected_from": 25,
+        "verse": 32,
+        "letters": 134,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14925373134328357,
+        "drop": 0.8507462686567164,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "32fef1c30385b26313a6a81f06d46d6534dff28c1bba973698fc70b22511145f"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.3.1-6:10:75787:5477",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/3.json",
+      "source_blob": "25b60b96987df9a68ff596de24670c2baff70d81",
+      "source_record_sha256": "ab76730b439fbb5402e811cfd31b304c076a1130b0bb103b920a00ed585c8781",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "3cfd2223569fbb1b8c5c2fd68ede6b38e2c120cf",
+      "indexed_from": 1,
+      "indexed_to": 6,
+      "reader_sha256": "bd4d57498ceaf5da9fc3cbb70d135f7213dde274338225bad8e20a69fb9188ef",
+      "reader_length": 4521,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "David's Wives and Children. ( b. c. 1048.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.3.7-21:10:81264:14084",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/3.json",
+      "source_blob": "25b60b96987df9a68ff596de24670c2baff70d81",
+      "source_record_sha256": "24ffec94645a6fc40b1584a61ee619fd6d4f9eb40bea0b0223981f29a748f84b",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "3cfd2223569fbb1b8c5c2fd68ede6b38e2c120cf",
+      "indexed_from": 7,
+      "indexed_to": 21,
+      "reader_sha256": "992da69ed90f02d8bb917d6e5ebbe191066a6b718b7710f23bef7ad8a4a674c3",
+      "reader_length": 11812,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Abner Deserts to David. ( b. c. 1048.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.3.22-39:10:95348:21257",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/3.json",
+      "source_blob": "25b60b96987df9a68ff596de24670c2baff70d81",
+      "source_record_sha256": "a60f79b20993fb66e9200aa7c0d7917cd870f3233cad3e54aff84bc7280efc6f",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "3cfd2223569fbb1b8c5c2fd68ede6b38e2c120cf",
+      "indexed_from": 22,
+      "indexed_to": 39,
+      "reader_sha256": "0231f844c7b2d870f473a6719f64942ed1f76e231d60c00007957875e5e373df",
+      "reader_length": 17409,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Joab Murders Abner; David's Reflections on Abner's Murder. ( b. c. 1048.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.4.1-8:10:117330:8766",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/4.json",
+      "source_blob": "99bf170b3af469e722cb9a2709d785c9122a7c34",
+      "source_record_sha256": "d95c23b1b53fdb013e6d7caca28667a4aa1967d31c85a43c7358dc128a7e98f8",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "c2699b413ac40970e27844886f159b8df4e6fed9",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "5d727870075c877265b6569c45503992db5e35f0ac8af62f1cc98f148a2ae0c8",
+      "reader_length": 7330,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Ish-bosheth Slain by His Servants. ( b. c. 1048.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.4.9-12:10:126096:7004",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/4.json",
+      "source_blob": "99bf170b3af469e722cb9a2709d785c9122a7c34",
+      "source_record_sha256": "bce0d3f96aa08f60bf46d1680c85490555f722fc62dda144c93cda89eacff140",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "c2699b413ac40970e27844886f159b8df4e6fed9",
+      "indexed_from": 9,
+      "indexed_to": 12,
+      "reader_sha256": "643422720010be9271f71b2a6961129edc8a44687606e10672bc1b87a2cf3405",
+      "reader_length": 6002,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Ish-bosheth's Murderers Punished. ( b. c. 1048.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.5.1-5:10:134191:6651",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/5.json",
+      "source_blob": "02205d1e7e22be1d48ff11a7068bbee9602f3bd1",
+      "source_record_sha256": "b7323b318e4c5e3461ac225c6f957cacd9f8b4862afdf32f4ea034aad6dabc01",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "74a77b4acf0fb089dd28f86e7bc5dae41c1fd4e7",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "7285f2e047121045f9c1e9171892c2e6d1db7a0551c23da4a255d39541be6da5",
+      "reader_length": 5000,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "David King over All Israel. ( b. c. 1048.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.5.6-10:10:140842:7144",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/5.json",
+      "source_blob": "02205d1e7e22be1d48ff11a7068bbee9602f3bd1",
+      "source_record_sha256": "6a3f265e9256bceebe574a70a434518cc09304ff7d80a73311978e259e6a2aac",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "74a77b4acf0fb089dd28f86e7bc5dae41c1fd4e7",
+      "indexed_from": 6,
+      "indexed_to": 10,
+      "reader_sha256": "971967539a8da3bb775ae667a085b80cf46855f6ffc838924e0f9ebc77b8836a",
+      "reader_length": 5550,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "David Takes Mount Sion. ( b. c. 1047.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.5.11-16:10:147986:5693",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/5.json",
+      "source_blob": "02205d1e7e22be1d48ff11a7068bbee9602f3bd1",
+      "source_record_sha256": "573af6b5cf872d64e1f5d1421d9a4fd086db8e985da282a758e4b4a52d715239",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "74a77b4acf0fb089dd28f86e7bc5dae41c1fd4e7",
+      "indexed_from": 11,
+      "indexed_to": 16,
+      "reader_sha256": "6a928a55976c113cfa3275ae9bc57f69b1ec5cb376f66fe7ba7aa49d92fc443e",
+      "reader_length": 4250,
+      "status": "LATE_OPENING",
+      "range": null,
+      "headings": [
+        "David's Children. ( b. c. 1046.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.5.17-25:10:153679:13361",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/5.json",
+      "source_blob": "02205d1e7e22be1d48ff11a7068bbee9602f3bd1",
+      "source_record_sha256": "a4f9f661935a4a193518a4543d812368d4893b0bcc36559bc2584f90ad2ee1b6",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "74a77b4acf0fb089dd28f86e7bc5dae41c1fd4e7",
+      "indexed_from": 17,
+      "indexed_to": 25,
+      "reader_sha256": "58bfe03747529e9c471bf1c0dc612d148ea772755a14666ec553f896f67fad8b",
+      "reader_length": 10753,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "David Defeats the Philistines. ( b. c. 1046.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.6.1-5:10:168801:9149",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/6.json",
+      "source_blob": "743a0505f7e62615b525cb71deab8e74eba4f5c2",
+      "source_record_sha256": "bd4f2aab0dbf14e4e990da6da2e4afa84fd8f4d35f05add814ad59994354484c",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "1667e9e981a27d40bb19dd23dd3b2af3a0ddfa7d",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "4a328e719853245f987398ac00a1dc60c88f0230bf7b823e618a555e1d694993",
+      "reader_length": 7116,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The Removal of the Ark. ( b. c. 1045.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.6.6-11:10:177950:12384",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/6.json",
+      "source_blob": "743a0505f7e62615b525cb71deab8e74eba4f5c2",
+      "source_record_sha256": "6a54a60342fd6ea0627ced441d774e1027c63f310c8417ee1f92ec841595aacc",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "1667e9e981a27d40bb19dd23dd3b2af3a0ddfa7d",
+      "indexed_from": 6,
+      "indexed_to": 11,
+      "reader_sha256": "acb6011bcaa1947f306f307ddf0418a237fb49ef02c60830fa3062ae20976806",
+      "reader_length": 10262,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Uzzah Slain for Touching the Ark; The Ark in the House of Obed-edom. ( b. c. 1045.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.6.12-19:10:190334:10442",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/6.json",
+      "source_blob": "743a0505f7e62615b525cb71deab8e74eba4f5c2",
+      "source_record_sha256": "cc532edebdce657db881586eaad65f7a5a70f9d578a8cfcf7b7b9f63b5e1506a",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "1667e9e981a27d40bb19dd23dd3b2af3a0ddfa7d",
+      "indexed_from": 12,
+      "indexed_to": 19,
+      "reader_sha256": "a87718a46842281c6696532f98c60a8dde392ec563030aa5820f4649c07fb53e",
+      "reader_length": 8327,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Michal Despises David. ( b. c. 1045.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.6.20-23:10:200776:10336",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/6.json",
+      "source_blob": "743a0505f7e62615b525cb71deab8e74eba4f5c2",
+      "source_record_sha256": "09d0487cb0bb4c873e988109699ef5784756f8f1fce0ff52664432127be37f32",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "1667e9e981a27d40bb19dd23dd3b2af3a0ddfa7d",
+      "indexed_from": 20,
+      "indexed_to": 23,
+      "reader_sha256": "a891be390122a572686a4daa33342bb31d2e229aea81ccf91db79f25b6c6bee9",
+      "reader_length": 8548,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "David Expostulates with Michal. ( b. c. 1045.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.7.1-3:10:212189:6081",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/7.json",
+      "source_blob": "349608b27749784dbd7c156295986206970ea1d2",
+      "source_record_sha256": "72672a02f405e9ffb05e261a4cacd82261c98de5b9071d6e7dddc634fb7d157d",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "d79ddb32794a486718f89b5e37fa03e34018e402",
+      "indexed_from": 1,
+      "indexed_to": 3,
+      "reader_sha256": "e525a6259e7b410f47607a3cc6eceb4413d763cfa37ba97205703c16eb8e2fdc",
+      "reader_length": 4805,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "David's Care of the Ark. ( b. c. 1042.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.7.4-17:10:218270:18306",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/7.json",
+      "source_blob": "349608b27749784dbd7c156295986206970ea1d2",
+      "source_record_sha256": "5e6239f090d4fedd9699862c4627e0ae51fef184ddf6a14f1df453ee8529a5db",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "d79ddb32794a486718f89b5e37fa03e34018e402",
+      "indexed_from": 4,
+      "indexed_to": 17,
+      "reader_sha256": "1b877a01a86ee57877e590569dcf56afc7fcae18c94c4baf77be4d85158d21fd",
+      "reader_length": 14663,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "God's Covenant with David. ( b. c. 1042.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.7.18-29:10:236576:20061",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/7.json",
+      "source_blob": "349608b27749784dbd7c156295986206970ea1d2",
+      "source_record_sha256": "adce490a2449cbcb9dc160fb8574797190ea04c5019dde92b1c6deffb6428c9e",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "d79ddb32794a486718f89b5e37fa03e34018e402",
+      "indexed_from": 18,
+      "indexed_to": 29,
+      "reader_sha256": "426e6f4b9c4d5a1f4b6431f508028f14a752dfc091b37302ec74efc147ad4bc4",
+      "reader_length": 15849,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "David's Prayer for God's Blessing. ( b. c. 1042.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.8.1-8:10:257951:8934",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/8.json",
+      "source_blob": "01b0a059051c9533aede67dc8ad6613d10bc18d8",
+      "source_record_sha256": "be9020f0fe743b17648187b149df6e7b6d0412398511a8871d2fdc361eb63ba8",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "ea115edcae1d0fdc46829a7fc1c915979336f5ee",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "fe625d1aaf75104193d57f824607c7f2bc313b153946a548a2295247e77edf59",
+      "reader_length": 6735,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "David's Conquests. ( b. c. 1042.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.8.9-14:10:266885:6029",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/8.json",
+      "source_blob": "01b0a059051c9533aede67dc8ad6613d10bc18d8",
+      "source_record_sha256": "55d4e2780f14095443a701f55e148f24ce3fb50ddb80d572fec47f4a1a117b68",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "ea115edcae1d0fdc46829a7fc1c915979336f5ee",
+      "indexed_from": 9,
+      "indexed_to": 14,
+      "reader_sha256": "5edeb13beec7c18fe971c0491c04ef5f9156238abfede9a878e7df7ed034c6b0",
+      "reader_length": 4871,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "David Conquers Edom. ( b. c. 1042.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.8.15-18:10:272914:4901",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/8.json",
+      "source_blob": "01b0a059051c9533aede67dc8ad6613d10bc18d8",
+      "source_record_sha256": "d6e0ec2e38aacbddc1282f856b242a14cea8c66082a27087ece0f9be7d4d7428",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "ea115edcae1d0fdc46829a7fc1c915979336f5ee",
+      "indexed_from": 15,
+      "indexed_to": 18,
+      "reader_sha256": "228a577c9abb5f27bfff76af25b72cc2979801ee422e906057bd0af41ce21b71",
+      "reader_length": 3671,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "David's Administration of the Government of Israel. ( b. c. 1042.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.9.1-8:10:278513:14538",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/9.json",
+      "source_blob": "942eb616d3c56bdcf2ccb50b38cb6d5b09e5e857",
+      "source_record_sha256": "a097f6219c18659c16a0a5d39313908a1741669a4024e087eff33f570675f9d7",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "8126975eca80bec43587cd249b17f02b2647ce99",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "428de17973483dc0dfd6e26456c19054dcdd0eda776e1d001fab918b1be5098e",
+      "reader_length": 11700,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "David's Kindness to Jonathan's Son. ( b. c. 1039.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.9.9-13:10:293051:4846",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/9.json",
+      "source_blob": "942eb616d3c56bdcf2ccb50b38cb6d5b09e5e857",
+      "source_record_sha256": "3f53dd881cd8b48e1d275a71034f524982908f913c8b8d88bd7076616aaecc69",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "8126975eca80bec43587cd249b17f02b2647ce99",
+      "indexed_from": 9,
+      "indexed_to": 13,
+      "reader_sha256": "22d1533ff99a86b05002e042313b22ffcc018c95a44cae1ceb83c31aa10b2c4e",
+      "reader_length": 3946,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 891,
+        "detected_from": 9,
+        "verse": 13,
+        "letters": 90,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21111111111111114,
+        "drop": 0.7888888888888889,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c307b2d03eb8714a1cbb2d53ba7c33d3e7662e2e0283d99ac407fb9f33764870"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.10.1-5:10:299305:7659",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/10.json",
+      "source_blob": "03dbcf34c5be0534764110efdf6297a3e0fda6f5",
+      "source_record_sha256": "da95660043b5a7f11fc4310c4ec378d42372eaaa8664409210c1769545b443c3",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "29a544d8ef33b3d31649b06604df4f90272ed43b",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "de6d6c50d19aea76be635aa89bb89294e1d9b2c2f8ab766580cb53d89b6a7f11",
+      "reader_length": 6458,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Hanun's Usage of David's Servants. ( b. c. 1038.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.10.6-14:10:306964:9363",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/10.json",
+      "source_blob": "03dbcf34c5be0534764110efdf6297a3e0fda6f5",
+      "source_record_sha256": "a34160137877321fe82f107132886478a012e081c8ee68c8e41cfbf1718b1683",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "29a544d8ef33b3d31649b06604df4f90272ed43b",
+      "indexed_from": 6,
+      "indexed_to": 14,
+      "reader_sha256": "32ab359d274e088f8c4e816b3c8efa49d1e8cb8e5701f92d4c80537a0aff628c",
+      "reader_length": 7559,
+      "status": "AMBIGUOUS_TRANSITION",
+      "range": null,
+      "headings": [
+        "The Ammonites and Syrians Defeated. ( b. c. 1037.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.10.15-19:10:316327:4615",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/10.json",
+      "source_blob": "03dbcf34c5be0534764110efdf6297a3e0fda6f5",
+      "source_record_sha256": "a1c2e0704b0eddee45f74a60435ec930baef90961597211376e088a995866b43",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "29a544d8ef33b3d31649b06604df4f90272ed43b",
+      "indexed_from": 15,
+      "indexed_to": 19,
+      "reader_sha256": "09105668a884eec283ee151db68d3be3e0550530855b8cb6eb2036b490fd087b",
+      "reader_length": 3457,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 856,
+        "detected_from": 15,
+        "verse": 19,
+        "letters": 164,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18902439024390238,
+        "drop": 0.8109756097560976,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "9d9754c46cdaf21e6b3a9bf6203ff49d97001d69175bf18c0c51e1608ca38295"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.11.1-5:10:323059:8313",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/11.json",
+      "source_blob": "4432e95c14b99b0548cc4cc319d8a76496ff443f",
+      "source_record_sha256": "ac6054f11af577c1a3bac7ec5c6da918dba0849e422068eeec1d6bcade795c56",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "471c08540d0b271bf12e39e0c1b32c04934cabcf",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "f955aa72eb7028e34217ae8271cd9f243fd5ed2117179144e8ee4fc1cf17dbda",
+      "reader_length": 6735,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "David's Sin with Bath-sheba. ( b. c. 1037.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.11.6-13:10:331372:8463",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/11.json",
+      "source_blob": "4432e95c14b99b0548cc4cc319d8a76496ff443f",
+      "source_record_sha256": "87bfbdc37f8f69ea2961b8d4f1ff19279161cdd39e3af152ae46690f2f13760f",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "471c08540d0b271bf12e39e0c1b32c04934cabcf",
+      "indexed_from": 6,
+      "indexed_to": 13,
+      "reader_sha256": "ac8000c66880860fb75af1ba3cf234aa023625076dc45da30b69082d578ac1aa",
+      "reader_length": 7030,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "David's Contrivance to Hide His Crime; David's Contrivance Defeated. ( b. c. 1037.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.11.14-27:10:339835:13775",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/11.json",
+      "source_blob": "4432e95c14b99b0548cc4cc319d8a76496ff443f",
+      "source_record_sha256": "b58d20766c568200624eea788af828d400ad3a24df1d075351158b048d437553",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "471c08540d0b271bf12e39e0c1b32c04934cabcf",
+      "indexed_from": 14,
+      "indexed_to": 27,
+      "reader_sha256": "d10605197cd1c8560e7b343b54302614b829f9f729e5c5fed74dc79442ddfaf4",
+      "reader_length": 11747,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "David Causes Uriah to Be Slain; David Informed of Uriah's Death. ( b. c. 1037.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.12.1-14:10:355178:23570",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/12.json",
+      "source_blob": "9bb84a60c9e664ea619e0c76e9996755d04f112e",
+      "source_record_sha256": "ace95c14e9c7cecb3810127464d7ab6ecd21f0a1806ccb7bb2164072158b6197",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "2d45cd6be17b956b17bbff34e0cb0d9a734b9ad0",
+      "indexed_from": 1,
+      "indexed_to": 14,
+      "reader_sha256": "204686dbc78a408ed3fbca55faee53f5cca46ce2016a3fdf77b8b94ef3a1c240",
+      "reader_length": 19467,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Nathan's Parable; David's Repentance. ( b. c. 1036.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.12.15-25:10:378748:14344",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/12.json",
+      "source_blob": "9bb84a60c9e664ea619e0c76e9996755d04f112e",
+      "source_record_sha256": "8ca53473fdb06c98d6d70d4c035721c3373ca295873745c12b7950263ffd926d",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "2d45cd6be17b956b17bbff34e0cb0d9a734b9ad0",
+      "indexed_from": 15,
+      "indexed_to": 25,
+      "reader_sha256": "650fdf566a0510a7e5588dc0e8b539ef18a7edcc6c340a39b6a30d7576fbeed2",
+      "reader_length": 11725,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "David's Humiliation; Birth of Solomon. ( b. c. 1036.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.12.26-31:10:393092:5027",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/12.json",
+      "source_blob": "9bb84a60c9e664ea619e0c76e9996755d04f112e",
+      "source_record_sha256": "fe4a4598d6175a5425a8a38bd9d0b0cb891fdadae3c2be03aab18e355834b44c",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "2d45cd6be17b956b17bbff34e0cb0d9a734b9ad0",
+      "indexed_from": 26,
+      "indexed_to": 31,
+      "reader_sha256": "5293ca7077d301c16d9f7729b4dc2f3b22efaedaad8ccf52854a90ac6ffd5392",
+      "reader_length": 4208,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The Conquest of Rabbah. ( b. c. 1036.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.13.1-20:10:399643:22216",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/13.json",
+      "source_blob": "eff2d2d1a7999fb1fbc640814d5ecb2a09c29cab",
+      "source_record_sha256": "4c7842cb09779cd0fa6f985bb5225d1a7b39613a4617913293b26194c33a7b0c",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "6d9cac517bba28c28f775053bbca10982e59a803",
+      "indexed_from": 1,
+      "indexed_to": 20,
+      "reader_sha256": "0c23c6db80390d0f894a10ef6c7ac867220de811e675ddef9268749826749508",
+      "reader_length": 18476,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Amnon's Incest. ( b. c. 1032.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.13.21-29:10:421859:13243",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/13.json",
+      "source_blob": "eff2d2d1a7999fb1fbc640814d5ecb2a09c29cab",
+      "source_record_sha256": "3e8616a315932d22e2fb5af3f42c80149740a4a58bdd3656a3e5e511dfa3fb6b",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "6d9cac517bba28c28f775053bbca10982e59a803",
+      "indexed_from": 21,
+      "indexed_to": 29,
+      "reader_sha256": "d85bfb6fc741edf6f44d93ce8132a4ca37fa63d0e5f63d08d04f54ffe7d27264",
+      "reader_length": 11053,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The Plot Against Amnon. ( b. c. 1032.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.13.30-39:10:435102:6904",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/13.json",
+      "source_blob": "eff2d2d1a7999fb1fbc640814d5ecb2a09c29cab",
+      "source_record_sha256": "53037709e7c3e8316665467b3162871ed87c351e8a856a7b0432ecae8599b7b5",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "6d9cac517bba28c28f775053bbca10982e59a803",
+      "indexed_from": 30,
+      "indexed_to": 39,
+      "reader_sha256": "e5f766411f85f678bc22af0029386825c7615c03b9010b3f9be5df46b5f28511",
+      "reader_length": 5423,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Amnon's Death; Absalom's Flight. ( b. c. 1032.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.14.1-20:10:443426:24124",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/14.json",
+      "source_blob": "6fadaf0222b4c9e3607963833144b6c42ba15102",
+      "source_record_sha256": "bc047b55cf9615c17a112d47a4f8b6aca5c0d8a8af5ba33644a5f2a5f74ba84b",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "d66756f9c14ae757f611044fef5212a01bb3dc31",
+      "indexed_from": 1,
+      "indexed_to": 20,
+      "reader_sha256": "62c53576da841869b81b590283c7f76a2c85f9daff77dff5ca07b584b33e37f9",
+      "reader_length": 20354,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Joab's Stratagem in Absalom's Favour; The Art of Joab. ( b. c. 1029.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.14.21-27:10:467550:7138",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/14.json",
+      "source_blob": "6fadaf0222b4c9e3607963833144b6c42ba15102",
+      "source_record_sha256": "4decd670625b73340b84f16104925c020624cac8f2ae86a86164eab30287daea",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "d66756f9c14ae757f611044fef5212a01bb3dc31",
+      "indexed_from": 21,
+      "indexed_to": 27,
+      "reader_sha256": "07508da99cd24ef607fd57f322b6f95446f9c0b373a91fe038b6044fa675e020",
+      "reader_length": 6045,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Absalom's Recalled. ( b. c. 1029.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.14.28-33:10:474688:6566",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/14.json",
+      "source_blob": "6fadaf0222b4c9e3607963833144b6c42ba15102",
+      "source_record_sha256": "fb2daae0013a2c20e776a88ce9234b6e9532ff2dc098ad472398e0fc9a397c9b",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "d66756f9c14ae757f611044fef5212a01bb3dc31",
+      "indexed_from": 28,
+      "indexed_to": 33,
+      "reader_sha256": "518e1f8a58d9f159f4fa44db60f4895a267cae1516b9fc5dc3b38d3c91000c78",
+      "reader_length": 5663,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Absalom's Return. ( b. c. 1029.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.15.1-6:10:483212:9774",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/15.json",
+      "source_blob": "a163cc158974e77982f3eed323ada219e78977d5",
+      "source_record_sha256": "4d030e9d518faf88325efcd6bdebd9c79ded9be0de8fbd3ec8f0a46621195f1d",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "fd705d9e7f9486d06bb5caa5bc501830e7114822",
+      "indexed_from": 1,
+      "indexed_to": 6,
+      "reader_sha256": "8c84f87cbf84963001cfa628c4f8019b219830eddd69265214cb9cba2352e87d",
+      "reader_length": 8181,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Absalom's Ambition. ( b. c. 1027.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.15.7-12:10:492986:8888",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/15.json",
+      "source_blob": "a163cc158974e77982f3eed323ada219e78977d5",
+      "source_record_sha256": "057301a810b6524d662c4ab53f4857922f60e0f1a84f4bb7e11f99cdd817599b",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "fd705d9e7f9486d06bb5caa5bc501830e7114822",
+      "indexed_from": 7,
+      "indexed_to": 12,
+      "reader_sha256": "21c92c7668858396a066c12e07da2b0235107bba4295b8315e46fbe84809a08e",
+      "reader_length": 7712,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Absalom's Rebellion. ( b. c. 1023.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.15.13-23:10:501874:12519",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/15.json",
+      "source_blob": "a163cc158974e77982f3eed323ada219e78977d5",
+      "source_record_sha256": "688052928328905e4f1fe71aa29b424ff3a957e8e6bde80101a5ecd0b0c69e1b",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "fd705d9e7f9486d06bb5caa5bc501830e7114822",
+      "indexed_from": 13,
+      "indexed_to": 23,
+      "reader_sha256": "a2ae564d0690b197a184e6b868567c2ebe56b83cd7d17eeef91d66fc10d416c9",
+      "reader_length": 10401,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "David's Flight. ( b. c. 1023.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.15.24-30:10:514393:9972",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/15.json",
+      "source_blob": "a163cc158974e77982f3eed323ada219e78977d5",
+      "source_record_sha256": "1ade30c9e51efe3c255dfe1909b367a0386c03c3443bf2c6d7145e8db8ffb040",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "fd705d9e7f9486d06bb5caa5bc501830e7114822",
+      "indexed_from": 24,
+      "indexed_to": 30,
+      "reader_sha256": "2a71dff72de73a86394936c0f0e58e0ca2d9a551ea2799f4117c94c1aeeff4d0",
+      "reader_length": 7931,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1114,
+        "detected_from": 24,
+        "verse": 30,
+        "letters": 175,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2114285714285714,
+        "drop": 0.7885714285714286,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "26a9b97fd89a7b2d784c0d74d47f63e684f06ec8b1e670d9dac33f26844caa67"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.15.31-37:10:524365:6547",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/15.json",
+      "source_blob": "a163cc158974e77982f3eed323ada219e78977d5",
+      "source_record_sha256": "51110fbf4a4b542fcbfd88a13d8e4fd5a60b1625703bfcaa1b3f3a0a6c37e4b8",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "fd705d9e7f9486d06bb5caa5bc501830e7114822",
+      "indexed_from": 31,
+      "indexed_to": 37,
+      "reader_sha256": "d3b2bad66458f99e7d620aff753d7c63e4548eec1da579da64478ea08e62cb44",
+      "reader_length": 5089,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "David's Request to Hushai. ( b. c. 1023.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.16.1-4:10:531802:5912",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/16.json",
+      "source_blob": "f443b1b223c1a4ad45ab90d960eac8b6931c8e8d",
+      "source_record_sha256": "fba2d5895bc78fca5ff8a211b3c54194c965bbab68737bd9eda67eabc9500e8c",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "7ae63a333e465e4b749b560c50eb4898a10a9882",
+      "indexed_from": 1,
+      "indexed_to": 4,
+      "reader_sha256": "4b5a448b688f4d8a38f25714e5480d96b8406b3d3471f4d0675f2214298a3c90",
+      "reader_length": 4789,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Ziba's Calumny. ( b. c. 1023.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.16.5-14:10:537714:13837",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/16.json",
+      "source_blob": "f443b1b223c1a4ad45ab90d960eac8b6931c8e8d",
+      "source_record_sha256": "d099ad8661c6299fa6fea4dd53b76293513eaf4c54371055dec5355fd57d027f",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "7ae63a333e465e4b749b560c50eb4898a10a9882",
+      "indexed_from": 5,
+      "indexed_to": 14,
+      "reader_sha256": "3f14805a6a5a699ca049db8b2f2a77a66617ea692238f318da14c28a51b0899a",
+      "reader_length": 11398,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "David Cursed by Shimei. ( b. c. 1023.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.16.15-23:10:551551:10495",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/16.json",
+      "source_blob": "f443b1b223c1a4ad45ab90d960eac8b6931c8e8d",
+      "source_record_sha256": "e576e21d4adcb66d00c64e30f4cb17def43f118b516b223424a5ef534b398a1c",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "7ae63a333e465e4b749b560c50eb4898a10a9882",
+      "indexed_from": 15,
+      "indexed_to": 23,
+      "reader_sha256": "1d5ffb1b7eee8ec1f665e3cd558f7ebd1c11902f70e1a5c23d970995121d6b61",
+      "reader_length": 8356,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Hushai Deceives Absalom; Ahithophel's Wicked Counsel. ( b. c. 1023.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.17.1-14:10:563570:17412",
+      "chapter": 17,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/17.json",
+      "source_blob": "24f452ff588d003806e02fc90bc0ecb2dbde78d0",
+      "source_record_sha256": "874b23b9b05a838c6b32caad51ab1c0d220b01265d8dc5a8f5f1982be0d05065",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "ed86711fc4a7c4e4c7d465edb87f67318335845e",
+      "indexed_from": 1,
+      "indexed_to": 14,
+      "reader_sha256": "6120343df5d1e065c513fd39d92082411806597a45f1b0712631268dbb4e0cdf",
+      "reader_length": 14633,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Hushai's Counsel. ( b. c. 1023.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.17.15-21:10:580982:5708",
+      "chapter": 17,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/17.json",
+      "source_blob": "24f452ff588d003806e02fc90bc0ecb2dbde78d0",
+      "source_record_sha256": "9669d21fcce69dea85e9d3290104929c89050362e15c9efd4a8e415d828a726d",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "ed86711fc4a7c4e4c7d465edb87f67318335845e",
+      "indexed_from": 15,
+      "indexed_to": 21,
+      "reader_sha256": "db5337cee818ea5c85b9ecb88574e3d9253480e7401d776bd1dd5ca09ad45cfb",
+      "reader_length": 4539,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Information Sent to David. ( b. c. 1023.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.17.22-29:10:586690:11630",
+      "chapter": 17,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/17.json",
+      "source_blob": "24f452ff588d003806e02fc90bc0ecb2dbde78d0",
+      "source_record_sha256": "08afd3af5cda4981cbc1e0cdd7744c4538fe1c227e2b60035a03e5a4688b7f1d",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "ed86711fc4a7c4e4c7d465edb87f67318335845e",
+      "indexed_from": 22,
+      "indexed_to": 29,
+      "reader_sha256": "5c00dd365ff9d7e279cd1b7482e2f5630218027547a864fde62844e55031ec5c",
+      "reader_length": 9501,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Ahithophel's Death; Absalom's Pursuit of David. ( b. c. 1023.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.18.1-8:10:599259:9818",
+      "chapter": 18,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/18.json",
+      "source_blob": "6df585651a1f88b2f81a4806a091eae3f24392a9",
+      "source_record_sha256": "8dfcfe034990ab7787e7c390e40a3529163db6d3a485175deb25210031f311b4",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "ff0868a0c996e6c0911cf836145c5e951cb20147",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "2097dedeacd0a8591daacb071d7653576be45ce1e98351e2a099939bacda205d",
+      "reader_length": 8366,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Preparations for Battle. ( b. c. 1023.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.18.9-18:10:609077:12169",
+      "chapter": 18,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/18.json",
+      "source_blob": "6df585651a1f88b2f81a4806a091eae3f24392a9",
+      "source_record_sha256": "c42ed18542bd1576e7494c0468e275968fa69c8361ea530b427b00ac33cb8103",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "ff0868a0c996e6c0911cf836145c5e951cb20147",
+      "indexed_from": 9,
+      "indexed_to": 18,
+      "reader_sha256": "36fb2202f8b4e322687e970f829519c4d5d2435307184b64926188f1701f4345",
+      "reader_length": 9854,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The Death of Absalom. ( b. c. 1023.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.18.19-33:10:621246:15079",
+      "chapter": 18,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/18.json",
+      "source_blob": "6df585651a1f88b2f81a4806a091eae3f24392a9",
+      "source_record_sha256": "0b0969d05e5e65a168c54e269ae685e9116174abb89561e6c93cf7ab4c0ce316",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "ff0868a0c996e6c0911cf836145c5e951cb20147",
+      "indexed_from": 19,
+      "indexed_to": 33,
+      "reader_sha256": "ac7f60d040877f87e5c426cd21f69d40aedfd20f7330770179ff1459b0c85a67",
+      "reader_length": 12141,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "David's Grief for Absalom. ( b. c. 1023.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.19.1-8:10:637748:8765",
+      "chapter": 19,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/19.json",
+      "source_blob": "bc76e2a782c51a676a4d397dd40952b3477269fa",
+      "source_record_sha256": "56599f75d90d85043338450556bba14958593f989bcd8b4459f1b29e3c50bfbc",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "f71dcce1e81395650acba57ffc90859775e6bcb6",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "890caf678ebb4b2a364e9eab9f536c1d17ad3b19ee0f11c86aba585104057d0d",
+      "reader_length": 7468,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Joab's Reproof of David. ( b. c. 1023.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.19.9-15:10:646513:9060",
+      "chapter": 19,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/19.json",
+      "source_blob": "bc76e2a782c51a676a4d397dd40952b3477269fa",
+      "source_record_sha256": "80cd3ac0eec9cabeaab36250a4dfe5bdd197acccf398975a20162a12ad8a13fa",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "f71dcce1e81395650acba57ffc90859775e6bcb6",
+      "indexed_from": 9,
+      "indexed_to": 15,
+      "reader_sha256": "c0444eb80c51d810655dfa80caebeb67be15570e27a039f32fc0f786bb937a3d",
+      "reader_length": 7928,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "David's Return to the Jordan. ( b. c. 1023.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.19.16-23:10:655573:9254",
+      "chapter": 19,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/19.json",
+      "source_blob": "bc76e2a782c51a676a4d397dd40952b3477269fa",
+      "source_record_sha256": "db044548263922a253111cfcb56f87c89adca667b98db633c25d5968ca1be638",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "f71dcce1e81395650acba57ffc90859775e6bcb6",
+      "indexed_from": 16,
+      "indexed_to": 23,
+      "reader_sha256": "b06269eae38305130b53af60cc5d3c02a58e53255dd4873bdcecedfdca23b9f4",
+      "reader_length": 7693,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "David Pardons Shimei. ( b. c. 1023.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.19.24-30:10:664827:6675",
+      "chapter": 19,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/19.json",
+      "source_blob": "bc76e2a782c51a676a4d397dd40952b3477269fa",
+      "source_record_sha256": "4b9e8bfcef27a2edfe44d6968ee7c39da881de455a344d3df7a5d4a851f68edc",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "f71dcce1e81395650acba57ffc90859775e6bcb6",
+      "indexed_from": 24,
+      "indexed_to": 30,
+      "reader_sha256": "b9e1e6027210f09181d430eaceac0893e73dcff8a75fb20b677c6415e78abe28",
+      "reader_length": 5428,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1159,
+        "detected_from": 24,
+        "verse": 30,
+        "letters": 103,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1456310679611651,
+        "drop": 0.8543689320388349,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2d599a8e9704708cc0b4160e76ad99f8f16d9854bf931b33a2ca9e2914fb0043"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.19.31-39:10:671502:10179",
+      "chapter": 19,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/19.json",
+      "source_blob": "bc76e2a782c51a676a4d397dd40952b3477269fa",
+      "source_record_sha256": "3e26f021112038108f0b9c329ef34778c8039bc5bccdfb17bdb3a08ab55d1161",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "f71dcce1e81395650acba57ffc90859775e6bcb6",
+      "indexed_from": 31,
+      "indexed_to": 39,
+      "reader_sha256": "c3fea7dc03b0da6cceaea4910bb3ef9e27881ee8ef2222c4452291dd7b36ff37",
+      "reader_length": 8004,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Mephibosheth Meets David. ( b. c. 1023.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.19.40-43:10:681681:4883",
+      "chapter": 19,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/19.json",
+      "source_blob": "bc76e2a782c51a676a4d397dd40952b3477269fa",
+      "source_record_sha256": "e05af8c4094e6b09f3e7acfb263b63c68b5c3ca0b891c9773c89057a4ee260bb",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "f71dcce1e81395650acba57ffc90859775e6bcb6",
+      "indexed_from": 40,
+      "indexed_to": 43,
+      "reader_sha256": "59aed12c850ce859c516c002e77c460d0cb4d386b98e1b479cfeea9e6bdf67de",
+      "reader_length": 4088,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Quarrel between Israel and Judah. ( b. c. 1023.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.20.1-3:10:688004:6943",
+      "chapter": 20,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/20.json",
+      "source_blob": "2f3de07f44036826cf6f5cf8e2823a2bb6ea42fa",
+      "source_record_sha256": "3e088e93b4333fc802ac86a60d1859e1882f01941afca8a49fda673ebce38fff",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "757819bc8f9aee96b1a39817198ec6f5b382ad92",
+      "indexed_from": 1,
+      "indexed_to": 3,
+      "reader_sha256": "0f1864cb4dd3ad68fa7e9922aa351507cd2f6ceeaccf02ee2a481fb9f7e2715b",
+      "reader_length": 5765,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Sheba's Rebellion. ( b. c. 1023.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.20.4-13:10:694947:9824",
+      "chapter": 20,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/20.json",
+      "source_blob": "2f3de07f44036826cf6f5cf8e2823a2bb6ea42fa",
+      "source_record_sha256": "e8f215debdd8f0e1eb539a253ef78563c9fe5203857e2e4e5bdd3106ab6023ce",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "757819bc8f9aee96b1a39817198ec6f5b382ad92",
+      "indexed_from": 4,
+      "indexed_to": 13,
+      "reader_sha256": "483088d3826747e0157b31d16c9163c7776620f6623bdb1f9d91a5bd0bb5af7f",
+      "reader_length": 8471,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Amasa's Death. ( b. c. 1023.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.20.14-22:10:704771:9170",
+      "chapter": 20,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/20.json",
+      "source_blob": "2f3de07f44036826cf6f5cf8e2823a2bb6ea42fa",
+      "source_record_sha256": "4970a283c2fd6430acf774f1352a162a3a63ec3f8f305cfd4aa71801c1d87ed4",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "757819bc8f9aee96b1a39817198ec6f5b382ad92",
+      "indexed_from": 14,
+      "indexed_to": 22,
+      "reader_sha256": "58ae3593a212229dd1f628e90c5a84bb95edd36c775aea33dc0003599ce568a0",
+      "reader_length": 7458,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Sheba Pursued. ( b. c. 1023.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.20.23-26:10:713941:1445",
+      "chapter": 20,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/20.json",
+      "source_blob": "2f3de07f44036826cf6f5cf8e2823a2bb6ea42fa",
+      "source_record_sha256": "98d355bc1f09255932c9edd1bcf7cfc471107d20b539d8d4a74e0850b52cb5b0",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "757819bc8f9aee96b1a39817198ec6f5b382ad92",
+      "indexed_from": 23,
+      "indexed_to": 26,
+      "reader_sha256": "c57009f6f4dad92383480ed6f2e1d2d5c747bd402748528d2422c4238f66aafd",
+      "reader_length": 810,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "David's Court. ( b. c. 1023.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.21.1-9:10:717068:15584",
+      "chapter": 21,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/21.json",
+      "source_blob": "3eae64a742776b41e7ab371eecf139fb6ab167c0",
+      "source_record_sha256": "f194e5651d8ed8f79b9835166d3f18a8dfbaada0d0ce06712e25aa860a1d9611",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "5aa9de8e5fe5a2f46d2fd5c46e20be8dbad9f746",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "7ae40804a6d4c969a5a5b214cca81583090aa650e2e5dcfca6d62c15c0b1f1ba",
+      "reader_length": 12698,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "A Famine in Israel; The Gibeonites Avenged. ( b. c. 1021.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.21.10-14:10:732652:7124",
+      "chapter": 21,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/21.json",
+      "source_blob": "3eae64a742776b41e7ab371eecf139fb6ab167c0",
+      "source_record_sha256": "a76d3ebe58e6777a4f63d05fae14093d35f3e7b40ad74b2bd4fdbba617d0c1f7",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "5aa9de8e5fe5a2f46d2fd5c46e20be8dbad9f746",
+      "indexed_from": 10,
+      "indexed_to": 14,
+      "reader_sha256": "467378758d0d8f3a771f99bfd4ed65962d8138e6b4aa0672bf1f1ed0d989c1e3",
+      "reader_length": 6007,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The Death of Saul's Sons. ( b. c. 1021.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.21.15-22:10:739776:7841",
+      "chapter": 21,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/21.json",
+      "source_blob": "3eae64a742776b41e7ab371eecf139fb6ab167c0",
+      "source_record_sha256": "20b344479f3311e7c1b4aba54c68b0f63910bd508c785dc7d86cd3e853a4087d",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "5aa9de8e5fe5a2f46d2fd5c46e20be8dbad9f746",
+      "indexed_from": 15,
+      "indexed_to": 22,
+      "reader_sha256": "d665ab92f44d9a99edb7de06b9e575e7ef2bb88a040843627d93f3a551474dd1",
+      "reader_length": 6357,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The Giants Subdued. ( b. c. 1020.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.22.2-51:10:749968:32232",
+      "chapter": 22,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/22.json",
+      "source_blob": "dce965df5fce9ade78828ba43fcd758a86f3b156",
+      "source_record_sha256": "bbb6cc47c705b1352078b6e4cb256d46485efb474d82488ceaee24c1bd0ba4ab",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "996438e0fd3c5c856168990f7149678dd992a0cd",
+      "indexed_from": 2,
+      "indexed_to": 51,
+      "reader_sha256": "98c0cd583f864a9d467797a390a7a54a9b9e0b1aae9bb56b32b060dedbb86431",
+      "reader_length": 23433,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "David's Song of Praise. ( b. c. 1020.)",
+        "David's Thanksgiving. ( b. c. 1020.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.23.1-7:10:783084:18649",
+      "chapter": 23,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/23.json",
+      "source_blob": "dc1bce456ad8b31bb0ad0c7ce04d8e9e28d5f243",
+      "source_record_sha256": "a13d94f0ef1898b6d2c6f1078795ad8c0511cc058b50bde2e482fff8852cec13",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "750aa6c0b22223e0519109ac3db62c259b57ced6",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "244bb8c002ba19f081c62665c350dce9fafff62b340f07c2a98b353bdfe6bc23",
+      "reader_length": 14735,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "David's Last Words. ( b. c. 1015.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.23.8-39:10:801733:19522",
+      "chapter": 23,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/23.json",
+      "source_blob": "dc1bce456ad8b31bb0ad0c7ce04d8e9e28d5f243",
+      "source_record_sha256": "10d9e70285c6b6fef9628f280f83da073e2f958978a5e580bac51966fb105277",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "750aa6c0b22223e0519109ac3db62c259b57ced6",
+      "indexed_from": 8,
+      "indexed_to": 39,
+      "reader_sha256": "6d533ba1e01a43a31520f035faa5120f231184b56feb7c9af1f13d98592914cd",
+      "reader_length": 16075,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "David's Mighty Men. ( b. c. 1054.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.24.1-9:10:822299:10538",
+      "chapter": 24,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/24.json",
+      "source_blob": "48b78117fc699f4b388a208fa8f4ec10a0b9eb38",
+      "source_record_sha256": "980cc9c4bb95fde1ece2e2956f0378cf3f2bf9fd4fdd4fdae9e27b1042c218ac",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "100e552c2e242e5bb25fc07ff083df4c095247ac",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "e7faed29f271c89f166115ca3d38df1512f6c21326b46589624ea8ca9d07148a",
+      "reader_length": 8872,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The People Numbered. ( b. c. 1017.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.24.10-17:10:832837:18033",
+      "chapter": 24,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/24.json",
+      "source_blob": "48b78117fc699f4b388a208fa8f4ec10a0b9eb38",
+      "source_record_sha256": "d48f09be5b3becbec6b2b4fe7a1c67eda001fc0b779e12820b1acf194dcf3a78",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "100e552c2e242e5bb25fc07ff083df4c095247ac",
+      "indexed_from": 10,
+      "indexed_to": 17,
+      "reader_sha256": "5c0e8b752775daf6f4eb670b5c7b3a4ef316a21615601226cab8a4e69492ed64",
+      "reader_length": 14966,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The Numbering of the People Punished. ( b. c. 1017.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2SA.24.18-25:10:850870:7990",
+      "chapter": 24,
+      "source_path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/24.json",
+      "source_blob": "48b78117fc699f4b388a208fa8f4ec10a0b9eb38",
+      "source_record_sha256": "12c586925a01cb00a6c016a0d29cca28c5a34f5161ed5d2762dbe71a79a52bd5",
+      "projection_blob": "d1f1fed22688aa2c131ffdf9cd2a3ff39ac5d25f",
+      "reference_blob": "100e552c2e242e5bb25fc07ff083df4c095247ac",
+      "indexed_from": 18,
+      "indexed_to": 25,
+      "reader_sha256": "0db51661a023bc87c2a9ee172367889c6a10047c07dacc2e0ec2d50aef29bf98",
+      "reader_length": 6091,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The Plague Removed. ( b. c. 1017.)"
+      ],
+      "heading_spans": []
+    }
+  ]
+}

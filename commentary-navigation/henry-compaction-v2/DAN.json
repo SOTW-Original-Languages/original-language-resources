@@ -1,0 +1,1483 @@
+{
+  "schema_version": "1.0.0",
+  "book": "DAN",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "reference_commit": "bba00aeebafa96b9c02d2c8ddeb92c231ddec8e4",
+  "algorithm": "curve-35-v1",
+  "offsets": "UTF-16, end exclusive, trimmed projected reader text",
+  "rows": [
+    {
+      "id": "sword:mhc:DAN.1.1-7:27:228:21115",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-daniel-2026-11-11/authors/matthew-henry/DAN/1.json",
+      "source_blob": "2d43fae785e7638381385011827a515a91620aa1",
+      "source_record_sha256": "c73a9af4b7c865b362a1595a9d9a33f0cbebb083f188161063c8d822a55e52ee",
+      "projection_blob": "52d6fe6534ef2d5fa1198d822cd7f4c289d6f8b3",
+      "reference_blob": "fbb130c8bff8245051d30fcf7d82dbe4eb529c70",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "ead7baa18fce3d2cc0c052e3ed2cd5f23db6119c6d353cbdab497658dfdaf732",
+      "reader_length": 11382,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1260,
+        "detected_from": 1,
+        "verse": 7,
+        "letters": 144,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19444444444444442,
+        "drop": 0.8055555555555556,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "483cfed5b27336bd87ada9ecbf316b2f5efa702f27c8993836b622e54f31105a"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:DAN.1.8-16:27:21343:11931",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-daniel-2026-11-11/authors/matthew-henry/DAN/1.json",
+      "source_blob": "2d43fae785e7638381385011827a515a91620aa1",
+      "source_record_sha256": "08892ca80f5c505203c3eaa7985841fbc1783d8ba2de4e2f801ae7a61755e7c0",
+      "projection_blob": "52d6fe6534ef2d5fa1198d822cd7f4c289d6f8b3",
+      "reference_blob": "fbb130c8bff8245051d30fcf7d82dbe4eb529c70",
+      "indexed_from": 8,
+      "indexed_to": 16,
+      "reader_sha256": "01307f9f95307831be034d163a8432cbbe434a8e1a5e22d48312440a927d2458",
+      "reader_length": 9890,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 66,
+        "end": 1372,
+        "detected_from": 8,
+        "verse": 16,
+        "letters": 84,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16666666666666663,
+        "drop": 0.8333333333333334,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "deeb5f0e55140aad231077305d8c5bbf2e761018c6392991a6be1da4989a62cb"
+      },
+      "headings": [
+        "Favour Shown to Daniel; Daniel's Conscientiousness. ( b. c. 606.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 59,
+          "text": "Favour Shown to Daniel; Daniel's Conscientiousness. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:DAN.1.17-21:27:33274:7621",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-daniel-2026-11-11/authors/matthew-henry/DAN/1.json",
+      "source_blob": "2d43fae785e7638381385011827a515a91620aa1",
+      "source_record_sha256": "010306d29beaf5bc0fcb13bfb98a63003846f830a0278b066ec516066db1b8ba",
+      "projection_blob": "52d6fe6534ef2d5fa1198d822cd7f4c289d6f8b3",
+      "reference_blob": "fbb130c8bff8245051d30fcf7d82dbe4eb529c70",
+      "indexed_from": 17,
+      "indexed_to": 21,
+      "reader_sha256": "76faa62232c07bc20e357e96a6f50eed357d2b93eb42bbf3b0dda123fbbb7847",
+      "reader_length": 6098,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 51,
+        "end": 746,
+        "detected_from": 17,
+        "verse": 21,
+        "letters": 49,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16326530612244894,
+        "drop": 0.8367346938775511,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "d58dcf8e2dc2acf39b54b3528ca9dde549d141b3fc186ddd892dab727d361443"
+      },
+      "headings": [
+        "Wisdom of Daniel and His Companions. ( b. c. 606.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 44,
+          "text": "Wisdom of Daniel and His Companions. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:DAN.2.1-13:27:42852:16286",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-daniel-2026-11-11/authors/matthew-henry/DAN/2.json",
+      "source_blob": "434a92a94352408fd5f138bbc0d1cd6686490ee0",
+      "source_record_sha256": "7118bd20d83ea56ee968ab5311d1e3a4cf36bb826fd349087e739db2afcb807b",
+      "projection_blob": "52d6fe6534ef2d5fa1198d822cd7f4c289d6f8b3",
+      "reference_blob": "7f7c2c02359f181806215f6be14fb3e30a4e53f9",
+      "indexed_from": 1,
+      "indexed_to": 13,
+      "reader_sha256": "9d18f4c51e4fb1f6ef06c666224271e3de491b9f1c6bd74c1ce31947f162b1be",
+      "reader_length": 13762,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 48,
+        "end": 2147,
+        "detected_from": 1,
+        "verse": 13,
+        "letters": 89,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1573033707865169,
+        "drop": 0.8426966292134831,
+        "prefix": 0.9814814814814815,
+        "reconstruction_ok": true,
+        "slice_sha256": "181d4b6fc202ffe33e17b9826751d5f550c34c245c1566797d1e084283a39724"
+      },
+      "headings": [
+        "Nebuchadnezzar's Forgotten Dream. ( b. c. 603.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 41,
+          "text": "Nebuchadnezzar's Forgotten Dream. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:DAN.2.14-23:27:59138:17466",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-daniel-2026-11-11/authors/matthew-henry/DAN/2.json",
+      "source_blob": "434a92a94352408fd5f138bbc0d1cd6686490ee0",
+      "source_record_sha256": "7d90228a39ef296c2f79629fc948cc3fdc6f662b58928805fbda147a4fc721ef",
+      "projection_blob": "52d6fe6534ef2d5fa1198d822cd7f4c289d6f8b3",
+      "reference_blob": "7f7c2c02359f181806215f6be14fb3e30a4e53f9",
+      "indexed_from": 14,
+      "indexed_to": 23,
+      "reader_sha256": "2ac9deecdbce1b167d03d41dbf8486fb923835225dec98aa5383524df1b4bdfc",
+      "reader_length": 14264,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 67,
+        "end": 1455,
+        "detected_from": 14,
+        "verse": 23,
+        "letters": 157,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20382165605095537,
+        "drop": 0.7961783439490446,
+        "prefix": 0.98989898989899,
+        "reconstruction_ok": true,
+        "slice_sha256": "c92f06ce0b71250ae3088c1ef4f94fb20b59e3781ea10351f278f8107884b9d5"
+      },
+      "headings": [
+        "The Dream Revealed to Daniel; Daniel's Thanksgiving. ( b. c. 603.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 60,
+          "text": "The Dream Revealed to Daniel; Daniel's Thanksgiving. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:DAN.2.24-30:27:76604:12137",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-daniel-2026-11-11/authors/matthew-henry/DAN/2.json",
+      "source_blob": "434a92a94352408fd5f138bbc0d1cd6686490ee0",
+      "source_record_sha256": "ecec11d9a6073da52d154c4593c386529daa42b41f6cc93b9cdcc1ae1f88e0b7",
+      "projection_blob": "52d6fe6534ef2d5fa1198d822cd7f4c289d6f8b3",
+      "reference_blob": "7f7c2c02359f181806215f6be14fb3e30a4e53f9",
+      "indexed_from": 24,
+      "indexed_to": 30,
+      "reader_sha256": "3c11f55cd6747341830ad8fb58fd241d11e6bdf6f86d3c3c7e120dc9e911f337",
+      "reader_length": 9803,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 38,
+        "end": 1438,
+        "detected_from": 24,
+        "verse": 30,
+        "letters": 179,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.23463687150837986,
+        "drop": 0.7653631284916201,
+        "prefix": 0.9931972789115646,
+        "reconstruction_ok": true,
+        "slice_sha256": "b8c4f5187840c25a5af0f9e3ee670afa2d77eed193859c937954fdf3a3d9f9e2"
+      },
+      "headings": [
+        "Nebuchadnezzar's Dream. ( b. c. 603.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 31,
+          "text": "Nebuchadnezzar's Dream. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:DAN.2.31-45:27:88741:23378",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-daniel-2026-11-11/authors/matthew-henry/DAN/2.json",
+      "source_blob": "434a92a94352408fd5f138bbc0d1cd6686490ee0",
+      "source_record_sha256": "d7d28d3cf14bbd5428abe372f653e81a5059aa96f421149194d6554ddf4dd824",
+      "projection_blob": "52d6fe6534ef2d5fa1198d822cd7f4c289d6f8b3",
+      "reference_blob": "7f7c2c02359f181806215f6be14fb3e30a4e53f9",
+      "indexed_from": 31,
+      "indexed_to": 45,
+      "reader_sha256": "f6550d3b458264e10462d220a5dc6bef02ea331f1edfe31b824f28c59a275604",
+      "reader_length": 19175,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 50,
+        "end": 2658,
+        "detected_from": 31,
+        "verse": 45,
+        "letters": 242,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21900826446280997,
+        "drop": 0.78099173553719,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "58ab6d15df22e56ff2ee839cb21c885c9b967406010aeda880c72c256f5552d3"
+      },
+      "headings": [
+        "Nebuchadnezzar's Dream Interpreted. ( b. c. 603.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 43,
+          "text": "Nebuchadnezzar's Dream Interpreted. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:DAN.2.46-49:27:112119:7805",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-daniel-2026-11-11/authors/matthew-henry/DAN/2.json",
+      "source_blob": "434a92a94352408fd5f138bbc0d1cd6686490ee0",
+      "source_record_sha256": "dcd64138323b2d3d8d29fff52315c2d144957e4073a4876e996d3151a133fc8c",
+      "projection_blob": "52d6fe6534ef2d5fa1198d822cd7f4c289d6f8b3",
+      "reference_blob": "7f7c2c02359f181806215f6be14fb3e30a4e53f9",
+      "indexed_from": 46,
+      "indexed_to": 49,
+      "reader_sha256": "ea5698b5659c6df740e7a45c061cd21e284e28a6c35467b4837b800b33fb1169",
+      "reader_length": 6502,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 47,
+        "end": 737,
+        "detected_from": 46,
+        "verse": 49,
+        "letters": 128,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2265625,
+        "drop": 0.7734375,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "6258e71dacfd69cd523c9e55ed1e4260ff1b9e6875f40e0d86b767ea706b8cdb"
+      },
+      "headings": [
+        "Nebuchadnezzar's Honours Daniel. ( b. c. 603.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 40,
+          "text": "Nebuchadnezzar's Honours Daniel. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:DAN.3.1-7:27:122391:9921",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-daniel-2026-11-11/authors/matthew-henry/DAN/3.json",
+      "source_blob": "315a2fcad1fab47f552bedd5b5587d4d419cf58d",
+      "source_record_sha256": "a234bb0bda7ddc9b6b07ae427eddb8ca2af0439168a680d3651144323ccc94f7",
+      "projection_blob": "52d6fe6534ef2d5fa1198d822cd7f4c289d6f8b3",
+      "reference_blob": "d5fdfb35d4aa43c7e265e68594193e5920996cc9",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "ac62e56fea8ac2443fd4295fdc09889bd5563b20638cc2aa69c0444498cb497f",
+      "reader_length": 8419,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 45,
+        "end": 1483,
+        "detected_from": 1,
+        "verse": 7,
+        "letters": 207,
+        "full_verse": true,
+        "score": 0.9951690821256038,
+        "after": 0.18840579710144922,
+        "drop": 0.8067632850241546,
+        "prefix": 0.9848484848484849,
+        "reconstruction_ok": true,
+        "slice_sha256": "d2a43c90ff27c2894a2ab851e1084e41dba6d277daf4aa33bb92ebbb7cadf48d"
+      },
+      "headings": [
+        "Nebuchadnezzar's Golden Image. ( b. c. 587.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 38,
+          "text": "Nebuchadnezzar's Golden Image. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:DAN.3.8-18:27:132312:23048",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-daniel-2026-11-11/authors/matthew-henry/DAN/3.json",
+      "source_blob": "315a2fcad1fab47f552bedd5b5587d4d419cf58d",
+      "source_record_sha256": "b5672072974e8283535eb31fbf88636ca12957be22463ef6cf1b9cc3e8e629f2",
+      "projection_blob": "52d6fe6534ef2d5fa1198d822cd7f4c289d6f8b3",
+      "reference_blob": "d5fdfb35d4aa43c7e265e68594193e5920996cc9",
+      "indexed_from": 8,
+      "indexed_to": 18,
+      "reader_sha256": "c8b9e3f2a2a1be5873b7af0d15bf6013633fa9e5b47f79ee0efe8d54ee859ea9",
+      "reader_length": 19607,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 75,
+        "end": 1866,
+        "detected_from": 8,
+        "verse": 18,
+        "letters": 97,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.134020618556701,
+        "drop": 0.865979381443299,
+        "prefix": 0.9937106918238994,
+        "reconstruction_ok": true,
+        "slice_sha256": "a97541460ada26458642888433d4d585a5372a16909753d1dfb908180d79c4b1"
+      },
+      "headings": [
+        "The Hebrew Princes Accused; Fortitude of the Jewish Princes. ( b. c. 587.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 68,
+          "text": "The Hebrew Princes Accused; Fortitude of the Jewish Princes. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:DAN.3.19-27:27:155360:18022",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-daniel-2026-11-11/authors/matthew-henry/DAN/3.json",
+      "source_blob": "315a2fcad1fab47f552bedd5b5587d4d419cf58d",
+      "source_record_sha256": "1645af7ea58b76344892b162161bfced0521e7dffab840f43160fd7f30945d1c",
+      "projection_blob": "52d6fe6534ef2d5fa1198d822cd7f4c289d6f8b3",
+      "reference_blob": "d5fdfb35d4aa43c7e265e68594193e5920996cc9",
+      "indexed_from": 19,
+      "indexed_to": 27,
+      "reader_sha256": "f263ffd7a0e34b34ddf1f97693d4cf61ba7abcaa80eb8cdd7d93c7598e6cf32d",
+      "reader_length": 15162,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 78,
+        "end": 1834,
+        "detected_from": 19,
+        "verse": 27,
+        "letters": 208,
+        "full_verse": true,
+        "score": 0.9951923076923077,
+        "after": 0.19711538461538458,
+        "drop": 0.7980769230769231,
+        "prefix": 0.9951923076923077,
+        "reconstruction_ok": true,
+        "slice_sha256": "277af27a0f4fcb0ad7597e7c48bb0c3a8d8d87276abef7b2bd4bb9604202a1a9"
+      },
+      "headings": [
+        "The Three Hebrews in the Furnace; Deliverance from the Furnace. ( b. c. 587.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 71,
+          "text": "The Three Hebrews in the Furnace; Deliverance from the Furnace. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:DAN.3.28-30:27:173382:10460",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-daniel-2026-11-11/authors/matthew-henry/DAN/3.json",
+      "source_blob": "315a2fcad1fab47f552bedd5b5587d4d419cf58d",
+      "source_record_sha256": "9d45b5f1dec263e86c12b2a79cc39e434c19d82c2ad0ac9a43ef49ef5ac18f9d",
+      "projection_blob": "52d6fe6534ef2d5fa1198d822cd7f4c289d6f8b3",
+      "reference_blob": "d5fdfb35d4aa43c7e265e68594193e5920996cc9",
+      "indexed_from": 28,
+      "indexed_to": 30,
+      "reader_sha256": "8df617e021713fd7e3da2aa3d303fd3a90547ee2a632f06e947fb7b83cdaa594",
+      "reader_length": 9071,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 77,
+        "end": 743,
+        "detected_from": 28,
+        "verse": 30,
+        "letters": 67,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17910447761194026,
+        "drop": 0.8208955223880597,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "cb3bfadd4663276e361c40f6eb06e8d6b2e6f0c2915f938d70832e06bc4a602f"
+      },
+      "headings": [
+        "Nebuchadnezzar Gives Glory to God; Nebuchadnezzar Honours God. ( b. c. 587.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 70,
+          "text": "Nebuchadnezzar Gives Glory to God; Nebuchadnezzar Honours God. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:DAN.4.1-3:27:185712:6725",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-daniel-2026-11-11/authors/matthew-henry/DAN/4.json",
+      "source_blob": "85cd1a2849e734136652825e812781712b97bc89",
+      "source_record_sha256": "438f33c5558481749ce42fd87b8319df78b227ade327b749f7b294a98f56763b",
+      "projection_blob": "52d6fe6534ef2d5fa1198d822cd7f4c289d6f8b3",
+      "reference_blob": "5765bede0a2dd2defdb5a367127c3880b10d9a36",
+      "indexed_from": 1,
+      "indexed_to": 3,
+      "reader_sha256": "3c4a58ceba781d2d5fb500ffc20423a9860b9ae41d0f4d9f1133aa994a9b08f7",
+      "reader_length": 5678,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 44,
+        "end": 412,
+        "detected_from": 1,
+        "verse": 3,
+        "letters": 118,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.13559322033898302,
+        "drop": 0.864406779661017,
+        "prefix": 0.9859154929577465,
+        "reconstruction_ok": true,
+        "slice_sha256": "f5c59a2ae72dbab49604424ba460a886250f04532fdcaf2eef8334b4d3e1d75d"
+      },
+      "headings": [
+        "Nebuchadnezzar Magnifies God. ( b. c. 570.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 37,
+          "text": "Nebuchadnezzar Magnifies God. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:DAN.4.4-18:27:192437:26787",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-daniel-2026-11-11/authors/matthew-henry/DAN/4.json",
+      "source_blob": "85cd1a2849e734136652825e812781712b97bc89",
+      "source_record_sha256": "7f3e6f82bc26d7969017e206d9318d8f4608f6d3c1d9713a5c902c3f64413322",
+      "projection_blob": "52d6fe6534ef2d5fa1198d822cd7f4c289d6f8b3",
+      "reference_blob": "5765bede0a2dd2defdb5a367127c3880b10d9a36",
+      "indexed_from": 4,
+      "indexed_to": 18,
+      "reader_sha256": "490380368d205c0a8407d772f264073e25a742ad5fe5b33d19031ef68dc305a3",
+      "reader_length": 21338,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 79,
+        "end": 2672,
+        "detected_from": 4,
+        "verse": 18,
+        "letters": 213,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22535211267605637,
+        "drop": 0.7746478873239436,
+        "prefix": 0.9875,
+        "reconstruction_ok": true,
+        "slice_sha256": "c5aac6390f4fd80cdaedba463f7ae07faa90f914963337aaa5207fd5552d8c54"
+      },
+      "headings": [
+        "Nebuchadnezzar's Second Dream; Nebuchadnezzar Relates His Dream. ( b. c. 570.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 72,
+          "text": "Nebuchadnezzar's Second Dream; Nebuchadnezzar Relates His Dream. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:DAN.4.19-27:27:219224:11608",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-daniel-2026-11-11/authors/matthew-henry/DAN/4.json",
+      "source_blob": "85cd1a2849e734136652825e812781712b97bc89",
+      "source_record_sha256": "b3cb914fbbeb9536886e276ffe2b06940dd4be730ba047da4bf52adb254b60e9",
+      "projection_blob": "52d6fe6534ef2d5fa1198d822cd7f4c289d6f8b3",
+      "reference_blob": "5765bede0a2dd2defdb5a367127c3880b10d9a36",
+      "indexed_from": 19,
+      "indexed_to": 27,
+      "reader_sha256": "6bc6ff332878fd6d797121a71cca656cdb7a53eaa85c42445301a4537608fab3",
+      "reader_length": 9130,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 50,
+        "end": 2059,
+        "detected_from": 19,
+        "verse": 27,
+        "letters": 158,
+        "full_verse": true,
+        "score": 0.9936708860759493,
+        "after": 0.2088607594936709,
+        "drop": 0.7848101265822784,
+        "prefix": 0.9936708860759493,
+        "reconstruction_ok": true,
+        "slice_sha256": "107707253f1d478440558a5583b98bff1cb29717e2602afa3a821b4a5d7d94e0"
+      },
+      "headings": [
+        "Nebuchadnezzar's Dream Interpreted. ( b. c. 570.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 43,
+          "text": "Nebuchadnezzar's Dream Interpreted. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:DAN.4.28-33:27:230832:8685",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-daniel-2026-11-11/authors/matthew-henry/DAN/4.json",
+      "source_blob": "85cd1a2849e734136652825e812781712b97bc89",
+      "source_record_sha256": "260feba1657b29b87cfd9c6521bd120cd164428c6ccd63b6b11c0b31b65169c7",
+      "projection_blob": "52d6fe6534ef2d5fa1198d822cd7f4c289d6f8b3",
+      "reference_blob": "5765bede0a2dd2defdb5a367127c3880b10d9a36",
+      "indexed_from": 28,
+      "indexed_to": 33,
+      "reader_sha256": "2104e84e7f816a5ebcbbe37017181ed9d00f4458cc2b67810e8ffee58ce9cada",
+      "reader_length": 6977,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 50,
+        "end": 1027,
+        "detected_from": 28,
+        "verse": 33,
+        "letters": 188,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17553191489361697,
+        "drop": 0.824468085106383,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "5f582a6b95c9cddded5ccd5c445d0c8eaeeabb9d2dc83f613a70d60db0b386f0"
+      },
+      "headings": [
+        "Nebuchadnezzar Driven among Beasts. ( b. c. 569.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 43,
+          "text": "Nebuchadnezzar Driven among Beasts. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:DAN.4.34-37:27:239517:10535",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-daniel-2026-11-11/authors/matthew-henry/DAN/4.json",
+      "source_blob": "85cd1a2849e734136652825e812781712b97bc89",
+      "source_record_sha256": "f0403649a3f2d0353114d4d7fc8e416ec00fabd9777c4d0e18500284c76b99e8",
+      "projection_blob": "52d6fe6534ef2d5fa1198d822cd7f4c289d6f8b3",
+      "reference_blob": "5765bede0a2dd2defdb5a367127c3880b10d9a36",
+      "indexed_from": 34,
+      "indexed_to": 37,
+      "reader_sha256": "c51590cbfd96927f9ac3380a7211027af59e95e0ed2e93ec04d5da5a28331255",
+      "reader_length": 8953,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 983,
+        "detected_from": 34,
+        "verse": 37,
+        "letters": 133,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21052631578947367,
+        "drop": 0.7894736842105263,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "fc76b9480e9c40b7d69e17d8377a8cbdbd2675554d2f7205cabb055d67e21a53"
+      },
+      "headings": [
+        "Nebuchadnezzar Restored. ( b. c. 562.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "Nebuchadnezzar Restored. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:DAN.5.1-9:27:251891:15001",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-daniel-2026-11-11/authors/matthew-henry/DAN/5.json",
+      "source_blob": "957fd002858d9596d3f6cdc671dcabe280c4fb72",
+      "source_record_sha256": "d4385fb450c1564d2a9e684c0793a3fe2b0a50b47c9b371e165154825166d7c5",
+      "projection_blob": "52d6fe6534ef2d5fa1198d822cd7f4c289d6f8b3",
+      "reference_blob": "2e6b4c523fc630ee9d832f5a1b46bbd1afdbbfa2",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "8fe662d307445adfa067d009aec6d55415449a9cef3bd40b9254186d95973416",
+      "reader_length": 12737,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 64,
+        "end": 1665,
+        "detected_from": 1,
+        "verse": 9,
+        "letters": 91,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2417582417582418,
+        "drop": 0.7582417582417582,
+        "prefix": 0.9933774834437086,
+        "reconstruction_ok": true,
+        "slice_sha256": "535e1236d970387a05d0a9cf59ccb5b11ec2458f70b3f21d0417599ec1b46964"
+      },
+      "headings": [
+        "Belshazzar's Feast; The Hand-writing on the Wall. ( b. c. 538.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 57,
+          "text": "Belshazzar's Feast; The Hand-writing on the Wall. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:DAN.5.10-29:27:266892:31883",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-daniel-2026-11-11/authors/matthew-henry/DAN/5.json",
+      "source_blob": "957fd002858d9596d3f6cdc671dcabe280c4fb72",
+      "source_record_sha256": "a11480f6f3babb3c630e8dc6d594755183dedb49166fe6df373445b4c9ea6eea",
+      "projection_blob": "52d6fe6534ef2d5fa1198d822cd7f4c289d6f8b3",
+      "reference_blob": "2e6b4c523fc630ee9d832f5a1b46bbd1afdbbfa2",
+      "indexed_from": 10,
+      "indexed_to": 29,
+      "reader_sha256": "2bc9e2dfd3bbf6ab30278b4da08d19169eaac2da268e23163102f38c1fa15f05",
+      "reader_length": 26349,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 48,
+        "end": 3832,
+        "detected_from": 10,
+        "verse": 29,
+        "letters": 156,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17307692307692313,
+        "drop": 0.8269230769230769,
+        "prefix": 0.9910714285714286,
+        "reconstruction_ok": true,
+        "slice_sha256": "9775fddc34a3223e2c6a59ab728887ddd220511bb901636f5a176943d223ea76"
+      },
+      "headings": [
+        "Daniel Brought before Belshazzar. ( b. c. 538.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 41,
+          "text": "Daniel Brought before Belshazzar. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:DAN.5.30-31:27:298775:2565",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-daniel-2026-11-11/authors/matthew-henry/DAN/5.json",
+      "source_blob": "957fd002858d9596d3f6cdc671dcabe280c4fb72",
+      "source_record_sha256": "46a3204c3083b10b2ca26cc7d627a20ce58bedeaf57ac156b3e2632ac318bbad",
+      "projection_blob": "52d6fe6534ef2d5fa1198d822cd7f4c289d6f8b3",
+      "reference_blob": "2e6b4c523fc630ee9d832f5a1b46bbd1afdbbfa2",
+      "indexed_from": 30,
+      "indexed_to": 31,
+      "reader_sha256": "05a6cbdb92462c85dc54e951db4ca46d673595607a9a32c79543f054ac756a8b",
+      "reader_length": 1920,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 93,
+        "end": 243,
+        "detected_from": 30,
+        "verse": 31,
+        "letters": 66,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.303030303030303,
+        "drop": 0.696969696969697,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "13499b60e139c8dcb1c0b9564008eb50e3b3acc7c09b0c833f80a94193facc48"
+      },
+      "headings": [
+        "Daniel Deals Plainly with Belshazzar; Interpreting of the Writing on the Wall. ( b. c. 538.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 86,
+          "text": "Daniel Deals Plainly with Belshazzar; Interpreting of the Writing on the Wall. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:DAN.6.1-5:27:303721:9891",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-daniel-2026-11-11/authors/matthew-henry/DAN/6.json",
+      "source_blob": "a9f0f1041fb69595777893851d3c3b3cec254e69",
+      "source_record_sha256": "41452a523f782cf62bc2cd5188874c8a12c72336868e03c43dfbcdfebc1dec18",
+      "projection_blob": "52d6fe6534ef2d5fa1198d822cd7f4c289d6f8b3",
+      "reference_blob": "cc81dee977581d9fe92cd36d6ad734f7985bac87",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "64a3a6591a718411f288051f53aa255a6eaecb38f9ae7feffe2836fbcc33c7fb",
+      "reader_length": 8407,
+      "status": "HEADING_OVERLAP",
+      "range": null,
+      "headings": [
+        "Daniel Preferred by Darius. ( b. c. 537.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "Daniel Preferred by Darius. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:DAN.6.6-10:27:313612:15064",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-daniel-2026-11-11/authors/matthew-henry/DAN/6.json",
+      "source_blob": "a9f0f1041fb69595777893851d3c3b3cec254e69",
+      "source_record_sha256": "d87de2142fc5f1dfce497e94bb29bdfe016b23fb1daa32a4147b6cee96e6c5ae",
+      "projection_blob": "52d6fe6534ef2d5fa1198d822cd7f4c289d6f8b3",
+      "reference_blob": "cc81dee977581d9fe92cd36d6ad734f7985bac87",
+      "indexed_from": 6,
+      "indexed_to": 10,
+      "reader_sha256": "2acdddf61c350dfd71876805a78a98e79854ead71f813f8b2851497b1b8f0ceb",
+      "reader_length": 13315,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 37,
+        "end": 932,
+        "detected_from": 6,
+        "verse": 10,
+        "letters": 192,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.203125,
+        "drop": 0.796875,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "bcf4ee7db23df95e29ac5c3a2c97ecf17a84cae46fa57a846f95976de3e5cab7"
+      },
+      "headings": [
+        "A Plot against Daniel. ( b. c. 537.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "A Plot against Daniel. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:DAN.6.11-17:27:328676:9871",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-daniel-2026-11-11/authors/matthew-henry/DAN/6.json",
+      "source_blob": "a9f0f1041fb69595777893851d3c3b3cec254e69",
+      "source_record_sha256": "e2de1ffbe8ee898441e189492096878e91a8b2bbf00e071562000de39ffa220e",
+      "projection_blob": "52d6fe6534ef2d5fa1198d822cd7f4c289d6f8b3",
+      "reference_blob": "cc81dee977581d9fe92cd36d6ad734f7985bac87",
+      "indexed_from": 11,
+      "indexed_to": 17,
+      "reader_sha256": "698dbcc86c5a85a4dda15c619765a9ed31bbba644985df8e4a437c32ca16f644",
+      "reader_length": 8245,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 42,
+        "end": 1493,
+        "detected_from": 11,
+        "verse": 17,
+        "letters": 153,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18300653594771243,
+        "drop": 0.8169934640522876,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f356029215abb18099aee37a2df5dee3faf69a7879648be8efd6f80ff571c98e"
+      },
+      "headings": [
+        "Daniel in the Den of Lions. ( b. c. 537.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "Daniel in the Den of Lions. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:DAN.6.18-24:27:338547:10983",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-daniel-2026-11-11/authors/matthew-henry/DAN/6.json",
+      "source_blob": "a9f0f1041fb69595777893851d3c3b3cec254e69",
+      "source_record_sha256": "d6455f0e4398b11456ab5ffa5032ace2ef69dcf11fb4b6184417c611d1aeed2e",
+      "projection_blob": "52d6fe6534ef2d5fa1198d822cd7f4c289d6f8b3",
+      "reference_blob": "cc81dee977581d9fe92cd36d6ad734f7985bac87",
+      "indexed_from": 18,
+      "indexed_to": 24,
+      "reader_sha256": "b3a89079fa010e10acdcbcf2b9665bb8816c0289a08a0ba91ef4f208161868e4",
+      "reader_length": 9044,
+      "status": "HEADING_OVERLAP",
+      "range": null,
+      "headings": [
+        "Daniel's Preservation and Deliverance. ( b. c. 537.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 46,
+          "text": "Daniel's Preservation and Deliverance. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:DAN.6.25-28:27:349530:6366",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-daniel-2026-11-11/authors/matthew-henry/DAN/6.json",
+      "source_blob": "a9f0f1041fb69595777893851d3c3b3cec254e69",
+      "source_record_sha256": "255d5b76766b6ad33f8e749689ab9628cb9fa2ef801ff563784b2f5a4a8cda38",
+      "projection_blob": "52d6fe6534ef2d5fa1198d822cd7f4c289d6f8b3",
+      "reference_blob": "cc81dee977581d9fe92cd36d6ad734f7985bac87",
+      "indexed_from": 25,
+      "indexed_to": 28,
+      "reader_sha256": "6c940eaea8a7a7b0aeddf060167d0fbbc2c1232acfaaf4aeed554c80e252e921",
+      "reader_length": 5094,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 645,
+        "detected_from": 25,
+        "verse": 28,
+        "letters": 69,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.13043478260869568,
+        "drop": 0.8695652173913043,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f6607f5a21e371ef0c55ac6488cabe859b44264661c68225469e8245480d6ef1"
+      },
+      "headings": [
+        "The Decree of Darius. ( b. c. 537.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "The Decree of Darius. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:DAN.7.1-8:27:357002:12285",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-daniel-2026-11-11/authors/matthew-henry/DAN/7.json",
+      "source_blob": "2b928793c90a5fcf87bb05b8407b85d060e5c3ef",
+      "source_record_sha256": "3477b7295d63edf8e8ecb8582e1d3f06be0be4aee9e9686d323f1dcb63998810",
+      "projection_blob": "52d6fe6534ef2d5fa1198d822cd7f4c289d6f8b3",
+      "reference_blob": "9fbad074c0993c9f92586f118293efab491387a8",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "d5e8bb554f9a586b278f326acff4cd291d5301ea83f3ddbca075d84349ea19ea",
+      "reader_length": 10163,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 45,
+        "end": 1548,
+        "detected_from": 1,
+        "verse": 8,
+        "letters": 194,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2010309278350515,
+        "drop": 0.7989690721649485,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7f699d4b92f6b81f75b5179180ce08213810f9b8b40f7bc5226578f6f024c556"
+      },
+      "headings": [
+        "The Vision of the Four Beasts. ( b. c. 555.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 38,
+          "text": "The Vision of the Four Beasts. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:DAN.7.9-14:27:369287:17933",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-daniel-2026-11-11/authors/matthew-henry/DAN/7.json",
+      "source_blob": "2b928793c90a5fcf87bb05b8407b85d060e5c3ef",
+      "source_record_sha256": "86c4a8dbdf9ba2dc1e5f425bce54a1c3dde3523f0e91a6ed1f49cda20f915c1d",
+      "projection_blob": "52d6fe6534ef2d5fa1198d822cd7f4c289d6f8b3",
+      "reference_blob": "9fbad074c0993c9f92586f118293efab491387a8",
+      "indexed_from": 9,
+      "indexed_to": 14,
+      "reader_sha256": "288725b82d18e6cf5cdbbb59d6f24692cff33c8e41f7415ec7145f4869c7ed0a",
+      "reader_length": 13873,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 45,
+        "end": 1187,
+        "detected_from": 9,
+        "verse": 14,
+        "letters": 188,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16489361702127658,
+        "drop": 0.8351063829787234,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "0e4acd8e292a595ea352325df7d2f07f0d56a903ff1bd47f5bc7f71f87003ff9"
+      },
+      "headings": [
+        "The Vision of the Four Beasts. ( b. c. 555.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 38,
+          "text": "The Vision of the Four Beasts. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:DAN.7.15-28:27:387220:20007",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-daniel-2026-11-11/authors/matthew-henry/DAN/7.json",
+      "source_blob": "2b928793c90a5fcf87bb05b8407b85d060e5c3ef",
+      "source_record_sha256": "4f0bb6efbd7327510f6b5837e0fe3524d1421383be2a3415f6443f049418e2b6",
+      "projection_blob": "52d6fe6534ef2d5fa1198d822cd7f4c289d6f8b3",
+      "reference_blob": "9fbad074c0993c9f92586f118293efab491387a8",
+      "indexed_from": 15,
+      "indexed_to": 28,
+      "reader_sha256": "cbb5777385f96b3d405f57a67f3609e77c5cdafe8d01bdb65600480abaf0c436",
+      "reader_length": 15357,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 45,
+        "end": 2311,
+        "detected_from": 15,
+        "verse": 28,
+        "letters": 120,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17500000000000004,
+        "drop": 0.825,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "be47adb0322f554bce7396f44caf203d1ffcfe7ad1c1708f63edbb70f17a8075"
+      },
+      "headings": [
+        "The Vision of the Four Beasts. ( b. c. 555.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 38,
+          "text": "The Vision of the Four Beasts. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:DAN.8.1-14:27:409142:29426",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-daniel-2026-11-11/authors/matthew-henry/DAN/8.json",
+      "source_blob": "22b034f1ddab7a533566b63f56809d6867f70100",
+      "source_record_sha256": "15737635a81d5add882d3bcead43abf78dab10c5198d190d23b77772fafd2925",
+      "projection_blob": "52d6fe6534ef2d5fa1198d822cd7f4c289d6f8b3",
+      "reference_blob": "baaa7563c4bac55f99a5fbe3976d99ef84902a79",
+      "indexed_from": 1,
+      "indexed_to": 14,
+      "reader_sha256": "2b4eba44e013dd09ac8c5ebbff46df5ae35e8f1750f174af6db491c217ce538b",
+      "reader_length": 23050,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 46,
+        "end": 2534,
+        "detected_from": 1,
+        "verse": 14,
+        "letters": 80,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22499999999999998,
+        "drop": 0.775,
+        "prefix": 0.992,
+        "reconstruction_ok": true,
+        "slice_sha256": "e31d002eb6718a43ae225eae71e5d2e800712eabb574ac2e27dc542a6cceb47a"
+      },
+      "headings": [
+        "The Vision of the Ram and Goat. ( b. c. 553.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 39,
+          "text": "The Vision of the Ram and Goat. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:DAN.8.15-27:27:438568:20271",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-daniel-2026-11-11/authors/matthew-henry/DAN/8.json",
+      "source_blob": "22b034f1ddab7a533566b63f56809d6867f70100",
+      "source_record_sha256": "94825bcd1b62f072652b36fc336c09e1e1f0cf156ff5f433182b378e4e125596",
+      "projection_blob": "52d6fe6534ef2d5fa1198d822cd7f4c289d6f8b3",
+      "reference_blob": "baaa7563c4bac55f99a5fbe3976d99ef84902a79",
+      "indexed_from": 15,
+      "indexed_to": 27,
+      "reader_sha256": "d906bbf76181595ef7f04ace9dae058e3e86453f7256e31b87b2f2e383fbbfa7",
+      "reader_length": 16252,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 46,
+        "end": 1990,
+        "detected_from": 15,
+        "verse": 27,
+        "letters": 123,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2032520325203252,
+        "drop": 0.7967479674796748,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "26f298a51f550c0a536937165e0f61ff5fcfe5a24271fcc1fbff6e74ba553e03"
+      },
+      "headings": [
+        "The Vision of the Ram and Goat. ( b. c. 553.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 39,
+          "text": "The Vision of the Ram and Goat. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:DAN.9.1-3:27:459870:6563",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-daniel-2026-11-11/authors/matthew-henry/DAN/9.json",
+      "source_blob": "0d3dc40bb60f0c41529a6b4a32391c0c501f5e5f",
+      "source_record_sha256": "299f39a332e0f8b8933fefa307977697d7c92d879abfa535fe5e766465e57778",
+      "projection_blob": "52d6fe6534ef2d5fa1198d822cd7f4c289d6f8b3",
+      "reference_blob": "9cbb601e9cbd99755f311b751cc0440f02b3f990",
+      "indexed_from": 1,
+      "indexed_to": 3,
+      "reader_sha256": "fc9ecaaa84c49be6d0fcfc2224bdfbb8d48e2d6b1208e1ff6c5defaff900486e",
+      "reader_length": 5416,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 46,
+        "end": 511,
+        "detected_from": 1,
+        "verse": 3,
+        "letters": 88,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17045454545454541,
+        "drop": 0.8295454545454546,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2eae6bbc7ddc9ac554566c55b4e7ed3bfd5c020850e5355d86ad1c063c695b3d"
+      },
+      "headings": [
+        "Daniel's Confession and Prayer. ( b. c. 538.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 39,
+          "text": "Daniel's Confession and Prayer. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:DAN.9.4-19:27:466433:31193",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-daniel-2026-11-11/authors/matthew-henry/DAN/9.json",
+      "source_blob": "0d3dc40bb60f0c41529a6b4a32391c0c501f5e5f",
+      "source_record_sha256": "f358133fd56b4022202cd1071e0921774078bcd3e44de574e2411b3e819b91bd",
+      "projection_blob": "52d6fe6534ef2d5fa1198d822cd7f4c289d6f8b3",
+      "reference_blob": "9cbb601e9cbd99755f311b751cc0440f02b3f990",
+      "indexed_from": 4,
+      "indexed_to": 19,
+      "reader_sha256": "0ff088370986e49847bce2dfa732bed75ba59b062011afe68fbb2ed63527563a",
+      "reader_length": 24467,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 78,
+        "end": 3132,
+        "detected_from": 4,
+        "verse": 19,
+        "letters": 107,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14953271028037385,
+        "drop": 0.8504672897196262,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b0e33e74efa0fe6761399810b85aede7ee3d0ac7b68d109654840bc75562f4b3"
+      },
+      "headings": [
+        "Daniel's Confession and Prayer; Daniel's Prayer for His People. ( b. c. 538.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 71,
+          "text": "Daniel's Confession and Prayer; Daniel's Prayer for His People. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:DAN.9.20-27:27:497626:42522",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-daniel-2026-11-11/authors/matthew-henry/DAN/9.json",
+      "source_blob": "0d3dc40bb60f0c41529a6b4a32391c0c501f5e5f",
+      "source_record_sha256": "4bdfec347a73c6cb5566878e8701d428952052cdc53b12f1c23a29555ccd99f7",
+      "projection_blob": "52d6fe6534ef2d5fa1198d822cd7f4c289d6f8b3",
+      "reference_blob": "9cbb601e9cbd99755f311b751cc0440f02b3f990",
+      "indexed_from": 20,
+      "indexed_to": 27,
+      "reader_sha256": "ae4baf7ef051c707e5a6d66de5e155b9df2ec732e580ef9e9825209dac0c69b5",
+      "reader_length": 33472,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 133,
+        "end": 1932,
+        "detected_from": 20,
+        "verse": 27,
+        "letters": 239,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22175732217573219,
+        "drop": 0.7782426778242678,
+        "prefix": 0.9931972789115646,
+        "reconstruction_ok": true,
+        "slice_sha256": "6f7f7e162e34e4092f4e94f6bbbe4d7c0ebbd295f144bf3c5f47cb5dfcabab67"
+      },
+      "headings": [
+        "Daniel's Prayer Answered; The Answer to Daniel's Prayer; The Coming of the Messiah; Destruction of Jerusalem Foretold. ( b. c. 538.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 126,
+          "text": "Daniel's Prayer Answered; The Answer to Daniel's Prayer; The Coming of the Messiah; Destruction of Jerusalem Foretold. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:DAN.10.1-9:27:541653:13230",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-daniel-2026-11-11/authors/matthew-henry/DAN/10.json",
+      "source_blob": "c29691983863848fd714f5e3abc1decac94b7ec7",
+      "source_record_sha256": "e8c8e2f6c71f4e3c0c2f8311198a2b0afa360ac9d10794dabde6c73a0520dc16",
+      "projection_blob": "52d6fe6534ef2d5fa1198d822cd7f4c289d6f8b3",
+      "reference_blob": "dcacca05c2eb9afd34ae30fe96a40519d937e5d8",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "efd1fc8276e2b1e7ad242937865a21d29c88fd7f51f550759cc3b259ea71dcfa",
+      "reader_length": 10624,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 46,
+        "end": 1447,
+        "detected_from": 1,
+        "verse": 9,
+        "letters": 110,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1636363636363637,
+        "drop": 0.8363636363636363,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "9bbd41cbf46502203321eb7d7c8d01e81d09cfa19b2e3c62b1feb66e35b92d7d"
+      },
+      "headings": [
+        "Vision near the River Hiddekel. ( b. c. 534.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 39,
+          "text": "Vision near the River Hiddekel. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:DAN.10.10-21:27:554883:24011",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-daniel-2026-11-11/authors/matthew-henry/DAN/10.json",
+      "source_blob": "c29691983863848fd714f5e3abc1decac94b7ec7",
+      "source_record_sha256": "39c930511cb2646f1c616d61e05853dbe03fd76cb0d66c804f15732cf15b6a15",
+      "projection_blob": "52d6fe6534ef2d5fa1198d822cd7f4c289d6f8b3",
+      "reference_blob": "dcacca05c2eb9afd34ae30fe96a40519d937e5d8",
+      "indexed_from": 10,
+      "indexed_to": 21,
+      "reader_sha256": "7fbc2a7bc7daf29ba6aaa33d9d7589d3ae24ba9ad16b207cc8ca7c3cc47de3b6",
+      "reader_length": 18334,
+      "status": "LATE_OPENING",
+      "range": null,
+      "headings": [
+        "Daniel Alarmed and Comforted. ( b. c. 534.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 37,
+          "text": "Daniel Alarmed and Comforted. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:DAN.11.1-4:27:580439:5675",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-daniel-2026-11-11/authors/matthew-henry/DAN/11.json",
+      "source_blob": "bf1d5f9a9b7f865e4f1d6d82625e6c2fc39a8a77",
+      "source_record_sha256": "e53ff32c103638b2813126b1d069ff9ace0f28afbb74799621a6d145d184c19a",
+      "projection_blob": "52d6fe6534ef2d5fa1198d822cd7f4c289d6f8b3",
+      "reference_blob": "2b5341073389cd16ef6098d4c399045ef745e603",
+      "indexed_from": 1,
+      "indexed_to": 4,
+      "reader_sha256": "9c535e97c1b9730c788ce685d9c381f241b9e6717caaa0a3ec048a4e8b887b0e",
+      "reader_length": 4518,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 44,
+        "end": 727,
+        "detected_from": 1,
+        "verse": 4,
+        "letters": 197,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19289340101522845,
+        "drop": 0.8071065989847716,
+        "prefix": 0.994475138121547,
+        "reconstruction_ok": true,
+        "slice_sha256": "bea654dcac1b6f97bd99a0273b2623ddcd8a1cd92972b9fba41cb1e88a3b9f40"
+      },
+      "headings": [
+        "Ruin of the Persian Monarchy. ( b. c. 534.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 37,
+          "text": "Ruin of the Persian Monarchy. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:DAN.11.5-20:27:586114:18316",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-daniel-2026-11-11/authors/matthew-henry/DAN/11.json",
+      "source_blob": "bf1d5f9a9b7f865e4f1d6d82625e6c2fc39a8a77",
+      "source_record_sha256": "3dc235b2b2a6faf88ab635016b498d924c7774f063d221e0e8a1e7220bec6d99",
+      "projection_blob": "52d6fe6534ef2d5fa1198d822cd7f4c289d6f8b3",
+      "reference_blob": "2b5341073389cd16ef6098d4c399045ef745e603",
+      "indexed_from": 5,
+      "indexed_to": 20,
+      "reader_sha256": "649852939bf97b2804f3e5f0c792762d147b3331f97559aab6eae7ede6c55b64",
+      "reader_length": 14407,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 107,
+        "end": 3209,
+        "detected_from": 5,
+        "verse": 20,
+        "letters": 122,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20491803278688525,
+        "drop": 0.7950819672131147,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "4dfc41d4d0ad72e5f529a3d88fe7e28da00cafb57c9865ff942eddcd1f6fddd0"
+      },
+      "headings": [
+        "The Affairs of Egypt and Syria; The Reign of Antiochus Magnus; The Fall of Antiochus Magnus. ( b. c. 534.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 100,
+          "text": "The Affairs of Egypt and Syria; The Reign of Antiochus Magnus; The Fall of Antiochus Magnus. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:DAN.11.21-45:27:604430:42388",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-daniel-2026-11-11/authors/matthew-henry/DAN/11.json",
+      "source_blob": "bf1d5f9a9b7f865e4f1d6d82625e6c2fc39a8a77",
+      "source_record_sha256": "7947a8533b34a7614aa257dd06f9eab576db3dcc8fc4d0c4d9817517f22e2ea7",
+      "projection_blob": "52d6fe6534ef2d5fa1198d822cd7f4c289d6f8b3",
+      "reference_blob": "2b5341073389cd16ef6098d4c399045ef745e603",
+      "indexed_from": 21,
+      "indexed_to": 45,
+      "reader_sha256": "9b7bd9a8a4673cdb68a52647e36b1ca0f0ab8022a6d5406063145feb1547a7d6",
+      "reader_length": 32953,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 106,
+        "end": 4526,
+        "detected_from": 21,
+        "verse": 45,
+        "letters": 120,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17500000000000004,
+        "drop": 0.825,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e4d118b051cacf14f28710fe40e80394e563b624a09cd7bad0a6cd09cf592a01"
+      },
+      "headings": [
+        "The Reign of Antiochus Epiphanes; Cruelty and Impiety of Antiochus; The Death of Antiochus. ( b. c. 534.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 99,
+          "text": "The Reign of Antiochus Epiphanes; Cruelty and Impiety of Antiochus; The Death of Antiochus. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:DAN.12.1-4:27:647898:15219",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-daniel-2026-11-11/authors/matthew-henry/DAN/12.json",
+      "source_blob": "a8098755185fce435423acd5f0e720107f2bc549",
+      "source_record_sha256": "e20c3ec4000996e12d7c7b86422719cb098c9fce31c46c68a8ca35e2d31d60d3",
+      "projection_blob": "52d6fe6534ef2d5fa1198d822cd7f4c289d6f8b3",
+      "reference_blob": "20dae1dc393703e33988bb222b366ae34115bd32",
+      "indexed_from": 1,
+      "indexed_to": 4,
+      "reader_sha256": "d9a0d9fc73e021f964b3369cd66615ab6f352110150ff56d9cb35cb841a8d626",
+      "reader_length": 11890,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 74,
+        "end": 818,
+        "detected_from": 1,
+        "verse": 4,
+        "letters": 111,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2072072072072072,
+        "drop": 0.7927927927927928,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "8628c8a1e40c8812fc59a4ae3d42c950227378268f8c70df36d6e70589b8db71"
+      },
+      "headings": [
+        "The Promised Appearance of Michael; The Prophecy Sealed Up. ( b. c. 534.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 67,
+          "text": "The Promised Appearance of Michael; The Prophecy Sealed Up. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:DAN.12.5-13:27:663117:28752",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-daniel-2026-11-11/authors/matthew-henry/DAN/12.json",
+      "source_blob": "a8098755185fce435423acd5f0e720107f2bc549",
+      "source_record_sha256": "2b5997229dea43ef59c6d09692d2276a94d5d6c9bf5a1c76a74cec060b468e86",
+      "projection_blob": "52d6fe6534ef2d5fa1198d822cd7f4c289d6f8b3",
+      "reference_blob": "20dae1dc393703e33988bb222b366ae34115bd32",
+      "indexed_from": 5,
+      "indexed_to": 13,
+      "reader_sha256": "30c7babd2e176b73ebfdb7f85d20587b7c3fe62e7681cbb5de5f8cf210ec12e0",
+      "reader_length": 21985,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 91,
+        "end": 1461,
+        "detected_from": 5,
+        "verse": 13,
+        "letters": 76,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17105263157894735,
+        "drop": 0.8289473684210527,
+        "prefix": 0.9962121212121212,
+        "reconstruction_ok": true,
+        "slice_sha256": "06d59e3a7ab506e1e635e5874829c56755ec090db855a1fbe6e7b5236313e16b"
+      },
+      "headings": [
+        "Daniel's Solicitude to Know the Times; Period of Prophecy; Daniel Comforted. ( b. c. 534.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 84,
+          "text": "Daniel's Solicitude to Know the Times; Period of Prophecy; Daniel Comforted. ( b. c."
+        }
+      ]
+    }
+  ]
+}

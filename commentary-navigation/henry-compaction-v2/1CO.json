@@ -1,0 +1,2389 @@
+{
+  "schema_version": "1.0.0",
+  "book": "1CO",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "reference_commit": "bba00aeebafa96b9c02d2c8ddeb92c231ddec8e4",
+  "algorithm": "curve-35-v1",
+  "offsets": "UTF-16, end exclusive, trimmed projected reader text",
+  "rows": [
+    {
+      "id": "sword:mhc:1CO.1.1-9:7:226:22849",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/1.json",
+      "source_blob": "6ef7659198e7a70527608b961d3680dc63207e3a",
+      "source_record_sha256": "454aceabbe5c6c170979b820026514fa9a73e08555a3579c2439402db76c887d",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "53680c54e2cbdffebbcb6331aef452a2b8fd98a8",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "8cb92297683b5a725c5f439f260d237473a1272a789274a209ad581683f79f1e",
+      "reader_length": 9094,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 919,
+        "detected_from": 1,
+        "verse": 9,
+        "letters": 74,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1216216216216216,
+        "drop": 0.8783783783783784,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ed0c9f8c19ccdccc337662eded14c0ad03e39d9cdfc3bd2c1b38cc32d0aac424"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1CO.1.10-13:7:23075:4584",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/1.json",
+      "source_blob": "6ef7659198e7a70527608b961d3680dc63207e3a",
+      "source_record_sha256": "e0a0b5bfca534b6cd4cfed17df243e40f1ebedb3ad9a408c65f51689c3fc0500",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "53680c54e2cbdffebbcb6331aef452a2b8fd98a8",
+      "indexed_from": 10,
+      "indexed_to": 13,
+      "reader_sha256": "16efd6cec7d7aab8bfba7bdbfd3d81cd6d064195e095fd11f7d229cb9dca4d31",
+      "reader_length": 3819,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 608,
+        "detected_from": 10,
+        "verse": 13,
+        "letters": 68,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.13235294117647056,
+        "drop": 0.8676470588235294,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "0ffbeb502a7193b4b467b784918c386cf744129627b088337a0bb9956355c35a"
+      },
+      "headings": [
+        "Party-Spirit Reproved. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "Party-Spirit Reproved. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CO.1.14-16:7:27659:2919",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/1.json",
+      "source_blob": "6ef7659198e7a70527608b961d3680dc63207e3a",
+      "source_record_sha256": "39f3b8aaaeb43ea8926700725ea09c8a9bed38348eeb14e1cb85604e6e217270",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "53680c54e2cbdffebbcb6331aef452a2b8fd98a8",
+      "indexed_from": 14,
+      "indexed_to": 16,
+      "reader_sha256": "fd8632790ba37df168a30fde04a7cd723a1044e691e798c219f157f611ab10ae",
+      "reader_length": 2359,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 265,
+        "detected_from": 14,
+        "verse": 16,
+        "letters": 78,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.23076923076923073,
+        "drop": 0.7692307692307693,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "38feb36d884c073ea12ea4d814c127234ca0c1a4904ae7caa7f5359d0fd7a4e7"
+      },
+      "headings": [
+        "Party-Spirit Reproved. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "Party-Spirit Reproved. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CO.1.17-31:7:30578:16742",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/1.json",
+      "source_blob": "6ef7659198e7a70527608b961d3680dc63207e3a",
+      "source_record_sha256": "fc908bdb1856825fa0018649366e687d4d5a6c28594e9722f12d4090455ba892",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "53680c54e2cbdffebbcb6331aef452a2b8fd98a8",
+      "indexed_from": 17,
+      "indexed_to": 31,
+      "reader_sha256": "89e5435803b9d35fe315b5ef18eb6384907c1ed087f3e40230d57947c4f62876",
+      "reader_length": 14358,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 70,
+        "end": 1807,
+        "detected_from": 17,
+        "verse": 31,
+        "letters": 60,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.23333333333333328,
+        "drop": 0.7666666666666667,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "17fb06652e7329868871c881663de939eddbfec29affc60da2bc05a53f44c61e"
+      },
+      "headings": [
+        "The Efficacy of the Gospel; The Character of the Gospel. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 64,
+          "text": "The Efficacy of the Gospel; The Character of the Gospel. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CO.2.1-5:7:48136:6086",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/2.json",
+      "source_blob": "8c9df7da172dce0fd3805bc8d976af8f02ca93f1",
+      "source_record_sha256": "3f788aecf93f92dcbe2d4299e3c13656066ebc129a7f408518853ad67e9b39ed",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "f1496952d17feee0d3d280842cdfdcc762f2960d",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "ae07d94738cda6b849e2e2b5dd870a5562e041ef4cc13b817dd207bfcaf70e8b",
+      "reader_length": 4940,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 498,
+        "detected_from": 1,
+        "verse": 5,
+        "letters": 61,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19672131147540983,
+        "drop": 0.8032786885245902,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "24ef1dbf0e42569800211b81be3b21b39024fceb7d8af25ce906265e53c2405e"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1CO.2.6-16:7:54222:21425",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/2.json",
+      "source_blob": "8c9df7da172dce0fd3805bc8d976af8f02ca93f1",
+      "source_record_sha256": "61af95647cf3e0c7699087b0eb2a33320046e3359df8c792969d068a5a1711c5",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "f1496952d17feee0d3d280842cdfdcc762f2960d",
+      "indexed_from": 6,
+      "indexed_to": 16,
+      "reader_sha256": "32b5262681f68a6a773c7fa78217cbb1ecf5d3beaa29e7daa01ea8e727d89d0a",
+      "reader_length": 18074,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 80,
+        "end": 1561,
+        "detected_from": 6,
+        "verse": 16,
+        "letters": 75,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21333333333333337,
+        "drop": 0.7866666666666666,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "04f09818d2b027709ed2a97f9347d05fc6947a394115c48939e88013c0af8824"
+      },
+      "headings": [
+        "Discoveries of the Gospel; Spiritual Things Spiritually Discerned. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 74,
+          "text": "Discoveries of the Gospel; Spiritual Things Spiritually Discerned. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CO.3.1-4:7:76844:4453",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/3.json",
+      "source_blob": "3675e6697e88b8e0816198d83375736329ee2dbe",
+      "source_record_sha256": "ac0807b97ffca33872aed14d8bfd4d7a16ba756298fd03b65ae9db26f981ee4a",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "baab05464cd4cb30db3de45216feba42b06e4a3a",
+      "indexed_from": 1,
+      "indexed_to": 4,
+      "reader_sha256": "23e50babfa73e87f3354f51820bf9847b8a001cc2a735e933419c99525dfe1ec",
+      "reader_length": 3592,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 445,
+        "detected_from": 1,
+        "verse": 4,
+        "letters": 61,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21311475409836067,
+        "drop": 0.7868852459016393,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2f2ef3b177fa2db8e91330ff1fc4883fd583b47ea8f8d2dfb513ad81748151c8"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1CO.3.5-10:7:81297:9667",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/3.json",
+      "source_blob": "3675e6697e88b8e0816198d83375736329ee2dbe",
+      "source_record_sha256": "44fc52bb260b213ea847abe3944d4abb6c63bf73090ea1ecb69cea20107b97dd",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "baab05464cd4cb30db3de45216feba42b06e4a3a",
+      "indexed_from": 5,
+      "indexed_to": 10,
+      "reader_sha256": "8c33cbe484af5c4a8ccbf38e5e04013658ece2322248fe9e7d57c16cca52fd11",
+      "reader_length": 8536,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 44,
+        "end": 736,
+        "detected_from": 5,
+        "verse": 10,
+        "letters": 153,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1895424836601307,
+        "drop": 0.8104575163398693,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a77dae7d80fa950ce9dfdb6c113bfb92f36a1dbba013086a4add21ea71a4686b"
+      },
+      "headings": [
+        "Mutual Agreement of Ministers. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 38,
+          "text": "Mutual Agreement of Ministers. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CO.3.11-15:7:90964:8785",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/3.json",
+      "source_blob": "3675e6697e88b8e0816198d83375736329ee2dbe",
+      "source_record_sha256": "807bdd3b677b3fd924e2b3fc338113c64e2520b5d8ee1552d63340cce485440d",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "baab05464cd4cb30db3de45216feba42b06e4a3a",
+      "indexed_from": 11,
+      "indexed_to": 15,
+      "reader_sha256": "5e5bcaab9373cbec32418ea2574675439f468cb92ba903bf4399b5aac6b412c5",
+      "reader_length": 7776,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 583,
+        "detected_from": 11,
+        "verse": 15,
+        "letters": 80,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15000000000000002,
+        "drop": 0.85,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "58448292cccbe76627227b7c0f9f490f9e4faf1cf7dd7c371b70f7d2979b8103"
+      },
+      "headings": [
+        "The Spiritual Foundation. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "The Spiritual Foundation. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CO.3.16-17:7:99749:3717",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/3.json",
+      "source_blob": "3675e6697e88b8e0816198d83375736329ee2dbe",
+      "source_record_sha256": "dd6aeb648c14554cc20daeee5c7c74beff12211ed7ac3b7c6dd94835da6d2c82",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "baab05464cd4cb30db3de45216feba42b06e4a3a",
+      "indexed_from": 16,
+      "indexed_to": 17,
+      "reader_sha256": "64a9ff375309bad47f30c21d28b25e14015c59941f21748cc42821d82db929a5",
+      "reader_length": 3167,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 239,
+        "detected_from": 16,
+        "verse": 17,
+        "letters": 85,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15294117647058825,
+        "drop": 0.8470588235294118,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e2144ec9abf93df78f9bae4cace91ae06d7b229ed71c898f5bae480a39113a9c"
+      },
+      "headings": [
+        "Holiness Prescribed. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "Holiness Prescribed. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CO.3.18-20:7:103466:5030",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/3.json",
+      "source_blob": "3675e6697e88b8e0816198d83375736329ee2dbe",
+      "source_record_sha256": "87815b168f55e32ecd38f2c3176b522766ecf98c08beaea88555802241be6dde",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "baab05464cd4cb30db3de45216feba42b06e4a3a",
+      "indexed_from": 18,
+      "indexed_to": 20,
+      "reader_sha256": "0614d3e24c754b2f3f980c205bcccf9cba0066956d0ed01407df89656280a9e1",
+      "reader_length": 4181,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 361,
+        "detected_from": 18,
+        "verse": 20,
+        "letters": 57,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.08771929824561409,
+        "drop": 0.9122807017543859,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "5b7f4206d4147affad0ecf55bd568024efe931393fc3f2a8c6eb3e8c2830b836"
+      },
+      "headings": [
+        "Humility Prescribed. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "Humility Prescribed. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CO.3.21-23:7:108496:4448",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/3.json",
+      "source_blob": "3675e6697e88b8e0816198d83375736329ee2dbe",
+      "source_record_sha256": "682517290334db9b04198d23b806fb7f533d958127afbc42b8b85672a75d71d6",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "baab05464cd4cb30db3de45216feba42b06e4a3a",
+      "indexed_from": 21,
+      "indexed_to": 23,
+      "reader_sha256": "d5a99c01a30cf1a1b3c2b7283a7843c917bb412f0e08807d31fffbe5328787e2",
+      "reader_length": 3804,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 43,
+        "end": 278,
+        "detected_from": 21,
+        "verse": 23,
+        "letters": 30,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.09999999999999998,
+        "drop": 0.9,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "55dd13541b5a3075bc7edb2854161eb48dca32b9f8ca3123b6d9486377e0362f"
+      },
+      "headings": [
+        "Against Overvaluing Teachers. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 37,
+          "text": "Against Overvaluing Teachers. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CO.4.1-6:7:114080:12340",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/4.json",
+      "source_blob": "3a34c1434600ffa438186a32fb0e705001d276a2",
+      "source_record_sha256": "4b7a6b04615b2f27716db865a6ed15ea5c50e9590919c707f43e9432b2d0c6c1",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "a958ee61faab365387c6b6a71872cc10478209dc",
+      "indexed_from": 1,
+      "indexed_to": 6,
+      "reader_sha256": "db04440e76f8cbce8f67d5285397cfbe5a2133bbef365208bf5cfd08fe11ee19",
+      "reader_length": 10778,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 846,
+        "detected_from": 1,
+        "verse": 6,
+        "letters": 181,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1933701657458563,
+        "drop": 0.8066298342541437,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2a96928c5e3803f2c3f3f0da9d3eda226223931f5e7dd4ea68c0e1a78ff74017"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1CO.4.7-13:7:126420:15511",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/4.json",
+      "source_blob": "3a34c1434600ffa438186a32fb0e705001d276a2",
+      "source_record_sha256": "796e5416f3a458ca7fc596401556ba98dc6f9e62c1eca7a319b1970e555f39e5",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "a958ee61faab365387c6b6a71872cc10478209dc",
+      "indexed_from": 7,
+      "indexed_to": 13,
+      "reader_sha256": "bb65d52bcf1e9555e0200d51fb64328e5db481dd76934df6601c88614d5eccbd",
+      "reader_length": 13452,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 83,
+        "end": 1049,
+        "detected_from": 7,
+        "verse": 13,
+        "letters": 92,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19565217391304346,
+        "drop": 0.8043478260869565,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "41af4b3035bb874569f16f08d98de9a8ba37b9c17cf852bd115ed66fef8760b3"
+      },
+      "headings": [
+        "Caution against Censoriousness; Distressed Condition of the Apostles. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 77,
+          "text": "Caution against Censoriousness; Distressed Condition of the Apostles. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CO.4.14-16:7:141931:3824",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/4.json",
+      "source_blob": "3a34c1434600ffa438186a32fb0e705001d276a2",
+      "source_record_sha256": "d725679cc07e82d3c5957a1ebf6a87c52153cb79041dc6c58b1bd6733f372a88",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "a958ee61faab365387c6b6a71872cc10478209dc",
+      "indexed_from": 14,
+      "indexed_to": 16,
+      "reader_sha256": "f9894b01401d4a7d0b2b89d84ab580dc8d9320dd13e8b9acb15ce55159f1373d",
+      "reader_length": 3269,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 46,
+        "end": 322,
+        "detected_from": 14,
+        "verse": 16,
+        "letters": 37,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1351351351351351,
+        "drop": 0.8648648648648649,
+        "prefix": 0.9913793103448276,
+        "reconstruction_ok": true,
+        "slice_sha256": "f4d9f1ac310f609ae6b662499a9fa095a3ebe882d0403fb1abeb75dcb057e712"
+      },
+      "headings": [
+        "Paul's Tenderness and Affection. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 40,
+          "text": "Paul's Tenderness and Affection. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CO.4.17-21:7:145755:7307",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/4.json",
+      "source_blob": "3a34c1434600ffa438186a32fb0e705001d276a2",
+      "source_record_sha256": "f3c3d8d87d957e61ab6905cc276d3bf451b6b4c5bc8eb6630ff2f6fe63f0c582",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "a958ee61faab365387c6b6a71872cc10478209dc",
+      "indexed_from": 17,
+      "indexed_to": 21,
+      "reader_sha256": "0e2122a51a10b0cb171b8b3117a1b359fd3c1bedf3b5535a0a70b3efb31e7832",
+      "reader_length": 6161,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 45,
+        "end": 591,
+        "detected_from": 17,
+        "verse": 21,
+        "letters": 67,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19402985074626866,
+        "drop": 0.8059701492537313,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "efa53becea80647467edbaac9479b15af6a9040ef22a6de774ba07c3a7fed2a6"
+      },
+      "headings": [
+        "Paul's Affection and Authority. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 39,
+          "text": "Paul's Affection and Authority. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CO.5.1-6:7:153813:10594",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/5.json",
+      "source_blob": "1f5197ed76a65abf2adc964ba0ba1dd677b3e14d",
+      "source_record_sha256": "8948260259ae5f3fbc43146c6695c4310e9c4fb2c4d0b2871ec1e9f3a40779c2",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "28365faebb86c11395c71a98329b3bef68b43bcc",
+      "indexed_from": 1,
+      "indexed_to": 6,
+      "reader_sha256": "e2d55dd26e2cf0ade520823d43ef2c527b96111cc98b0842ebfe370a0f2780a8",
+      "reader_length": 9166,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 786,
+        "detected_from": 1,
+        "verse": 6,
+        "letters": 68,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1029411764705882,
+        "drop": 0.8970588235294118,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7c2077faaf3f4953aa0b237153da72c5de60a7b1e0b451192a099ffe6768ed84"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1CO.5.7-8:7:164407:4478",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/5.json",
+      "source_blob": "1f5197ed76a65abf2adc964ba0ba1dd677b3e14d",
+      "source_record_sha256": "220d500641cb0b50b16fb1f287017fecb5ecebe9e561272d27c4c9f84255a5bd",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "28365faebb86c11395c71a98329b3bef68b43bcc",
+      "indexed_from": 7,
+      "indexed_to": 8,
+      "reader_sha256": "6eb0d18d4113318e84176252c83ce334d35d2c5d3ae39b9b6cad1517f946094d",
+      "reader_length": 3744,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 46,
+        "end": 344,
+        "detected_from": 7,
+        "verse": 8,
+        "letters": 127,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.25196850393700787,
+        "drop": 0.7480314960629921,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "72a719d27878fcbb3f5ced3b57188c6e5a6bea2623828eefd53bfab223ba89df"
+      },
+      "headings": [
+        "Exhortation to Christian Purity. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 40,
+          "text": "Exhortation to Christian Purity. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CO.5.9-13:7:168885:6232",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/5.json",
+      "source_blob": "1f5197ed76a65abf2adc964ba0ba1dd677b3e14d",
+      "source_record_sha256": "6fcf8e062b0289ddd1667572cac31b39176b254b9fa29e7dada58bba3d71099d",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "28365faebb86c11395c71a98329b3bef68b43bcc",
+      "indexed_from": 9,
+      "indexed_to": 13,
+      "reader_sha256": "0a706844e0080c631a748ab8a22e62d3cf3917557fb8cd0a3ccf36ad6460d9ea",
+      "reader_length": 5217,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 51,
+        "end": 697,
+        "detected_from": 9,
+        "verse": 13,
+        "letters": 82,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1707317073170732,
+        "drop": 0.8292682926829268,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "9d946450f0f80d9fb136d8783cae569a5dc5d873f3e456834bf3081df21dad73"
+      },
+      "headings": [
+        "Advice to Shun Scandalous Professors. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 45,
+          "text": "Advice to Shun Scandalous Professors. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CO.6.1-8:7:175891:11175",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/6.json",
+      "source_blob": "a33c2ecde590b81a1f4fc3c9519f602e54cd72b4",
+      "source_record_sha256": "eae5457a97c4457c1e01dfa214e7dc098e7a11e66393b853295040999245080c",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "ebd274fd004269d5d0286e712ade6f86f9794c09",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "b44b2cc229e060aa8aa1d65300c9c45cf7baff720ebb6bb2ddc53600f66f94e4",
+      "reader_length": 9204,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 909,
+        "detected_from": 1,
+        "verse": 8,
+        "letters": 41,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.09756097560975607,
+        "drop": 0.9024390243902439,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "9da802fa24254c6687eb9288ac4cab843e31e03d164a7fc09dafcce2b8d9dc2e"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1CO.6.9-11:7:187066:4851",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/6.json",
+      "source_blob": "a33c2ecde590b81a1f4fc3c9519f602e54cd72b4",
+      "source_record_sha256": "1d9d4011d5b7ed34cc380908c7ae2c7e412d5ec688b982d5d437ffcf23b8463c",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "ebd274fd004269d5d0286e712ade6f86f9794c09",
+      "indexed_from": 9,
+      "indexed_to": 11,
+      "reader_sha256": "6e4d9c1fc0adfb99ee372d7e60ddb2e383c6a252a62db630f1eb076dca6d63e8",
+      "reader_length": 3842,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 30,
+        "end": 493,
+        "detected_from": 9,
+        "verse": 11,
+        "letters": 114,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16666666666666663,
+        "drop": 0.8333333333333334,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "16c99b48892cc93e0c7edf35f7c54e94992b29958388f5894b5d52682f480373"
+      },
+      "headings": [
+        "Solemn Warnings. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 24,
+          "text": "Solemn Warnings. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CO.6.12-20:7:191917:15644",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/6.json",
+      "source_blob": "a33c2ecde590b81a1f4fc3c9519f602e54cd72b4",
+      "source_record_sha256": "6a68289180ce0b72b2bfdc3fbf5a169af81fb232fabf91b7add41bb9039dba49",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "ebd274fd004269d5d0286e712ade6f86f9794c09",
+      "indexed_from": 12,
+      "indexed_to": 20,
+      "reader_sha256": "c555663ee004a3f4ae9a755b8517a0299376c834ed4440a2ab3104b34123d881",
+      "reader_length": 13122,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 1126,
+        "detected_from": 12,
+        "verse": 20,
+        "letters": 80,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.09999999999999998,
+        "drop": 0.9,
+        "prefix": 0.9873417721518988,
+        "reconstruction_ok": true,
+        "slice_sha256": "33d0e06e97654ff4112c45d796783ea2ebcdcd781cd6894a7b229448d07d9155"
+      },
+      "headings": [
+        "Against Fornication. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "Against Fornication. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CO.7.1-9:7:209207:8873",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/7.json",
+      "source_blob": "7ffb318e21111c7a0032532748fd973183729339",
+      "source_record_sha256": "5049571d8deecbd5b9b79d34597cdd61b0c2e5005d2f4b0299096f122f91d804",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "fe9f4fb4769e85121eef5a0a23366d1c94b23c6b",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "21a876a373572a8bb1138359c49913636c4de98211fa57078af55a9cbd439dde",
+      "reader_length": 7106,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1017,
+        "detected_from": 1,
+        "verse": 9,
+        "letters": 64,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.109375,
+        "drop": 0.890625,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2586ef435e532abfd220d74ec715bc853aaefc36b70ad79ab682ece27f478117"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1CO.7.10-16:7:218080:12473",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/7.json",
+      "source_blob": "7ffb318e21111c7a0032532748fd973183729339",
+      "source_record_sha256": "3eb5c7275aed74e0910dc19fd826e81213b561b423439ec552ffd8486f2992b8",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "fe9f4fb4769e85121eef5a0a23366d1c94b23c6b",
+      "indexed_from": 10,
+      "indexed_to": 16,
+      "reader_sha256": "097e431b26e3bda28693fbd31f80e237d6d5da7521d8242719024f056f5e934b",
+      "reader_length": 10371,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 49,
+        "end": 996,
+        "detected_from": 10,
+        "verse": 16,
+        "letters": 100,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18000000000000005,
+        "drop": 0.82,
+        "prefix": 0.9891304347826086,
+        "reconstruction_ok": true,
+        "slice_sha256": "016a6bbbc02bef7f11c24f12320df9c1b87d3a79676cecc903dffc9fd033be07"
+      },
+      "headings": [
+        "Inviolability of the Marriage Bond. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 43,
+          "text": "Inviolability of the Marriage Bond. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CO.7.17-24:7:230553:7783",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/7.json",
+      "source_blob": "7ffb318e21111c7a0032532748fd973183729339",
+      "source_record_sha256": "6a06be63db3e196f515c136e8e41efe3ff70ed88a707faad9f881d6fe77700bb",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "fe9f4fb4769e85121eef5a0a23366d1c94b23c6b",
+      "indexed_from": 17,
+      "indexed_to": 24,
+      "reader_sha256": "900c3028e19440bc342e329085e6b6d788ab927e5f6da818da9adbc749b2ae0d",
+      "reader_length": 6491,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 851,
+        "detected_from": 17,
+        "verse": 24,
+        "letters": 55,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21818181818181814,
+        "drop": 0.7818181818181819,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "1e3231b89b08c35d58e7ee8033638cf43e59f81e518411484909fd9d0a5c29da"
+      },
+      "headings": [
+        "Christian Contentment. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "Christian Contentment. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CO.7.25-35:7:238336:16194",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/7.json",
+      "source_blob": "7ffb318e21111c7a0032532748fd973183729339",
+      "source_record_sha256": "b009ebdd52366e1e668fc78708f9d5bda4754cf67ddfc3dbae5de344d95dbd3c",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "fe9f4fb4769e85121eef5a0a23366d1c94b23c6b",
+      "indexed_from": 25,
+      "indexed_to": 35,
+      "reader_sha256": "a33deac797b3c41cac68c6708c2df674cee75cbd643178d4cb85b9cc1b6ecc51",
+      "reader_length": 13913,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 47,
+        "end": 1588,
+        "detected_from": 25,
+        "verse": 35,
+        "letters": 127,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19685039370078738,
+        "drop": 0.8031496062992126,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2daecc42e5af458272a5988e92e9ff801e43238575def16995235af60fbdb2d6"
+      },
+      "headings": [
+        "Prudential Directions to Virgins. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 41,
+          "text": "Prudential Directions to Virgins. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CO.7.36-38:7:254530:3932",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/7.json",
+      "source_blob": "7ffb318e21111c7a0032532748fd973183729339",
+      "source_record_sha256": "6e096160eea53533739504c67984d88c0a28c7fcbce98e9128b8bd442fc99862",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "fe9f4fb4769e85121eef5a0a23366d1c94b23c6b",
+      "indexed_from": 36,
+      "indexed_to": 38,
+      "reader_sha256": "a18bf05ed76d92ebf0fed14ee5a01f6becd0658f0408084f5988987fb518ec27",
+      "reader_length": 3501,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 53,
+        "end": 536,
+        "detected_from": 36,
+        "verse": 38,
+        "letters": 82,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19512195121951215,
+        "drop": 0.8048780487804879,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "109eedaa132062ca3c4517601a3af33a0126ba1801f588db916db4b2886abb5b"
+      },
+      "headings": [
+        "Prudential Directions to the Unmarried. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 47,
+          "text": "Prudential Directions to the Unmarried. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CO.7.39-40:7:258462:2696",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/7.json",
+      "source_blob": "7ffb318e21111c7a0032532748fd973183729339",
+      "source_record_sha256": "f4b36bfaf15834effb5f1e5eb69aab0727f717128ee6517f132aebc51ffef91b",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "fe9f4fb4769e85121eef5a0a23366d1c94b23c6b",
+      "indexed_from": 39,
+      "indexed_to": 40,
+      "reader_sha256": "c58c93b67b1e21047b2a1d0334d7df5752543e3362a84e5948b9ce280ff9f1e2",
+      "reader_length": 2227,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 46,
+        "end": 311,
+        "detected_from": 39,
+        "verse": 40,
+        "letters": 78,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20512820512820518,
+        "drop": 0.7948717948717948,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "45810c55c2e3beb09f27bf004db401bd3572baebb2179b788e18c9cbf488b1f3"
+      },
+      "headings": [
+        "Prudential Directions to Widows. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 40,
+          "text": "Prudential Directions to Widows. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CO.8.1-3:7:262229:5711",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/8.json",
+      "source_blob": "b412bd508ec006b32741b31827eadad2487c5a26",
+      "source_record_sha256": "bafc4440569751b3cc9b62131f6c3296f1599515c6edb545c7085f1647915f8e",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "1933d1da4ec17d33b9788cf1069d0e088540009c",
+      "indexed_from": 1,
+      "indexed_to": 3,
+      "reader_sha256": "7a37035287c5e6bfc221307866b9e1a647400e4b9e0850ade91382ef38943e93",
+      "reader_length": 4859,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 272,
+        "detected_from": 1,
+        "verse": 3,
+        "letters": 37,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16216216216216217,
+        "drop": 0.8378378378378378,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7ecad922acfb51aee210fdaea79c07f8e7c3c2b63c1f298b5c7352deca225234"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1CO.8.4-6:7:267940:5899",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/8.json",
+      "source_blob": "b412bd508ec006b32741b31827eadad2487c5a26",
+      "source_record_sha256": "ff238a4d1939cc5741364ca22a361892d8a376256541ee031e4cbb0cae3aa6e0",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "1933d1da4ec17d33b9788cf1069d0e088540009c",
+      "indexed_from": 4,
+      "indexed_to": 6,
+      "reader_sha256": "6b77f7e7b32a383d315181cde6d6fc347bc2c59343c678989b759d5e876379d3",
+      "reader_length": 4967,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 48,
+        "end": 498,
+        "detected_from": 4,
+        "verse": 6,
+        "letters": 109,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1834862385321101,
+        "drop": 0.8165137614678899,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "d2b583c3a958dc595acc20e600b8b69fc309d0cadd5b4eda09c49407a438dbc5"
+      },
+      "headings": [
+        "On Eating Things Offered to Idols. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 42,
+          "text": "On Eating Things Offered to Idols. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CO.8.7-13:7:273839:10736",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/8.json",
+      "source_blob": "b412bd508ec006b32741b31827eadad2487c5a26",
+      "source_record_sha256": "0cfb46340eb690aa3af8ea8f713f68ab5f0de59c998aab2000abb54005d3931c",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "1933d1da4ec17d33b9788cf1069d0e088540009c",
+      "indexed_from": 7,
+      "indexed_to": 13,
+      "reader_sha256": "7d04417e75cd61e1cb5a8003166878e925721b769c275cdb65a79d8f5431f504",
+      "reader_length": 9574,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 48,
+        "end": 962,
+        "detected_from": 7,
+        "verse": 13,
+        "letters": 98,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18367346938775508,
+        "drop": 0.8163265306122449,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "641a92095715d8d05b7535044c931f8c18aa6a363d9538905deadd9933d7e33d"
+      },
+      "headings": [
+        "On Eating Things Offered to Idols. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 42,
+          "text": "On Eating Things Offered to Idols. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CO.9.1-2:7:285795:3883",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/9.json",
+      "source_blob": "5625a603622b9e4e04d3dd6d0c407233088e8e51",
+      "source_record_sha256": "06121851c8280c96e4ac0345794a2fcc556911d750155ec63152bbcd6b1ba2b1",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "a4e1dfe41f4940e2363687beaeddaf4fd84edc53",
+      "indexed_from": 1,
+      "indexed_to": 2,
+      "reader_sha256": "66a5daeb897227d139f60dc50f2e37ef40a50ef22c5edb973425dbd8e2dde2fe",
+      "reader_length": 3295,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 227,
+        "detected_from": 1,
+        "verse": 2,
+        "letters": 88,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.125,
+        "drop": 0.875,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "0f90d429b8f4fb585ed0ca88917f8901eda68b0aad16225ef5a065919ac5980e"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1CO.9.3-14:7:289678:9896",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/9.json",
+      "source_blob": "5625a603622b9e4e04d3dd6d0c407233088e8e51",
+      "source_record_sha256": "2b6da70947d47433767e8e25cca79a52ae752590d094ccd01bd674cfc9e703b5",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "a4e1dfe41f4940e2363687beaeddaf4fd84edc53",
+      "indexed_from": 3,
+      "indexed_to": 14,
+      "reader_sha256": "4b00a5b65f72275babadecf73f36f9d9dc40dd5cdbdd0d9cf6311fd32602fcbb",
+      "reader_length": 8488,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 45,
+        "end": 1438,
+        "detected_from": 3,
+        "verse": 14,
+        "letters": 74,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14864864864864868,
+        "drop": 0.8513513513513513,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "685bf4b203649640243ea53e9af1371747ae606df91354c3c3336eb18c9aef3c"
+      },
+      "headings": [
+        "Rights of a Christian Minister. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 39,
+          "text": "Rights of a Christian Minister. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CO.9.15-18:7:299574:8162",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/9.json",
+      "source_blob": "5625a603622b9e4e04d3dd6d0c407233088e8e51",
+      "source_record_sha256": "01f423da5d155d907824c6f5cc0cf40cbaf2ef791f5b95e14a6e7544b370a989",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "a4e1dfe41f4940e2363687beaeddaf4fd84edc53",
+      "indexed_from": 15,
+      "indexed_to": 18,
+      "reader_sha256": "fbbf66089e2ae0815ff067006ac762707aa9881c24e7775b3cb2442b8a1f3d66",
+      "reader_length": 6943,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 662,
+        "detected_from": 15,
+        "verse": 18,
+        "letters": 117,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1709401709401709,
+        "drop": 0.8290598290598291,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "fc8cb777e4dec5bd52e023fbd2e89834517d8f45997db03d149e3b2980160d1e"
+      },
+      "headings": [
+        "The Apostle's Devotedness. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "The Apostle's Devotedness. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CO.9.19-23:7:307736:5796",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/9.json",
+      "source_blob": "5625a603622b9e4e04d3dd6d0c407233088e8e51",
+      "source_record_sha256": "5eac73c4354ea0b4ff7d510bc11b99a99d2dedc24a1e8bb9c3d8921f80506caf",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "a4e1dfe41f4940e2363687beaeddaf4fd84edc53",
+      "indexed_from": 19,
+      "indexed_to": 23,
+      "reader_sha256": "15cb83cd21b53610ace28e3f4c7340426fc6f67dc8e6943bdb7b4751ffdc9085",
+      "reader_length": 4947,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 681,
+        "detected_from": 19,
+        "verse": 23,
+        "letters": 61,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16393442622950816,
+        "drop": 0.8360655737704918,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "0690e17ea3f0e26e608a235993293c5ad84e63f9167abb516e1cfe2fba4a3c77"
+      },
+      "headings": [
+        "The Apostle's Devotedness. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "The Apostle's Devotedness. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CO.9.24-27:7:313532:8277",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/9.json",
+      "source_blob": "5625a603622b9e4e04d3dd6d0c407233088e8e51",
+      "source_record_sha256": "1016e22a35c99dfaf5caff45e5fe4f800f30e14a9bc0e0d83cf15223c4bc21fa",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "a4e1dfe41f4940e2363687beaeddaf4fd84edc53",
+      "indexed_from": 24,
+      "indexed_to": 27,
+      "reader_sha256": "4b235fc32ad851008803c5391fe843810fd6e168bad7d93ee2ca15d4c6178923",
+      "reader_length": 7159,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 531,
+        "detected_from": 24,
+        "verse": 27,
+        "letters": 110,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15454545454545454,
+        "drop": 0.8454545454545455,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "41354184b5c0ccb0b8307501b661f486ce405f7552bc5bc07b0d86a6d257d1e3"
+      },
+      "headings": [
+        "The Apostle's Devotedness. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "The Apostle's Devotedness. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CO.10.1-5:7:323427:5026",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/10.json",
+      "source_blob": "54c6ce5a835e0f911949d71369b4a4c6be760e0f",
+      "source_record_sha256": "cf2738cdcd4a3eaf8d5206360c112931b3dd0a808962c241cc60dca715c91569",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "c14c282d95260e2027b3483386e70416c3d6737f",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "1759b50dfa2a6a2d9a5867d6ea473617354b087ef0f11321f9f53d50ae5b2339",
+      "reader_length": 4210,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 472,
+        "detected_from": 1,
+        "verse": 5,
+        "letters": 73,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1095890410958904,
+        "drop": 0.8904109589041096,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "15949d0b7654a20cf71db8b570fd4b56f930594ac126014c2dd5255463ba4bf5"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1CO.10.6-14:7:328453:12920",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/10.json",
+      "source_blob": "54c6ce5a835e0f911949d71369b4a4c6be760e0f",
+      "source_record_sha256": "d763092bdd22ebe45162ec78fc97adf403956a505a381b65a80bc6f12dfa8fc7",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "c14c282d95260e2027b3483386e70416c3d6737f",
+      "indexed_from": 6,
+      "indexed_to": 14,
+      "reader_sha256": "c6cc159b177b6c5426f7bc6fd029b8b516647181d703cc2ad5cd7b68869787f1",
+      "reader_length": 11236,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 1074,
+        "detected_from": 6,
+        "verse": 14,
+        "letters": 40,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19999999999999996,
+        "drop": 0.8,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a376e7b95bfe9416c26e1536016e361bb3c657c6c5f45ca212e2ab4b8f8d4d54"
+      },
+      "headings": [
+        "Admonitions and Warnings. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "Admonitions and Warnings. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CO.10.15-22:7:341373:10250",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/10.json",
+      "source_blob": "54c6ce5a835e0f911949d71369b4a4c6be760e0f",
+      "source_record_sha256": "7820fc655fe2fe75d41e8da8cedbcd51c44e9c34c79484f5bcee289b7e9e740a",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "c14c282d95260e2027b3483386e70416c3d6737f",
+      "indexed_from": 15,
+      "indexed_to": 22,
+      "reader_sha256": "fb71647a1b4fe469012deede33b6ae6271f1cd802c44db5d7c3e05b8a328c4a0",
+      "reader_length": 9029,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 45,
+        "end": 916,
+        "detected_from": 15,
+        "verse": 22,
+        "letters": 47,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.23404255319148937,
+        "drop": 0.7659574468085106,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f2002a36bf4725b78b89f93663d87bc734a7a8355ec77ad1e5b4174f3e8fe8bc"
+      },
+      "headings": [
+        "Against Countenancing Idolatry. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 39,
+          "text": "Against Countenancing Idolatry. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CO.10.23-33:7:351623:12028",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/10.json",
+      "source_blob": "54c6ce5a835e0f911949d71369b4a4c6be760e0f",
+      "source_record_sha256": "628028e205ebe90048c4e01c7ea4f117827aea03932106df43f6e9892c799eb7",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "c14c282d95260e2027b3483386e70416c3d6737f",
+      "indexed_from": 23,
+      "indexed_to": 33,
+      "reader_sha256": "5f0fcf2b3f456b2089b9381bd01ea88c67dc1bed7974619eff25b0a82f21ead2",
+      "reader_length": 10214,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 32,
+        "end": 1211,
+        "detected_from": 23,
+        "verse": 33,
+        "letters": 89,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1797752808988764,
+        "drop": 0.8202247191011236,
+        "prefix": 0.993006993006993,
+        "reconstruction_ok": true,
+        "slice_sha256": "0c07d22967cf54dfa06c6b11ff43db15c1241156abd112935f12201906df67ab"
+      },
+      "headings": [
+        "Christian Liberty. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 26,
+          "text": "Christian Liberty. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CO.11.1-16:7:364915:16570",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/11.json",
+      "source_blob": "c27f96421cdb9e7846c1a65917980c11fed4d334",
+      "source_record_sha256": "9ecf2e17ec0f265eaede24b0bfc5d9c2955c0f76a5a7e91533c40c639a69cc6b",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "9dcee59965a6f42948b115bb0abf9d77eb81ffd7",
+      "indexed_from": 1,
+      "indexed_to": 16,
+      "reader_sha256": "62389ef0539b5510c801b178bef8e487215e719c1b846b5bf5ba2f76d3e2ea26",
+      "reader_length": 13878,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1580,
+        "detected_from": 1,
+        "verse": 16,
+        "letters": 71,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2676056338028169,
+        "drop": 0.7323943661971831,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f644b13bda839ff2227eb2025d4691e48305f98e00fd58632e8afcb989e23849"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1CO.11.17-22:7:381485:7569",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/11.json",
+      "source_blob": "c27f96421cdb9e7846c1a65917980c11fed4d334",
+      "source_record_sha256": "83e88af71798e5e4effca25e28ef9ff261539dceaa306da852de39fe7ede1376",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "9dcee59965a6f42948b115bb0abf9d77eb81ffd7",
+      "indexed_from": 17,
+      "indexed_to": 22,
+      "reader_sha256": "550498817f52266cd7627fb59be0eb84761a81b15501c318cce35e8a8f8bb593",
+      "reader_length": 6545,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 47,
+        "end": 778,
+        "detected_from": 17,
+        "verse": 22,
+        "letters": 136,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17647058823529416,
+        "drop": 0.8235294117647058,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "067b1d64e7143ce32872435e4e5da34517804f138fe37e5b6ef93bed814dd9a0"
+      },
+      "headings": [
+        "Profanation of the Lord's Supper. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 41,
+          "text": "Profanation of the Lord's Supper. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CO.11.23-34:7:389054:16818",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/11.json",
+      "source_blob": "c27f96421cdb9e7846c1a65917980c11fed4d334",
+      "source_record_sha256": "d7af95cfeaf3ca69f03fb1e4b94b31de2c403595ca495597a2d79f19254f9d2d",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "9dcee59965a6f42948b115bb0abf9d77eb81ffd7",
+      "indexed_from": 23,
+      "indexed_to": 34,
+      "reader_sha256": "99943c2f9e5afecfb81296cf4137230e57ab43c9026474b25f3363a7923b3145",
+      "reader_length": 14220,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 42,
+        "end": 1407,
+        "detected_from": 23,
+        "verse": 34,
+        "letters": 103,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16504854368932043,
+        "drop": 0.8349514563106796,
+        "prefix": 0.9861111111111112,
+        "reconstruction_ok": true,
+        "slice_sha256": "9c762398a62155e3f8bbc4939e44f389ba643bea25c1a4b941426c8d158d2a16"
+      },
+      "headings": [
+        "Design of the Lord's Supper. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 36,
+          "text": "Design of the Lord's Supper. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CO.12.1-11:7:407052:14766",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/12.json",
+      "source_blob": "8f3a0b07522000acfc031ac63d82d5448bd23460",
+      "source_record_sha256": "49be3a9e84608ee3a42e1f027a50d0b5df262676f8bbbd18b3ecb10befb05e2c",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "2d8f9fd751cb9275f70474c6e11f5e366a587575",
+      "indexed_from": 1,
+      "indexed_to": 11,
+      "reader_sha256": "dbd4b8e581bf3c2184e18d9dc1dea8ec429f371593aac1d2224cfe6819d6de28",
+      "reader_length": 12453,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1111,
+        "detected_from": 1,
+        "verse": 11,
+        "letters": 80,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16249999999999998,
+        "drop": 0.8375,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "83a37291da193f85a5a244be52e4c7e8644a0c4e7bedc910de45a0320afc9162"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1CO.12.12-26:7:421818:11753",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/12.json",
+      "source_blob": "8f3a0b07522000acfc031ac63d82d5448bd23460",
+      "source_record_sha256": "8ae912e103ca180acabe68b185f233a21a93f1a48d37345a64dfee7c3e40257a",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "2d8f9fd751cb9275f70474c6e11f5e366a587575",
+      "indexed_from": 12,
+      "indexed_to": 26,
+      "reader_sha256": "98daebe753476b438bca96574a0403c7848306d836bf3e95f9dfb73781679f09",
+      "reader_length": 9945,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 32,
+        "end": 1659,
+        "detected_from": 12,
+        "verse": 26,
+        "letters": 97,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17525773195876293,
+        "drop": 0.8247422680412371,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "220c4193307f465034e201bdfa76bcf541fe20f2a8e0de37163aaae9fea247a7"
+      },
+      "headings": [
+        "Union Recommended. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 26,
+          "text": "Union Recommended. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CO.12.27-31:7:433571:9122",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/12.json",
+      "source_blob": "8f3a0b07522000acfc031ac63d82d5448bd23460",
+      "source_record_sha256": "fde6dbf8f03c2794fd79de5f355fc82aae8003e7d1ed74759b024818f3f9a6e2",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "2d8f9fd751cb9275f70474c6e11f5e366a587575",
+      "indexed_from": 27,
+      "indexed_to": 31,
+      "reader_sha256": "670a0fe55a2a0b17070538d3f1e9bd4d0b6631e661295f874e63a2d76586e66f",
+      "reader_length": 7864,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 33,
+        "end": 529,
+        "detected_from": 27,
+        "verse": 31,
+        "letters": 64,
+        "full_verse": true,
+        "score": 0.984375,
+        "after": 0.171875,
+        "drop": 0.8125,
+        "prefix": 0.984375,
+        "reconstruction_ok": true,
+        "slice_sha256": "bf22203c72a271882b55c3cccdda9fd6581ecc2a109046f2728d28976df7c3cf"
+      },
+      "headings": [
+        "On Spiritual Gifts. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "On Spiritual Gifts. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CO.13.1-3:7:443492:6892",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/13.json",
+      "source_blob": "89c467d4c5a953aacf379f3e0c741ffc77b701b7",
+      "source_record_sha256": "a64b76aff5d044059f6df7b35e9cf900c17cbebf08dbffcf5a0cb256bde2ed56",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "506fb79613799f594c09c7364479413c263f869c",
+      "indexed_from": 1,
+      "indexed_to": 3,
+      "reader_sha256": "5fd0af28fd277005aff2724742ee45f2aa65e8a18f9f2d1a1eeacce0ab63fb1d",
+      "reader_length": 5983,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 461,
+        "detected_from": 1,
+        "verse": 3,
+        "letters": 106,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18867924528301883,
+        "drop": 0.8113207547169812,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "09e0e01cc6b2269e88094eaa62250d38b41aeab2b59e047e534ce10c3704f199"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1CO.13.4-7:7:450384:15054",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/13.json",
+      "source_blob": "89c467d4c5a953aacf379f3e0c741ffc77b701b7",
+      "source_record_sha256": "fdb875e886d011869366e79082d95054f242ea22605e0791e17662e8b58c539a",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "506fb79613799f594c09c7364479413c263f869c",
+      "indexed_from": 4,
+      "indexed_to": 7,
+      "reader_sha256": "8ec7628f4a1ca27f665da2f5d1ae613866811eed32e66bba683f971bcf533658",
+      "reader_length": 12847,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 32,
+        "end": 378,
+        "detected_from": 4,
+        "verse": 7,
+        "letters": 66,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18181818181818177,
+        "drop": 0.8181818181818182,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "843e9d347ec329d5bc9407c8f6daf30beb92fe03ac7fb7652f86420ebbe8a948"
+      },
+      "headings": [
+        "Charity Described. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 26,
+          "text": "Charity Described. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CO.13.8-13:7:465438:10347",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/13.json",
+      "source_blob": "89c467d4c5a953aacf379f3e0c741ffc77b701b7",
+      "source_record_sha256": "4ab5f79c50feb2dc96b1efe7a419b8051622c312e1954a349e0c2592a0571b28",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "506fb79613799f594c09c7364479413c263f869c",
+      "indexed_from": 8,
+      "indexed_to": 13,
+      "reader_sha256": "83ab6e56bbb65fe3f40a33a477155110b342eb8568c65b9dc7fb0a868894831f",
+      "reader_length": 8642,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 32,
+        "end": 707,
+        "detected_from": 8,
+        "verse": 13,
+        "letters": 69,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17391304347826086,
+        "drop": 0.8260869565217391,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ec1f66ddbf9ec75b48e254b67c6cda1e432716a6e6438591fc8aefe8bfb1b6b9"
+      },
+      "headings": [
+        "Charity Commended. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 26,
+          "text": "Charity Commended. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CO.14.1-5:7:477733:6772",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/14.json",
+      "source_blob": "541152763b59a5739c899f62bb30fd883db44307",
+      "source_record_sha256": "bae98132b9b5397443f85033d8d426a1471e1f1961a559f575f21aa2af5f7c6d",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "84c2194ec9c70cf71cabf97e1ef67b429587d51e",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "2969000a08dc23985567f0db3648c212f573e0cc21742dadfb58158c40fb089d",
+      "reader_length": 5614,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 637,
+        "detected_from": 1,
+        "verse": 5,
+        "letters": 162,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20370370370370372,
+        "drop": 0.7962962962962963,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "5bf774d4b92594677bd7b999a11566cb59a29f116c82882819765f4a569f1295"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1CO.14.6-14:7:484505:8293",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/14.json",
+      "source_blob": "541152763b59a5739c899f62bb30fd883db44307",
+      "source_record_sha256": "b94c0dd62a1fd9fe7c89c6254cd449442d693f4925c0f57deb3574ad4aae346e",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "84c2194ec9c70cf71cabf97e1ef67b429587d51e",
+      "indexed_from": 6,
+      "indexed_to": 14,
+      "reader_sha256": "cb50b4adc487e531371e2f90273b5ba951a66dde516beaecaf8ace451f60ef76",
+      "reader_length": 6811,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 33,
+        "end": 1166,
+        "detected_from": 6,
+        "verse": 14,
+        "letters": 72,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16666666666666663,
+        "drop": 0.8333333333333334,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "43be671da010bb9d9d7249c6863d364e2704b873812f5a0488d78455eda979d9"
+      },
+      "headings": [
+        "On Spiritual Gifts. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "On Spiritual Gifts. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CO.14.15-20:7:492798:7268",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/14.json",
+      "source_blob": "541152763b59a5739c899f62bb30fd883db44307",
+      "source_record_sha256": "ca778b4fade2c4a06709d024214b9e3b01d3a7668f4800f7265199a7c33736c5",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "84c2194ec9c70cf71cabf97e1ef67b429587d51e",
+      "indexed_from": 15,
+      "indexed_to": 20,
+      "reader_sha256": "01c1d9db8a33fea812bb78b8bcbf4882ea27e13d7febb5d895bb22bddfb0a6c5",
+      "reader_length": 5876,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 33,
+        "end": 783,
+        "detected_from": 15,
+        "verse": 20,
+        "letters": 86,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2093023255813954,
+        "drop": 0.7906976744186046,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "6846b163575cb9df490518d342a7b5612499516c5af23bb2262fe25a0407da01"
+      },
+      "headings": [
+        "On Spiritual Gifts. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "On Spiritual Gifts. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CO.14.21-25:7:500066:7009",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/14.json",
+      "source_blob": "541152763b59a5739c899f62bb30fd883db44307",
+      "source_record_sha256": "b8314e958f9dbcd5beb8215361f62a47f4401a22327f15bacfb3acad1b5fde3c",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "84c2194ec9c70cf71cabf97e1ef67b429587d51e",
+      "indexed_from": 21,
+      "indexed_to": 25,
+      "reader_sha256": "45e6781d8b710a7ba7255cddfa1b2a63b2510f3f70b8ab774a9dc28b51fcadb5",
+      "reader_length": 6108,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 33,
+        "end": 839,
+        "detected_from": 21,
+        "verse": 25,
+        "letters": 114,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2192982456140351,
+        "drop": 0.7807017543859649,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f9fb569e62f59038ada12bce40ed3c7202f68a7070d4ac0b7343f3f36a6067a4"
+      },
+      "headings": [
+        "On Spiritual Gifts. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "On Spiritual Gifts. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CO.14.26-33:7:507075:9074",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/14.json",
+      "source_blob": "541152763b59a5739c899f62bb30fd883db44307",
+      "source_record_sha256": "205bea2498ff932c1e7ce3f783f418e596fe4f096b83d40fccb491ae5fa734d1",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "84c2194ec9c70cf71cabf97e1ef67b429587d51e",
+      "indexed_from": 26,
+      "indexed_to": 33,
+      "reader_sha256": "8e12e1aa008854e55739201b57bc87c784d3dd6ea37a73051eb7db4669838e31",
+      "reader_length": 7819,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 33,
+        "end": 861,
+        "detected_from": 26,
+        "verse": 33,
+        "letters": 67,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.13432835820895528,
+        "drop": 0.8656716417910447,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "66251b2e3a44ae4b2ec774125c6f5ef9fdd907d0362c8b889c94f790e07f5e84"
+      },
+      "headings": [
+        "On Spiritual Gifts. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "On Spiritual Gifts. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CO.14.34-35:7:516149:4657",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/14.json",
+      "source_blob": "541152763b59a5739c899f62bb30fd883db44307",
+      "source_record_sha256": "232d0b11926b531e4ce18a35c47e4516b8619bce33547e4fd83725cb05018bea",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "84c2194ec9c70cf71cabf97e1ef67b429587d51e",
+      "indexed_from": 34,
+      "indexed_to": 35,
+      "reader_sha256": "5a99cc554a75f3c14b8b7a9381ec232c15d140fe2038254b951bb0b3ea05dd5c",
+      "reader_length": 4070,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 33,
+        "end": 320,
+        "detected_from": 34,
+        "verse": 35,
+        "letters": 94,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21276595744680848,
+        "drop": 0.7872340425531915,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "df8c5163767ed97bf3d19fc3eb1f987a29041cc408ac018c183264f7de7c123b"
+      },
+      "headings": [
+        "On Spiritual Gifts. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "On Spiritual Gifts. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CO.14.36-40:7:520806:5440",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/14.json",
+      "source_blob": "541152763b59a5739c899f62bb30fd883db44307",
+      "source_record_sha256": "046515c6146922482be0d6d99e7c4e0ac030199201afe9d6f40c93107c6dd910",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "84c2194ec9c70cf71cabf97e1ef67b429587d51e",
+      "indexed_from": 36,
+      "indexed_to": 40,
+      "reader_sha256": "f948333e6e17af07a0050118e862b92fadd9bb20049b1a98846a69edc8583faa",
+      "reader_length": 4781,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 33,
+        "end": 436,
+        "detected_from": 36,
+        "verse": 40,
+        "letters": 36,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.13888888888888884,
+        "drop": 0.8611111111111112,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "9a30b20cbe0ba06ae3fc01817e2ba3292b001b78c62be0dd13a5a27078975814"
+      },
+      "headings": [
+        "On Spiritual Gifts. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "On Spiritual Gifts. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CO.15.1-11:7:527796:14751",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/15.json",
+      "source_blob": "591006fd9ffbd7da42d66d9ab03a02aa8ce6d5dd",
+      "source_record_sha256": "945d38960a0335131331bd8679b1954925b3b1131d8f7de55c60cc87d02c9703",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "6dee41e41745b95fe6acd5936769e2991a90724c",
+      "indexed_from": 1,
+      "indexed_to": 11,
+      "reader_sha256": "5253613fb417b3429be5fcd9e6235aa3e1c571eeefefa0a27de9f1d514bddc71",
+      "reader_length": 12282,
+      "status": "AMBIGUOUS_TRANSITION",
+      "range": null,
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1CO.15.12-19:7:542547:8736",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/15.json",
+      "source_blob": "591006fd9ffbd7da42d66d9ab03a02aa8ce6d5dd",
+      "source_record_sha256": "f6fdb1d1e54cd20d022129672f0b2a462e9c9a77ad51eb92f8da25ed84111018",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "6dee41e41745b95fe6acd5936769e2991a90724c",
+      "indexed_from": 12,
+      "indexed_to": 19,
+      "reader_sha256": "01b58986a300d15eb081af988f93f167bb8f637da6ff69b432e28231de98e33a",
+      "reader_length": 7426,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 41,
+        "end": 771,
+        "detected_from": 12,
+        "verse": 19,
+        "letters": 60,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16666666666666663,
+        "drop": 0.8333333333333334,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ccd0f7a7f58660f7145725ca84c6e6afcc3998c7ca057b7394b586ae02d2c319"
+      },
+      "headings": [
+        "The Resurrection of Saints. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "The Resurrection of Saints. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CO.15.20-34:7:551283:33749",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/15.json",
+      "source_blob": "591006fd9ffbd7da42d66d9ab03a02aa8ce6d5dd",
+      "source_record_sha256": "3449dc698b499ebe4077e7ee0dfd037f502bf46e639561bb1e7bf00b3b3f1835",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "6dee41e41745b95fe6acd5936769e2991a90724c",
+      "indexed_from": 20,
+      "indexed_to": 34,
+      "reader_sha256": "36ec0f7adbaa3b8a857c53e1c84b85e54c5abaa55329acad8c968bbcf28122e3",
+      "reader_length": 28416,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 69,
+        "end": 1604,
+        "detected_from": 20,
+        "verse": 34,
+        "letters": 81,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1728395061728395,
+        "drop": 0.8271604938271605,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "0aee54f93b4b5e7e737a8d2a0705a7485fd96a1f250837e34c3a696b8723f25d"
+      },
+      "headings": [
+        "The Resurrection of Christ; The Resurrection of Saints. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 63,
+          "text": "The Resurrection of Christ; The Resurrection of Saints. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CO.15.35-50:7:585032:15813",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/15.json",
+      "source_blob": "591006fd9ffbd7da42d66d9ab03a02aa8ce6d5dd",
+      "source_record_sha256": "08ccfd2fe5391544464e7f26db2fc60c246baa0efea8b2b9a306c022840a8f24",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "6dee41e41745b95fe6acd5936769e2991a90724c",
+      "indexed_from": 35,
+      "indexed_to": 50,
+      "reader_sha256": "b9ab3afec0f5d30066c9281d86059ece7510d604814d15fe2173a35698551369",
+      "reader_length": 13186,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 41,
+        "end": 1821,
+        "detected_from": 35,
+        "verse": 50,
+        "letters": 104,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1923076923076923,
+        "drop": 0.8076923076923077,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "57080502ec442788fba0faf2ae50312dff3e76a832f057581c17d44f35cafc48"
+      },
+      "headings": [
+        "The Resurrection of Saints. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "The Resurrection of Saints. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CO.15.51-57:7:600845:11890",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/15.json",
+      "source_blob": "591006fd9ffbd7da42d66d9ab03a02aa8ce6d5dd",
+      "source_record_sha256": "64e2193df4641bb19ea6bc1000a46898b33a2dd331f2390a64cd3ed84af70ed7",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "6dee41e41745b95fe6acd5936769e2991a90724c",
+      "indexed_from": 51,
+      "indexed_to": 57,
+      "reader_sha256": "028c503bc0d33b99170d2745b6fb5568a0261e89d0b4f4bcbadd7fb20a0c613b",
+      "reader_length": 9938,
+      "status": "LATE_OPENING",
+      "range": null,
+      "headings": [
+        "The Resurrection of Saints. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "The Resurrection of Saints. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CO.15.58-58:7:612735:5701",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/15.json",
+      "source_blob": "591006fd9ffbd7da42d66d9ab03a02aa8ce6d5dd",
+      "source_record_sha256": "ff8e68817628221fdc2b4cf2dcf0dc304a0be4635ffdead49c30b42730af7162",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "6dee41e41745b95fe6acd5936769e2991a90724c",
+      "indexed_from": 58,
+      "indexed_to": 58,
+      "reader_sha256": "f57345d3dee289eee314a6daf334b89f0ec596fbcfb4a29603ffd60a69a318bc",
+      "reader_length": 4859,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 44,
+        "end": 215,
+        "detected_from": 58,
+        "verse": 58,
+        "letters": 132,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18181818181818177,
+        "drop": 0.8181818181818182,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "9b8e0af776cbc9eea74e7a39d408e7e23ed782e58b09bf78f7d9cfb2aed96fde"
+      },
+      "headings": [
+        "The Obligations of Christians. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 38,
+          "text": "The Obligations of Christians. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CO.16.1-4:7:619523:11642",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/16.json",
+      "source_blob": "6f3bfb24aa6abe0f28fa9a38e18213ca50be7130",
+      "source_record_sha256": "d41e639ec9bdae9358bc06176f0b0836ff95c15bda88f874dcc4744f1e61397d",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "099939b750b029b7b42c9d80fb0c31ebdc2fd1e9",
+      "indexed_from": 1,
+      "indexed_to": 4,
+      "reader_sha256": "3460b86bc5bb4eb4de5f76324fc03d517bf88b6e46dd0162edef469c1eb5ea23",
+      "reader_length": 10016,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 437,
+        "detected_from": 1,
+        "verse": 4,
+        "letters": 41,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1707317073170732,
+        "drop": 0.8292682926829268,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "55234ce2c7597eaca3d275d6c3904e2e42b976245108753e83dfe68399d533c5"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:1CO.16.5-9:7:631165:8542",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/16.json",
+      "source_blob": "6f3bfb24aa6abe0f28fa9a38e18213ca50be7130",
+      "source_record_sha256": "b2c3f9eb5cb7ff7fc67ce92c1dd9faf803d75c0f18b87396ca138ea8a52550b9",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "099939b750b029b7b42c9d80fb0c31ebdc2fd1e9",
+      "indexed_from": 5,
+      "indexed_to": 9,
+      "reader_sha256": "21bb378df22b7e9572545fab3711dea2d2563114b8754eae3984bd2381e081a6",
+      "reader_length": 7438,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 45,
+        "end": 490,
+        "detected_from": 5,
+        "verse": 9,
+        "letters": 65,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.12307692307692308,
+        "drop": 0.8769230769230769,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "9bdaaaac5326aaafe5df9bde1217827a94158696fe2791692a36d8b799493537"
+      },
+      "headings": [
+        "Paul Promises to Visit Corinth. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 39,
+          "text": "Paul Promises to Visit Corinth. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CO.16.10-12:7:639707:7509",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/16.json",
+      "source_blob": "6f3bfb24aa6abe0f28fa9a38e18213ca50be7130",
+      "source_record_sha256": "1f4e160bc5fbec05493a544807864d66aaa74ac89522b27b6b47a830eb9146a1",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "099939b750b029b7b42c9d80fb0c31ebdc2fd1e9",
+      "indexed_from": 10,
+      "indexed_to": 12,
+      "reader_sha256": "b56c87d64aa9beb526635a3036d9d4114da380afe65a9aafadb864474aad152b",
+      "reader_length": 6578,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 65,
+        "end": 514,
+        "detected_from": 10,
+        "verse": 12,
+        "letters": 152,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22368421052631582,
+        "drop": 0.7763157894736842,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "171093af71da0e788ddaab752a27c1eba6c31df9fbf62bcd2ed600418e7fca9c"
+      },
+      "headings": [
+        "The Apostle Recommends Timothy; General Directions. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 59,
+          "text": "The Apostle Recommends Timothy; General Directions. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CO.16.13-18:7:647216:9081",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/16.json",
+      "source_blob": "6f3bfb24aa6abe0f28fa9a38e18213ca50be7130",
+      "source_record_sha256": "1556cfb4f01ef5eda6fce4ae58ff653c08f1f54c0ad2f5e2da939b943a52c364",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "099939b750b029b7b42c9d80fb0c31ebdc2fd1e9",
+      "indexed_from": 13,
+      "indexed_to": 18,
+      "reader_sha256": "54a8fe25452ddbb9a1115e372cc2312eef649218f38b26d9ff5a3cc1532c2f1d",
+      "reader_length": 7990,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 635,
+        "detected_from": 13,
+        "verse": 18,
+        "letters": 73,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17808219178082196,
+        "drop": 0.821917808219178,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "aebd440637044ce9f50fbc61fac0a7a00212e548d463d57122c961668bab9e8c"
+      },
+      "headings": [
+        "Particular Directions. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "Particular Directions. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1CO.16.19-24:7:656297:11560",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/16.json",
+      "source_blob": "6f3bfb24aa6abe0f28fa9a38e18213ca50be7130",
+      "source_record_sha256": "31894bb2f46367b1dc2ddca2912fed73fc2ec088c4097873b33fcef3fa5e46bb",
+      "projection_blob": "1c15600001de47c4e6172cc3fd9f10933829525c",
+      "reference_blob": "099939b750b029b7b42c9d80fb0c31ebdc2fd1e9",
+      "indexed_from": 19,
+      "indexed_to": 24,
+      "reader_sha256": "3c74206a3ad1e8e407fd82f3c929542883aef11671cfbc4650be980e9a70c286",
+      "reader_length": 9656,
+      "status": "NO_CAPITAL_TRANSITION",
+      "range": null,
+      "headings": [
+        "Commendations and Salutations. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 38,
+          "text": "Commendations and Salutations. ( a. d."
+        }
+      ]
+    }
+  ]
+}

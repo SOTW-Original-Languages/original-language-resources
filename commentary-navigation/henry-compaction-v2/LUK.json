@@ -1,0 +1,3960 @@
+{
+  "schema_version": "1.0.0",
+  "book": "LUK",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "reference_commit": "bba00aeebafa96b9c02d2c8ddeb92c231ddec8e4",
+  "algorithm": "curve-35-v1",
+  "offsets": "UTF-16, end exclusive, trimmed projected reader text",
+  "rows": [
+    {
+      "id": "sword:mhc:LUK.1.1-4:3:226:17848",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/1.json",
+      "source_blob": "c11e8b4ec0cafa08ae964b418c39bbecac8cf79a",
+      "source_record_sha256": "160cf8cc3dd60914814e6e649cd29db033f5ac758939372f92ac5e3067c257d2",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "d47f07af31ccc1641c9e62d0e0cc26d238bff8fe",
+      "indexed_from": 1,
+      "indexed_to": 4,
+      "reader_sha256": "4bf49ce5a5b89efafbc966a9b5011570c290d2ca666a59ea146c8ed476b133fd",
+      "reader_length": 8860,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 487,
+        "detected_from": 1,
+        "verse": 4,
+        "letters": 74,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16216216216216217,
+        "drop": 0.8378378378378378,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "8e86f4913240b858a79487da99f20b64ab3954348e4cec57ae597a2c78e2a4d6"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:LUK.1.5-25:3:18074:51300",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/1.json",
+      "source_blob": "c11e8b4ec0cafa08ae964b418c39bbecac8cf79a",
+      "source_record_sha256": "5216807fd72af4f83bb20b7b58d2708b1ea1913d89ed20ea3922191a168cb17b",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "d47f07af31ccc1641c9e62d0e0cc26d238bff8fe",
+      "indexed_from": 5,
+      "indexed_to": 25,
+      "reader_sha256": "c1ca50d51ccdb5553cc50233c2fb0f7af3029dc662135fa5b0045bb1d570b582",
+      "reader_length": 38092,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 96,
+        "end": 2727,
+        "detected_from": 5,
+        "verse": 25,
+        "letters": 82,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20731707317073167,
+        "drop": 0.7926829268292683,
+        "prefix": 0.9917355371900827,
+        "reconstruction_ok": true,
+        "slice_sha256": "e705bedfbe8a88b3ad6dd14848ce542f3b241ec9641e2914524c150bdb79f314"
+      },
+      "headings": [
+        "The Appearance of an Angel to Zacharias; The Birth of John Foretold; The Unbelief of Zacharias."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 95,
+          "text": "The Appearance of an Angel to Zacharias; The Birth of John Foretold; The Unbelief of Zacharias."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.1.26-38:3:69374:24768",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/1.json",
+      "source_blob": "c11e8b4ec0cafa08ae964b418c39bbecac8cf79a",
+      "source_record_sha256": "d8471f307a04a18cab9a1ad5dffd274f73af51dc8b36a225c9eb6e6cb5950c74",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "d47f07af31ccc1641c9e62d0e0cc26d238bff8fe",
+      "indexed_from": 26,
+      "indexed_to": 38,
+      "reader_sha256": "43552482b6f7dc782134d09d5d84182e124cb424cb008bbc71f8ac6ee37e35f5",
+      "reader_length": 18011,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 30,
+        "end": 1533,
+        "detected_from": 26,
+        "verse": 38,
+        "letters": 91,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1648351648351648,
+        "drop": 0.8351648351648352,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "478f7e1f20e52e3d7b1a0178ad2128dc30294484ad7643f90cf40df0a52c965e"
+      },
+      "headings": [
+        "The Birth of Christ Foretold."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "The Birth of Christ Foretold."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.1.39-56:3:94142:36934",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/1.json",
+      "source_blob": "c11e8b4ec0cafa08ae964b418c39bbecac8cf79a",
+      "source_record_sha256": "b6226ba638ec22c93c860462cd1518f9801ebd2ab7cff4bef682d1b3a75640e5",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "d47f07af31ccc1641c9e62d0e0cc26d238bff8fe",
+      "indexed_from": 39,
+      "indexed_to": 56,
+      "reader_sha256": "21e53c949a9b58f4828fe44f643a88247da99ed3938699dac3382823015f139a",
+      "reader_length": 26774,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 55,
+        "end": 1652,
+        "detected_from": 39,
+        "verse": 56,
+        "letters": 59,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15254237288135597,
+        "drop": 0.847457627118644,
+        "prefix": 0.9878048780487805,
+        "reconstruction_ok": true,
+        "slice_sha256": "7b940632a895e23d5ab5369e37ca8aa32380e7b78d18e2f7ffb9a162c1ebd218"
+      },
+      "headings": [
+        "The Interview of Mary and Elisabeth; The Song of Mary."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 54,
+          "text": "The Interview of Mary and Elisabeth; The Song of Mary."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.1.57-66:3:131076:13882",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/1.json",
+      "source_blob": "c11e8b4ec0cafa08ae964b418c39bbecac8cf79a",
+      "source_record_sha256": "feb7990323b1bffa3ab3a71e09ff03f70366a8f67d9b0fc2f77a2b7d64cfae2a",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "d47f07af31ccc1641c9e62d0e0cc26d238bff8fe",
+      "indexed_from": 57,
+      "indexed_to": 66,
+      "reader_sha256": "8bf0964105f53ba300cf9b922124f1db8e721e5bbc0128c5c963e9c65b114ed4",
+      "reader_length": 10219,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 31,
+        "end": 1086,
+        "detected_from": 57,
+        "verse": 66,
+        "letters": 109,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2018348623853211,
+        "drop": 0.7981651376146789,
+        "prefix": 0.9891304347826086,
+        "reconstruction_ok": true,
+        "slice_sha256": "299da6a57bc50f0f3b8928317e213ee226030d3896d0b204e477e03da5de6df8"
+      },
+      "headings": [
+        "The Birth of John the Baptist."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "The Birth of John the Baptist."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.1.67-80:3:144958:27089",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/1.json",
+      "source_blob": "c11e8b4ec0cafa08ae964b418c39bbecac8cf79a",
+      "source_record_sha256": "9c631e7d3c08fa79fd856d64827f1c556d397052783538e78e659aadf35b6042",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "d47f07af31ccc1641c9e62d0e0cc26d238bff8fe",
+      "indexed_from": 67,
+      "indexed_to": 80,
+      "reader_sha256": "bb2629ef0767d05013d740bd0c032ba1675cfcc268f6adcb26951065623b1047",
+      "reader_length": 18091,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 23,
+        "end": 1304,
+        "detected_from": 67,
+        "verse": 80,
+        "letters": 87,
+        "full_verse": true,
+        "score": 0.9885057471264368,
+        "after": 0.1954022988505747,
+        "drop": 0.7931034482758621,
+        "prefix": 0.984375,
+        "reconstruction_ok": true,
+        "slice_sha256": "4d4acd64a4fc0b96da6ea3619ff831b79049ea9f6ba75a2e7f2f0890453af0ab"
+      },
+      "headings": [
+        "The Song of Zacharias."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 22,
+          "text": "The Song of Zacharias."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.2.1-7:3:173873:14195",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/2.json",
+      "source_blob": "ae2f10ca0089e0cbca2f07412cf5ddeba522bbeb",
+      "source_record_sha256": "1146e4d654e69850476ce8d04b16258075ffd7c132c920146fd33de8da3fbeaa",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "0a65c3a52cfbeffb9111e659a8bf0aaeb63a2615",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "f06458ebecc8d3e14873fb21623ac6eb761715fabade4c325372b80e44e502d6",
+      "reader_length": 10640,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 761,
+        "detected_from": 1,
+        "verse": 7,
+        "letters": 119,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18487394957983194,
+        "drop": 0.8151260504201681,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f28278fa62b970556f3935ddd461795c9217d3657622105ba65bf31cc415ea25"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:LUK.2.8-20:3:188068:20514",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/2.json",
+      "source_blob": "ae2f10ca0089e0cbca2f07412cf5ddeba522bbeb",
+      "source_record_sha256": "bd12f492b6345ab25fdf6139a2232d94d45a0b40b7d262ad848713c9ca707598",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "0a65c3a52cfbeffb9111e659a8bf0aaeb63a2615",
+      "indexed_from": 8,
+      "indexed_to": 20,
+      "reader_sha256": "6fc2d749ae52e943cdca121064312bcbce4caf2af9b94692da9827c8790feb7f",
+      "reader_length": 15803,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 66,
+        "end": 1521,
+        "detected_from": 8,
+        "verse": 20,
+        "letters": 104,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20192307692307687,
+        "drop": 0.7980769230769231,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "118a6eebc76c5a640825044872f7744176abb538b8e69a950b8453ce2cd73744"
+      },
+      "headings": [
+        "Angels Appear to the Shepherds; Visit of the Shepherds to Christ."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 65,
+          "text": "Angels Appear to the Shepherds; Visit of the Shepherds to Christ."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.2.21-24:3:208582:11692",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/2.json",
+      "source_blob": "ae2f10ca0089e0cbca2f07412cf5ddeba522bbeb",
+      "source_record_sha256": "2616d2a11e11500cd0ff6f4781c417f24aafc36e119309a77a13f58e1ca10a69",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "0a65c3a52cfbeffb9111e659a8bf0aaeb63a2615",
+      "indexed_from": 21,
+      "indexed_to": 24,
+      "reader_sha256": "dbaae5672dd16e118a9cc4f236c09f1f30e30bb2b29a996a1d0f8391603cea22",
+      "reader_length": 8264,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 32,
+        "end": 595,
+        "detected_from": 21,
+        "verse": 24,
+        "letters": 98,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.173469387755102,
+        "drop": 0.826530612244898,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a1174db41fe76ba5a72391271eef268ac4f0d786354eb6ec8f175d3d92ca3b50"
+      },
+      "headings": [
+        "Christ Presented in the Temple."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 31,
+          "text": "Christ Presented in the Temple."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.2.25-40:3:220274:32344",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/2.json",
+      "source_blob": "ae2f10ca0089e0cbca2f07412cf5ddeba522bbeb",
+      "source_record_sha256": "9b800ef240b142414dfcc31fc5301200014084a87e22a48d30257991a179ac71",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "0a65c3a52cfbeffb9111e659a8bf0aaeb63a2615",
+      "indexed_from": 25,
+      "indexed_to": 40,
+      "reader_sha256": "153e048b0d7417856634152c46a9c6909d09401da4c06af93395b31bc4c0be32",
+      "reader_length": 24857,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 53,
+        "end": 1873,
+        "detected_from": 25,
+        "verse": 40,
+        "letters": 79,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16455696202531644,
+        "drop": 0.8354430379746836,
+        "prefix": 0.9924242424242424,
+        "reconstruction_ok": true,
+        "slice_sha256": "bfde66cf97e9968f1570f1be21d1f7ad2e6aa12f4c78db0ee8df857aab5251d9"
+      },
+      "headings": [
+        "Christ and Simeon in the Temple; Anna in the Temple."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 52,
+          "text": "Christ and Simeon in the Temple; Anna in the Temple."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.2.41-52:3:252618:21946",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/2.json",
+      "source_blob": "ae2f10ca0089e0cbca2f07412cf5ddeba522bbeb",
+      "source_record_sha256": "9ee4847bc6f1a6f6cb25248b4e66e59a8633175e8fef6c12673d09181c462ca6",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "0a65c3a52cfbeffb9111e659a8bf0aaeb63a2615",
+      "indexed_from": 41,
+      "indexed_to": 52,
+      "reader_sha256": "f512068b1e4ad0c050068c593dcbf2ca82401a2f5e2e961f6ecb3c3d1f715722",
+      "reader_length": 17350,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 33,
+        "end": 1355,
+        "detected_from": 41,
+        "verse": 52,
+        "letters": 59,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1694915254237288,
+        "drop": 0.8305084745762712,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "0f1018186f891efc916eba35c7f69948abc0421c247e9f84eb46894326373f49"
+      },
+      "headings": [
+        "Christ Sitting with the Doctors."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "Christ Sitting with the Doctors."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.3.1-14:3:276834:29689",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/3.json",
+      "source_blob": "abc12dae655db388f37f359816e73c0e2e42ddad",
+      "source_record_sha256": "9dc046593c5af8ef5ff78c4f88d568fff9a95f9a2cd7f0f65c88c758029474a5",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "49e7f5bff76255125deeb9281e570a47fa2b5f73",
+      "indexed_from": 1,
+      "indexed_to": 14,
+      "reader_sha256": "143f5a3f6d0a1202a6948cf36a0959b9ac5d63124c259e13c3de2b0dee9e7915",
+      "reader_length": 22782,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1926,
+        "detected_from": 1,
+        "verse": 14,
+        "letters": 139,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17985611510791366,
+        "drop": 0.8201438848920863,
+        "prefix": 0.9901477832512315,
+        "reconstruction_ok": true,
+        "slice_sha256": "a156d094f77e94fda8698da38e8f75d33f16ec15efbc69b7ae90b66e1b4bebe3"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:LUK.3.15-20:3:306523:13555",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/3.json",
+      "source_blob": "abc12dae655db388f37f359816e73c0e2e42ddad",
+      "source_record_sha256": "1bf56739d18c9af25eef48c51b768ce591c676dac6037e59d387a7e6cbe07ef4",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "49e7f5bff76255125deeb9281e570a47fa2b5f73",
+      "indexed_from": 15,
+      "indexed_to": 20,
+      "reader_sha256": "de3f2b9fbb26e9c24ac07207c217dc20776bbc74620fef16658602a8b02ff0f9",
+      "reader_length": 10182,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 801,
+        "detected_from": 15,
+        "verse": 20,
+        "letters": 44,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.13636363636363635,
+        "drop": 0.8636363636363636,
+        "prefix": 0.9920634920634921,
+        "reconstruction_ok": true,
+        "slice_sha256": "508cf7dc412a919f254e93643e3e5b1228972e3f5907f73a36a3ead8a1c5cba4"
+      },
+      "headings": [
+        "Imprisonment of John the Baptist."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "Imprisonment of John the Baptist."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.3.21-38:3:320078:16972",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/3.json",
+      "source_blob": "abc12dae655db388f37f359816e73c0e2e42ddad",
+      "source_record_sha256": "b0b81fb715e8593c07dc1177ef6fad432e6c7a695f257aa5107d66ee59725a9d",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "49e7f5bff76255125deeb9281e570a47fa2b5f73",
+      "indexed_from": 21,
+      "indexed_to": 38,
+      "reader_sha256": "ca2f0b64decd0e7aa8534988c2f9a503eb3313ec662dc11d65552a8dd0675d9c",
+      "reader_length": 11940,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 25,
+        "end": 2602,
+        "detected_from": 21,
+        "verse": 38,
+        "letters": 79,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17721518987341767,
+        "drop": 0.8227848101265823,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "d3f7ad5def42e594a5cd8d91b6d726ff63ced1ab7a5de3e59f41b456632c97a8"
+      },
+      "headings": [
+        "The Genealogy of Christ."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 24,
+          "text": "The Genealogy of Christ."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.4.1-13:3:338520:29547",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/4.json",
+      "source_blob": "338221a69b9a69d7842035f2123c5c45256d9b92",
+      "source_record_sha256": "39b1b9a2045363f6d9673e72f60eea695cd530d67785acdb68c76765614dd3d6",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "1b484a21636a9455ee4da777695645b4c4b3bf4c",
+      "indexed_from": 1,
+      "indexed_to": 13,
+      "reader_sha256": "002db71445cd729e9e1d3ccc95fda4fb08becb90f5a1286b5fde4b0a5be23aee",
+      "reader_length": 22192,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1445,
+        "detected_from": 1,
+        "verse": 13,
+        "letters": 66,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16666666666666663,
+        "drop": 0.8333333333333334,
+        "prefix": 0.9782608695652174,
+        "reconstruction_ok": true,
+        "slice_sha256": "ae10908f67f1d1ba9b83eadb9a00ec75135326eba3d4eda822904ffaef89745e"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:LUK.4.14-30:3:368067:32362",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/4.json",
+      "source_blob": "338221a69b9a69d7842035f2123c5c45256d9b92",
+      "source_record_sha256": "3b46837df4ed1cc3b2861bf6ba6a569b65cac8d263098b6accda2fa1ac4cd8cc",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "1b484a21636a9455ee4da777695645b4c4b3bf4c",
+      "indexed_from": 14,
+      "indexed_to": 30,
+      "reader_sha256": "38163258401c47b98282e63c3298e5bfa635ea9b4ce626dc326b159491f41f66",
+      "reader_length": 24393,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 66,
+        "end": 2207,
+        "detected_from": 14,
+        "verse": 30,
+        "letters": 43,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16279069767441856,
+        "drop": 0.8372093023255814,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "52ad39b826169e5e1f2dd02e14f7048e7c9ec18635833c61e51a32101c260520"
+      },
+      "headings": [
+        "Christ in the Synagogue of Nazareth; Christ Driven from Nazareth."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 65,
+          "text": "Christ in the Synagogue of Nazareth; Christ Driven from Nazareth."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.4.31-44:3:400429:18101",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/4.json",
+      "source_blob": "338221a69b9a69d7842035f2123c5c45256d9b92",
+      "source_record_sha256": "eb1d0c4b330979466cfa6e2793788bc3df25dcb5d71a737db5ee80ddd7121b8c",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "1b484a21636a9455ee4da777695645b4c4b3bf4c",
+      "indexed_from": 31,
+      "indexed_to": 44,
+      "reader_sha256": "844ec107ae3457a1828d9270eb192b89f29e602abaa0caa089ac2edda913834d",
+      "reader_length": 13834,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 61,
+        "end": 1830,
+        "detected_from": 31,
+        "verse": 44,
+        "letters": 37,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1351351351351351,
+        "drop": 0.8648648648648649,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "cccd37be5e22733dfe6739f61e595ffd76f07e969e424b44f20982a59f0c97f5"
+      },
+      "headings": [
+        "The Expulsion of a Demon; Christ's Departure from Capernaum."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 60,
+          "text": "The Expulsion of a Demon; Christ's Departure from Capernaum."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.5.1-11:3:419805:23663",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/5.json",
+      "source_blob": "ca82fabcfb3ef40a71a5e6a60e04818c20461196",
+      "source_record_sha256": "55ae66e15d7bdaa3bbcf5b7ab9cbcbed5d97b73d2b4a3cfbb2b82fabf2b4e73b",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "e01f5a51dc667c41f94c099d84f8549ccf7a7f15",
+      "indexed_from": 1,
+      "indexed_to": 11,
+      "reader_sha256": "1093527eb2313212a209500fcb6dcffea13d49b467b7ac3bcf2e36e0bdf7e6b8",
+      "reader_length": 17556,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1417,
+        "detected_from": 1,
+        "verse": 11,
+        "letters": 65,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.12307692307692308,
+        "drop": 0.8769230769230769,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ee7a6aa8f75f70d89ed1a0150ecd290e725a9a06754db2f33be95d931663d3da"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:LUK.5.12-16:3:443468:8696",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/5.json",
+      "source_blob": "ca82fabcfb3ef40a71a5e6a60e04818c20461196",
+      "source_record_sha256": "abc4baa33c69315c8e5096208be8750a9f69af574f8a95221766974116e0e147",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "e01f5a51dc667c41f94c099d84f8549ccf7a7f15",
+      "indexed_from": 12,
+      "indexed_to": 16,
+      "reader_sha256": "1865ae46d97e1ae0e44358b2055e2879e613e13e4bace5d6eb14dbc0541b6089",
+      "reader_length": 6545,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 18,
+        "end": 706,
+        "detected_from": 12,
+        "verse": 16,
+        "letters": 46,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17391304347826086,
+        "drop": 0.8260869565217391,
+        "prefix": 0.992,
+        "reconstruction_ok": true,
+        "slice_sha256": "d2b161e954b4ace1c7e198f162366666d8336313a23b7483a2ee5d6cd190e503"
+      },
+      "headings": [
+        "A Leper Cleansed."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 17,
+          "text": "A Leper Cleansed."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.5.17-26:3:452164:14406",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/5.json",
+      "source_blob": "ca82fabcfb3ef40a71a5e6a60e04818c20461196",
+      "source_record_sha256": "3e45506ac27ca6d62019db58a17fdd7de7348ef9e2eee88d758ec096a334ecaf",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "e01f5a51dc667c41f94c099d84f8549ccf7a7f15",
+      "indexed_from": 17,
+      "indexed_to": 26,
+      "reader_sha256": "91eeaaaa9664de89ed1eb77d24fb6e0a377c0184d5f64646138a8f26ba6643aa",
+      "reader_length": 10612,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 21,
+        "end": 1461,
+        "detected_from": 17,
+        "verse": 26,
+        "letters": 94,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18085106382978722,
+        "drop": 0.8191489361702128,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "326034b3050a8a4c7712ab8d02c9ccc68e43665ab9cbec29d792dc52f1462801"
+      },
+      "headings": [
+        "Cure of a Paralytic."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 20,
+          "text": "Cure of a Paralytic."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.5.27-39:3:466570:10390",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/5.json",
+      "source_blob": "ca82fabcfb3ef40a71a5e6a60e04818c20461196",
+      "source_record_sha256": "8bfea54cba326971c15a76b70baa486617787466fc966f19249ef56bf57cd374",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "e01f5a51dc667c41f94c099d84f8549ccf7a7f15",
+      "indexed_from": 27,
+      "indexed_to": 39,
+      "reader_sha256": "24b860bb1d9f6bfb3b8088ae6b2a76f2c76b33233ba2578c2e0645d955362dff",
+      "reader_length": 7577,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 46,
+        "end": 1565,
+        "detected_from": 27,
+        "verse": 39,
+        "letters": 73,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.136986301369863,
+        "drop": 0.863013698630137,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "95c05ec84746dc9127bb963bb50481a5473a5c0f7fb879d5b0f18f8680ef9ed9"
+      },
+      "headings": [
+        "The Call of Matthew; Watchfulness Inculcated."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 45,
+          "text": "The Call of Matthew; Watchfulness Inculcated."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.6.1-11:3:478123:11068",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/6.json",
+      "source_blob": "fa25aaa3c51b832e8e02c878ed8c7ad8c6717c6b",
+      "source_record_sha256": "a5fb8db39ed8e9f679c0a8b447559a9cb556e17c319db8371a37616f452e7c1c",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "e08d602e250bb4fafcc3f026bd14d3adb764fa8f",
+      "indexed_from": 1,
+      "indexed_to": 11,
+      "reader_sha256": "f31fd112d434c60884e8f1dd25992f18c643e732004ce5a068fa7929d1f1910f",
+      "reader_length": 8712,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1503,
+        "detected_from": 1,
+        "verse": 11,
+        "letters": 75,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.24,
+        "drop": 0.76,
+        "prefix": 0.9923076923076923,
+        "reconstruction_ok": true,
+        "slice_sha256": "e60dd01ab7fe20e7a0a28ebbf289298a34c522ee7bebeec34c7444b558dd9e6a"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:LUK.6.12-19:3:489191:8905",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/6.json",
+      "source_blob": "fa25aaa3c51b832e8e02c878ed8c7ad8c6717c6b",
+      "source_record_sha256": "7932a28b00db2d4fdc40b2e8380fd03f7b927b6cc05f49606fbd63a7d62139f8",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "e08d602e250bb4fafcc3f026bd14d3adb764fa8f",
+      "indexed_from": 12,
+      "indexed_to": 19,
+      "reader_sha256": "2d5a12cf3d471e34ad1c2aeb8462430ba42396248396c43ec6a01a661c1253f2",
+      "reader_length": 6367,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 28,
+        "end": 956,
+        "detected_from": 12,
+        "verse": 19,
+        "letters": 78,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20512820512820518,
+        "drop": 0.7948717948717948,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "37bbe90229f644d1c842514840c4de0488b4a3a1ebc19a8d6453a09d3ebadf66"
+      },
+      "headings": [
+        "The Twelve Apostles Chosen."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "The Twelve Apostles Chosen."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.6.20-26:3:498096:15713",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/6.json",
+      "source_blob": "fa25aaa3c51b832e8e02c878ed8c7ad8c6717c6b",
+      "source_record_sha256": "8d63a722781749de962619a406200cf7a1b6da0234c49827aabb2057867c9d65",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "e08d602e250bb4fafcc3f026bd14d3adb764fa8f",
+      "indexed_from": 20,
+      "indexed_to": 26,
+      "reader_sha256": "0b38f06c58000f2a294ca21f0ec3d65ed7ea60a8a58ed05d96d6b6c5bc9b7c3f",
+      "reader_length": 11034,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 20,
+        "end": 856,
+        "detected_from": 20,
+        "verse": 26,
+        "letters": 77,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18181818181818177,
+        "drop": 0.8181818181818182,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2a600ff4dfe2463a2ece518d92ecd3b9c667a48fb3277c61a4bbc9145ec42a5b"
+      },
+      "headings": [
+        "Blessings and Woes."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 19,
+          "text": "Blessings and Woes."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.6.27-36:3:513809:12418",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/6.json",
+      "source_blob": "fa25aaa3c51b832e8e02c878ed8c7ad8c6717c6b",
+      "source_record_sha256": "7bc102f771d613a1c5ac434ac800fe188fc1d8383c9951000fad99f8a14284ca",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "e08d602e250bb4fafcc3f026bd14d3adb764fa8f",
+      "indexed_from": 27,
+      "indexed_to": 36,
+      "reader_sha256": "9da89bcd58370fae9e2d579d39db7a73b007bf21cef0d8b798e99d7aaeb8cddc",
+      "reader_length": 8897,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 35,
+        "end": 1125,
+        "detected_from": 27,
+        "verse": 36,
+        "letters": 47,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19148936170212771,
+        "drop": 0.8085106382978723,
+        "prefix": 0.981651376146789,
+        "reconstruction_ok": true,
+        "slice_sha256": "e354ec547c8e60a0f19ffee69875af4f2c2774a63e7cab84222f94d9f36505a4"
+      },
+      "headings": [
+        "Exhortations to Justice and Mercy."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "Exhortations to Justice and Mercy."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.6.37-49:3:526227:18240",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/6.json",
+      "source_blob": "fa25aaa3c51b832e8e02c878ed8c7ad8c6717c6b",
+      "source_record_sha256": "e4d0d1dd0d1f6c9ee9ab4b1e5056b2e5e73d2ca6881bb21a038ae6c53a7d725d",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "e08d602e250bb4fafcc3f026bd14d3adb764fa8f",
+      "indexed_from": 37,
+      "indexed_to": 49,
+      "reader_sha256": "9159b5a1a1cdbe002a59b4e06da5e37f97fe71fa5b3b2256d78ed8844642c167",
+      "reader_length": 13562,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 2086,
+        "detected_from": 37,
+        "verse": 49,
+        "letters": 170,
+        "full_verse": true,
+        "score": 0.9941176470588236,
+        "after": 0.22941176470588232,
+        "drop": 0.7647058823529412,
+        "prefix": 0.9868421052631579,
+        "reconstruction_ok": true,
+        "slice_sha256": "d4a02234aadd5e80cbb93fe48e4b7a7f24d87f39687445efbf92c0977e6b0007"
+      },
+      "headings": [
+        "Exhortations to Justice and Sincerity."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 38,
+          "text": "Exhortations to Justice and Sincerity."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.7.1-10:3:545845:13150",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/7.json",
+      "source_blob": "af76ec4965e84ebcf75c70f8a3fa412f5a3cb0a8",
+      "source_record_sha256": "7a4b987984ab41ba71a346d27115c54b445bbf395e7405625a627bd44ee6a9c7",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "833f9e2ae7dadc164c0d8929ed80daa1bd33c981",
+      "indexed_from": 1,
+      "indexed_to": 10,
+      "reader_sha256": "4940b0279f1d1e74bea21ab346fd5543cb96cbd79f5766196826c4d51b7ee174",
+      "reader_length": 10069,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1290,
+        "detected_from": 1,
+        "verse": 10,
+        "letters": 73,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2465753424657534,
+        "drop": 0.7534246575342466,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a5c023a33ae86e1e9d3d7d10851c67918dc3164ea2cec4bcf8ffe917d770e127"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:LUK.7.11-18:3:558995:12135",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/7.json",
+      "source_blob": "af76ec4965e84ebcf75c70f8a3fa412f5a3cb0a8",
+      "source_record_sha256": "e39e2f04b10c0085f9eeed001533b61f82cc4aa4686e193f7e2d796fa44d14c8",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "833f9e2ae7dadc164c0d8929ed80daa1bd33c981",
+      "indexed_from": 11,
+      "indexed_to": 18,
+      "reader_sha256": "4156c51428e86604f6c4d52cb24d5f61243c05afbe26cfcb5508529825932dd7",
+      "reader_length": 8988,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 19,
+        "end": 940,
+        "detected_from": 11,
+        "verse": 18,
+        "letters": 46,
+        "full_verse": true,
+        "score": 0.9782608695652174,
+        "after": 0.15217391304347827,
+        "drop": 0.8260869565217391,
+        "prefix": 0.9782608695652174,
+        "reconstruction_ok": true,
+        "slice_sha256": "50a46e67d06fe3ae604cb288c8d0c49470f46cfbbb6236070dec27d4721caf21"
+      },
+      "headings": [
+        "The Widow of Nain."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 18,
+          "text": "The Widow of Nain."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.7.19-35:3:571130:21268",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/7.json",
+      "source_blob": "af76ec4965e84ebcf75c70f8a3fa412f5a3cb0a8",
+      "source_record_sha256": "bd21074e3721990ae02c37111a591820aad17fce17ec10438edd9f4b3bd49aa4",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "833f9e2ae7dadc164c0d8929ed80daa1bd33c981",
+      "indexed_from": 19,
+      "indexed_to": 35,
+      "reader_sha256": "ec171324a9d557a3c607ff1e3f7c3159a48d2fa4792c9f7988778aa2221be719",
+      "reader_length": 16176,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 61,
+        "end": 2313,
+        "detected_from": 19,
+        "verse": 35,
+        "letters": 36,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.13888888888888884,
+        "drop": 0.8611111111111112,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "72dbe36a5b161949778205fae436c04c55cced31bd8cd9551493125ee84e1525"
+      },
+      "headings": [
+        "John's Message to Jesus; The Ministry of John and of Christ."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 60,
+          "text": "John's Message to Jesus; The Ministry of John and of Christ."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.7.36-50:3:592398:23183",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/7.json",
+      "source_blob": "af76ec4965e84ebcf75c70f8a3fa412f5a3cb0a8",
+      "source_record_sha256": "1ebb9bf3e323b607b65182e1de6ab29e64a54ad200ebeafd53f0935fc4d54222",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "833f9e2ae7dadc164c0d8929ed80daa1bd33c981",
+      "indexed_from": 36,
+      "indexed_to": 50,
+      "reader_sha256": "fe94463c39a9b7f9833e2d54cedf0ca59ba89cc564192fe0b5414825a0538b0f",
+      "reader_length": 17737,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 37,
+        "end": 1971,
+        "detected_from": 36,
+        "verse": 50,
+        "letters": 49,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20408163265306123,
+        "drop": 0.7959183673469388,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "3566639cb3527154b991bfebb619f993e57fb5a03a292766b55fe30a7f0e8783"
+      },
+      "headings": [
+        "Christ in the House of the Pharisee."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 36,
+          "text": "Christ in the House of the Pharisee."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.8.1-3:3:617092:8616",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/8.json",
+      "source_blob": "782e35719e98d40752cca7f087def5f603221c2d",
+      "source_record_sha256": "afefd99cee2b40009a5362d4b1f4d916d5fe91a56667a8c8dd322cc5e1fc0444",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "7f1df30b4f7d1a42889505f6a32ed5c826a8c43c",
+      "indexed_from": 1,
+      "indexed_to": 3,
+      "reader_sha256": "83f8132894bc9bec337a36c5a4f7049e544d408008c2e11d6b98c4aac36ba42f",
+      "reader_length": 6165,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 427,
+        "detected_from": 1,
+        "verse": 3,
+        "letters": 97,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15463917525773196,
+        "drop": 0.845360824742268,
+        "prefix": 0.9926470588235294,
+        "reconstruction_ok": true,
+        "slice_sha256": "7ed38fa9829afdf9d47effde718624cc67879c53b1baa1c8aaa0f5c6ab83e565"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:LUK.8.4-21:3:625708:17701",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/8.json",
+      "source_blob": "782e35719e98d40752cca7f087def5f603221c2d",
+      "source_record_sha256": "d9385111d6274f450f8f9541a4a8ccbf4d6ea6c580861934a2544b51c74a7b57",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "7f1df30b4f7d1a42889505f6a32ed5c826a8c43c",
+      "indexed_from": 4,
+      "indexed_to": 21,
+      "reader_sha256": "4fdf3bf4918f8bb58d9a2fd88325008e1798585338ccc004f5f57a764c902f5b",
+      "reader_length": 12558,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 26,
+        "end": 2358,
+        "detected_from": 4,
+        "verse": 21,
+        "letters": 85,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14117647058823535,
+        "drop": 0.8588235294117647,
+        "prefix": 0.9919354838709677,
+        "reconstruction_ok": true,
+        "slice_sha256": "5f3371dec6e654b8898d6c63c8b83cc9a07c43b8bb6f7f71307d0f946b67a1f6"
+      },
+      "headings": [
+        "The Parable of the Sower."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 25,
+          "text": "The Parable of the Sower."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.8.22-39:3:643409:21337",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/8.json",
+      "source_blob": "782e35719e98d40752cca7f087def5f603221c2d",
+      "source_record_sha256": "d272e839c464a92075f2255e8f4951c46868115df80789a1f4af3af75dd9611d",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "7f1df30b4f7d1a42889505f6a32ed5c826a8c43c",
+      "indexed_from": 22,
+      "indexed_to": 39,
+      "reader_sha256": "1201b31d536da8275b4731b4946e93ab38de91f46655b95b1479b7d318698c08",
+      "reader_length": 16017,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 63,
+        "end": 2848,
+        "detected_from": 22,
+        "verse": 39,
+        "letters": 143,
+        "full_verse": true,
+        "score": 0.993006993006993,
+        "after": 0.16083916083916083,
+        "drop": 0.8321678321678322,
+        "prefix": 0.9919354838709677,
+        "reconstruction_ok": true,
+        "slice_sha256": "ba282d85f26b459e16e078dc3a4c7baee7adae16f00541708b9d5988b28004b1"
+      },
+      "headings": [
+        "Christ's Power over the Winds; Christ's Power over the Devils."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 62,
+          "text": "Christ's Power over the Winds; Christ's Power over the Devils."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.8.40-56:3:664746:16801",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/8.json",
+      "source_blob": "782e35719e98d40752cca7f087def5f603221c2d",
+      "source_record_sha256": "3aebcc4c25976363fcaf9840ad2de40a69b7c3ffd345479db2a57e6184fcca04",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "7f1df30b4f7d1a42889505f6a32ed5c826a8c43c",
+      "indexed_from": 40,
+      "indexed_to": 56,
+      "reader_sha256": "fdf1d126085b419843de65f8ad11728c26e2a6a95d161632e725c1320f4240f8",
+      "reader_length": 12115,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 56,
+        "end": 2105,
+        "detected_from": 40,
+        "verse": 56,
+        "letters": 77,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18181818181818177,
+        "drop": 0.8181818181818182,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "4afcdd2d18b9474b39cc96adcfc57bab1a3ab486b814de25a294c502e944407b"
+      },
+      "headings": [
+        "The Issue of Blood Healed; The Ruler's Daughter Raised."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 55,
+          "text": "The Issue of Blood Healed; The Ruler's Daughter Raised."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.9.1-9:3:683476:10883",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/9.json",
+      "source_blob": "6b9c36911ace9419ec288a674db0331510312c01",
+      "source_record_sha256": "e3147c7a6f17f2621c3cb7e47fe2cc464c94e439832655801d1de7b556577112",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "73cec85dfba9b40802b4dd94feac1d00ee332f83",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "a533f8bb295103604bdcff2ac70d7702c0d86e4a339ed0819a6fdcb8a6ee4802",
+      "reader_length": 8410,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1002,
+        "detected_from": 1,
+        "verse": 9,
+        "letters": 82,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1707317073170732,
+        "drop": 0.8292682926829268,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "00c2d60f9179d91fba63d8a0e649cee8b21bd23ecf7b4fa79338d4b34329970b"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:LUK.9.10-17:3:694359:8172",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/9.json",
+      "source_blob": "6b9c36911ace9419ec288a674db0331510312c01",
+      "source_record_sha256": "4874c51ce778f3c667f4021cbd464ac942b6c4f060ecdbdc62fdcc7b0cf615aa",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "73cec85dfba9b40802b4dd94feac1d00ee332f83",
+      "indexed_from": 10,
+      "indexed_to": 17,
+      "reader_sha256": "a5c852b99bfe7ae66d7b4a9d5893acc8aa23c31c1bb08e23654e40f23af2a05e",
+      "reader_length": 6563,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 32,
+        "end": 1205,
+        "detected_from": 10,
+        "verse": 17,
+        "letters": 89,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2584269662921348,
+        "drop": 0.7415730337078652,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f9d7a49a96d5ad2f444899bcf6a3ebf1022ffcbb0e34f3297b76f831ffad1ec9"
+      },
+      "headings": [
+        "The Multitude Miraculously Fed."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 31,
+          "text": "The Multitude Miraculously Fed."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.9.18-27:3:702531:15326",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/9.json",
+      "source_blob": "6b9c36911ace9419ec288a674db0331510312c01",
+      "source_record_sha256": "22b5573e923e4961cce8b001a13062b74011f80669d20707c69cb50c59db2a35",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "73cec85dfba9b40802b4dd94feac1d00ee332f83",
+      "indexed_from": 18,
+      "indexed_to": 27,
+      "reader_sha256": "81553155f4920e0367558931fa4aa316c0dc0132a95d4d5e94ea983f36733733",
+      "reader_length": 11661,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 52,
+        "end": 1282,
+        "detected_from": 18,
+        "verse": 27,
+        "letters": 93,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21505376344086025,
+        "drop": 0.7849462365591398,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "633ab3a0deabe4c95606771657d7325c56e0aaf14f4fb6ebaacdb283477aae4e"
+      },
+      "headings": [
+        "Peter's Enlightened Testimony;Self-Denial Enjoined."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 51,
+          "text": "Peter's Enlightened Testimony;Self-Denial Enjoined."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.9.28-36:3:717857:13968",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/9.json",
+      "source_blob": "6b9c36911ace9419ec288a674db0331510312c01",
+      "source_record_sha256": "ba0c3a6c9728b557860fce8e60a7f703e4dded231efecc6ca32edc5488ad8fac",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "73cec85dfba9b40802b4dd94feac1d00ee332f83",
+      "indexed_from": 28,
+      "indexed_to": 36,
+      "reader_sha256": "c1bae1c63f705f57b06ceb453c95d8cabd66633945331142353292500d5d9fc5",
+      "reader_length": 10056,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 21,
+        "end": 1153,
+        "detected_from": 28,
+        "verse": 36,
+        "letters": 113,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19469026548672563,
+        "drop": 0.8053097345132744,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "15a856cd3607d500ef02385dd9938a7f58fbb1e5e2ac4fbceeb926ee8f4488c2"
+      },
+      "headings": [
+        "The Transfiguration."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 20,
+          "text": "The Transfiguration."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.9.37-42:3:731825:5885",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/9.json",
+      "source_blob": "6b9c36911ace9419ec288a674db0331510312c01",
+      "source_record_sha256": "77b10529ba6d54904d494f848287efa4287bc14aefafb6fbe972eb7b027920c8",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "73cec85dfba9b40802b4dd94feac1d00ee332f83",
+      "indexed_from": 37,
+      "indexed_to": 42,
+      "reader_sha256": "3145ce4fa80fdd144c9d448be28bdd3f60846480470af38a2ae820d09d424964",
+      "reader_length": 4671,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 25,
+        "end": 777,
+        "detected_from": 37,
+        "verse": 42,
+        "letters": 129,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1937984496124031,
+        "drop": 0.8062015503875969,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a3777f2cd368ec1677dd32ecf1d8d8bcb4df460431c7c3800fcf2cc2767a6c37"
+      },
+      "headings": [
+        "An Evil Spirit Expelled."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 24,
+          "text": "An Evil Spirit Expelled."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.9.43-50:3:737710:11267",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/9.json",
+      "source_blob": "6b9c36911ace9419ec288a674db0331510312c01",
+      "source_record_sha256": "6bbefbfbd3942d0a2f4fd9ea266799f687d175a447d410a953f72bdb82492f48",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "73cec85dfba9b40802b4dd94feac1d00ee332f83",
+      "indexed_from": 43,
+      "indexed_to": 50,
+      "reader_sha256": "bc0530e247f85280dda3cb1e9198ff2ebd302dc3f177a1a9dd5699a601551744",
+      "reader_length": 8895,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 1018,
+        "detected_from": 43,
+        "verse": 50,
+        "letters": 61,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14754098360655743,
+        "drop": 0.8524590163934426,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f5508b7db33f49bf6a891c757b611eff4f594dcea157ffaf100a7fe628ee182a"
+      },
+      "headings": [
+        "Ambition of the Disciples Reproved."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "Ambition of the Disciples Reproved."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.9.51-56:3:748977:16683",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/9.json",
+      "source_blob": "6b9c36911ace9419ec288a674db0331510312c01",
+      "source_record_sha256": "14b069b654cc8a2f2382042fa35fa4129f276217484adebec1636e931b33ecfe",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "73cec85dfba9b40802b4dd94feac1d00ee332f83",
+      "indexed_from": 51,
+      "indexed_to": 56,
+      "reader_sha256": "17c4790181d57742804eb296818b1afd67e8a62ec1a8b06ed4076a664a7f330e",
+      "reader_length": 13253,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 74,
+        "end": 776,
+        "detected_from": 51,
+        "verse": 56,
+        "letters": 81,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2098765432098766,
+        "drop": 0.7901234567901234,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "527c66eaeed2a524778d9e8f27b860dcc89f1afe5a87f292b0a87edd1d165fe0"
+      },
+      "headings": [
+        "The Samaritans Refuse to Receive Christ; Mistaken Zeal of James and John."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 73,
+          "text": "The Samaritans Refuse to Receive Christ; Mistaken Zeal of James and John."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.9.57-62:3:765660:14552",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/9.json",
+      "source_blob": "6b9c36911ace9419ec288a674db0331510312c01",
+      "source_record_sha256": "1cf2f186dba10ffe623718e6ff998231710b110ed0724840be6694eec6bd124f",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "73cec85dfba9b40802b4dd94feac1d00ee332f83",
+      "indexed_from": 57,
+      "indexed_to": 62,
+      "reader_sha256": "13de92915aede8f2ab4a6fea07adcbf9dcffe54061a2b0499bc25586eaabb0ec",
+      "reader_length": 10798,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 35,
+        "end": 740,
+        "detected_from": 57,
+        "verse": 62,
+        "letters": 88,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15909090909090906,
+        "drop": 0.8409090909090909,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ff9161e9d02b7781cfe31582adc7b29b509a59381b1e53469b8ef1ea69909137"
+      },
+      "headings": [
+        "Every Thing to Be Left for Christ."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "Every Thing to Be Left for Christ."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.10.1-16:3:781467:26380",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/10.json",
+      "source_blob": "13982402e6f1fed0adc1321f4b62d0eb53f5fc26",
+      "source_record_sha256": "cf5347867b88cbcf4fca019deb390c758c91c85045914242c87a6955638c6b9b",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "b23d1a558bcaf448e5c518b701d858b46c1a75aa",
+      "indexed_from": 1,
+      "indexed_to": 16,
+      "reader_sha256": "a3c590a74700a4acc5712de012c1c34d839b702b4b91149d16667f0bd1579664",
+      "reader_length": 20239,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1891,
+        "detected_from": 1,
+        "verse": 16,
+        "letters": 99,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.23232323232323238,
+        "drop": 0.7676767676767676,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "5d841e00bf984050727abde0c7f303ae1b4e34c137f2e96e28f3a01b1d220241"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:LUK.10.17-24:3:807847:20144",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/10.json",
+      "source_blob": "13982402e6f1fed0adc1321f4b62d0eb53f5fc26",
+      "source_record_sha256": "ba9d9f08a7364f9a28b7c6738f152903b2190ec58fcd3b59af6b35105decad8d",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "b23d1a558bcaf448e5c518b701d858b46c1a75aa",
+      "indexed_from": 17,
+      "indexed_to": 24,
+      "reader_sha256": "610b966a5c9eafdc3ad8249a72769b3f2de685f31cc0a36437618577b5f45e27",
+      "reader_length": 14988,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 28,
+        "end": 1224,
+        "detected_from": 17,
+        "verse": 24,
+        "letters": 140,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22857142857142854,
+        "drop": 0.7714285714285715,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "6ee5c1c51a6a202d1e51f74097fe145b3a77ce998ea6f29e78ebda2da3397606"
+      },
+      "headings": [
+        "The Success of the Seventy."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "The Success of the Seventy."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.10.25-37:3:827991:24089",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/10.json",
+      "source_blob": "13982402e6f1fed0adc1321f4b62d0eb53f5fc26",
+      "source_record_sha256": "6c67a522ebcfbc420e40811e5811de93d9f277fc58ca917766b95f2e6e060689",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "b23d1a558bcaf448e5c518b701d858b46c1a75aa",
+      "indexed_from": 25,
+      "indexed_to": 37,
+      "reader_sha256": "d0021380924b83b3c18e5726b099ea60efd3acae8461db72e296910529a61eb7",
+      "reader_length": 19293,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 22,
+        "end": 1617,
+        "detected_from": 25,
+        "verse": 37,
+        "letters": 70,
+        "full_verse": true,
+        "score": 0.9857142857142858,
+        "after": 0.18571428571428572,
+        "drop": 0.8,
+        "prefix": 0.9857142857142858,
+        "reconstruction_ok": true,
+        "slice_sha256": "2de68992cbe29406423e070a532c22fd8c51eeed1f7ea5efa950fbeb35f26e42"
+      },
+      "headings": [
+        "Who Is Our Neighbour."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 21,
+          "text": "Who Is Our Neighbour."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.10.38-42:3:852080:20851",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/10.json",
+      "source_blob": "13982402e6f1fed0adc1321f4b62d0eb53f5fc26",
+      "source_record_sha256": "d58a7993e67e811593c9f707fb612626bf46f02120aa0521d4eea9fb836086c8",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "b23d1a558bcaf448e5c518b701d858b46c1a75aa",
+      "indexed_from": 38,
+      "indexed_to": 42,
+      "reader_sha256": "afaafea9ff8e7de3579b2cd8cf1c09b74202e44f0d4b82d9f069d1d06d2683aa",
+      "reader_length": 15954,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 17,
+        "end": 636,
+        "detected_from": 38,
+        "verse": 42,
+        "letters": 80,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16249999999999998,
+        "drop": 0.8375,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "6dfa9d48f24d246f76487db059eea5c418b0002fa231f12344883f4e5273ebb3"
+      },
+      "headings": [
+        "Martha and Mary."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 16,
+          "text": "Martha and Mary."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.11.1-13:3:874228:28633",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/11.json",
+      "source_blob": "821109f0c431188aadc42992f8cb23ed4f8d7184",
+      "source_record_sha256": "db0bec0f521e61a7c59a2e5e926097b36260470418f8fbe5f0b2eb9fcd70b9f9",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "273b542ad1d8e854dfb6af71ce2b46a12f570496",
+      "indexed_from": 1,
+      "indexed_to": 13,
+      "reader_sha256": "ba586faf22877ac95c2926a77152eaac920f2be2e1497987f017f21a579380db",
+      "reader_length": 21253,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1656,
+        "detected_from": 1,
+        "verse": 13,
+        "letters": 122,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.180327868852459,
+        "drop": 0.819672131147541,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "53957bf0935e3208f9ace31955e4891082dfbf2bc18cc8225c41f2db6a4ed424"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:LUK.11.14-26:3:902861:21999",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/11.json",
+      "source_blob": "821109f0c431188aadc42992f8cb23ed4f8d7184",
+      "source_record_sha256": "d282b0a91c54c7eaeaa59dc7838d772f3f16a4c17b1a7d219ff5a77cab2a445b",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "273b542ad1d8e854dfb6af71ce2b46a12f570496",
+      "indexed_from": 14,
+      "indexed_to": 26,
+      "reader_sha256": "c337fb349731265b3d6b9aee1bce36bb5027d3fd0403789b5d84edde32ffc8e5",
+      "reader_length": 16642,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 64,
+        "end": 1572,
+        "detected_from": 14,
+        "verse": 26,
+        "letters": 133,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18796992481203012,
+        "drop": 0.8120300751879699,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "3e18e337b28249781f541a505f13855f9aabdefd707de4ef93ae688af1670788"
+      },
+      "headings": [
+        "Christ Accused of Leaguing with Satan; Watchfulness Inculcated."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 63,
+          "text": "Christ Accused of Leaguing with Satan; Watchfulness Inculcated."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.11.27-28:3:924860:4199",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/11.json",
+      "source_blob": "821109f0c431188aadc42992f8cb23ed4f8d7184",
+      "source_record_sha256": "8f7311e5d72cfd48d5f1829b6a9b490dcbdb6f70ba2a38e12ed07a7e4787a429",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "273b542ad1d8e854dfb6af71ce2b46a12f570496",
+      "indexed_from": 27,
+      "indexed_to": 28,
+      "reader_sha256": "7c399ad2690817220d15c7e1efe2a3d7daa9a0c45936855a8862aa6e1ae6d46c",
+      "reader_length": 3264,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 23,
+        "end": 302,
+        "detected_from": 27,
+        "verse": 28,
+        "letters": 61,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16393442622950816,
+        "drop": 0.8360655737704918,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "4f7c0e3b582a107be36bc946247869e135badd47ee522b83e3e446921110b187"
+      },
+      "headings": [
+        "Praise and a Blessing."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 22,
+          "text": "Praise and a Blessing."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.11.29-36:3:929059:11091",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/11.json",
+      "source_blob": "821109f0c431188aadc42992f8cb23ed4f8d7184",
+      "source_record_sha256": "7ab14a6ad290a3c996b281f24050c578259e289d38d73cbd406e86783d6c514f",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "273b542ad1d8e854dfb6af71ce2b46a12f570496",
+      "indexed_from": 29,
+      "indexed_to": 36,
+      "reader_sha256": "23f704170b0353545763f9a53d1020d27deba900b425ba4f907bea07593f8970",
+      "reader_length": 8175,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 31,
+        "end": 1304,
+        "detected_from": 29,
+        "verse": 36,
+        "letters": 126,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19047619047619047,
+        "drop": 0.8095238095238095,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "19cadea51ea3acd6c572b13f8c7176dd68ba400454ee6f41af1dd04e96035b49"
+      },
+      "headings": [
+        "The Sign of the Prophet Jonah."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "The Sign of the Prophet Jonah."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.11.37-54:3:940150:29144",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/11.json",
+      "source_blob": "821109f0c431188aadc42992f8cb23ed4f8d7184",
+      "source_record_sha256": "821d4e6bd6b342dd1528422794d4d15c751e25be3b51496feefe1cb0ef631a2f",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "273b542ad1d8e854dfb6af71ce2b46a12f570496",
+      "indexed_from": 37,
+      "indexed_to": 54,
+      "reader_sha256": "be8f44783820de35ee0e57eed9f21384f5d05dad2a08930f264e9fbb2d5eeb4c",
+      "reader_length": 22159,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 71,
+        "end": 2355,
+        "detected_from": 37,
+        "verse": 54,
+        "letters": 77,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19480519480519476,
+        "drop": 0.8051948051948052,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "408929b3fb2c249ee6bcc045fdbf28faf7177a83dfd5c4abf9ac47a109ddda57"
+      },
+      "headings": [
+        "Woes Denounced on That Generation; The Pharisees and Lawyers Reproved."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 70,
+          "text": "Woes Denounced on That Generation; The Pharisees and Lawyers Reproved."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.12.1-12:3:971270:19622",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/12.json",
+      "source_blob": "eb133ef5e63623daa7447bb5eee59ba07534add6",
+      "source_record_sha256": "8c27a2f1b37ab733c237b50cfed738600818c7b5a9054809bfbc691cc5556980",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "0f205f809d4e64844e0579ef7984b2a1b74a2e2c",
+      "indexed_from": 1,
+      "indexed_to": 12,
+      "reader_sha256": "7e91489bf4591955ececcfe6a34402f094b65e36c289ebae3564f7f90d4cf719",
+      "reader_length": 14599,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1593,
+        "detected_from": 1,
+        "verse": 12,
+        "letters": 57,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1578947368421053,
+        "drop": 0.8421052631578947,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f894f9aefbbc79b54e9b2d6735ee6835707e86f3e5b5df2034ebdcc7f7b39768"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:LUK.12.13-21:3:990892:31495",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/12.json",
+      "source_blob": "eb133ef5e63623daa7447bb5eee59ba07534add6",
+      "source_record_sha256": "94d6ad7ff99911dfb4137f699033ab4d9b3b0561cad421fa7ff63ea8a1600574",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "0f205f809d4e64844e0579ef7984b2a1b74a2e2c",
+      "indexed_from": 13,
+      "indexed_to": 21,
+      "reader_sha256": "92e2c0608956bd12fe169ba772990c430498ab363581fa1fb71cc88a922fe1a1",
+      "reader_length": 23141,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 28,
+        "end": 1049,
+        "detected_from": 13,
+        "verse": 21,
+        "letters": 57,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14035087719298245,
+        "drop": 0.8596491228070176,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "d66661c65f88414d1a4e05d53830970f10af4ccfad1deb449a7feb5906078651"
+      },
+      "headings": [
+        "Worldly-mindedness Exposed."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "Worldly-mindedness Exposed."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.12.22-40:3:1022387:26153",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/12.json",
+      "source_blob": "eb133ef5e63623daa7447bb5eee59ba07534add6",
+      "source_record_sha256": "d73ee06a8a5313f1a04ffc89937b45245904a2cc962bae65835d9a0e6acf448a",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "0f205f809d4e64844e0579ef7984b2a1b74a2e2c",
+      "indexed_from": 22,
+      "indexed_to": 40,
+      "reader_sha256": "668031a84d9bfa2d83c3cf497b97b566bc995f4127305622c35fbc486e2cdce5",
+      "reader_length": 19213,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 26,
+        "end": 2333,
+        "detected_from": 22,
+        "verse": 40,
+        "letters": 64,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.125,
+        "drop": 0.875,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "6b9fbd0b8b105318ba48dacdd6a753a689d7cb8252e1d4677112609786de23bd"
+      },
+      "headings": [
+        "Inordinate Care Reproved."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 25,
+          "text": "Inordinate Care Reproved."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.12.41-53:3:1048540:20769",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/12.json",
+      "source_blob": "eb133ef5e63623daa7447bb5eee59ba07534add6",
+      "source_record_sha256": "3151231e92f9880a5867ef8d41e99068972e09d942300519b42bda012da171e7",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "0f205f809d4e64844e0579ef7984b2a1b74a2e2c",
+      "indexed_from": 41,
+      "indexed_to": 53,
+      "reader_sha256": "05f376358cafd7a1405dac4f12e5b0a80361c081953329ba883cb296f8846dda",
+      "reader_length": 15514,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 35,
+        "end": 1813,
+        "detected_from": 41,
+        "verse": 53,
+        "letters": 195,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19487179487179485,
+        "drop": 0.8051282051282052,
+        "prefix": 0.9932885906040269,
+        "reconstruction_ok": true,
+        "slice_sha256": "d615b84d8ded7e08b098065959a5d12e87f7c1a5d081e39fb05e7399b94db550"
+      },
+      "headings": [
+        "Vigilance and Exertion Inculcated."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "Vigilance and Exertion Inculcated."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.12.54-59:3:1069309:9462",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/12.json",
+      "source_blob": "eb133ef5e63623daa7447bb5eee59ba07534add6",
+      "source_record_sha256": "980b89baf4327cecfb772f99637e64175394197bf8325243d14dcd8792acd6d8",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "0f205f809d4e64844e0579ef7984b2a1b74a2e2c",
+      "indexed_from": 54,
+      "indexed_to": 59,
+      "reader_sha256": "1aeee336775e0c4ec4f8ec2b64f1766b981abbdbb9d35a986978dc5518ddb546",
+      "reader_length": 6824,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 23,
+        "end": 768,
+        "detected_from": 54,
+        "verse": 59,
+        "letters": 64,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.140625,
+        "drop": 0.859375,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "4518cbb314707106da43b5f69a6afd231dfea14497fc383ac4eb59fd0366166d"
+      },
+      "headings": [
+        "Reconciliation to God."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 22,
+          "text": "Reconciliation to God."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.13.1-5:3:1080062:13595",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/13.json",
+      "source_blob": "27cc8ec24bbf4cabf3b93b526f608371eb24564e",
+      "source_record_sha256": "c920bbcea0e1653a0c015c3c83a4d1fee11acaf7c2d316833353e8c5734ab04a",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "a305fe441289ea7008d88baf4d094c37f93427b4",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "2edef1fc562a0b70d96d0aa91378633eae2433f49a805088e6dcf476c357b8f8",
+      "reader_length": 10924,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 557,
+        "detected_from": 1,
+        "verse": 5,
+        "letters": 52,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.07692307692307687,
+        "drop": 0.9230769230769231,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "61760d55aee945db5e10dd2da67cc2c575c8fe7eb5acc5091c7ea7be0810eb78"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:LUK.13.6-9:3:1093657:15493",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/13.json",
+      "source_blob": "27cc8ec24bbf4cabf3b93b526f608371eb24564e",
+      "source_record_sha256": "2c882e41f2756ec98181e2a23d1d6371683394b8efdbfef5d06afb9cd76abcb2",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "a305fe441289ea7008d88baf4d094c37f93427b4",
+      "indexed_from": 6,
+      "indexed_to": 9,
+      "reader_sha256": "4b12621919136808664cb33c938f9dd4f6731f5697c08e114e14c5237b7e77d6",
+      "reader_length": 12079,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 21,
+        "end": 521,
+        "detected_from": 6,
+        "verse": 9,
+        "letters": 59,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.13559322033898302,
+        "drop": 0.864406779661017,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "6f7b5cd64f9afed07d6e0e180a98a58c3d9ab59c089b499ad5c463f229406ea4"
+      },
+      "headings": [
+        "The Barren Fig-Tree."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 20,
+          "text": "The Barren Fig-Tree."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.13.10-17:3:1109150:15415",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/13.json",
+      "source_blob": "27cc8ec24bbf4cabf3b93b526f608371eb24564e",
+      "source_record_sha256": "28a849be8ecf794e2e0237131772a7f4298479c9d4b93b5b6d2313dac2240954",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "a305fe441289ea7008d88baf4d094c37f93427b4",
+      "indexed_from": 10,
+      "indexed_to": 17,
+      "reader_sha256": "acc7797f85712d9def19f29dcf9c0ed282d14b0553b0d2cecd0085bb1d60e837",
+      "reader_length": 11649,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 25,
+        "end": 1158,
+        "detected_from": 10,
+        "verse": 17,
+        "letters": 118,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17796610169491522,
+        "drop": 0.8220338983050848,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "12ed457120e75c0b53806b6d86fd330310d0de9bf6ce26c5fb712c37ca9a8a0d"
+      },
+      "headings": [
+        "The Infirm Woman Healed."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 24,
+          "text": "The Infirm Woman Healed."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.13.18-22:3:1124565:4733",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/13.json",
+      "source_blob": "27cc8ec24bbf4cabf3b93b526f608371eb24564e",
+      "source_record_sha256": "b0e69a17a0e344d9883544c3b408deda41061f208067f16ff5fc9e1b059247cf",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "a305fe441289ea7008d88baf4d094c37f93427b4",
+      "indexed_from": 18,
+      "indexed_to": 22,
+      "reader_sha256": "a721ae75c6bf15b7d49850605b6177ab86150ac9c4d7a1e513ee5f4ef86733df",
+      "reader_length": 3519,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 19,
+        "end": 546,
+        "detected_from": 18,
+        "verse": 22,
+        "letters": 72,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.11111111111111116,
+        "drop": 0.8888888888888888,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "42ed675a51ccb15134e633740f325f3a9e23e77c086c7d7e6c5f508cb20ffa2b"
+      },
+      "headings": [
+        "The Widow of Nain."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 18,
+          "text": "The Widow of Nain."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.13.23-30:3:1129298:18464",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/13.json",
+      "source_blob": "27cc8ec24bbf4cabf3b93b526f608371eb24564e",
+      "source_record_sha256": "e16b8dbc9ceca7328841d48e801183b1c6fd444fdaaa8e68104af087666116ab",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "a305fe441289ea7008d88baf4d094c37f93427b4",
+      "indexed_from": 23,
+      "indexed_to": 30,
+      "reader_sha256": "f5ff466f587011ab86a90acde6ae789c6796185827ca0c8d661cac7295548cc0",
+      "reader_length": 13756,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 50,
+        "end": 1108,
+        "detected_from": 23,
+        "verse": 30,
+        "letters": 70,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1428571428571429,
+        "drop": 0.8571428571428571,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f650b701837a0333d656dd4b3da2ca488102a40a2e1a32783fc28f856f8008b2"
+      },
+      "headings": [
+        "Curiosity Checked; The Doom of Sinful Professors."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 49,
+          "text": "Curiosity Checked; The Doom of Sinful Professors."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.13.31-35:3:1147762:9811",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/13.json",
+      "source_blob": "27cc8ec24bbf4cabf3b93b526f608371eb24564e",
+      "source_record_sha256": "bd40d5ffb9671deeed0426e3f750e427e55998392c40a23ad64cb9f6848bc260",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "a305fe441289ea7008d88baf4d094c37f93427b4",
+      "indexed_from": 31,
+      "indexed_to": 35,
+      "reader_sha256": "318d8eee9d8fcb5b54f6745072307b91e1bfc56bd84fe8ea73e5e3467061d2fc",
+      "reader_length": 7807,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 27,
+        "end": 847,
+        "detected_from": 31,
+        "verse": 35,
+        "letters": 140,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1785714285714286,
+        "drop": 0.8214285714285714,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "56aa92d7efc72d771cec3f542144ed8b4e60976e4780ffa6d14ee0ea627d8e1f"
+      },
+      "headings": [
+        "Christ's Message to Herod."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 26,
+          "text": "Christ's Message to Herod."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.14.1-6:3:1158948:9378",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/14.json",
+      "source_blob": "62c58f44dcb608fbe8b7416f5ee33ce4630b2e16",
+      "source_record_sha256": "b1e802068fe5b3267352ab0966bd9a09128a88dee3b25a10aaaa1b74dfa6d74a",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "144f774538cb39c6a60edeaf51987f355387ec58",
+      "indexed_from": 1,
+      "indexed_to": 6,
+      "reader_sha256": "2fc602fde2dccfed08c352e45f582c24bbb5864a737bad736f44822996900c35",
+      "reader_length": 6635,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 595,
+        "detected_from": 1,
+        "verse": 6,
+        "letters": 42,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.23809523809523814,
+        "drop": 0.7619047619047619,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "43d2a9bf0402e16c9f74fa5aae6b0f32a62f5a1f83b57d288cb848940fc445da"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:LUK.14.7-14:3:1168326:12533",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/14.json",
+      "source_blob": "62c58f44dcb608fbe8b7416f5ee33ce4630b2e16",
+      "source_record_sha256": "0f64cf02b873f3ba8d2acca9d95a8cd1e2d8d2e9e2b9d8e7850d52c06de06bdf",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "144f774538cb39c6a60edeaf51987f355387ec58",
+      "indexed_from": 7,
+      "indexed_to": 14,
+      "reader_sha256": "76dbb9082a4fa143a1de6c89f3e12c96620f6a00673e1675bedaaacd5b6b8ada",
+      "reader_length": 9520,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 22,
+        "end": 1172,
+        "detected_from": 7,
+        "verse": 14,
+        "letters": 99,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1515151515151515,
+        "drop": 0.8484848484848485,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "238a058ce2b0680b43de1f3372c1f1026fed344f2058b4f9601a131e3b4cecf9"
+      },
+      "headings": [
+        "Humility Recommended."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 21,
+          "text": "Humility Recommended."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.14.15-24:3:1180859:22493",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/14.json",
+      "source_blob": "62c58f44dcb608fbe8b7416f5ee33ce4630b2e16",
+      "source_record_sha256": "2f5b6637d09709f2bc0ed5b11c7507c3b82f0cf80412a9ea745fbc65436b77cf",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "144f774538cb39c6a60edeaf51987f355387ec58",
+      "indexed_from": 15,
+      "indexed_to": 24,
+      "reader_sha256": "2055e28b538db5f69a66400e67e1febb97dcf4bfc1dec81b1f4f7235c188b8e0",
+      "reader_length": 17600,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 47,
+        "end": 1294,
+        "detected_from": 15,
+        "verse": 24,
+        "letters": 67,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.26865671641791045,
+        "drop": 0.7313432835820896,
+        "prefix": 0.9947916666666666,
+        "reconstruction_ok": true,
+        "slice_sha256": "aa5979d8f67f2f4886ccae99fcefdc1a327b9c6fb9df59691e8d7ab081d18435"
+      },
+      "headings": [
+        "The Generous Invitations; The Neglected Feast."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 46,
+          "text": "The Generous Invitations; The Neglected Feast."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.14.25-35:3:1203352:19717",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/14.json",
+      "source_blob": "62c58f44dcb608fbe8b7416f5ee33ce4630b2e16",
+      "source_record_sha256": "426b22ed08049bd839d449ad143ac600f7cc9cc3a30243aceafd90a6a6052f7e",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "144f774538cb39c6a60edeaf51987f355387ec58",
+      "indexed_from": 25,
+      "indexed_to": 35,
+      "reader_sha256": "d35973a36c9da6efcb7332606cd9418ba7bb3de45a042441ebe60627e80915a4",
+      "reader_length": 14984,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 30,
+        "end": 1295,
+        "detected_from": 25,
+        "verse": 35,
+        "letters": 89,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1460674157303371,
+        "drop": 0.8539325842696629,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "8ed6c070b251701dae84c6df8447fb9afd0a63c57d437695ea0c2b9323423433"
+      },
+      "headings": [
+        "The Necessity of Self-denial."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "The Necessity of Self-denial."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.15.1-10:3:1224878:19859",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/15.json",
+      "source_blob": "b247c80222dc1e06b98a762c4d0fd81d4a2e2d27",
+      "source_record_sha256": "16f005b4006030c5da0ae94881ed8d6c9f6f20b71fad97056ff443bf5c285ba5",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "8f1762f4159ea40449449bd43b8d495e23736daf",
+      "indexed_from": 1,
+      "indexed_to": 10,
+      "reader_sha256": "65ead1f15ecee2a4b6205a6780bf926953fd6c32f3a8391f11b1ac45d0744963",
+      "reader_length": 15225,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1193,
+        "detected_from": 1,
+        "verse": 10,
+        "letters": 84,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2142857142857143,
+        "drop": 0.7857142857142857,
+        "prefix": 0.9923076923076923,
+        "reconstruction_ok": true,
+        "slice_sha256": "2307392dc9ffda892505f614ed772fd61c82530502b1301979f4346fcade67f3"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:LUK.15.11-32:3:1244737:69537",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/15.json",
+      "source_blob": "b247c80222dc1e06b98a762c4d0fd81d4a2e2d27",
+      "source_record_sha256": "1e783e459284e325b8d7371e62d1b4746f79896abb4222eb8b5cfae0502ef94f",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "8f1762f4159ea40449449bd43b8d495e23736daf",
+      "indexed_from": 11,
+      "indexed_to": 32,
+      "reader_sha256": "1fc6ceb496d097cb7eb86fe1819f620458728e91879f1ece041fa3697c8e453d",
+      "reader_length": 52985,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 18,
+        "end": 2597,
+        "detected_from": 11,
+        "verse": 32,
+        "letters": 98,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16326530612244894,
+        "drop": 0.8367346938775511,
+        "prefix": 0.9878048780487805,
+        "reconstruction_ok": true,
+        "slice_sha256": "c3e1abe684e6ee08069928cce3fe2db07d177617527d8eb42ce446d8ee4f1fce"
+      },
+      "headings": [
+        "The Prodigal Son."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 17,
+          "text": "The Prodigal Son."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.16.1-18:3:1316157:36893",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/16.json",
+      "source_blob": "5c79bb8db0b3b824ba30d50065e20c83428b3574",
+      "source_record_sha256": "58ae9c288961fe0e91eed824bd3fdcba66509bf491301f5e8856c8bd9522e380",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "594e11ec2155de4cf988450e00a5d0e244235f47",
+      "indexed_from": 1,
+      "indexed_to": 18,
+      "reader_sha256": "72f4307a97319fa6ef5178290b2159efb5984958bb3d6a7ab0bdb68e0f6d5323",
+      "reader_length": 28946,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 2442,
+        "detected_from": 1,
+        "verse": 18,
+        "letters": 131,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17557251908396942,
+        "drop": 0.8244274809160306,
+        "prefix": 0.9886363636363636,
+        "reconstruction_ok": true,
+        "slice_sha256": "7c6b4970d178d2e5258c25ca715dda999a0e721af07bbae20b8e72669dfc7288"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:LUK.16.19-31:3:1353050:50106",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/16.json",
+      "source_blob": "5c79bb8db0b3b824ba30d50065e20c83428b3574",
+      "source_record_sha256": "668d4b70ca18978575455eddcc7413c3d449469f0631d1a673dc8d0be510edc2",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "594e11ec2155de4cf988450e00a5d0e244235f47",
+      "indexed_from": 19,
+      "indexed_to": 31,
+      "reader_sha256": "c78977a32d4bc592d3bbe9da12275b13f4f687e7c12e2ddd3574377f00266102",
+      "reader_length": 40259,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 26,
+        "end": 1650,
+        "detected_from": 19,
+        "verse": 31,
+        "letters": 98,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.23469387755102045,
+        "drop": 0.7653061224489796,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e25d0add175ad2f3e50ace541e6e17294cac992b106da4df992ebb552757c528"
+      },
+      "headings": [
+        "The Rich Man and Lazarus."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 25,
+          "text": "The Rich Man and Lazarus."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.17.1-10:3:1404210:15642",
+      "chapter": 17,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/17.json",
+      "source_blob": "5ddc6240ec58ce1bd77461e5c9b531cee48fb523",
+      "source_record_sha256": "527b6b72c92c78c686c561cdd04cc78e8102c79095d20e7dcb3133041a818370",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "1935bb341021d744d6e32cd45b6261bf6c81e757",
+      "indexed_from": 1,
+      "indexed_to": 10,
+      "reader_sha256": "be260715d7f0e6902259ff42085e788f50bd62164fe94943ea9f784146b5deaa",
+      "reader_length": 12278,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1350,
+        "detected_from": 1,
+        "verse": 10,
+        "letters": 126,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16666666666666663,
+        "drop": 0.8333333333333334,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "5b40a1d7e50988fb9d5e50c7afde3c082bba32c3e4d192df53cb4909dcbb15fb"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:LUK.17.11-19:3:1419852:11593",
+      "chapter": 17,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/17.json",
+      "source_blob": "5ddc6240ec58ce1bd77461e5c9b531cee48fb523",
+      "source_record_sha256": "3d94e7decff26be7856534693bd306f7e80fcff06f46e0c1c33465b98538e12b",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "1935bb341021d744d6e32cd45b6261bf6c81e757",
+      "indexed_from": 11,
+      "indexed_to": 19,
+      "reader_sha256": "7cdd7b378bd6386ae8e47af334664469f920d087273defe54942bb0fdc6efe77",
+      "reader_length": 9038,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 16,
+        "end": 874,
+        "detected_from": 11,
+        "verse": 19,
+        "letters": 54,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14814814814814814,
+        "drop": 0.8518518518518519,
+        "prefix": 0.9904761904761905,
+        "reconstruction_ok": true,
+        "slice_sha256": "b460d1a59093cf0d0e18ac08a429a0f1992410092f7dbc7d80c8900dc0600f19"
+      },
+      "headings": [
+        "The Ten Lepers."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 15,
+          "text": "The Ten Lepers."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.17.20-37:3:1431445:29230",
+      "chapter": 17,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/17.json",
+      "source_blob": "5ddc6240ec58ce1bd77461e5c9b531cee48fb523",
+      "source_record_sha256": "8d26c0d68d92bfcd32eb13c8ba811d050e548391f4f5a681878bc5bd3c3c74a6",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "1935bb341021d744d6e32cd45b6261bf6c81e757",
+      "indexed_from": 20,
+      "indexed_to": 37,
+      "reader_sha256": "6a5f2759766c0dd400221c3fb418490bd970231459e5ecd9a4a489ab029e8db9",
+      "reader_length": 22969,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 60,
+        "end": 2092,
+        "detected_from": 20,
+        "verse": 37,
+        "letters": 113,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18584070796460173,
+        "drop": 0.8141592920353983,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "0340802dbe6b16f5e350593c0ecc305cbbb01f8bd1f893faa35b39efe8de55a2"
+      },
+      "headings": [
+        "The Progress of Christ's Kingdom; Destruction of Jerusalem."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 59,
+          "text": "The Progress of Christ's Kingdom; Destruction of Jerusalem."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.18.1-8:3:1461904:18111",
+      "chapter": 18,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/18.json",
+      "source_blob": "0c8b08af5047ec4bc4ff5230d2d12d82d7483eca",
+      "source_record_sha256": "39a2df02d13c66fb4d0e45c5514622eefae934fa32e8bd7f3f053297b95a8215",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "d6457582ee5e1d207136b2da6bebc15e86926f9b",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "44953c2b361e8010c06c19124fab13758dc7fea06068b414d92df32b736a0a74",
+      "reader_length": 13807,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 773,
+        "detected_from": 1,
+        "verse": 8,
+        "letters": 95,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16842105263157892,
+        "drop": 0.8315789473684211,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "4fb34a88b3858c675bbb567d0142b124ce3131ebbf241a1ee87fdc61cf607f9a"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:LUK.18.9-14:3:1480015:18695",
+      "chapter": 18,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/18.json",
+      "source_blob": "0c8b08af5047ec4bc4ff5230d2d12d82d7483eca",
+      "source_record_sha256": "d561875ce7360868c28190b8e64270f4a01615a4081715ae514e02095b1ea9ad",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "d6457582ee5e1d207136b2da6bebc15e86926f9b",
+      "indexed_from": 9,
+      "indexed_to": 14,
+      "reader_sha256": "86d6dab1a35343a90cd979b5e5c7351c71603331c5912f1c5e24aa9d240c330a",
+      "reader_length": 14831,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 31,
+        "end": 804,
+        "detected_from": 9,
+        "verse": 14,
+        "letters": 141,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1985815602836879,
+        "drop": 0.8014184397163121,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "72d0a317c5fa5f9b660f83aedf20fd73c773cd13c02681b3f31288c21c7fcf9c"
+      },
+      "headings": [
+        "The Pharisee and the Publican."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "The Pharisee and the Publican."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.18.15-17:3:1498710:4532",
+      "chapter": 18,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/18.json",
+      "source_blob": "0c8b08af5047ec4bc4ff5230d2d12d82d7483eca",
+      "source_record_sha256": "1a9fb3c61a460bf0a2bcaf5bf3bcfb8f533fa391a36b401a38b3bd5e6e52fb28",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "d6457582ee5e1d207136b2da6bebc15e86926f9b",
+      "indexed_from": 15,
+      "indexed_to": 17,
+      "reader_sha256": "bd8ad64454d6645aa9d342c095e6e51a8ecb4abb21365be4e459ae8e7c1725bc",
+      "reader_length": 3636,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 32,
+        "end": 415,
+        "detected_from": 15,
+        "verse": 17,
+        "letters": 95,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16842105263157892,
+        "drop": 0.8315789473684211,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "34ed054fc77ad25ef61f2ebbfb148911068d7eab71500af42897c1fdff5bbb46"
+      },
+      "headings": [
+        "Christ's Attention to Children."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 31,
+          "text": "Christ's Attention to Children."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.18.18-30:3:1503242:12810",
+      "chapter": 18,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/18.json",
+      "source_blob": "0c8b08af5047ec4bc4ff5230d2d12d82d7483eca",
+      "source_record_sha256": "f43d099f986bae128b67468f47d588bb92af80feb26b132a80ee3430591759c0",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "d6457582ee5e1d207136b2da6bebc15e86926f9b",
+      "indexed_from": 18,
+      "indexed_to": 30,
+      "reader_sha256": "9b4e2584c93fbb9b708435014898ad9718845bcd188376fd1c67a5a822a09073",
+      "reader_length": 10096,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 30,
+        "end": 1402,
+        "detected_from": 18,
+        "verse": 30,
+        "letters": 81,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2222222222222222,
+        "drop": 0.7777777777777778,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ad83f83a7295fa78ae41f8a21ce41d2637eb4d352325411cd7285a50aeed3afc"
+      },
+      "headings": [
+        "Riches a Spiritual Hindrance."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "Riches a Spiritual Hindrance."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.18.31-34:3:1516052:6092",
+      "chapter": 18,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/18.json",
+      "source_blob": "0c8b08af5047ec4bc4ff5230d2d12d82d7483eca",
+      "source_record_sha256": "1697d8bc6a1e52a9a21da7f4cbbc83cc9f34f9215dd2dcf43c4d64d87cbd49cf",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "d6457582ee5e1d207136b2da6bebc15e86926f9b",
+      "indexed_from": 31,
+      "indexed_to": 34,
+      "reader_sha256": "321fe6fb66d455d11de3423ec5215cb809b4282a7923b5fd8512721b0532950d",
+      "reader_length": 4739,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 29,
+        "end": 545,
+        "detected_from": 31,
+        "verse": 34,
+        "letters": 100,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17000000000000004,
+        "drop": 0.83,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "dda11d19159849e047cdfa400c7cc88f048fd5f623f1c8fffd8f6536d5fa72a4"
+      },
+      "headings": [
+        "Christ's Suffering Foretold."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "Christ's Suffering Foretold."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.18.35-43:3:1522144:9193",
+      "chapter": 18,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/18.json",
+      "source_blob": "0c8b08af5047ec4bc4ff5230d2d12d82d7483eca",
+      "source_record_sha256": "6dffb1865655a78c7bc20bc9a38f534d79b1bd0889b697479d6d9569dfd63343",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "d6457582ee5e1d207136b2da6bebc15e86926f9b",
+      "indexed_from": 35,
+      "indexed_to": 43,
+      "reader_sha256": "47c5507f135c15cd39750425f413826cb68e07cb87e27c3da9c5aa18cbe246c1",
+      "reader_length": 6399,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 29,
+        "end": 885,
+        "detected_from": 35,
+        "verse": 43,
+        "letters": 104,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15384615384615385,
+        "drop": 0.8461538461538461,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "07aff334718314d2138e6808973727ea531dc4a81b5c72d1951c170fce904043"
+      },
+      "headings": [
+        "Sight Restored to the Blind."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "Sight Restored to the Blind."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.19.1-10:3:1532188:23592",
+      "chapter": 19,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/19.json",
+      "source_blob": "d591d3c8b98885d09320dc81f9da3c87994b1204",
+      "source_record_sha256": "7ddca7cab6cb03d66b68682a4cb463ce3c835d44cdcc4de7fb4e0be7ac55602c",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "e53a8913ff20d5a142778a3adbd4797cf611a6fe",
+      "indexed_from": 1,
+      "indexed_to": 10,
+      "reader_sha256": "90360b22faf435a957f151bd5df660138b19053fe070c6b7add6d34d795e39df",
+      "reader_length": 18025,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1055,
+        "detected_from": 1,
+        "verse": 10,
+        "letters": 51,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1568627450980392,
+        "drop": 0.8431372549019608,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ba1b2f92475c59b0f6be2f1b83595c03139656d7fa3a57cedc4c8db32e2c31d2"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:LUK.19.11-27:3:1555780:27036",
+      "chapter": 19,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/19.json",
+      "source_blob": "d591d3c8b98885d09320dc81f9da3c87994b1204",
+      "source_record_sha256": "61577505ef18e22dafb78a27014fb3d83d24ae2abe7e400876b2916cc74fa625",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "e53a8913ff20d5a142778a3adbd4797cf611a6fe",
+      "indexed_from": 11,
+      "indexed_to": 27,
+      "reader_sha256": "7bc359f601b3c8e99e39da1e9cfd9a3581fefe4c6d9033ff39d4a2452fc27aaa",
+      "reader_length": 20789,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 31,
+        "end": 2081,
+        "detected_from": 11,
+        "verse": 27,
+        "letters": 86,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19767441860465118,
+        "drop": 0.8023255813953488,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "cae48a2b3f983a04c75eef42d44b0b3a128f6d0e15e1db20bde68fde065a9670"
+      },
+      "headings": [
+        "The Nobleman and His Servants."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "The Nobleman and His Servants."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.19.28-40:3:1582816:9704",
+      "chapter": 19,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/19.json",
+      "source_blob": "d591d3c8b98885d09320dc81f9da3c87994b1204",
+      "source_record_sha256": "09b87f49b9d83b25d924d2ef026a3c2828e1d07b3402c86da25bf0442b5e4acd",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "e53a8913ff20d5a142778a3adbd4797cf611a6fe",
+      "indexed_from": 28,
+      "indexed_to": 40,
+      "reader_sha256": "accae29fc9693898f05a7e3b1427a654f9559fd60c96f784a19668c88ca4281b",
+      "reader_length": 7171,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 31,
+        "end": 1465,
+        "detected_from": 28,
+        "verse": 40,
+        "letters": 98,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19387755102040816,
+        "drop": 0.8061224489795918,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "4d6c728e25e1453ce2bcdd9ff7c614649a1110a3adad518b6d1600e5898a9835"
+      },
+      "headings": [
+        "Christ's Entry into Jerusalem."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "Christ's Entry into Jerusalem."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.19.41-48:3:1592520:13328",
+      "chapter": 19,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/19.json",
+      "source_blob": "d591d3c8b98885d09320dc81f9da3c87994b1204",
+      "source_record_sha256": "e3451bc59314db1487c62bedf5e5d611dd1952ecd4f7d15c7e00d76cf6bf1b30",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "e53a8913ff20d5a142778a3adbd4797cf611a6fe",
+      "indexed_from": 41,
+      "indexed_to": 48,
+      "reader_sha256": "40932686128dee2b2e66952b960c58f880f13c4a8ee483841210c3cab441dc7f",
+      "reader_length": 10329,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 64,
+        "end": 1036,
+        "detected_from": 41,
+        "verse": 48,
+        "letters": 71,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.11267605633802813,
+        "drop": 0.8873239436619719,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "30a95d675745180bfb1438d6c5d5f9e87cf685c725a8aebaed4b840933c66414"
+      },
+      "headings": [
+        "The Doom of Jerusalem Lamented; The Doom of Jerusalem Foretold."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 63,
+          "text": "The Doom of Jerusalem Lamented; The Doom of Jerusalem Foretold."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.20.1-8:3:1607226:5471",
+      "chapter": 20,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/20.json",
+      "source_blob": "a4e54aa3f40d38eaa484191ec26eb7b716e845d3",
+      "source_record_sha256": "853001f40983579b365d1424842958688026a4a7df979a92afbe044f3114af1e",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "84af22976199707daafc4419ca400d41ce89a8c9",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "3a3b4f272510f8c5cd777175791c419e43af275e43b268819065e7ea227cd873",
+      "reader_length": 4111,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 812,
+        "detected_from": 1,
+        "verse": 8,
+        "letters": 64,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.296875,
+        "drop": 0.703125,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7192283765a2d36aea1a1715167da9038439ce57a9f207157f0ebeb0efd0d36c"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:LUK.20.9-19:3:1612697:10956",
+      "chapter": 20,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/20.json",
+      "source_blob": "a4e54aa3f40d38eaa484191ec26eb7b716e845d3",
+      "source_record_sha256": "97e6d6993ae82f84e42e7d54f3ec93ac2914d128ea9c99462cdfb78742444c31",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "84af22976199707daafc4419ca400d41ce89a8c9",
+      "indexed_from": 9,
+      "indexed_to": 19,
+      "reader_sha256": "d66ccab0d61a39d8cb0cf230cdfa1cc81dfaf92edb84eb40e67d3f82205a4233",
+      "reader_length": 9132,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 33,
+        "end": 1540,
+        "detected_from": 9,
+        "verse": 19,
+        "letters": 138,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17391304347826086,
+        "drop": 0.8260869565217391,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f845c10ed7e758b0ea24131e7c5880e9e3cc38003970d61019be25599a3a334a"
+      },
+      "headings": [
+        "The Husbandmen and the Vineyard."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "The Husbandmen and the Vineyard."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.20.20-26:3:1623653:8857",
+      "chapter": 20,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/20.json",
+      "source_blob": "a4e54aa3f40d38eaa484191ec26eb7b716e845d3",
+      "source_record_sha256": "db25605171dbb7b97332575aecc59b51a36c1cea2f76521fd8f65fb4b3af1541",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "84af22976199707daafc4419ca400d41ce89a8c9",
+      "indexed_from": 20,
+      "indexed_to": 26,
+      "reader_sha256": "e474629cc94dc74f2a11cbb4c429591d6b93057ef8bda59d9cf7828b05df7f9b",
+      "reader_length": 7149,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 29,
+        "end": 865,
+        "detected_from": 20,
+        "verse": 26,
+        "letters": 92,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.13043478260869568,
+        "drop": 0.8695652173913043,
+        "prefix": 0.9857142857142858,
+        "reconstruction_ok": true,
+        "slice_sha256": "2d18b647a722ab1dd8251a05fe453f8bdb67e84644b40bdc24c24655b5003516"
+      },
+      "headings": [
+        "Christ's Enemies Nonplussed."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "Christ's Enemies Nonplussed."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.20.27-38:3:1632510:14574",
+      "chapter": 20,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/20.json",
+      "source_blob": "a4e54aa3f40d38eaa484191ec26eb7b716e845d3",
+      "source_record_sha256": "0f090ee4084ffae00734017b27d538bb77c6c71f2b2390f20bef2d48198052ef",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "84af22976199707daafc4419ca400d41ce89a8c9",
+      "indexed_from": 27,
+      "indexed_to": 38,
+      "reader_sha256": "aa263b8298c7b89f476aba031224fdd28af9368d08f932df1ff0aa2f0059b0a9",
+      "reader_length": 11163,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 28,
+        "end": 1311,
+        "detected_from": 27,
+        "verse": 38,
+        "letters": 54,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2222222222222222,
+        "drop": 0.7777777777777778,
+        "prefix": 0.9912280701754386,
+        "reconstruction_ok": true,
+        "slice_sha256": "864b31cb6ad42be7f106119427b417adacec5de13d77a16601c4d09089fdebe8"
+      },
+      "headings": [
+        "The Cavil of the Sadducees."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "The Cavil of the Sadducees."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.20.39-47:3:1647084:8156",
+      "chapter": 20,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/20.json",
+      "source_blob": "a4e54aa3f40d38eaa484191ec26eb7b716e845d3",
+      "source_record_sha256": "95420d5d0561ef48120b714255d209e5dd032fd523a7360a3a7171c14f666535",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "84af22976199707daafc4419ca400d41ce89a8c9",
+      "indexed_from": 39,
+      "indexed_to": 47,
+      "reader_sha256": "9249aa79391f2163a25d3661cc7bb6271c1e7f5d6ed9e0c8c1b43b994d61dfb1",
+      "reader_length": 5613,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 24,
+        "end": 786,
+        "detected_from": 39,
+        "verse": 47,
+        "letters": 84,
+        "full_verse": true,
+        "score": 0.9880952380952381,
+        "after": 0.16666666666666663,
+        "drop": 0.8214285714285715,
+        "prefix": 0.9880952380952381,
+        "reconstruction_ok": true,
+        "slice_sha256": "391fed5ff151bf9dcfdb4b14c0b794837eb35e753b8c98171832f69239317513"
+      },
+      "headings": [
+        "The Scribes Confounded."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 23,
+          "text": "The Scribes Confounded."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.21.1-4:3:1656532:3809",
+      "chapter": 21,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/21.json",
+      "source_blob": "d818a95b908f8fd68730be9f1d4522d2fdace19b",
+      "source_record_sha256": "626d8c8e8485c26c5b0c03613cb3303ceb870e0ea1e35285006bac951f1935df",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "ff1b52a6d27253d5908ad1add424e5da185a39a1",
+      "indexed_from": 1,
+      "indexed_to": 4,
+      "reader_sha256": "0fb3c2b0976a544b88c7f066228e1307f616012ced3594989b5cf57f26abed4e",
+      "reader_length": 3044,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 384,
+        "detected_from": 1,
+        "verse": 4,
+        "letters": 107,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19626168224299068,
+        "drop": 0.8037383177570093,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "5aad7499b0a675aa49a9cb9264cd64a850451040ad9ca97e7a19fb7501e149b2"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:LUK.21.5-19:3:1660341:25025",
+      "chapter": 21,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/21.json",
+      "source_blob": "d818a95b908f8fd68730be9f1d4522d2fdace19b",
+      "source_record_sha256": "e46619fce7496e14621f5e29106d12f817fe826304638b12d09c2369f5befbc3",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "ff1b52a6d27253d5908ad1add424e5da185a39a1",
+      "indexed_from": 5,
+      "indexed_to": 19,
+      "reader_sha256": "5eb3574a04009cec6717cc94dbdd57ede97dc6057ee0ba91879507daae36e0bc",
+      "reader_length": 19659,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 21,
+        "end": 1659,
+        "detected_from": 5,
+        "verse": 19,
+        "letters": 32,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15625,
+        "drop": 0.84375,
+        "prefix": 0.9736842105263158,
+        "reconstruction_ok": true,
+        "slice_sha256": "a6172810cd4ab354ad08aeb101eb7ff1b9eadfb2df5a2ac06f96a23b6b9220f8"
+      },
+      "headings": [
+        "Judgments Predicted."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 20,
+          "text": "Judgments Predicted."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.21.20-28:3:1685366:13113",
+      "chapter": 21,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/21.json",
+      "source_blob": "d818a95b908f8fd68730be9f1d4522d2fdace19b",
+      "source_record_sha256": "2026d44711f1640a596412c44f026986fcb8b63795d02eb5952216f468878fc4",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "ff1b52a6d27253d5908ad1add424e5da185a39a1",
+      "indexed_from": 20,
+      "indexed_to": 28,
+      "reader_sha256": "62df7791c5d2c68d6b597e158efa081552dcba350346d0b1ac37b06573910a2f",
+      "reader_length": 10316,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 21,
+        "end": 1264,
+        "detected_from": 20,
+        "verse": 28,
+        "letters": 91,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17582417582417587,
+        "drop": 0.8241758241758241,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "415aa2a8f1757faa2a5fea50976101a5aac648051c4e204f221a8a30e5b2829b"
+      },
+      "headings": [
+        "Judgments Predicted."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 20,
+          "text": "Judgments Predicted."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.21.29-38:3:1698479:11787",
+      "chapter": 21,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/21.json",
+      "source_blob": "d818a95b908f8fd68730be9f1d4522d2fdace19b",
+      "source_record_sha256": "d22b8211f864cc32cf50cb0aa1fbc69f7b0b040426990db2bd158c71411cc038",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "ff1b52a6d27253d5908ad1add424e5da185a39a1",
+      "indexed_from": 29,
+      "indexed_to": 38,
+      "reader_sha256": "0db93e5beea80c87ff931574e6ee722631ba09ae5fd36625a9a5694b4093a846",
+      "reader_length": 8863,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 21,
+        "end": 1105,
+        "detected_from": 29,
+        "verse": 38,
+        "letters": 64,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1875,
+        "drop": 0.8125,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "dbfd999bdd4057b9cabe59239dba5f67e35a09916ef359366ad35683d671ea04"
+      },
+      "headings": [
+        "Judgments Predicted."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 20,
+          "text": "Judgments Predicted."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.22.1-6:3:1711758:5373",
+      "chapter": 22,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/22.json",
+      "source_blob": "fbec946d6a7fa5cdb74b872b4a083df7597c7efa",
+      "source_record_sha256": "567b7ecbe3379c35524a15e7bca52c9bfedb191619953a4f33d62a28a9b496f3",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "35d88d3725f4c7cd53c989e5e09ed904009b9a5e",
+      "indexed_from": 1,
+      "indexed_to": 6,
+      "reader_sha256": "5ddbf876e261228db457f8fded159f5d5ea19a481f14a4b0a844098734af58c0",
+      "reader_length": 3973,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 522,
+        "detected_from": 1,
+        "verse": 6,
+        "letters": 78,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20512820512820518,
+        "drop": 0.7948717948717948,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a288278f10b660e0421ace4ee673002865d6ed01036df10fddf0bee4d1613f57"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:LUK.22.7-20:3:1717131:15197",
+      "chapter": 22,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/22.json",
+      "source_blob": "fbec946d6a7fa5cdb74b872b4a083df7597c7efa",
+      "source_record_sha256": "e189fbedb5514e35f14da24384f8c49641a7f9e08a5ccde6ecb47e59c7cd2e9c",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "35d88d3725f4c7cd53c989e5e09ed904009b9a5e",
+      "indexed_from": 7,
+      "indexed_to": 20,
+      "reader_sha256": "3c5e89850e2f4f989bb9e0bbeeb91beaebf4c943780b32a3ed82b731e67d8dfd",
+      "reader_length": 11427,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 29,
+        "end": 1480,
+        "detected_from": 7,
+        "verse": 20,
+        "letters": 85,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14117647058823535,
+        "drop": 0.8588235294117647,
+        "prefix": 0.9818181818181818,
+        "reconstruction_ok": true,
+        "slice_sha256": "2784c10e0686b735927688012804602911e0aa9b0c517c59b75f915f1c6cad15"
+      },
+      "headings": [
+        "The Keeping of the Passover."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "The Keeping of the Passover."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.22.21-38:3:1732328:29663",
+      "chapter": 22,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/22.json",
+      "source_blob": "fbec946d6a7fa5cdb74b872b4a083df7597c7efa",
+      "source_record_sha256": "41dbe57227927dcd1f164d6cbe0f762daaf9f54f175388a8fe158565ffc9b976",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "35d88d3725f4c7cd53c989e5e09ed904009b9a5e",
+      "indexed_from": 21,
+      "indexed_to": 38,
+      "reader_sha256": "12dc31fec88b46b51fa4857308652a678eb1af45c240ae6130c78cd366a7c88d",
+      "reader_length": 23350,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 53,
+        "end": 2073,
+        "detected_from": 21,
+        "verse": 38,
+        "letters": 64,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15625,
+        "drop": 0.84375,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b8e3c5f5c8a37b428d242a62a0b4a3462b856c07e279442603cf6c448fb78f29"
+      },
+      "headings": [
+        "The Disciples Admonished; Peter's Frailty Predicted."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 52,
+          "text": "The Disciples Admonished; Peter's Frailty Predicted."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.22.39-46:3:1761991:11946",
+      "chapter": 22,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/22.json",
+      "source_blob": "fbec946d6a7fa5cdb74b872b4a083df7597c7efa",
+      "source_record_sha256": "41d5479e0e01577c3c78d328b717031fc944a57360ca840983d665f09e04539d",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "35d88d3725f4c7cd53c989e5e09ed904009b9a5e",
+      "indexed_from": 39,
+      "indexed_to": 46,
+      "reader_sha256": "169b2d8b2ca9886fbe622d68ecbfd3b08e6dac7dfee90e745af3570175924d5c",
+      "reader_length": 9378,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 25,
+        "end": 806,
+        "detected_from": 39,
+        "verse": 46,
+        "letters": 61,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16393442622950816,
+        "drop": 0.8360655737704918,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "9b17a9b2ba9573ab00564d9145dd41ccfd2f7848e0d680e693f10af1fea8b843"
+      },
+      "headings": [
+        "The Agony in the Garden."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 24,
+          "text": "The Agony in the Garden."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.22.47-53:3:1773937:10047",
+      "chapter": 22,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/22.json",
+      "source_blob": "fbec946d6a7fa5cdb74b872b4a083df7597c7efa",
+      "source_record_sha256": "15255916923adfd316e3469786ce0bb92c6bcc2ce5da303a6128757dc65fa97a",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "35d88d3725f4c7cd53c989e5e09ed904009b9a5e",
+      "indexed_from": 47,
+      "indexed_to": 53,
+      "reader_sha256": "53cb41adffa1d8e52f739bf52975c63131da35e9330a6ff4bbf652992be148fd",
+      "reader_length": 8103,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 24,
+        "end": 849,
+        "detected_from": 47,
+        "verse": 53,
+        "letters": 101,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20792079207920788,
+        "drop": 0.7920792079207921,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f2f635b808fecbba7d510308a566ed0725a64c002a55bf32bd74f2e744b5b7f0"
+      },
+      "headings": [
+        "The Treachery of Judas."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 23,
+          "text": "The Treachery of Judas."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.22.54-62:3:1783984:10699",
+      "chapter": 22,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/22.json",
+      "source_blob": "fbec946d6a7fa5cdb74b872b4a083df7597c7efa",
+      "source_record_sha256": "5b929d9363c84e9c6c0a8d26976a47e8530a0bd4b8c302e7ee429e5a48adebee",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "35d88d3725f4c7cd53c989e5e09ed904009b9a5e",
+      "indexed_from": 54,
+      "indexed_to": 62,
+      "reader_sha256": "f466d5f13ddb2965ea6f8d4ec6004a54681e3b6b8a7a6e155ece860251ca37b0",
+      "reader_length": 8305,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 19,
+        "end": 989,
+        "detected_from": 54,
+        "verse": 62,
+        "letters": 30,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16666666666666663,
+        "drop": 0.8333333333333334,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e4ec1477589e119e32cb33ec6da2684a7db884b90bfdaca0141b2beefa1890ae"
+      },
+      "headings": [
+        "The Fall of Peter."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 18,
+          "text": "The Fall of Peter."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.22.63-71:3:1794683:9478",
+      "chapter": 22,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/22.json",
+      "source_blob": "fbec946d6a7fa5cdb74b872b4a083df7597c7efa",
+      "source_record_sha256": "4781a16bcddd2cdc35095a7f75d386c2e9d1515cef07dc98b3ecb8ecde28b607",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "35d88d3725f4c7cd53c989e5e09ed904009b9a5e",
+      "indexed_from": 63,
+      "indexed_to": 71,
+      "reader_sha256": "e6a13b301efdcc83ccb8f6e3fae05d5a5313cd5e260c4d6f00bc225be2c63cab",
+      "reader_length": 6760,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 28,
+        "end": 849,
+        "detected_from": 63,
+        "verse": 71,
+        "letters": 74,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22972972972972971,
+        "drop": 0.7702702702702703,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "23995e4682450a94c114391ddb04c553bdaa91c2b90f3f8a0fcc26fb31d12370"
+      },
+      "headings": [
+        "Christ Abused and Insulted."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "Christ Abused and Insulted."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.23.1-12:3:1805674:13994",
+      "chapter": 23,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/23.json",
+      "source_blob": "1d0b54444a5efb28c02b5509f503a3871ebe8593",
+      "source_record_sha256": "ded32fe1e8455fad56094e116ba59e8f3d50d82161ad41865a45136457c20c04",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "ff5831555144a0a69e9f1548719e4c0486dcc83b",
+      "indexed_from": 1,
+      "indexed_to": 12,
+      "reader_sha256": "369509c417ecb3660660250d00671d76e11c8d42e0beda16db9b2fb4007d3839",
+      "reader_length": 11111,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1367,
+        "detected_from": 1,
+        "verse": 12,
+        "letters": 92,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15217391304347827,
+        "drop": 0.8478260869565217,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b675b39a749dbad008b90b8dd18e12f381912fd00c1256b3816157c598072017"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:LUK.23.13-25:3:1819668:9466",
+      "chapter": 23,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/23.json",
+      "source_blob": "1d0b54444a5efb28c02b5509f503a3871ebe8593",
+      "source_record_sha256": "5e40ff27fa3e681c6a96da20394cfeea1a551c466da8dec372262993274d9321",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "ff5831555144a0a69e9f1548719e4c0486dcc83b",
+      "indexed_from": 13,
+      "indexed_to": 25,
+      "reader_sha256": "e967d40a0c0684505495cd444b295b7e3523d4d162a11f87f7baee48711ac5d1",
+      "reader_length": 7003,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 30,
+        "end": 1355,
+        "detected_from": 13,
+        "verse": 25,
+        "letters": 113,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20353982300884954,
+        "drop": 0.7964601769911505,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e7e058c93f68f82752055516801d0a6302c1653a3156e7019e4218324af184b3"
+      },
+      "headings": [
+        "Barabbas Preferred to Christ."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "Barabbas Preferred to Christ."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.23.26-31:3:1829134:13503",
+      "chapter": 23,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/23.json",
+      "source_blob": "1d0b54444a5efb28c02b5509f503a3871ebe8593",
+      "source_record_sha256": "995706387cdf1b100e482b9f4affd04270b223fd1f60ef8ba0bceabb00c2a3fa",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "ff5831555144a0a69e9f1548719e4c0486dcc83b",
+      "indexed_from": 26,
+      "indexed_to": 31,
+      "reader_sha256": "a65c7fdb0df648679c404a277e068b7e116b9831c7bf95da1a5f4f2c43ad41bf",
+      "reader_length": 11002,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 17,
+        "end": 740,
+        "detected_from": 26,
+        "verse": 31,
+        "letters": 57,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17543859649122806,
+        "drop": 0.8245614035087719,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "610938e8476e74c4a5e9290e5f307511c10801abb90f87741a1fb3410b9e46c0"
+      },
+      "headings": [
+        "The Crucifixion."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 16,
+          "text": "The Crucifixion."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.23.32-43:3:1842637:26840",
+      "chapter": 23,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/23.json",
+      "source_blob": "1d0b54444a5efb28c02b5509f503a3871ebe8593",
+      "source_record_sha256": "0ebbd00b0fa3aaa6b5f5cbf0dbe7bd2d6a15d64b92524d324dba45efcc2720b5",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "ff5831555144a0a69e9f1548719e4c0486dcc83b",
+      "indexed_from": 32,
+      "indexed_to": 43,
+      "reader_sha256": "6fb05e9a2fedbedc2d94c859764c175c73fb355d53f77a30f86f6ab6fab8b50e",
+      "reader_length": 21375,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 17,
+        "end": 1309,
+        "detected_from": 32,
+        "verse": 43,
+        "letters": 69,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2028985507246377,
+        "drop": 0.7971014492753623,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ecaee60df3bd397a2235a91e2ba816597f836660ecd7b89064bddf1e51a92001"
+      },
+      "headings": [
+        "The Crucifixion."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 16,
+          "text": "The Crucifixion."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.23.44-49:3:1869477:11477",
+      "chapter": 23,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/23.json",
+      "source_blob": "1d0b54444a5efb28c02b5509f503a3871ebe8593",
+      "source_record_sha256": "c97c4078b6c615c62e95417773c19c1fdef96416e65925f92c08c55affa10dbb",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "ff5831555144a0a69e9f1548719e4c0486dcc83b",
+      "indexed_from": 44,
+      "indexed_to": 49,
+      "reader_sha256": "70602b0a61c197e07f16af419dbbae026d78d106501bd65f4a210ea9ca9fcdd2",
+      "reader_length": 8917,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 17,
+        "end": 693,
+        "detected_from": 44,
+        "verse": 49,
+        "letters": 90,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1333333333333333,
+        "drop": 0.8666666666666667,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "fded5fbaf3c8a18dc0d1a2dab75170675355e1555a16433362d223441dd3fdf3"
+      },
+      "headings": [
+        "The Crucifixion."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 16,
+          "text": "The Crucifixion."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.23.50-56:3:1880954:8337",
+      "chapter": 23,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/23.json",
+      "source_blob": "1d0b54444a5efb28c02b5509f503a3871ebe8593",
+      "source_record_sha256": "31e581fd97023cf2a6cfdb848fed1c7950b86ff69433b15fcf95eac7be7753e8",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "ff5831555144a0a69e9f1548719e4c0486dcc83b",
+      "indexed_from": 50,
+      "indexed_to": 56,
+      "reader_sha256": "41a8abdbd97fe11336f55051246c82fced3887dd249759d44e861604f1a0ff1d",
+      "reader_length": 6070,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 22,
+        "end": 768,
+        "detected_from": 50,
+        "verse": 56,
+        "letters": 91,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15384615384615385,
+        "drop": 0.8461538461538461,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "1ddadec7b3ce0a7a0f9348f03ef553346ec9c52581d7b7de8a74b85fa3dd220a"
+      },
+      "headings": [
+        "The Burial of Christ."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 21,
+          "text": "The Burial of Christ."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.24.1-12:3:1890828:13688",
+      "chapter": 24,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/24.json",
+      "source_blob": "55eeca7f83ed121bf0dab7b3010f77b2b641f21d",
+      "source_record_sha256": "6c7ee194d0cf9b9f473962cc921830c3de7cfe0752eb78e4220bc6e2a71db3c8",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "5bc473368affce294c2a048e00379dc3856028cc",
+      "indexed_from": 1,
+      "indexed_to": 12,
+      "reader_sha256": "9b19ad05f0423632c7a3706f1c56342d6d081a3e3ecb330de757acb4f8ecd9cb",
+      "reader_length": 10786,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1288,
+        "detected_from": 1,
+        "verse": 12,
+        "letters": 143,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18881118881118886,
+        "drop": 0.8111888111888111,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a6e6d464e1347b9f5c4746da4d01ce8c5c5147c6496be83cf1159123c8e6930d"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:LUK.24.13-35:3:1904516:46538",
+      "chapter": 24,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/24.json",
+      "source_blob": "55eeca7f83ed121bf0dab7b3010f77b2b641f21d",
+      "source_record_sha256": "09e518b131209ca9e34f921646b50f25a3e5c5eca999a1bfe54fb2a397803aee",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "5bc473368affce294c2a048e00379dc3856028cc",
+      "indexed_from": 13,
+      "indexed_to": 35,
+      "reader_sha256": "67527bc4671fc8b58354164454379a6077ed8d43ef9bfa02c086c2f407b4be63",
+      "reader_length": 37077,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 31,
+        "end": 2692,
+        "detected_from": 13,
+        "verse": 35,
+        "letters": 76,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.09210526315789469,
+        "drop": 0.9078947368421053,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "65ddfb3df935a696ffae8331dd9f2c1f5b03f80cfcd43a526a9f279b0fc82426"
+      },
+      "headings": [
+        "The Disciples Going to Emmaus."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "The Disciples Going to Emmaus."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.24.36-49:3:1951054:34575",
+      "chapter": 24,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/24.json",
+      "source_blob": "55eeca7f83ed121bf0dab7b3010f77b2b641f21d",
+      "source_record_sha256": "3331c22a5abc62cae3d9ed1ee876c6c38d477ecb28e6609179dc934e188c5523",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "5bc473368affce294c2a048e00379dc3856028cc",
+      "indexed_from": 36,
+      "indexed_to": 49,
+      "reader_sha256": "640772ba6a543040b34071d65b379a0a0f26768b87e8efaa28f171db9693730f",
+      "reader_length": 26003,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 38,
+        "end": 1467,
+        "detected_from": 36,
+        "verse": 49,
+        "letters": 105,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20952380952380956,
+        "drop": 0.7904761904761904,
+        "prefix": 0.9807692307692307,
+        "reconstruction_ok": true,
+        "slice_sha256": "ee4a2c2bf3192282afc620a447f16e9b038ad8b45f09ee2aac28e373b205938b"
+      },
+      "headings": [
+        "Christ's Interview with the Apostles."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 37,
+          "text": "Christ's Interview with the Apostles."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LUK.24.50-53:3:1985629:9577",
+      "chapter": 24,
+      "source_path": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/24.json",
+      "source_blob": "55eeca7f83ed121bf0dab7b3010f77b2b641f21d",
+      "source_record_sha256": "b919baa26944c8beda3876b07160e71bc3074e0f16991e311f6b8fa78e525f7b",
+      "projection_blob": "2903d382a5d2e57dfab107868950f77418355a11",
+      "reference_blob": "5bc473368affce294c2a048e00379dc3856028cc",
+      "indexed_from": 50,
+      "indexed_to": 53,
+      "reader_sha256": "c38b6b0a2ef6dea9dd1375268e5e7e4830258912a0631f00846d0a5a0d06b773",
+      "reader_length": 7787,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 20,
+        "end": 353,
+        "detected_from": 50,
+        "verse": 53,
+        "letters": 55,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18181818181818177,
+        "drop": 0.8181818181818182,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "16c176676479016d839f18e9dbeb5c10f82c7a3d9715c44fb733a0bdcff9d204"
+      },
+      "headings": [
+        "Christ's Ascension."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 19,
+          "text": "Christ's Ascension."
+        }
+      ]
+    }
+  ]
+}

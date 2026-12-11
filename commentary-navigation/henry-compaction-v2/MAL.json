@@ -1,0 +1,326 @@
+{
+  "schema_version": "1.0.0",
+  "book": "MAL",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "reference_commit": "bba00aeebafa96b9c02d2c8ddeb92c231ddec8e4",
+  "algorithm": "curve-35-v1",
+  "offsets": "UTF-16, end exclusive, trimmed projected reader text",
+  "rows": [
+    {
+      "id": "sword:mhc:MAL.1.1-5:39:226:19449",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-malachi-2026-11-11/authors/matthew-henry/MAL/1.json",
+      "source_blob": "d98828ae73af844a990d3a83963ce391caa2aeda",
+      "source_record_sha256": "07beeb47260ea9091c67c2520f5c4107343eaf6e52eec78074b1c9098f1e6df5",
+      "projection_blob": "6703efdabca5cf7898c8ac9dcd9e07abd0975b2f",
+      "reference_blob": "ea5b733bde9f049353e47f90895a07fdef8e8a78",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "ac1b4b2dcbb72aa7f5c2f29360f45d60571a4526cb2bb5c38f99551e8dd7840a",
+      "reader_length": 11499,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 683,
+        "detected_from": 1,
+        "verse": 5,
+        "letters": 75,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21333333333333337,
+        "drop": 0.7866666666666666,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a2ed9567ff14c1d424c372a8992c4e7a5f2094f1b9d6420e4b2b7430e5fb7246"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:MAL.1.6-14:39:19675:31107",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-malachi-2026-11-11/authors/matthew-henry/MAL/1.json",
+      "source_blob": "d98828ae73af844a990d3a83963ce391caa2aeda",
+      "source_record_sha256": "5453285adb731d52ecc953aee9d2ef73c59da8f77056813b1e8f92aab558506c",
+      "projection_blob": "6703efdabca5cf7898c8ac9dcd9e07abd0975b2f",
+      "reference_blob": "ea5b733bde9f049353e47f90895a07fdef8e8a78",
+      "indexed_from": 6,
+      "indexed_to": 14,
+      "reader_sha256": "b9c5c26ae86829cf519011074c82120cc4ba4eec373a81a8e1f3c59cf4c5fcf7",
+      "reader_length": 25280,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 79,
+        "end": 1925,
+        "detected_from": 6,
+        "verse": 14,
+        "letters": 162,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17901234567901236,
+        "drop": 0.8209876543209876,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "decdcb54956fa9079a145a27ef5c23f88616b231a92c39386016eafa19f2e414"
+      },
+      "headings": [
+        "God's Remonstrance with the Priests; Judgment of Wicked Priests. ( b. c. 400.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 72,
+          "text": "God's Remonstrance with the Priests; Judgment of Wicked Priests. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAL.2.1-9:39:52484:29593",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-malachi-2026-11-11/authors/matthew-henry/MAL/2.json",
+      "source_blob": "596e7d007df55a7ef39b9453314f3306fc9ed16b",
+      "source_record_sha256": "ffef3ddedf788a076803751e17a51752ec1c766abf6addf8af205abf2a235de1",
+      "projection_blob": "6703efdabca5cf7898c8ac9dcd9e07abd0975b2f",
+      "reference_blob": "dbca8aea4addb57b666b0cb74022afee84232a92",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "0844136e8df3dc19dcfb24939ca034d6750c8c304083cdf3e669fa40770f9214",
+      "reader_length": 24479,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1295,
+        "detected_from": 1,
+        "verse": 9,
+        "letters": 118,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1610169491525424,
+        "drop": 0.8389830508474576,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "3585ff87640333daa14e03c5e1d98908dfc73cf01a04392707f31fee6193d7bb"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:MAL.2.10-17:39:82077:27413",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-malachi-2026-11-11/authors/matthew-henry/MAL/2.json",
+      "source_blob": "596e7d007df55a7ef39b9453314f3306fc9ed16b",
+      "source_record_sha256": "58a62843203f4e3b6aea7bfb768f77dd99a281733462a51b0de5277bf36e6934",
+      "projection_blob": "6703efdabca5cf7898c8ac9dcd9e07abd0975b2f",
+      "reference_blob": "dbca8aea4addb57b666b0cb74022afee84232a92",
+      "indexed_from": 10,
+      "indexed_to": 17,
+      "reader_sha256": "c8922b13e58fbad62f12646bd8f7f9636cec4521c519f4c80363ad7af0d803b4",
+      "reader_length": 22056,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 97,
+        "end": 1693,
+        "detected_from": 10,
+        "verse": 17,
+        "letters": 165,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16969696969696968,
+        "drop": 0.8303030303030303,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e18ac6740de95142d977796b3bf3c9e377afdec8c082f2ec9d92d3f772b5bca5"
+      },
+      "headings": [
+        "Unlawful Marriages; Breach of the Marriage-covenant; Charge of Corrupt Principles. ( b. c. 400.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 90,
+          "text": "Unlawful Marriages; Breach of the Marriage-covenant; Charge of Corrupt Principles. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAL.3.1-6:39:110588:26729",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-malachi-2026-11-11/authors/matthew-henry/MAL/3.json",
+      "source_blob": "307e2dea291a8aeaa6865c49692883e285eba333",
+      "source_record_sha256": "20ec2ce009b9a69ae532d2068bebc94cb1a16ca1c8be9f394e896c3b913d7d55",
+      "projection_blob": "6703efdabca5cf7898c8ac9dcd9e07abd0975b2f",
+      "reference_blob": "8a023fb89fb9b4fa8286e8853f2d33418bd50c95",
+      "indexed_from": 1,
+      "indexed_to": 6,
+      "reader_sha256": "f74fc131e1bf828976252e7138521e1dfefb143c66fc1d2cba7d2c81a38fc141",
+      "reader_length": 19984,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1112,
+        "detected_from": 1,
+        "verse": 6,
+        "letters": 59,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18644067796610164,
+        "drop": 0.8135593220338984,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "de901435e2cf27824d7d2618db47de3d9fb6c3e19199bd3d33611bedf23c1a1b"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:MAL.3.7-12:39:137317:16984",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-malachi-2026-11-11/authors/matthew-henry/MAL/3.json",
+      "source_blob": "307e2dea291a8aeaa6865c49692883e285eba333",
+      "source_record_sha256": "a9306a515a82d2fea07b0c4d2c8c00fd33aae481957c4a4631d61b190ecbf61b",
+      "projection_blob": "6703efdabca5cf7898c8ac9dcd9e07abd0975b2f",
+      "reference_blob": "8a023fb89fb9b4fa8286e8853f2d33418bd50c95",
+      "indexed_from": 7,
+      "indexed_to": 12,
+      "reader_sha256": "a54e81f120b36c39d94b5a4f0a422a6a3bbd6fa2a72c75b90042364bc877473a",
+      "reader_length": 14192,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 68,
+        "end": 1027,
+        "detected_from": 7,
+        "verse": 12,
+        "letters": 79,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.11392405063291144,
+        "drop": 0.8860759493670886,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b8558522f4f3857a11e74ad7ddbd3d5e507f41ecc4519f4810e83df6b0126de6"
+      },
+      "headings": [
+        "The Sins of the People; Encouragements to Repentance. ( b. c. 400.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 61,
+          "text": "The Sins of the People; Encouragements to Repentance. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAL.3.13-18:39:154301:28634",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-malachi-2026-11-11/authors/matthew-henry/MAL/3.json",
+      "source_blob": "307e2dea291a8aeaa6865c49692883e285eba333",
+      "source_record_sha256": "a74eb6ee5a77bfd4d23836e75f13dd20e7a2342c4900ffae050faca75fd3f82f",
+      "projection_blob": "6703efdabca5cf7898c8ac9dcd9e07abd0975b2f",
+      "reference_blob": "8a023fb89fb9b4fa8286e8853f2d33418bd50c95",
+      "indexed_from": 13,
+      "indexed_to": 18,
+      "reader_sha256": "d4d027ba71c67fa36793d243f0b823937dc8236ffa4c04b22c87b22c6d3439cf",
+      "reader_length": 23623,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 117,
+        "end": 1019,
+        "detected_from": 13,
+        "verse": 18,
+        "letters": 105,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17142857142857137,
+        "drop": 0.8285714285714286,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "1e9ee352688984ccea856442426fa9f7c04fec232a31704f1d0a1aa75768636b"
+      },
+      "headings": [
+        "Wicked Conversation Reproved; Evil Maxims of Sinners; Pious Converse Commended; Promises to the Godly. ( b. c. 400.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 110,
+          "text": "Wicked Conversation Reproved; Evil Maxims of Sinners; Pious Converse Commended; Promises to the Godly. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MAL.4.1-3:39:184224:19550",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-malachi-2026-11-11/authors/matthew-henry/MAL/4.json",
+      "source_blob": "73fb5ae5799fd8215c7c62baab5efe4cf5fbc2b7",
+      "source_record_sha256": "5e63a0fc48afbfc8c9d5833dcbfe941123cae9c751ecc49bd3ede8d9923f3ddc",
+      "projection_blob": "6703efdabca5cf7898c8ac9dcd9e07abd0975b2f",
+      "reference_blob": "adb909826795fe05946dcf2cf14609e92a0f2c41",
+      "indexed_from": 1,
+      "indexed_to": 3,
+      "reader_sha256": "ef8e8fa8ccb1ea5b71b8f7d6c39c11f8640cd073a66778b5a5d16d760e76778c",
+      "reader_length": 15019,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 551,
+        "detected_from": 1,
+        "verse": 3,
+        "letters": 113,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.23008849557522126,
+        "drop": 0.7699115044247787,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "59fd0ec7796345a5f35422bc4d0b7bac6b69bdd63f25939fc65f354c8aed5f35"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:MAL.4.4-6:39:203774:15565",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-malachi-2026-11-11/authors/matthew-henry/MAL/4.json",
+      "source_blob": "73fb5ae5799fd8215c7c62baab5efe4cf5fbc2b7",
+      "source_record_sha256": "c9bc8558daeb02f1a572ade587bcfb9915dd8b5627a74d170687bb581d2c0fef",
+      "projection_blob": "6703efdabca5cf7898c8ac9dcd9e07abd0975b2f",
+      "reference_blob": "adb909826795fe05946dcf2cf14609e92a0f2c41",
+      "indexed_from": 4,
+      "indexed_to": 6,
+      "reader_sha256": "12790050ac99ff68a118e03e2701ffb30b50e4377d47e3f2e899b98f215fdd6c",
+      "reader_length": 12367,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 430,
+        "detected_from": 4,
+        "verse": 6,
+        "letters": 120,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19999999999999996,
+        "drop": 0.8,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e73651b94306f780c2fd25d0a23e034f84a24072e5d6323d34dc93de4fe37bcb"
+      },
+      "headings": [
+        "Evangelical Predictions. ( b. c. 400.)",
+        "PREFACE"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "Evangelical Predictions. ( b. c."
+        },
+        {
+          "start": 12360,
+          "end": 12367,
+          "text": "PREFACE"
+        }
+      ]
+    }
+  ]
+}

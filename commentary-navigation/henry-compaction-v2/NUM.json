@@ -1,0 +1,3119 @@
+{
+  "schema_version": "1.0.0",
+  "book": "NUM",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "reference_commit": "bba00aeebafa96b9c02d2c8ddeb92c231ddec8e4",
+  "algorithm": "curve-35-v1",
+  "offsets": "UTF-16, end exclusive, trimmed projected reader text",
+  "rows": [
+    {
+      "id": "sword:mhc:NUM.1.1-16:4:228:13878",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/1.json",
+      "source_blob": "59987a86706169137eeca578f7ddbf995411495e",
+      "source_record_sha256": "5ff703b50aa98497426c199327dfc1e9b8a98c7eb0d3a538aad68c7f321a6d63",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "d03c7a75d8238bae0e1ce229fbf6da998518692f",
+      "indexed_from": 1,
+      "indexed_to": 16,
+      "reader_sha256": "8a15bb0c723e849c3abe1a23cf8ac272b17fb6bb6c52f0fb1434f0d8ae318fd8",
+      "reader_length": 6913,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Numbers",
+        "The Numbering of the Israelites. ( b. c. 1490.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 6003,
+          "end": 6010,
+          "text": "numbers"
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:NUM.1.17-43:4:14106:11374",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/1.json",
+      "source_blob": "59987a86706169137eeca578f7ddbf995411495e",
+      "source_record_sha256": "545a886057ad571c5eab5d82386272bd3829d34aab69e851c813851efbd338f4",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "d03c7a75d8238bae0e1ce229fbf6da998518692f",
+      "indexed_from": 17,
+      "indexed_to": 43,
+      "reader_sha256": "467fa6cb4d77b917f72d01095c98935f192b3e088926844a02ae4a1801d9f250",
+      "reader_length": 9162,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 4538,
+        "detected_from": 17,
+        "verse": 43,
+        "letters": 90,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.23333333333333328,
+        "drop": 0.7666666666666667,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f519c17059cf58c626f6840a26cf0c54d6a954fbbe1d6ad13827f85934652653"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.1.44-46:4:25480:2557",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/1.json",
+      "source_blob": "59987a86706169137eeca578f7ddbf995411495e",
+      "source_record_sha256": "193580da92cdb869f0076cb9c78447f2423d4e03acc1b13cb274ceefc7879edd",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "d03c7a75d8238bae0e1ce229fbf6da998518692f",
+      "indexed_from": 44,
+      "indexed_to": 46,
+      "reader_sha256": "8998967482849cf14a2835128b04ffaee3867e9eda56aae00d2c21b7ea322036",
+      "reader_length": 2257,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 453,
+        "detected_from": 44,
+        "verse": 46,
+        "letters": 87,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1954022988505747,
+        "drop": 0.8045977011494253,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a1b5bd61e1a36ad71bc0a8f8b2634748c74c0bc472eecd76ab20e30cea6335fc"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.1.47-54:4:28037:4849",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/1.json",
+      "source_blob": "59987a86706169137eeca578f7ddbf995411495e",
+      "source_record_sha256": "8fbc5ae8bf5a401e364853f7d2a60f6b968ac809ac964d8ae624d20d80e93724",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "d03c7a75d8238bae0e1ce229fbf6da998518692f",
+      "indexed_from": 47,
+      "indexed_to": 54,
+      "reader_sha256": "86f6a525cf509545957477c042a3944744be0dc5494c23dd9643ffbf8c47240f",
+      "reader_length": 3829,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1179,
+        "detected_from": 47,
+        "verse": 54,
+        "letters": 73,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17808219178082196,
+        "drop": 0.821917808219178,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "6ca2952cbba0f9ad6fb5763556e0250dd0550c55491937292a586ca1170512ca"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.2.1-2:4:34142:7465",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/2.json",
+      "source_blob": "ddbe79e350a4c5dde508fe604c725a967ade45c0",
+      "source_record_sha256": "b3cd8d302e5681a3c4969589375df91ba461f77fffb7dea73ff97928b13f46e3",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "0e5c4a6065f8acd35eecd7b820f2dba16d859a52",
+      "indexed_from": 1,
+      "indexed_to": 2,
+      "reader_sha256": "479fb870d2f11a28c22ed95bf8ecf1aad5146f2c61f8b16b342213e9cce5ee02",
+      "reader_length": 6333,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The Stations of the Several Tribes. ( b. c. 1490.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.2.3-34:4:41607:12655",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/2.json",
+      "source_blob": "ddbe79e350a4c5dde508fe604c725a967ade45c0",
+      "source_record_sha256": "a4537fc476093ea60cf991a5d02c88c34d25a99c5b2957959c30ecfa9bb47874",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "0e5c4a6065f8acd35eecd7b820f2dba16d859a52",
+      "indexed_from": 3,
+      "indexed_to": 34,
+      "reader_sha256": "832dd04d93cf1cba727c07b62db87ae40f52c86d0da70701f7d200ee95266a69",
+      "reader_length": 10104,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 4390,
+        "detected_from": 3,
+        "verse": 34,
+        "letters": 171,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.216374269005848,
+        "drop": 0.783625730994152,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "5ea13e8d81bf3c5dd5bf8da02e97da73d3afa4d03c295df4b67d833bd0c11559"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.3.1-13:4:56013:9563",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/3.json",
+      "source_blob": "2c9fedb88dcf9562b161febf78ee34c98d364b82",
+      "source_record_sha256": "f3484dca57e5cf69d3c5fcc85eda8d475bb2d1b0fec450dba8c7af834f37a374",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "6eee638ab7ca012d17c27968c8549000175dded9",
+      "indexed_from": 1,
+      "indexed_to": 13,
+      "reader_sha256": "33e0f0810602b53ad49e4289db828d134ab3b4143d88e167d80f0efcc6de5cf4",
+      "reader_length": 7786,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The Separation of the Levites. ( b. c. 1490.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.3.14-39:4:65576:11878",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/3.json",
+      "source_blob": "2c9fedb88dcf9562b161febf78ee34c98d364b82",
+      "source_record_sha256": "138bad852b62d127d873d3abcd567c953bf33188577eadfe7e6da598a8be3ecc",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "6eee638ab7ca012d17c27968c8549000175dded9",
+      "indexed_from": 14,
+      "indexed_to": 39,
+      "reader_sha256": "4130787ff854f852552c57b783e0d85a57fd31edfee40ac15e29d9dc5aeddc81",
+      "reader_length": 9249,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 3713,
+        "detected_from": 14,
+        "verse": 39,
+        "letters": 162,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.23456790123456794,
+        "drop": 0.7654320987654321,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "cde8c27c912050232a1b94a778739c1942d52c249605d75e54800a5d37d6519b"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.3.40-51:4:77454:5314",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/3.json",
+      "source_blob": "2c9fedb88dcf9562b161febf78ee34c98d364b82",
+      "source_record_sha256": "e87e27dc148aa61b4f10c40dcdb6ac7dd47ca46d000e606a280edd8000f3eadd",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "6eee638ab7ca012d17c27968c8549000175dded9",
+      "indexed_from": 40,
+      "indexed_to": 51,
+      "reader_sha256": "34a3331386e8127b83f566447d370ab463997699b6d7adbbd1b101691f9dea81",
+      "reader_length": 4337,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1741,
+        "detected_from": 40,
+        "verse": 51,
+        "letters": 113,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20353982300884954,
+        "drop": 0.7964601769911505,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "11efb5bfda80b0f4141d1ffcca00472b9fc0e2e4b6e696c661ac7b13c9b04dc7"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.4.1-20:4:83626:14376",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/4.json",
+      "source_blob": "028273f1767a3a19212fac11111b4e73901ec1a6",
+      "source_record_sha256": "8fc7f57de9c8e60413803138a77296c28c99148cc5504fc1fa73b027bbd91e62",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "aa1b1daac13a509b8906d25766f78555d3fe491c",
+      "indexed_from": 1,
+      "indexed_to": 20,
+      "reader_sha256": "09a725ce7bfeafc1526cfbf4fe9e7a5dfe0e1672ee88411db0474b3223990418",
+      "reader_length": 11342,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The Office of the Levites. ( b. c. 1490.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.4.21-33:4:98002:6054",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/4.json",
+      "source_blob": "028273f1767a3a19212fac11111b4e73901ec1a6",
+      "source_record_sha256": "a6848f1f0bbdcf8b7a6e6fec71f06202f721ac27599c5056da36bce1b64170c0",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "aa1b1daac13a509b8906d25766f78555d3fe491c",
+      "indexed_from": 21,
+      "indexed_to": 33,
+      "reader_sha256": "6d61c85c807677b85efbdee2d25dad733f5507e5b75001defb7cb9f91760d78f",
+      "reader_length": 5078,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 2216,
+        "detected_from": 21,
+        "verse": 33,
+        "letters": 147,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.23809523809523814,
+        "drop": 0.7619047619047619,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a286eaa5446877d5567cc9890fc0cac1f5146f8213f792a015f7cbd314d1ca7c"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.4.34-49:4:104056:4943",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/4.json",
+      "source_blob": "028273f1767a3a19212fac11111b4e73901ec1a6",
+      "source_record_sha256": "5b0416c03e0d28e262dc7b9fe976e086656f1dd4974edab1def97a75748cd38e",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "aa1b1daac13a509b8906d25766f78555d3fe491c",
+      "indexed_from": 34,
+      "indexed_to": 49,
+      "reader_sha256": "deaf8e07cecfd7bdb1519d2c3f30ee458f9ec477d25dfdd967819b69726f8a2f",
+      "reader_length": 4153,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 2493,
+        "detected_from": 34,
+        "verse": 49,
+        "letters": 166,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18674698795180722,
+        "drop": 0.8132530120481928,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "d15a8436ca86fac4f472991bd520e68fdf2ac373da5b1794b0c4709b5ecb9c9b"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.5.1-10:4:109815:8375",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/5.json",
+      "source_blob": "9c12498a475a1d0f36d5aa56b0514929c58ea632",
+      "source_record_sha256": "d5c895b21634bb5c96e62db1bb7e43093e0868dbd0f33d952d06aca7d4226b9b",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "ab4560052458cb2ee41c2ebf58f64a56e926c570",
+      "indexed_from": 1,
+      "indexed_to": 10,
+      "reader_sha256": "73dce60f9d02942a6b7a50b83aa7cc860bcbdc112b955ab0feea9ce9a303418d",
+      "reader_length": 6513,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The Unclean to Be Removed. ( b. c. 1490.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.5.11-31:4:118190:20302",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/5.json",
+      "source_blob": "9c12498a475a1d0f36d5aa56b0514929c58ea632",
+      "source_record_sha256": "fc25e0c31b961481be4bfaa52466d58456dc8baad9bb25dc4212c2c4d9d27bf4",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "ab4560052458cb2ee41c2ebf58f64a56e926c570",
+      "indexed_from": 11,
+      "indexed_to": 31,
+      "reader_sha256": "ed6d4d1d72510e1afb0e3beea5d1a7bc277ceb5348ce3fe82013e204770527a2",
+      "reader_length": 16284,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 47,
+        "end": 3537,
+        "detected_from": 11,
+        "verse": 31,
+        "letters": 70,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2142857142857143,
+        "drop": 0.7857142857142857,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "387d72d1024cda94ced47a2bedd3a90e0d13a4904206e3bccaf199b48d786f92"
+      },
+      "headings": [
+        "The Bitter Water of Jealousy. ( b. c. 1490.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 36,
+          "text": "The Bitter Water of Jealousy. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:NUM.6.1-21:4:139259:23010",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/6.json",
+      "source_blob": "f625d269aefe784ea393a7f67a0835b5040afc8d",
+      "source_record_sha256": "ba2305b848a1a570cb4b43ba423642b206f8bcf6d0ea3d8f7803d52f51a2dd3b",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "728e50468b073b10b2f64469deaa8fdbd4f48e30",
+      "indexed_from": 1,
+      "indexed_to": 21,
+      "reader_sha256": "2b1cb9041d27267bdbbdc612a11541e147951be9b16eeeb635eb2c8dbcbe151c",
+      "reader_length": 18440,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The Law Concerning Nazarites. ( b. c. 1490.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.6.22-27:4:162269:7394",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/6.json",
+      "source_blob": "f625d269aefe784ea393a7f67a0835b5040afc8d",
+      "source_record_sha256": "3241f55c14e97e7dd71894496bdaf80598bf9187ac4e8fe611dae1bb95aa9683",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "728e50468b073b10b2f64469deaa8fdbd4f48e30",
+      "indexed_from": 22,
+      "indexed_to": 27,
+      "reader_sha256": "217fac2812ad0e8bd57f6c92c6f6d93032d2fb9a552c91d8dae5111d6e754129",
+      "reader_length": 5691,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 50,
+        "end": 472,
+        "detected_from": 22,
+        "verse": 27,
+        "letters": 61,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1311475409836066,
+        "drop": 0.8688524590163934,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "99f4d938ff16e57ab3c0d6d96cedce231e0cffa2a898fc4bb0950de596eb4d11"
+      },
+      "headings": [
+        "A Form of Benediction Appointed. ( b. c. 1490.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 39,
+          "text": "A Form of Benediction Appointed. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:NUM.7.1-9:4:170600:7222",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/7.json",
+      "source_blob": "df4b2bdd53578dc8c06972ac75c554ab52518428",
+      "source_record_sha256": "c863574ac50dc2330a2750ea6903506b6aaffc85fb78cfb01324993f399013ea",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "418d8e85ce642024ab6e236926d28f9b1ed14550",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "77be721603facc6fd08f40b8ee2fff5ec6fb104434913e2ca56c3b9828d5a8d2",
+      "reader_length": 5813,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The Offerings of the Princes. ( b. c. 1490.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.7.10-89:4:177822:25405",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/7.json",
+      "source_blob": "df4b2bdd53578dc8c06972ac75c554ab52518428",
+      "source_record_sha256": "572e0f917fd7b60345c43811f80e8aa36847169de1dd95d96b96ec683c0a214a",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "418d8e85ce642024ab6e236926d28f9b1ed14550",
+      "indexed_from": 10,
+      "indexed_to": 89,
+      "reader_sha256": "d03e9645c91a0803a0b585da0136e80a12414e3c235a35509438dfdcbc36fd11",
+      "reader_length": 20292,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 9488,
+        "detected_from": 10,
+        "verse": 89,
+        "letters": 196,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18877551020408168,
+        "drop": 0.8112244897959183,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "48df816b286a7cbc629c651ac658047900c8745575626ef1d0ff5200213e7dbd"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.8.1-4:4:204585:3751",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/8.json",
+      "source_blob": "35af2c42e4a7cd3e20f1a9ecc117cfc1e467259f",
+      "source_record_sha256": "a5eb554198e381084166152a9393341bd05b2df280f31080f3825922f7890fc4",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "9789819eebc243992e919dc78f402e55fe326781",
+      "indexed_from": 1,
+      "indexed_to": 4,
+      "reader_sha256": "36a47568694fddd420d3f2ab99afd12d097f6f5834cc0d0a601e3e307630e281",
+      "reader_length": 2683,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The Lights of the Sanctuary. ( b. c. 1490.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.8.5-26:4:208336:17766",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/8.json",
+      "source_blob": "35af2c42e4a7cd3e20f1a9ecc117cfc1e467259f",
+      "source_record_sha256": "7ae16197eb809ef5d5cfb09a4959d6a5e551e6d7b7198e8be1bdeed55e9c6c79",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "9789819eebc243992e919dc78f402e55fe326781",
+      "indexed_from": 5,
+      "indexed_to": 26,
+      "reader_sha256": "86786489ce0db0b5f072ad778dfcdc10154d6eb2d57572b2aecf1bb98dc74d97",
+      "reader_length": 14359,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 50,
+        "end": 3431,
+        "detected_from": 5,
+        "verse": 26,
+        "letters": 147,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20408163265306123,
+        "drop": 0.7959183673469388,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "162211f38bd0384660f2b314e6d741d65a56c9d2bb28fcded650bc3150bdd14d"
+      },
+      "headings": [
+        "The Consecration of the Levites. ( b. c. 1490.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 39,
+          "text": "The Consecration of the Levites. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:NUM.9.1-14:4:226847:14669",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/9.json",
+      "source_blob": "7130cdc36108d8925c5f3bb5e4927e0d274a9baf",
+      "source_record_sha256": "1b2ae7df02e7f12c34285abf288aa33bfbc0f558c4c7ec104b26fb1a52149e35",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "f103f80d5a5c8e294ac08098d00158e103a58670",
+      "indexed_from": 1,
+      "indexed_to": 14,
+      "reader_sha256": "a89ea4fe6cbed46ce0896359411e1c3bcc121973922fc5e2999ef8696b187a03",
+      "reader_length": 12021,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The Law of the Passover. ( b. c. 1490.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.9.15-23:4:241516:9935",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/9.json",
+      "source_blob": "7130cdc36108d8925c5f3bb5e4927e0d274a9baf",
+      "source_record_sha256": "5f3df83f931185aa778a1ae2010da43705470d5791e5f63ccb4c7355fa2ac5b6",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "f103f80d5a5c8e294ac08098d00158e103a58670",
+      "indexed_from": 15,
+      "indexed_to": 23,
+      "reader_sha256": "726ec38a4cb542b2ecb5dd85f681ab6a27763dc94d09c8d766ef929f8c20d773",
+      "reader_length": 7825,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 47,
+        "end": 1721,
+        "detected_from": 15,
+        "verse": 23,
+        "letters": 153,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.24183006535947715,
+        "drop": 0.7581699346405228,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7babb71fae3b340fa6fb94171216b00bc685573db085999834f9a0e624c6cc79"
+      },
+      "headings": [
+        "The Pillar of Cloud and Fire. ( b. c. 1490.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 36,
+          "text": "The Pillar of Cloud and Fire. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:NUM.10.1-10:4:252348:8752",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/10.json",
+      "source_blob": "e4ec22479dd39401421e48b560b8b7e978f5c02a",
+      "source_record_sha256": "624e81b215f215c0872766646483a011a2cf162bdabc5be6e7adea2a54138ee7",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "7401f85a619ba927f29a7d468cff9d65b1c0aed0",
+      "indexed_from": 1,
+      "indexed_to": 10,
+      "reader_sha256": "2637f444b4122bddd3c61f09f4b3fa4befcd6920831db422582bafed2826d55a",
+      "reader_length": 6811,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The Moving of the Camp. ( b. c. 1490.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.10.11-28:4:261100:9130",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/10.json",
+      "source_blob": "e4ec22479dd39401421e48b560b8b7e978f5c02a",
+      "source_record_sha256": "7ea449dcb7a4bb77a6ad9931d7c08460fc3d32ae12325db9e6cb7aab116ea8e2",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "7401f85a619ba927f29a7d468cff9d65b1c0aed0",
+      "indexed_from": 11,
+      "indexed_to": 28,
+      "reader_sha256": "74a4fca80bbe320899ad4261235a6f05016ab98e3ecc6dd3794a392f24d6492b",
+      "reader_length": 7065,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 42,
+        "end": 2131,
+        "detected_from": 11,
+        "verse": 28,
+        "letters": 83,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2168674698795181,
+        "drop": 0.7831325301204819,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "794f9699975fca294322c401bddd1207c2117b70c26e8062b0974dd874c95918"
+      },
+      "headings": [
+        "The Removal of the Camp. ( b. c. 1490.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 31,
+          "text": "The Removal of the Camp. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:NUM.10.29-36:4:270230:13578",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/10.json",
+      "source_blob": "e4ec22479dd39401421e48b560b8b7e978f5c02a",
+      "source_record_sha256": "e2ab2e40977a037acb8a7e937862793c97c97eba55f7d0170d30bb62c8ef6cfa",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "7401f85a619ba927f29a7d468cff9d65b1c0aed0",
+      "indexed_from": 29,
+      "indexed_to": 36,
+      "reader_sha256": "687898f78928ca14fb4f069fb72fc619647ea53adfc4a7e2c3d9e7f95a863063",
+      "reader_length": 10832,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 43,
+        "end": 1210,
+        "detected_from": 29,
+        "verse": 36,
+        "letters": 60,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1333333333333333,
+        "drop": 0.8666666666666667,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "402a0fe1f2c792dc69183f7647dcbec2eb2acb0f3c64877c0bc6f3f71751118c"
+      },
+      "headings": [
+        "Moses's Request to Hobab. ( b. c. 1490.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "Moses's Request to Hobab. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:NUM.11.1-3:4:285724:6491",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/11.json",
+      "source_blob": "422d70a60252500cdae392bae2373ce5bae8dbf1",
+      "source_record_sha256": "2d46f4de8f0644360165584aaec5d01f1efb6829784b14646582f40c98fbf76f",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "1729077a8986824bebeda3a4228adff57dfe919a",
+      "indexed_from": 1,
+      "indexed_to": 3,
+      "reader_sha256": "d4b9cfbbed4096a681455d8ea5ef560548dc9592cc0f46018c96ef20615511a8",
+      "reader_length": 4876,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The Murmurings of the Israelites. ( b. c. 1490.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.11.4-15:4:292215:15186",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/11.json",
+      "source_blob": "422d70a60252500cdae392bae2373ce5bae8dbf1",
+      "source_record_sha256": "5efe51eb64cf917a7ede19813116be8512ff0dffca59d53dd7745c38e544a315",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "1729077a8986824bebeda3a4228adff57dfe919a",
+      "indexed_from": 4,
+      "indexed_to": 15,
+      "reader_sha256": "08bfd99d9904b2de530141262010829e710d51a423a87be1bf38d7c27dad4441",
+      "reader_length": 12761,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1656,
+        "detected_from": 4,
+        "verse": 15,
+        "letters": 103,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15533980582524276,
+        "drop": 0.8446601941747572,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "8f7842e413592b0a7c0e4c7aabae876870939ad891b0980ccda70657684ed290"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.11.16-23:4:307401:11186",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/11.json",
+      "source_blob": "422d70a60252500cdae392bae2373ce5bae8dbf1",
+      "source_record_sha256": "ca94fa1c276169b6f21e2e3ff8c7755424331c88918b61d05a83a8dc89114850",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "1729077a8986824bebeda3a4228adff57dfe919a",
+      "indexed_from": 16,
+      "indexed_to": 23,
+      "reader_sha256": "c7318d0aa3c357d1345993c26719c296c846f071a4807fdcfd1468067b3d7859",
+      "reader_length": 8882,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 48,
+        "end": 1554,
+        "detected_from": 16,
+        "verse": 23,
+        "letters": 103,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16504854368932043,
+        "drop": 0.8349514563106796,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a538efc21147a94870d47894534d183825c6e3c049f3c54eb09ff26b786796df"
+      },
+      "headings": [
+        "Assistance Provided for Moses. ( b. c. 1490.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 37,
+          "text": "Assistance Provided for Moses. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:NUM.11.24-30:4:318587:11356",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/11.json",
+      "source_blob": "422d70a60252500cdae392bae2373ce5bae8dbf1",
+      "source_record_sha256": "8f3cabd737f8e9dce63688d2b23f6dac002224345a8f46b8e35dca66c52c58be",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "1729077a8986824bebeda3a4228adff57dfe919a",
+      "indexed_from": 24,
+      "indexed_to": 30,
+      "reader_sha256": "ca78039d775ba3c8be15f3e7fa5398f140aa985cd423eb658c086fe25136de08",
+      "reader_length": 9075,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 77,
+        "end": 1180,
+        "detected_from": 24,
+        "verse": 30,
+        "letters": 47,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.12765957446808507,
+        "drop": 0.8723404255319149,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f59e42e461568cb87a2082dca6c25c79b605df11bfb2a9f120335e82625f1bc0"
+      },
+      "headings": [
+        "God Promises the People Flesh; The Case of Eldad and Medad. ( b. c. 1490.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 66,
+          "text": "God Promises the People Flesh; The Case of Eldad and Medad. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:NUM.11.31-35:4:329943:5511",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/11.json",
+      "source_blob": "422d70a60252500cdae392bae2373ce5bae8dbf1",
+      "source_record_sha256": "044136caa1b908d3b6ea14a7db207e82672c046c81c1e18e995b4564da56cff5",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "1729077a8986824bebeda3a4228adff57dfe919a",
+      "indexed_from": 31,
+      "indexed_to": 35,
+      "reader_sha256": "5f2a3a3c0fc1e0d141c2851363442ab8b9c35c010e68602cbc0d904efbc7cd98",
+      "reader_length": 4277,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 29,
+        "end": 921,
+        "detected_from": 31,
+        "verse": 35,
+        "letters": 71,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18309859154929575,
+        "drop": 0.8169014084507042,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "5279573faca7e3d8ae418972510cc6f14446a662f854da9396712adaecfca9b2"
+      },
+      "headings": [
+        "The Quails. ( b. c. 1490.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 18,
+          "text": "The Quails. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:NUM.12.1-3:4:336446:6081",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/12.json",
+      "source_blob": "6191cd9f5bc3d6be2db6afdcff459ba33cb31f31",
+      "source_record_sha256": "970dcd446958e318e68190516a119539db55f6bb09080bac2e5524742de31b0e",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "cde76f283272417319295b6cec4f49dfc3f02c27",
+      "indexed_from": 1,
+      "indexed_to": 3,
+      "reader_sha256": "f12cf12301d0ccbd2ee1d54519d8df404285aef0375f9e761494b8f504207f91",
+      "reader_length": 4867,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Murmuring of Miriam and Aaron. ( b. c. 1490.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.12.4-9:4:342527:9564",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/12.json",
+      "source_blob": "6191cd9f5bc3d6be2db6afdcff459ba33cb31f31",
+      "source_record_sha256": "48ef51814cb8742b3a8c506553fb719d35a12a7d707493c95a80a2958416b0fa",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "cde76f283272417319295b6cec4f49dfc3f02c27",
+      "indexed_from": 4,
+      "indexed_to": 9,
+      "reader_sha256": "d7abdfdf2817c9c517a66872d30a561d50de45a2ffca0f99519d6744033bfc32",
+      "reader_length": 7538,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 807,
+        "detected_from": 4,
+        "verse": 9,
+        "letters": 54,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.11111111111111116,
+        "drop": 0.8888888888888888,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "bfdbd923769739f1b1145143270a98ad4fbfaa7b73f4e504cb1473e56aab0d9c"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.12.10-16:4:352091:12610",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/12.json",
+      "source_blob": "6191cd9f5bc3d6be2db6afdcff459ba33cb31f31",
+      "source_record_sha256": "ba3af3411a9eceb91eb4a03c27d50a5cdbff3a40bdc1bc8202de848cdb2259b2",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "cde76f283272417319295b6cec4f49dfc3f02c27",
+      "indexed_from": 10,
+      "indexed_to": 16,
+      "reader_sha256": "9e1c9d0e0b42df94a17b506ac26a0059fecc80882b15b3492bec0b2526356ac7",
+      "reader_length": 10665,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 46,
+        "end": 954,
+        "detected_from": 10,
+        "verse": 16,
+        "letters": 72,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.09722222222222221,
+        "drop": 0.9027777777777778,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b2aa0f48c1c405f234492af00e5196f34ce6adb0ec1d72809ab09c98f3e8ab80"
+      },
+      "headings": [
+        "Miriam Smitten with Leprosy. ( b. c. 1490.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "Miriam Smitten with Leprosy. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:NUM.13.1-20:4:365932:9914",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/13.json",
+      "source_blob": "45a8f34819a3cf22488765776f63c00deb7111b5",
+      "source_record_sha256": "edcc6192bd28f17d49738c4e5a1c475d02f5b5bf9fe1b5c0bf726502fd65c008",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "f70b13a02e350a836b1fafbd7b740c10e5cbc638",
+      "indexed_from": 1,
+      "indexed_to": 20,
+      "reader_sha256": "3be9b30b8ce7cf04442be26eaba59fbdc56b214966e4744fabca5339b15046f7",
+      "reader_length": 7803,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Missions of the Twelve Spies. ( b. c. 1490.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.13.21-25:4:375846:3583",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/13.json",
+      "source_blob": "45a8f34819a3cf22488765776f63c00deb7111b5",
+      "source_record_sha256": "ebb07814edd9cce86845110cf38dddd816d60b63d59e07d32d3a7288d80fd730",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "f70b13a02e350a836b1fafbd7b740c10e5cbc638",
+      "indexed_from": 21,
+      "indexed_to": 25,
+      "reader_sha256": "30f5d41daa4cc40022d9d1b0cfaea739ff6ac3c7a9254a29d50500e84910f124",
+      "reader_length": 2817,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 680,
+        "detected_from": 21,
+        "verse": 25,
+        "letters": 51,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.196078431372549,
+        "drop": 0.803921568627451,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e0c667211da12169c19dcc698573b5939fd2aea593d175486abe3f682bd65e8b"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.13.26-33:4:379429:12395",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/13.json",
+      "source_blob": "45a8f34819a3cf22488765776f63c00deb7111b5",
+      "source_record_sha256": "bb5de6c4d7b6a1ab36c9e673daae0f0b9dd3fab6d0d1d495ef2ccfd11e4f1938",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "f70b13a02e350a836b1fafbd7b740c10e5cbc638",
+      "indexed_from": 26,
+      "indexed_to": 33,
+      "reader_sha256": "3e7e97535dcaf68f87a2a8ff99af5b78c64053f04267d057cf9b91f3a0aa06d8",
+      "reader_length": 10067,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1429,
+        "detected_from": 26,
+        "verse": 33,
+        "letters": 114,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20175438596491224,
+        "drop": 0.7982456140350878,
+        "prefix": 0.9947916666666666,
+        "reconstruction_ok": true,
+        "slice_sha256": "911268f2bf2a3d3dbf39529c0754d199fc7337552d04c24ba90006f41af88abe"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.14.1-4:4:393463:10623",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/14.json",
+      "source_blob": "9cd3be8ef0ab9de7708ac235d70704ded417c3ed",
+      "source_record_sha256": "bb95f9b6c2ee827d03be160e12335b018fdb96b4378b7bf5cd7b5998e9917c8a",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "89477ff53ab27f7e6effa690d109cbe42d10b4e4",
+      "indexed_from": 1,
+      "indexed_to": 4,
+      "reader_sha256": "65aeefef9c7aef9f35d40c2c6e335574b64d8ec083db8565ba1bdd495bef3a2c",
+      "reader_length": 9309,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The Murmuring of the Israelites. ( b. c. 1490.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.14.5-10:4:404086:10610",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/14.json",
+      "source_blob": "9cd3be8ef0ab9de7708ac235d70704ded417c3ed",
+      "source_record_sha256": "525f861c1b1b6a65284439dd2e8cc239fe9b7938a89c467c8c87a01d0161ad55",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "89477ff53ab27f7e6effa690d109cbe42d10b4e4",
+      "indexed_from": 5,
+      "indexed_to": 10,
+      "reader_sha256": "575a324b36f1f83784d34ff029894544b6e0c9fe194aeeeb85225f13ff4f9b82",
+      "reader_length": 8480,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 56,
+        "end": 919,
+        "detected_from": 5,
+        "verse": 10,
+        "letters": 132,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19696969696969702,
+        "drop": 0.803030303030303,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "8f7007ce775f9219fc81d7855b544d84ac376803fd4d1e3dd910e209adf0b144"
+      },
+      "headings": [
+        "The Expostulation of Joshua and Caleb. ( b. c. 1490.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 45,
+          "text": "The Expostulation of Joshua and Caleb. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:NUM.14.11-19:4:414696:14954",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/14.json",
+      "source_blob": "9cd3be8ef0ab9de7708ac235d70704ded417c3ed",
+      "source_record_sha256": "0239dd7c9562629ad732749805f1a685f4fed22a381ec6388c2e9e0c8657ded0",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "89477ff53ab27f7e6effa690d109cbe42d10b4e4",
+      "indexed_from": 11,
+      "indexed_to": 19,
+      "reader_sha256": "770d1101abfdd3696dfaca4b6aa2558a7c757583a687bdabbae2bfb682d5f393",
+      "reader_length": 11755,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 44,
+        "end": 1522,
+        "detected_from": 11,
+        "verse": 19,
+        "letters": 128,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1640625,
+        "drop": 0.8359375,
+        "prefix": 0.9920634920634921,
+        "reconstruction_ok": true,
+        "slice_sha256": "3b7fdbcc56bec2e6159347e53fbe3ba25ff3c004311aee21b3ce4291cd6e2949"
+      },
+      "headings": [
+        "The Intercession of Moses. ( b. c. 1490.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "The Intercession of Moses. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:NUM.14.20-35:4:429650:17019",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/14.json",
+      "source_blob": "9cd3be8ef0ab9de7708ac235d70704ded417c3ed",
+      "source_record_sha256": "7ce540599c926e208706c0a1cd25e5d1c7cf1ca19de4f3a9042ca8f40801edb3",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "89477ff53ab27f7e6effa690d109cbe42d10b4e4",
+      "indexed_from": 20,
+      "indexed_to": 35,
+      "reader_sha256": "ca2d189df7230cc612b44d089a00f41dd6f22abca627f76deb2c6cc8ffb3ec8f",
+      "reader_length": 13303,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 67,
+        "end": 2232,
+        "detected_from": 20,
+        "verse": 35,
+        "letters": 145,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18620689655172418,
+        "drop": 0.8137931034482758,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "be2ceae0404ef0e63d425f1bf1dbeee6547d97f781d4795154e0b2f9b87d7452"
+      },
+      "headings": [
+        "God's Answer to Moses; The Israelites Threatened. ( b. c. 1490.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 56,
+          "text": "God's Answer to Moses; The Israelites Threatened. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:NUM.14.36-45:4:446669:11456",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/14.json",
+      "source_blob": "9cd3be8ef0ab9de7708ac235d70704ded417c3ed",
+      "source_record_sha256": "074fc65b36c2ed77b5ae7273d724ef19966d014bd5a43db7380fd84dfd22dcbb",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "89477ff53ab27f7e6effa690d109cbe42d10b4e4",
+      "indexed_from": 36,
+      "indexed_to": 45,
+      "reader_sha256": "21ab70908b91e61fbbaa00542fffd5bde75f2bde65238b6e1a0f27356ec81dd4",
+      "reader_length": 9114,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 42,
+        "end": 1376,
+        "detected_from": 36,
+        "verse": 45,
+        "letters": 105,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22857142857142854,
+        "drop": 0.7714285714285715,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "92217f5ea7deca21fe1a8577bde659074d7ff97e652188372272e07f141f17cf"
+      },
+      "headings": [
+        "Death of the Evil Spies. ( b. c. 1490.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 31,
+          "text": "Death of the Evil Spies. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:NUM.15.1-21:4:460061:11305",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/15.json",
+      "source_blob": "ec34a96bc542843af0ef8b1073cf446a300eb091",
+      "source_record_sha256": "d30f680ae80b5b879c4c63852888577e8ca15ed4b5e9a515483cf500e0bd5f81",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "b927c2ec94f2d0d3bc8df2c3f737b06dedb0ab0c",
+      "indexed_from": 1,
+      "indexed_to": 21,
+      "reader_sha256": "14d2564cb6729e4e1751ee274d98d7ccf93ad07b8984e321e7f9ca5715d38552",
+      "reader_length": 8909,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Laws Concerning Sacrifices. ( b. c. 1490.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.15.22-29:4:471366:6865",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/15.json",
+      "source_blob": "ec34a96bc542843af0ef8b1073cf446a300eb091",
+      "source_record_sha256": "f9bdd570c69b5b5f2e4cc881acc81ed8aa51e00f43ff40d3d58a8194fc914815",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "b927c2ec94f2d0d3bc8df2c3f737b06dedb0ab0c",
+      "indexed_from": 22,
+      "indexed_to": 29,
+      "reader_sha256": "64e06cf08ea7f3b4fe4bf674f4b2821a5caeb9320d06e84d9dfe3e5d8f1742fd",
+      "reader_length": 5097,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 51,
+        "end": 1558,
+        "detected_from": 22,
+        "verse": 29,
+        "letters": 134,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.26865671641791045,
+        "drop": 0.7313432835820896,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b42b506eb005b38733ad45da2f57053e687441abe5089a61d92fa32244d5412d"
+      },
+      "headings": [
+        "Sacrifices for Sins of Ignorance. ( b. c. 1490.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 40,
+          "text": "Sacrifices for Sins of Ignorance. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:NUM.15.30-36:4:478231:7880",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/15.json",
+      "source_blob": "ec34a96bc542843af0ef8b1073cf446a300eb091",
+      "source_record_sha256": "98834a53c961008f9f0be8ca04444c9dfa803244ae509c837cbbaf75961e9668",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "b927c2ec94f2d0d3bc8df2c3f737b06dedb0ab0c",
+      "indexed_from": 30,
+      "indexed_to": 36,
+      "reader_sha256": "97238783a1e5ae7bbb896570d1bc9243a732f133d36c699b38bd4f973984fc56",
+      "reader_length": 6378,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 47,
+        "end": 965,
+        "detected_from": 30,
+        "verse": 36,
+        "letters": 99,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14141414141414144,
+        "drop": 0.8585858585858586,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "16feb424e93a0f75fd589a3f91b966997686e230c00e1605d0b6faa73a07b332"
+      },
+      "headings": [
+        "Doom of Presumptuous Sinners. ( b. c. 1490.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 36,
+          "text": "Doom of Presumptuous Sinners. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:NUM.15.37-41:4:486111:4977",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/15.json",
+      "source_blob": "ec34a96bc542843af0ef8b1073cf446a300eb091",
+      "source_record_sha256": "33c6e1b73bd44cf34b3ff0c9d49c4cf69e58c01086543bbc77bb6d7a24f13631",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "b927c2ec94f2d0d3bc8df2c3f737b06dedb0ab0c",
+      "indexed_from": 37,
+      "indexed_to": 41,
+      "reader_sha256": "e6e374f23b9cf8c866835a146b250d7accfff096f9a650dfcb07f4cd765bcc72",
+      "reader_length": 4039,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 45,
+        "end": 718,
+        "detected_from": 37,
+        "verse": 41,
+        "letters": 79,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16455696202531644,
+        "drop": 0.8354430379746836,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ea4445728ca42315f3991c131a551fe7134296313a1f92d57064062a2794e4ea"
+      },
+      "headings": [
+        "The Law Concerning Fringes. ( b. c. 1490.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "The Law Concerning Fringes. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:NUM.16.1-11:4:493452:15832",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/16.json",
+      "source_blob": "16c503b81b3440f44d626472f9e024acab82f5ac",
+      "source_record_sha256": "10598281f16f1aff160b3858e9d432c07ccb2d596fa0268c4928b7509bcb25d4",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "a4056ce5ee26f085983c87b1410a15dbc10befb2",
+      "indexed_from": 1,
+      "indexed_to": 11,
+      "reader_sha256": "9de95c808e13d4cdf6513f11d1c3734acb79e04c47345b387e9e76658877304c",
+      "reader_length": 12968,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Korah, Dathan, and Abiram. ( b. c. 1490.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.16.12-22:4:509284:17289",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/16.json",
+      "source_blob": "16c503b81b3440f44d626472f9e024acab82f5ac",
+      "source_record_sha256": "a970a017b806c454b9d9c7531340e65d03c97fdd4d2849d12b171dd0a3b66774",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "a4056ce5ee26f085983c87b1410a15dbc10befb2",
+      "indexed_from": 12,
+      "indexed_to": 22,
+      "reader_sha256": "31e3001c911c33a98acb091b459bba4cb32f6490d861968b060809eb7de15a6c",
+      "reader_length": 14673,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1581,
+        "detected_from": 12,
+        "verse": 22,
+        "letters": 118,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22033898305084743,
+        "drop": 0.7796610169491526,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c678f699fb49f93038186957d1d67e618a26f21611d1e57e1408747ce9c0d107"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.16.23-34:4:526573:14598",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/16.json",
+      "source_blob": "16c503b81b3440f44d626472f9e024acab82f5ac",
+      "source_record_sha256": "e8824e24c05079524ec1b97601ee22f4fbdceebf891746d5546b1bb06a82eb8d",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "a4056ce5ee26f085983c87b1410a15dbc10befb2",
+      "indexed_from": 23,
+      "indexed_to": 34,
+      "reader_sha256": "dae4342464d54b09a1d7f78940228b370db5577a901620567f9660dc0989124c",
+      "reader_length": 12058,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1664,
+        "detected_from": 23,
+        "verse": 34,
+        "letters": 90,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18888888888888888,
+        "drop": 0.8111111111111111,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f8f0bac56d67711be89f0a0b3c666aff724ceccdb037ad2b70644676a89be172"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.16.35-40:4:541171:6979",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/16.json",
+      "source_blob": "16c503b81b3440f44d626472f9e024acab82f5ac",
+      "source_record_sha256": "06bfa004143f33dc95790ae55adeacb6f5aecefb1ed5604eabaec51144bc64e0",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "a4056ce5ee26f085983c87b1410a15dbc10befb2",
+      "indexed_from": 35,
+      "indexed_to": 40,
+      "reader_sha256": "a6cf40054b2b496ebb75ce324b62ce6c746ebeed22494919443dd14fdbe46278",
+      "reader_length": 5884,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 947,
+        "detected_from": 35,
+        "verse": 40,
+        "letters": 178,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1910112359550562,
+        "drop": 0.8089887640449438,
+        "prefix": 0.991869918699187,
+        "reconstruction_ok": true,
+        "slice_sha256": "8b4baf7b53e9005f93b5134cd2b616d731d46361f9a144f0d899fc7bf100f0c1"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.16.41-50:4:548150:10579",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/16.json",
+      "source_blob": "16c503b81b3440f44d626472f9e024acab82f5ac",
+      "source_record_sha256": "37efe56b1fdaaf528ea5e4d07dd3c81e3d83b1ea55cea130a4b5d2563e389a5b",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "a4056ce5ee26f085983c87b1410a15dbc10befb2",
+      "indexed_from": 41,
+      "indexed_to": 50,
+      "reader_sha256": "cf9a5ebe1335da398ea3587c69966e2b3664e383c3b215b71157ef52aa0acecd",
+      "reader_length": 9226,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1366,
+        "detected_from": 41,
+        "verse": 50,
+        "letters": 89,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1797752808988764,
+        "drop": 0.8202247191011236,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "3eb0bef3d72cac7b8f6f645008f08f60a1ec7af342da7a88ee39db17dac774a4"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.17.1-7:4:560164:5840",
+      "chapter": 17,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/17.json",
+      "source_blob": "3d735f156e7327817e6027213f583cf1856ddd4e",
+      "source_record_sha256": "ec4d6f7a91e05a514621bd5f87a0e3c20a3132f78043823d7d0e846493c13620",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "c159ceaf21574b5ef9e5a4913c069c2efaa53352",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "1b7d3294b68d7aef6491796ae8e5fa903d2e9cc871920aa279e47a5eebe201a2",
+      "reader_length": 4934,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The Blossoming of Aaron's Rod. ( b. c. 1490.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.17.8-13:4:566004:9266",
+      "chapter": 17,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/17.json",
+      "source_blob": "3d735f156e7327817e6027213f583cf1856ddd4e",
+      "source_record_sha256": "827f28c18301f0bcbca23b5d137677230237da67a0887a180ede03d362934315",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "c159ceaf21574b5ef9e5a4913c069c2efaa53352",
+      "indexed_from": 8,
+      "indexed_to": 13,
+      "reader_sha256": "5aac018453d55ac8ecda04898fced514437eedd56e6c8a170b948f856b715c9c",
+      "reader_length": 7605,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 822,
+        "detected_from": 8,
+        "verse": 13,
+        "letters": 87,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16091954022988508,
+        "drop": 0.8390804597701149,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "d825af0631969f2486cf33cfcac32537d74ba029228d273f06458d77bd1e50e7"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.18.1-7:4:576488:8930",
+      "chapter": 18,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/18.json",
+      "source_blob": "1bf04e134601cbf5a29c37dc329944ef290543d1",
+      "source_record_sha256": "78a60e774a2ad8f8237a650f9fdc3428bc2ed0d4b9cd83d28824bf80eb6f1ef6",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "29eceb8f28ecb53695a2883a39073052f85f4589",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "82242d7642d755ffb14f420c707c0d6a242e61a7d83b7b8c3ddcefe282e26fe9",
+      "reader_length": 7319,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The Service of the Priests and Levites. ( b. c. 1490.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.18.8-19:4:585418:8266",
+      "chapter": 18,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/18.json",
+      "source_blob": "1bf04e134601cbf5a29c37dc329944ef290543d1",
+      "source_record_sha256": "21d63b90293055ec2a6ed7ace68d4349e7262fd96d584877491d890155655367",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "29eceb8f28ecb53695a2883a39073052f85f4589",
+      "indexed_from": 8,
+      "indexed_to": 19,
+      "reader_sha256": "8bc710f93ff76d7f00f7b69ff8ce9cb14f45e12f4cc7db1789d34be86f861687",
+      "reader_length": 6566,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 2340,
+        "detected_from": 8,
+        "verse": 19,
+        "letters": 206,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18446601941747576,
+        "drop": 0.8155339805825242,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "d8c0be406f288351b572749fac0e29a859d5559b77172039c4c3080f9f3d1f16"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.18.20-32:4:593684:11665",
+      "chapter": 18,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/18.json",
+      "source_blob": "1bf04e134601cbf5a29c37dc329944ef290543d1",
+      "source_record_sha256": "aa96b995a4efeeb4c543ab4fa7551c83e0413d1a1b47917ab32449c59d88a8dc",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "29eceb8f28ecb53695a2883a39073052f85f4589",
+      "indexed_from": 20,
+      "indexed_to": 32,
+      "reader_sha256": "44437a98037258f0bb39101dc276bc36ee6d5f35b1d666c991d6090d9e274729",
+      "reader_length": 9468,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 55,
+        "end": 2323,
+        "detected_from": 20,
+        "verse": 32,
+        "letters": 128,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21875,
+        "drop": 0.78125,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "1631a3eb0cff17c9955634715413be5552ce22cb8fcd0f194596c8099a73b0f6"
+      },
+      "headings": [
+        "The Priests and Levites Provided For. ( b. c. 1490.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 44,
+          "text": "The Priests and Levites Provided For. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:NUM.19.1-10:4:606888:12072",
+      "chapter": 19,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/19.json",
+      "source_blob": "39904720e003193fab29a39d4aece1a3e9e25867",
+      "source_record_sha256": "acdf1e03259dec02a6b05beb607e891fb8bc5b72820d30288d28e7f5bd718fd2",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "38a2a65e1ddd384515d57751769ab652781c08c0",
+      "indexed_from": 1,
+      "indexed_to": 10,
+      "reader_sha256": "ca51a470c459d31a305fd56cf824dba792e4a9c1e25b6eacdc65db922f69a899",
+      "reader_length": 9786,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The Ashes of Purification. ( b. c. 1471.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.19.11-22:4:618960:12387",
+      "chapter": 19,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/19.json",
+      "source_blob": "39904720e003193fab29a39d4aece1a3e9e25867",
+      "source_record_sha256": "c952af8f3582d7af95ca515752e02e22639c3c9870227c918742ac6243d979d8",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "38a2a65e1ddd384515d57751769ab652781c08c0",
+      "indexed_from": 11,
+      "indexed_to": 22,
+      "reader_sha256": "84e157f675734a1bd9386c9012f985f04e5a511ed8d8faee7f00efd6b705a791",
+      "reader_length": 10274,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 2091,
+        "detected_from": 11,
+        "verse": 22,
+        "letters": 98,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19387755102040816,
+        "drop": 0.8061224489795918,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "137a3dcedd01114a6d18928cdd46e47670d9a6ef36945b45f32a6e3cbdc1bf35"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.20.1-13:4:633183:21597",
+      "chapter": 20,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/20.json",
+      "source_blob": "68eba7774acbb67af82c7e5e00ee0734655f7ef2",
+      "source_record_sha256": "0fcd5b001de5f16ec2f82a4db225e82b3d432f9d8bf5ef47d637dc37f20a039c",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "780886ddd7c14979ecc6e675bee0d0a493e7f3fe",
+      "indexed_from": 1,
+      "indexed_to": 13,
+      "reader_sha256": "6212b08ff1e9ecb2196740e21d436852504c2e49d00e1f7cd100d23aa0562a01",
+      "reader_length": 17250,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The Death of Miriam; The Water of Meribah; Moses and Aaron Reproved. ( b. c. 1453.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.20.14-21:4:654780:7217",
+      "chapter": 20,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/20.json",
+      "source_blob": "68eba7774acbb67af82c7e5e00ee0734655f7ef2",
+      "source_record_sha256": "1f01e58424ec7489bcab2595a1e155eb88ed2d544c7b627fc22d949041e54a3e",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "780886ddd7c14979ecc6e675bee0d0a493e7f3fe",
+      "indexed_from": 14,
+      "indexed_to": 21,
+      "reader_sha256": "6a27ee683b05b115f06d5b4533d8c401bb3401c73cfe30dd205a840d069bd8d6",
+      "reader_length": 5971,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 43,
+        "end": 1312,
+        "detected_from": 14,
+        "verse": 21,
+        "letters": 82,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.24390243902439024,
+        "drop": 0.7560975609756098,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c823ee48d5a404cf9b0f60b9bb263d48bef6b4ea05bc0bb539878580cfb3c55b"
+      },
+      "headings": [
+        "Ambassadors Sent to Edom. ( b. c. 1452.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "Ambassadors Sent to Edom. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:NUM.20.22-29:4:661997:8641",
+      "chapter": 20,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/20.json",
+      "source_blob": "68eba7774acbb67af82c7e5e00ee0734655f7ef2",
+      "source_record_sha256": "c337dbc9736ae850975c1466b7779b6002cda4dd69585d29327fb54bb8934367",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "780886ddd7c14979ecc6e675bee0d0a493e7f3fe",
+      "indexed_from": 22,
+      "indexed_to": 29,
+      "reader_sha256": "7005076260134e9f79e61c24b7dc058a6d7c39fbcb54d1516969e2f0e687e869",
+      "reader_length": 7133,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 78,
+        "end": 1093,
+        "detected_from": 22,
+        "verse": 29,
+        "letters": 96,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20833333333333337,
+        "drop": 0.7916666666666666,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "151b267781d4c0caaee416283091443be1e52ecf3f056c9dad2dbfbd107f7df5"
+      },
+      "headings": [
+        "The Edomites Refuse a Passage to Israel; The Death of Aaron. ( b. c. 1452.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 67,
+          "text": "The Edomites Refuse a Passage to Israel; The Death of Aaron. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:NUM.21.1-3:4:671796:4581",
+      "chapter": 21,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/21.json",
+      "source_blob": "aa0465202fd9d7b58d6d827084d5e4844a2be48b",
+      "source_record_sha256": "fa1daefe45c1313d7907bf121d400386915af9da6052c9d437752402236cc170",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "d30e65f64b56ac2944f656f9f5d638d22fe89f71",
+      "indexed_from": 1,
+      "indexed_to": 3,
+      "reader_sha256": "0851ed781354bea76e349e416121b2a131f2e2944b3cda8453996625bd4e2b3c",
+      "reader_length": 3834,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Arad Subdued. ( b. c. 1452.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.21.4-9:4:676377:14045",
+      "chapter": 21,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/21.json",
+      "source_blob": "aa0465202fd9d7b58d6d827084d5e4844a2be48b",
+      "source_record_sha256": "87848a447a3e6e1219ee0330ebfcae69337639ef38ff1f537a93a5634af48448",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "d30e65f64b56ac2944f656f9f5d638d22fe89f71",
+      "indexed_from": 4,
+      "indexed_to": 9,
+      "reader_sha256": "78b30ba5f73952133ce6ba05e7111f8652b8e2f8daba99e6613d8485f9605e7a",
+      "reader_length": 11544,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 37,
+        "end": 1087,
+        "detected_from": 4,
+        "verse": 9,
+        "letters": 124,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18548387096774188,
+        "drop": 0.8145161290322581,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "8d4ec216e08e1f1fdfc1a55e581db4dfea2c6d5875ea96e28d1870edb0036b70"
+      },
+      "headings": [
+        "The Brazen Serpent. ( b. c. 1452.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 26,
+          "text": "The Brazen Serpent. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:NUM.21.10-20:4:690422:10953",
+      "chapter": 21,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/21.json",
+      "source_blob": "aa0465202fd9d7b58d6d827084d5e4844a2be48b",
+      "source_record_sha256": "d1c03dc1bc39eff8c65c46edba9055811415ee590f2e4eabbdc37910201cfbb1",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "d30e65f64b56ac2944f656f9f5d638d22fe89f71",
+      "indexed_from": 10,
+      "indexed_to": 20,
+      "reader_sha256": "f5c2f087f67d3a89d1add1eac828706b1cbdd749863d0a989f56ffa7d11ca2ec",
+      "reader_length": 8594,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 42,
+        "end": 1296,
+        "detected_from": 10,
+        "verse": 20,
+        "letters": 90,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18888888888888888,
+        "drop": 0.8111111111111111,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "389cb5cea78ee85080bf924c90dc7f4e33a5d759fd9d4c7409211b86d0fb0ed5"
+      },
+      "headings": [
+        "The Removal of the Camp. ( b. c. 1452.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 31,
+          "text": "The Removal of the Camp. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:NUM.21.21-35:4:701375:12312",
+      "chapter": 21,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/21.json",
+      "source_blob": "aa0465202fd9d7b58d6d827084d5e4844a2be48b",
+      "source_record_sha256": "94e724e6f249a1aa4156fbde4701325e1bb1b7e48580c5be70417f9087356f73",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "d30e65f64b56ac2944f656f9f5d638d22fe89f71",
+      "indexed_from": 21,
+      "indexed_to": 35,
+      "reader_sha256": "354178088dffe7ec205463c40c4f939fea6351992215f7f45f261f046a918788",
+      "reader_length": 10158,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 42,
+        "end": 2234,
+        "detected_from": 21,
+        "verse": 35,
+        "letters": 91,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.13186813186813184,
+        "drop": 0.8681318681318682,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "9d51b8a835e7eb6fa8ddbc6b97d23380f3f31dae8f0fa724bf3fdc254c1ec376"
+      },
+      "headings": [
+        "Sihon and Og Overthrown. ( b. c. 1452.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 31,
+          "text": "Sihon and Og Overthrown. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:NUM.22.1-14:4:714941:14041",
+      "chapter": 22,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/22.json",
+      "source_blob": "89de0abe826a958d150c5fd9e9dc7f8ec6eed6a8",
+      "source_record_sha256": "1cc678bb386ffd77a7517ed1fadcd97cfcf48b04396b09079d808244748cbff0",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "9429b515b20e25ad60565854bd8b23a35dbbc5d0",
+      "indexed_from": 1,
+      "indexed_to": 14,
+      "reader_sha256": "548b38ceaaadf4802da93f9d6cdd98e27260ed05f18c5fe7ef7716c88c9e41c3",
+      "reader_length": 11320,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Balak Sends for Balaam. ( b. c. 1452.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.22.15-21:4:728982:8352",
+      "chapter": 22,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/22.json",
+      "source_blob": "89de0abe826a958d150c5fd9e9dc7f8ec6eed6a8",
+      "source_record_sha256": "9e53de80623dafc8647b4c518cbea176927f2d9084197c73b2f33961749a2792",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "9429b515b20e25ad60565854bd8b23a35dbbc5d0",
+      "indexed_from": 15,
+      "indexed_to": 21,
+      "reader_sha256": "a205f9543ee62cd5399757baa1c06db92b57628008df72fbc7e859d2f4b52504",
+      "reader_length": 6834,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 51,
+        "end": 991,
+        "detected_from": 15,
+        "verse": 21,
+        "letters": 70,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.12857142857142856,
+        "drop": 0.8714285714285714,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "11709581648cc53b644f5741e49b392489f058f085d61adc7fe3b5f6f1102e06"
+      },
+      "headings": [
+        "Balak's Second Message to Balaam. ( b. c. 1452.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 40,
+          "text": "Balak's Second Message to Balaam. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:NUM.22.22-35:4:737334:18247",
+      "chapter": 22,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/22.json",
+      "source_blob": "89de0abe826a958d150c5fd9e9dc7f8ec6eed6a8",
+      "source_record_sha256": "d4f58a878cfa08a62457cb0e5b4aa5d89af3dfe26067698016cf1cb372f17214",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "9429b515b20e25ad60565854bd8b23a35dbbc5d0",
+      "indexed_from": 22,
+      "indexed_to": 35,
+      "reader_sha256": "a2d2e609fa03e7f7ffeb67209cf8b0d8028d77203f9539781a48070b7f57d4d7",
+      "reader_length": 14773,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 110,
+        "end": 2380,
+        "detected_from": 22,
+        "verse": 35,
+        "letters": 134,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20895522388059706,
+        "drop": 0.7910447761194029,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "90d48f38017bef35ede3a19e4f3462f86f76db4b333c75730569137db8849a18"
+      },
+      "headings": [
+        "God's Displeasure against Balaam; Remonstrance of Balaam's Ass; The Angel Appears to Balaam. ( b. c. 1452.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 99,
+          "text": "God's Displeasure against Balaam; Remonstrance of Balaam's Ass; The Angel Appears to Balaam. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:NUM.22.36-41:4:755581:4725",
+      "chapter": 22,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/22.json",
+      "source_blob": "89de0abe826a958d150c5fd9e9dc7f8ec6eed6a8",
+      "source_record_sha256": "ed7787780b90e5e5e7360f14d2732b2cf6c7cc570a4a66a57e98f1d5c5c6d785",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "9429b515b20e25ad60565854bd8b23a35dbbc5d0",
+      "indexed_from": 36,
+      "indexed_to": 41,
+      "reader_sha256": "b959bea719e2fb2b238bb18fb3ae712b79bc8d5776a1a7e7beb0ad437d492441",
+      "reader_length": 3961,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 51,
+        "end": 862,
+        "detected_from": 36,
+        "verse": 41,
+        "letters": 127,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22834645669291342,
+        "drop": 0.7716535433070866,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "8eaa96f59701a6acb12d48ca2ce4e129c4ae366c352c0a45fd02b8c3a1deebfe"
+      },
+      "headings": [
+        "Meeting between Balak and Balaam. ( b. c. 1452.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 40,
+          "text": "Meeting between Balak and Balaam. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:NUM.23.1-12:4:761658:19816",
+      "chapter": 23,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/23.json",
+      "source_blob": "9c4756806d2a2cfd9061dc0a679a2b0580f627d9",
+      "source_record_sha256": "c612603e597239b09fb4c9e1e84d2833f03721c07d43187c4bc62c98f0f575ce",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "83af7461643813fb00389d2a65c972c7f4b8bc2d",
+      "indexed_from": 1,
+      "indexed_to": 12,
+      "reader_sha256": "fd1722216918c4bfe71342dfddf4e341daa270e8c16227de4190279862e626d3",
+      "reader_length": 16365,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Balaam Constrained to Bless Israel; The Blessing Pronounced on Israel. ( b. c. 1452.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.23.13-30:4:781474:18952",
+      "chapter": 23,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/23.json",
+      "source_blob": "9c4756806d2a2cfd9061dc0a679a2b0580f627d9",
+      "source_record_sha256": "4da86aa5cde5bdadf692d5b4cc3f554b1d45b6e7e9d29f55ccc988fa057cbee2",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "83af7461643813fb00389d2a65c972c7f4b8bc2d",
+      "indexed_from": 13,
+      "indexed_to": 30,
+      "reader_sha256": "6bd506729b78e2a14bd0ac26d7b366eea824143690a5666612b3aa07c9e47dc6",
+      "reader_length": 15388,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 46,
+        "end": 2352,
+        "detected_from": 13,
+        "verse": 30,
+        "letters": 63,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.11111111111111116,
+        "drop": 0.8888888888888888,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "53b06adb15173c3c2d4e4bc045ed4e9cd33438022c43c65d0f653fa3d4efd100"
+      },
+      "headings": [
+        "Balaam Again Blesses Israel. ( b. c. 1452.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "Balaam Again Blesses Israel. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:NUM.24.1-9:4:801546:11605",
+      "chapter": 24,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/24.json",
+      "source_blob": "9eb1402fb3afe100d08544e5269ae3384ad060ae",
+      "source_record_sha256": "36b630e7ea798e2af62edcd5f66a4eeeeeba0d9b8eed9bb0b820ee567d28d590",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "d202b0cdd4f0c9859fb33224a1dce8dcdf716cd4",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "c306750e6785a688145cb6a65ebe303edfd899f66cbe32e6f50e5962cd0c6bf2",
+      "reader_length": 8932,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Balaam Blesses Israel a Third Time. ( b. c. 1452.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.24.10-14:4:813151:4804",
+      "chapter": 24,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/24.json",
+      "source_blob": "9eb1402fb3afe100d08544e5269ae3384ad060ae",
+      "source_record_sha256": "1f8008dd4b9a2a9cbfec4dbb7bfe43d9d515828fa3faac607d8871ab32652f9e",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "d202b0cdd4f0c9859fb33224a1dce8dcdf716cd4",
+      "indexed_from": 10,
+      "indexed_to": 14,
+      "reader_sha256": "a44a6d87438138a51360deee17692432c4bee42ad34a79b85b54881b1e835744",
+      "reader_length": 4003,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 835,
+        "detected_from": 10,
+        "verse": 14,
+        "letters": 108,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.13888888888888884,
+        "drop": 0.8611111111111112,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e7dd123ec04e96069c2569d430aa7ece9c6dd9ab035359bb22f9eddff4ed22b3"
+      },
+      "headings": [
+        "Balak's Remonstrance. ( b. c. 1452.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "Balak's Remonstrance. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:NUM.24.15-25:4:817955:11988",
+      "chapter": 24,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/24.json",
+      "source_blob": "9eb1402fb3afe100d08544e5269ae3384ad060ae",
+      "source_record_sha256": "efe72d684618c6ec2aff41a3c673ec48bde24de7307c6599a398784c5d9aa385",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "d202b0cdd4f0c9859fb33224a1dce8dcdf716cd4",
+      "indexed_from": 15,
+      "indexed_to": 25,
+      "reader_sha256": "2c1560ac12aa1482df43a60e4725a9bb957cefb7c5e044945cd2c7b7c4e8ffc0",
+      "reader_length": 9456,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 1461,
+        "detected_from": 15,
+        "verse": 25,
+        "letters": 65,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15384615384615385,
+        "drop": 0.8461538461538461,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "0f78e7d09b3cbdf4b098e6aeac2a4d8e596a59316040621d0678f2337a1d9cd0"
+      },
+      "headings": [
+        "Balaam's Prophecy. ( b. c. 1452.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 25,
+          "text": "Balaam's Prophecy. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:NUM.25.1-5:4:831604:6947",
+      "chapter": 25,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/25.json",
+      "source_blob": "3e5770a353e875a2e82d64e93fe0d8e55c28e506",
+      "source_record_sha256": "9e74717fc8a737b4808c264b77f21e231ae0bcf6c8fe0ee504e776b449cf1cee",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "61770f2d57d0396e09d2bfe1d7a75b3cc762e60a",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "2820fe534fd6f7591a963acea8cbe48328c604e0725266da086a121ca211fcdf",
+      "reader_length": 5562,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The Sin of Israel. ( b. c. 1452.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.25.6-15:4:838551:9065",
+      "chapter": 25,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/25.json",
+      "source_blob": "3e5770a353e875a2e82d64e93fe0d8e55c28e506",
+      "source_record_sha256": "28ef4e3bb43daa57c37ebf285b0e3f301c77ef1361fe27cd3067809f1025e0c1",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "61770f2d57d0396e09d2bfe1d7a75b3cc762e60a",
+      "indexed_from": 6,
+      "indexed_to": 15,
+      "reader_sha256": "c879e2f7aae4fbfb8741b71f013c612768cd3aeff4504430065defd6281c64dc",
+      "reader_length": 7497,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 1545,
+        "detected_from": 6,
+        "verse": 15,
+        "letters": 111,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18918918918918914,
+        "drop": 0.8108108108108109,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "d669982a63e6a2e035ac1c84a801cfa88b96fdd1b2017f79d65a003d0ac896b8"
+      },
+      "headings": [
+        "The Zeal of Phinehas. ( b. c. 1452.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "The Zeal of Phinehas. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:NUM.25.16-18:4:847616:2133",
+      "chapter": 25,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/25.json",
+      "source_blob": "3e5770a353e875a2e82d64e93fe0d8e55c28e506",
+      "source_record_sha256": "2a0848f0acb0201d3964dd40c569b424dc61608be33dc09936e25cc3e432d6c5",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "61770f2d57d0396e09d2bfe1d7a75b3cc762e60a",
+      "indexed_from": 16,
+      "indexed_to": 18,
+      "reader_sha256": "2746326a127a822582e8981651f639761da407ef3b9975a791c832578ad1c6fa",
+      "reader_length": 1545,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 315,
+        "detected_from": 16,
+        "verse": 18,
+        "letters": 176,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20454545454545459,
+        "drop": 0.7954545454545454,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "d511917d3b1b42e16c033d315bf79f14c8ff9eef18593cb7bbeaf8525c257af9"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.26.1-4:4:851175:2331",
+      "chapter": 26,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/26.json",
+      "source_blob": "298a86ab0b6076e284addc4a55c75bd241671779",
+      "source_record_sha256": "595e72f294c4fff34e0e898622bb7210a573b192b296cce7c0a0d030a7ac53b8",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "123933cdf0be17bcd7c815b6a5038220d111d50f",
+      "indexed_from": 1,
+      "indexed_to": 4,
+      "reader_sha256": "4bfb9fbc3c1ebad867ae55830f2f1e8f3a39eecdb359440edafcec86fe75ff6b",
+      "reader_length": 1880,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The Numbering of the People. ( b. c. 1452.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.26.5-51:4:853506:14384",
+      "chapter": 26,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/26.json",
+      "source_blob": "298a86ab0b6076e284addc4a55c75bd241671779",
+      "source_record_sha256": "941278b86b4e05e35495fbdf3d86cc00e1e1cfb85be738969e5b9f7a4e8403c0",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "123933cdf0be17bcd7c815b6a5038220d111d50f",
+      "indexed_from": 5,
+      "indexed_to": 51,
+      "reader_sha256": "86b6233299f69e67293325a8a4e219ddfa8aed9d3ceadc3c1d4adfafb0d3fb53",
+      "reader_length": 11400,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 5765,
+        "detected_from": 5,
+        "verse": 51,
+        "letters": 92,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2934782608695652,
+        "drop": 0.7065217391304348,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e8dfacbc20bc2406a1797583dadae388cb62de18ed770dfdd73d6ae3674ea578"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.26.52-56:4:867890:3035",
+      "chapter": 26,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/26.json",
+      "source_blob": "298a86ab0b6076e284addc4a55c75bd241671779",
+      "source_record_sha256": "6422bff98fa090d721141a5961ed9f505cf9ea11748041faec27dc5189d7b853",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "123933cdf0be17bcd7c815b6a5038220d111d50f",
+      "indexed_from": 52,
+      "indexed_to": 56,
+      "reader_sha256": "30bd017c006b1f99af14592d11c787f94e31ea39fe8bb52cb037ed4aa0990be9",
+      "reader_length": 2457,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 540,
+        "detected_from": 52,
+        "verse": 56,
+        "letters": 68,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16176470588235292,
+        "drop": 0.8382352941176471,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a71ce4f2fc23dfb771663d500bb4a727a315698525a202634c124df647d29b0b"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.26.57-62:4:870925:2286",
+      "chapter": 26,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/26.json",
+      "source_blob": "298a86ab0b6076e284addc4a55c75bd241671779",
+      "source_record_sha256": "2948a9ecc549d97b625eb0ff2ce08d146686fcfb8e4d821dff3b0276156fe74d",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "123933cdf0be17bcd7c815b6a5038220d111d50f",
+      "indexed_from": 57,
+      "indexed_to": 62,
+      "reader_sha256": "784380ce7e836e2ded7e32b4b4536cbf94d602796314989dbb2c7644e3332c94",
+      "reader_length": 1847,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 976,
+        "detected_from": 57,
+        "verse": 62,
+        "letters": 193,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.24352331606217614,
+        "drop": 0.7564766839378239,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c1862d5842f180917bcf623c9b90e68b35cec1e71ef2ea428edcf9e21218d243"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.26.63-65:4:873211:3770",
+      "chapter": 26,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/26.json",
+      "source_blob": "298a86ab0b6076e284addc4a55c75bd241671779",
+      "source_record_sha256": "f890e919e59b4adeb186889bb0852049fc606f29a3d96d4ac6318492a4df282c",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "123933cdf0be17bcd7c815b6a5038220d111d50f",
+      "indexed_from": 63,
+      "indexed_to": 65,
+      "reader_sha256": "b3b6fdf1f9df7ea87c0fefbfaf61aa683db7effac22b591c079ad89bf303e775",
+      "reader_length": 3243,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 488,
+        "detected_from": 63,
+        "verse": 65,
+        "letters": 130,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20769230769230773,
+        "drop": 0.7923076923076923,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ef0c9e771ea3b6ab16e581467f443b7e8911512d47a46f7cf8128a81e968e3b6"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.27.1-11:4:877650:9873",
+      "chapter": 27,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/27.json",
+      "source_blob": "f5b330ed285a426e21687500d5bb639315af89f8",
+      "source_record_sha256": "c2082325147844af4f9419637687a5f6eace8c230d83897b513462429446fcad",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "70977fb6734d59d301cfb6c53e0d31e0e258690d",
+      "indexed_from": 1,
+      "indexed_to": 11,
+      "reader_sha256": "d50a5b80359cde65bcffe8a0b17a55bee27317a00483caad82cc04fa55a38e73",
+      "reader_length": 8072,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The Daughters of Zelophehad. ( b. c. 1452.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.27.12-14:4:887523:3895",
+      "chapter": 27,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/27.json",
+      "source_blob": "f5b330ed285a426e21687500d5bb639315af89f8",
+      "source_record_sha256": "8ef3ed5500dda3ceac2052bccc4f39428cffbe141f3517bc65cc87217f4d12a4",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "70977fb6734d59d301cfb6c53e0d31e0e258690d",
+      "indexed_from": 12,
+      "indexed_to": 14,
+      "reader_sha256": "7f8da0e6fc225b2e224b3a2088d3b570f313ad69fc524fb3ed061cd37705c053",
+      "reader_length": 3336,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 44,
+        "end": 504,
+        "detected_from": 12,
+        "verse": 14,
+        "letters": 165,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18787878787878787,
+        "drop": 0.8121212121212121,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "8a407cdb3cd697cc9aa2717a9e7d8558db88c26535ace2176de0251e134bc269"
+      },
+      "headings": [
+        "Moses Warned of His Death. ( b. c. 1452.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "Moses Warned of His Death. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:NUM.27.15-23:4:891418:10373",
+      "chapter": 27,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/27.json",
+      "source_blob": "f5b330ed285a426e21687500d5bb639315af89f8",
+      "source_record_sha256": "461246aad430a9a0f026795a6e53499911b21e9ad6097b7799c155898bcb7c67",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "70977fb6734d59d301cfb6c53e0d31e0e258690d",
+      "indexed_from": 15,
+      "indexed_to": 23,
+      "reader_sha256": "61c9ea295cf50b5441c7c7c8a187d8b3a040238846524d7808a464cebd1a9a34",
+      "reader_length": 8601,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 52,
+        "end": 1250,
+        "detected_from": 15,
+        "verse": 23,
+        "letters": 75,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16000000000000003,
+        "drop": 0.84,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "4fa0f502164b26140ae9fc95cb0f55baf2542c048f028c41565420dc8e8cdd5f"
+      },
+      "headings": [
+        "Joshua Named as Moses's Successor. ( b. c. 1452.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 41,
+          "text": "Joshua Named as Moses's Successor. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:NUM.28.1-8:4:903055:6168",
+      "chapter": 28,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/28.json",
+      "source_blob": "5ca6773446b1037e7830e7de333b241adc2e0907",
+      "source_record_sha256": "8ec21d785588ec45c164f3523a27d6b24d4a5787cdeb163c2e012f1ca677079a",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "2f822ed4a2f10f8203f2f7c0430dd29c1855d5e4",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "fbc3a61da80d54ca0a30fc033db0c7e392c43d2d57c21fcd72cd55b6d292aac8",
+      "reader_length": 4610,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Laws Concerning Sacrifices. ( b. c. 1452.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.28.9-15:4:909223:5080",
+      "chapter": 28,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/28.json",
+      "source_blob": "5ca6773446b1037e7830e7de333b241adc2e0907",
+      "source_record_sha256": "2232d76d8254320fba6946cc93b1456f728f2dd042d2f7e11dbfc7bdcde96ec0",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "2f822ed4a2f10f8203f2f7c0430dd29c1855d5e4",
+      "indexed_from": 9,
+      "indexed_to": 15,
+      "reader_sha256": "d20a99c092bfa913c9827386ad700eb794037a54b5aaaddb26bce65a68951946",
+      "reader_length": 3937,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1159,
+        "detected_from": 9,
+        "verse": 15,
+        "letters": 109,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22018348623853212,
+        "drop": 0.7798165137614679,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "0a580f5bbd50a588c29a11a3623c9442cb40497392c450c56d855b3bdb1e6dd0"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.28.16-31:4:914303:6035",
+      "chapter": 28,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/28.json",
+      "source_blob": "5ca6773446b1037e7830e7de333b241adc2e0907",
+      "source_record_sha256": "539f5624ba49537a006d05993ae1a19066fee65c85b12e85bdc48bba8384bd15",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "2f822ed4a2f10f8203f2f7c0430dd29c1855d5e4",
+      "indexed_from": 16,
+      "indexed_to": 31,
+      "reader_sha256": "6249ed04d4677559bd20dcfe9a3ec94a66f15ef80cd27746eb9ed8534b6c2ca4",
+      "reader_length": 4479,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1897,
+        "detected_from": 16,
+        "verse": 31,
+        "letters": 119,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2100840336134454,
+        "drop": 0.7899159663865546,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "0d233212fbff8d8ad44631b855871dcc344aadc74e05b8e340d3511a81d84351"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.29.1-11:4:921144:6347",
+      "chapter": 29,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/29.json",
+      "source_blob": "650a746fcdb0c1de43ccdf48c8064f8518123a1b",
+      "source_record_sha256": "85fddfcbd1516397a311c5bcf318cb9e4af4130a390ca150dc4e760305d8f0d2",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "890eb034313c21340558ed720711478b5b9a0522",
+      "indexed_from": 1,
+      "indexed_to": 11,
+      "reader_sha256": "e87b436c91b34bfebbe2adb95798a3905317c7fc9f2887d6d8c65894d251c812",
+      "reader_length": 5032,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Solemnities of the Seventh Month. ( b. c. 1452.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.29.12-40:4:927491:10657",
+      "chapter": 29,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/29.json",
+      "source_blob": "650a746fcdb0c1de43ccdf48c8064f8518123a1b",
+      "source_record_sha256": "7c97f920571ac3d791c2831b7874c447ac007f578e2db3922d6cd7b0843bb6fa",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "890eb034313c21340558ed720711478b5b9a0522",
+      "indexed_from": 12,
+      "indexed_to": 40,
+      "reader_sha256": "5d2264fef7d69ff84c61ddfae0cbd05b0aacb1ab8726d3d588920e22f8075f72",
+      "reader_length": 8721,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 3902,
+        "detected_from": 12,
+        "verse": 40,
+        "letters": 70,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1428571428571429,
+        "drop": 0.8571428571428571,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a2f33e67194fb54db5738e75df4226d14b063a386b8c84889293032234bbf4f4"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.30.1-2:4:938897:3860",
+      "chapter": 30,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/30.json",
+      "source_blob": "d4dfe2724fb526c8063ba16918d038487f75c45f",
+      "source_record_sha256": "742ca448d4d7f47a995aafe3b70f3131dd7afc9d2abf91864bc529f4fec93b21",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "408b5ef759ce2b68db8da1a16621f8d6eb3c0072",
+      "indexed_from": 1,
+      "indexed_to": 2,
+      "reader_sha256": "78ba9072c370607ef0aec09fd19ce7353c7e3cd262b5ca15dd68cbe55e32a1f5",
+      "reader_length": 3093,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Concerning Vows. ( b. c. 1452.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.30.3-16:4:942757:9513",
+      "chapter": 30,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/30.json",
+      "source_blob": "d4dfe2724fb526c8063ba16918d038487f75c45f",
+      "source_record_sha256": "31d7f4c007284174196874caa691ab5584f92267b723610f66bd34cd9702e401",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "408b5ef759ce2b68db8da1a16621f8d6eb3c0072",
+      "indexed_from": 3,
+      "indexed_to": 16,
+      "reader_sha256": "c77bdfb51fa0071a973d411f0be06cc99b35e47a198725739e30f654da0c9754",
+      "reader_length": 7812,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 2317,
+        "detected_from": 3,
+        "verse": 16,
+        "letters": 131,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16793893129770987,
+        "drop": 0.8320610687022901,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b86e968596f445e164108a0be49a083c3a36db5bc24f50db06355d64e3d93ef1"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.31.1-6:4:953622:7847",
+      "chapter": 31,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/31.json",
+      "source_blob": "014b216709fae716717bc0dab5036ad4dd489519",
+      "source_record_sha256": "a400e836621bd0c4d5e87c9f4390bae720c0ebafd013185f0f1d8bbad93ae9ae",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "68e3f2f197939ccef1f376dfb0aed6a9273dec76",
+      "indexed_from": 1,
+      "indexed_to": 6,
+      "reader_sha256": "063b67276b81f489d36094357610ed5204c85c4bfc609daa92835c731261702e",
+      "reader_length": 6456,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The Slaughter of the Midianites. ( b. c. 1452.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.31.7-12:4:961469:5406",
+      "chapter": 31,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/31.json",
+      "source_blob": "014b216709fae716717bc0dab5036ad4dd489519",
+      "source_record_sha256": "0473b05ca0a64b5889514b2776d16deeecf37743322832f0074a088bad37bc12",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "68e3f2f197939ccef1f376dfb0aed6a9273dec76",
+      "indexed_from": 7,
+      "indexed_to": 12,
+      "reader_sha256": "4a4606b1f9df090c2a62945b25256998a72c6f8c3876188d817d5ee90874675b",
+      "reader_length": 4164,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 880,
+        "detected_from": 7,
+        "verse": 12,
+        "letters": 172,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22093023255813948,
+        "drop": 0.7790697674418605,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "654135648191b03a968cfe349664f76d995109f6e0a3a575116ebfb05b157369"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.31.13-24:4:966875:5979",
+      "chapter": 31,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/31.json",
+      "source_blob": "014b216709fae716717bc0dab5036ad4dd489519",
+      "source_record_sha256": "2d963a0498764ddf98426c36a13f1b6cfb43c4c2217bd217d95d0dedc015f728",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "68e3f2f197939ccef1f376dfb0aed6a9273dec76",
+      "indexed_from": 13,
+      "indexed_to": 24,
+      "reader_sha256": "134ca9eb5c466511a6125050eead0e9ca2f95ab23625d537cd9c7e5912910886",
+      "reader_length": 4717,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1649,
+        "detected_from": 13,
+        "verse": 24,
+        "letters": 91,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1648351648351648,
+        "drop": 0.8351648351648352,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "75350d643532e21eed70ccfc9bab1be00c91bbe0b438e97cc35b32796256bd72"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.31.25-47:4:972854:7843",
+      "chapter": 31,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/31.json",
+      "source_blob": "014b216709fae716717bc0dab5036ad4dd489519",
+      "source_record_sha256": "2490cc2f33cd42999cf526fddd9aca9410535cebb146a7b01e5650be3161a35e",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "68e3f2f197939ccef1f376dfb0aed6a9273dec76",
+      "indexed_from": 25,
+      "indexed_to": 47,
+      "reader_sha256": "b2655b6ee9eca0683cb1f4dfefc66ab06bd46753629fdce5245600f775070c59",
+      "reader_length": 6014,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 44,
+        "end": 2557,
+        "detected_from": 25,
+        "verse": 47,
+        "letters": 165,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19393939393939397,
+        "drop": 0.806060606060606,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c1c1fec5ede7fb8020eb31b6f1172cad01058a0d2d27cd3064298e5bbdcff9d2"
+      },
+      "headings": [
+        "Distribution of the Spoil. ( b. c. 1452.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "Distribution of the Spoil. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:NUM.31.48-54:4:980697:5905",
+      "chapter": 31,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/31.json",
+      "source_blob": "014b216709fae716717bc0dab5036ad4dd489519",
+      "source_record_sha256": "6936a23416f0a5f4e91421eeb2a4e38b5eabe30d06b169663e884f72eaa7fe1e",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "68e3f2f197939ccef1f376dfb0aed6a9273dec76",
+      "indexed_from": 48,
+      "indexed_to": 54,
+      "reader_sha256": "949a544e8e88df1838a3123c4242e723fcfccb784a7b8da0ab73bed57ffaefa8",
+      "reader_length": 4617,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1039,
+        "detected_from": 48,
+        "verse": 54,
+        "letters": 168,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20238095238095233,
+        "drop": 0.7976190476190477,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2ddf37e4f52401af3cac486611a702c48762cb536b8cbf1f29693c809400cab1"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.32.1-15:4:987394:12406",
+      "chapter": 32,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/32.json",
+      "source_blob": "3a5e0dc5aa4a5d487dd4c7d6f6d4dd268bfb18df",
+      "source_record_sha256": "c8f8bc3188cab8b3ba371e80468d4a99b2696c798320110ea03f49c821632da3",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "dbb2d35d10bac213e8ee6013f3d75624675d23a9",
+      "indexed_from": 1,
+      "indexed_to": 15,
+      "reader_sha256": "9ebd4ab5532c545f7c3fc15994c5927312fad52d9114115e3ee9c8d2c4407606",
+      "reader_length": 10414,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The Request of the Reubenites. ( b. c. 1452.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.32.16-27:4:999800:8133",
+      "chapter": 32,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/32.json",
+      "source_blob": "3a5e0dc5aa4a5d487dd4c7d6f6d4dd268bfb18df",
+      "source_record_sha256": "b370b9c0e188ee80cdc51bfd737a1cc7001641ae19139b3777163e971fa7c499",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "dbb2d35d10bac213e8ee6013f3d75624675d23a9",
+      "indexed_from": 16,
+      "indexed_to": 27,
+      "reader_sha256": "11f463e30d672be9819f0effc582a51919796b6a2dcbf2d197b3bcf7e7832e9e",
+      "reader_length": 6686,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1552,
+        "detected_from": 16,
+        "verse": 27,
+        "letters": 79,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16455696202531644,
+        "drop": 0.8354430379746836,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "27e666bcd26903abdef30ea030980ad4470f8aaca8938b8887c949dad5d25aba"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.32.28-42:4:1007933:5856",
+      "chapter": 32,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/32.json",
+      "source_blob": "3a5e0dc5aa4a5d487dd4c7d6f6d4dd268bfb18df",
+      "source_record_sha256": "55db275f2050f8116ce87511a05807baa360f135e4202d3296f56f711a078dc1",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "dbb2d35d10bac213e8ee6013f3d75624675d23a9",
+      "indexed_from": 28,
+      "indexed_to": 42,
+      "reader_sha256": "d4a799a4a6a420922a4251b4227accffd88c54f1b039bc8f273ce6c88057c41a",
+      "reader_length": 4649,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 48,
+        "end": 1949,
+        "detected_from": 28,
+        "verse": 42,
+        "letters": 77,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18181818181818177,
+        "drop": 0.8181818181818182,
+        "prefix": 0.9673469387755103,
+        "reconstruction_ok": true,
+        "slice_sha256": "287443f45c4648a084acd69d0d0a93c2a7b1d527941019562194827d192124b2"
+      },
+      "headings": [
+        "Inheritance of the Reubenites. ( b. c. 1452.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 37,
+          "text": "Inheritance of the Reubenites. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:NUM.33.1-49:4:1014652:12047",
+      "chapter": 33,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/33.json",
+      "source_blob": "d8949590e96051e3fd4172eb02806063f51a8fde",
+      "source_record_sha256": "232468f5c029f62a33c55d787381ded49109bb7d271d02f5e99cc21ed36ec08b",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "241293f73bfe154daac71b049407da4d7b012dae",
+      "indexed_from": 1,
+      "indexed_to": 49,
+      "reader_sha256": "b666aefc6018f471b82cdb0667f46abb7afe7708579f7273e788d6291963587a",
+      "reader_length": 9096,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "Encampments of the Israelites. ( b. c. 1452.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.33.50-56:4:1026699:4852",
+      "chapter": 33,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/33.json",
+      "source_blob": "d8949590e96051e3fd4172eb02806063f51a8fde",
+      "source_record_sha256": "8efd2df7560d4879744799e5537f0cc52ad3b264476eab6db5d75be76a9061a1",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "241293f73bfe154daac71b049407da4d7b012dae",
+      "indexed_from": 50,
+      "indexed_to": 56,
+      "reader_sha256": "a9b7e1403ee483aa3815b80f77d10280086e0469c9875859aec4505fe299b346",
+      "reader_length": 4027,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 1203,
+        "detected_from": 50,
+        "verse": 56,
+        "letters": 66,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.13636363636363635,
+        "drop": 0.8636363636363636,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "d9b93d917e85f8bdf273d4e6b4db240a4988e7d9a9c852a65a395a90d1acdf84"
+      },
+      "headings": [
+        "The Canaanites Doomed. ( b. c. 1452.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "The Canaanites Doomed. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:NUM.34.1-15:4:1032067:8969",
+      "chapter": 34,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/34.json",
+      "source_blob": "b4a2df40d4755d9f93ecb29f4faead8fdff5fa05",
+      "source_record_sha256": "a1523c69c646fa74c54c67f4b9f45149cfe01f578c7ff4f9da84692304831295",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "6ddea8123c17b91ff5558679880701437c5ce6bc",
+      "indexed_from": 1,
+      "indexed_to": 15,
+      "reader_sha256": "40e08906ed7fc5c65da7fcd71ab7926784e6084db33165125eefb2f5b88570c1",
+      "reader_length": 7140,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The Boundaries of Canaan. ( b. c. 1452.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.34.16-29:4:1041036:4366",
+      "chapter": 34,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/34.json",
+      "source_blob": "b4a2df40d4755d9f93ecb29f4faead8fdff5fa05",
+      "source_record_sha256": "e9fd6322167aaa606d875f4792ab16d482b1ace90a10c34e285d38eb590175cf",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "6ddea8123c17b91ff5558679880701437c5ce6bc",
+      "indexed_from": 16,
+      "indexed_to": 29,
+      "reader_sha256": "8221f3396b5fe8f3e0b0e6d57128cbd2d0e55406ca1016b4e86de3718da5b958",
+      "reader_length": 3601,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1211,
+        "detected_from": 16,
+        "verse": 29,
+        "letters": 94,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.23404255319148937,
+        "drop": 0.7659574468085106,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "3802379aeea145d212aec0eebae0af5b3840cd83a9c95130533a8d194da49daf"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.35.1-8:4:1046514:6044",
+      "chapter": 35,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/35.json",
+      "source_blob": "2743d7df95b8f0b6da2455762402c0cb0dd6e8b9",
+      "source_record_sha256": "9e2618503095d72a97afb571b4377f10be2c0b8c277af72d58cf09b16cf74203",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "12c63a3c75ea821036fb29236b496d8a039e20f5",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "f0a31fde9ae9bfa41e19c975134966857fc54563716ea7a1a931e02394265133",
+      "reader_length": 4714,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The Cities of the Levites. ( b. c. 1452.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.35.9-34:4:1052558:19057",
+      "chapter": 35,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/35.json",
+      "source_blob": "2743d7df95b8f0b6da2455762402c0cb0dd6e8b9",
+      "source_record_sha256": "30ce998337e89c3f72c45ce5f04d638fa1e62d9e2348f33b99a8c758ec61498d",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "12c63a3c75ea821036fb29236b496d8a039e20f5",
+      "indexed_from": 9,
+      "indexed_to": 34,
+      "reader_sha256": "093d5b3c417c870b38b00707692ef320e8a7e3fbd382c01b12ea7508fcd43e04",
+      "reader_length": 15328,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 3673,
+        "detected_from": 9,
+        "verse": 34,
+        "letters": 97,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19587628865979378,
+        "drop": 0.8041237113402062,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "245aaabc25ee045c7e2ba11e8cbc551bb154761569f7af249ff0ead9b51f044a"
+      },
+      "headings": [
+        "The Cities of Refuge. ( b. c. 1452.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "The Cities of Refuge. (b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:NUM.36.1-4:4:1072614:5840",
+      "chapter": 36,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/36.json",
+      "source_blob": "9d20267a1567aff20bf19acd6d762d37ba96ad06",
+      "source_record_sha256": "762cfd1d39a7d602fd62eedab6b48c304eeaf53d411beda39bd84e22fd3f2459",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "6f57d193b65d6c680c77e6d9c70f36a2c0ac5dfc",
+      "indexed_from": 1,
+      "indexed_to": 4,
+      "reader_sha256": "176222060030fa92b287497b0c3be07828c163887f79d8e1e33673c5250f1c23",
+      "reader_length": 5284,
+      "status": "UNMAPPED_HEADING",
+      "range": null,
+      "headings": [
+        "The Law of Inheritance. ( b. c. 1452.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NUM.36.5-13:4:1078454:6447",
+      "chapter": 36,
+      "source_path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/36.json",
+      "source_blob": "9d20267a1567aff20bf19acd6d762d37ba96ad06",
+      "source_record_sha256": "618ce6d5a17093db1fa4eaf46bd859759d98ae3430ab555385f5772abd67682c",
+      "projection_blob": "8231cb77ec4f2ddfaf96093e3a4ff7e73d19411a",
+      "reference_blob": "6f57d193b65d6c680c77e6d9c70f36a2c0ac5dfc",
+      "indexed_from": 5,
+      "indexed_to": 13,
+      "reader_sha256": "2695accace662873cefd82378a3bd14c6d676c127bc352a463eca08d955c5b4c",
+      "reader_length": 5127,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1480,
+        "detected_from": 5,
+        "verse": 13,
+        "letters": 134,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22388059701492535,
+        "drop": 0.7761194029850746,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "230be060bfe9a8bd75dd89e35a302ac3c36162c1a9b16aabf7b0e55b26b2dadc"
+      },
+      "headings": [],
+      "heading_spans": []
+    }
+  ]
+}

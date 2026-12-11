@@ -1,0 +1,504 @@
+{
+  "schema_version": "1.0.0",
+  "book": "2TI",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "reference_commit": "bba00aeebafa96b9c02d2c8ddeb92c231ddec8e4",
+  "algorithm": "curve-35-v1",
+  "offsets": "UTF-16, end exclusive, trimmed projected reader text",
+  "rows": [
+    {
+      "id": "sword:mhc:2TI.1.1-5:16:236:8814",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-second-timothy-2026-11-14/authors/matthew-henry/2TI/1.json",
+      "source_blob": "ad6e7e58a5a1c45bca6c219d2707f22bc20d73c6",
+      "source_record_sha256": "c4aed0e91bab64791d7edec8631d978b30768af416322aa2ed70b8b65120fcf3",
+      "projection_blob": "5a0479547826a384ee9de359eb599f01d9b6c3c0",
+      "reference_blob": "f46fd8a118ae9ed36669bb45faf531994b24c6ca",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "985b5c68f486b60f0af2d2e388e66c7f64a7a0d72fd4ef28efdd6b82421b0633",
+      "reader_length": 5779,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 57,
+        "end": 688,
+        "detected_from": 1,
+        "verse": 5,
+        "letters": 133,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15037593984962405,
+        "drop": 0.849624060150376,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "cdff7b056b6a32c6750982a526d9d93a33294c9a82434c9bc1d6df85178027aa"
+      },
+      "headings": [
+        "Introduction; Timothy's Faith and Holiness. ( a. d. 66.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 51,
+          "text": "Introduction; Timothy's Faith and Holiness. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2TI.1.6-14:16:9050:17860",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-second-timothy-2026-11-14/authors/matthew-henry/2TI/1.json",
+      "source_blob": "ad6e7e58a5a1c45bca6c219d2707f22bc20d73c6",
+      "source_record_sha256": "a080eb585b2f09cbc221282e47b7dbb9a89e7d5eb20ebc771b0dd6470f5f829b",
+      "projection_blob": "5a0479547826a384ee9de359eb599f01d9b6c3c0",
+      "reference_blob": "f46fd8a118ae9ed36669bb45faf531994b24c6ca",
+      "indexed_from": 6,
+      "indexed_to": 14,
+      "reader_sha256": "4d1fa2635a9d4b887a532d01af52368bbf9121ebcbeb455d1570991bb1acdc82",
+      "reader_length": 15262,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 62,
+        "end": 1307,
+        "detected_from": 6,
+        "verse": 14,
+        "letters": 73,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15068493150684936,
+        "drop": 0.8493150684931506,
+        "prefix": 0.9931506849315068,
+        "reconstruction_ok": true,
+        "slice_sha256": "9a5e95c841f50a46bdc1b2f1284800feed1719051e6a2d6ef8db4492632ffa67"
+      },
+      "headings": [
+        "Cautions and Exhortations; Ministerial Fidelity. ( a. d. 66.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 56,
+          "text": "Cautions and Exhortations; Ministerial Fidelity. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2TI.1.15-18:16:26910:5037",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-second-timothy-2026-11-14/authors/matthew-henry/2TI/1.json",
+      "source_blob": "ad6e7e58a5a1c45bca6c219d2707f22bc20d73c6",
+      "source_record_sha256": "fd06990cd8ac563965e1e55bfe04684d9f86a56538e189a2bc4a5737156a4540",
+      "projection_blob": "5a0479547826a384ee9de359eb599f01d9b6c3c0",
+      "reference_blob": "f46fd8a118ae9ed36669bb45faf531994b24c6ca",
+      "indexed_from": 15,
+      "indexed_to": 18,
+      "reader_sha256": "377fe031bb7f15973062c776b58de805a2690155635f28733e90c2dc26d0c35b",
+      "reader_length": 4056,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 497,
+        "detected_from": 15,
+        "verse": 18,
+        "letters": 119,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2184873949579832,
+        "drop": 0.7815126050420168,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "85472fb010604d2eb6106d671c00fe1abb478b07d1c1f26f70d9455fafe8205a"
+      },
+      "headings": [
+        "Ministerial Fortitude. ( a. d. 66.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "Ministerial Fortitude. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2TI.2.1-7:16:33270:9647",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-second-timothy-2026-11-14/authors/matthew-henry/2TI/2.json",
+      "source_blob": "2864b938f03ca5db96f30193ca8722885789eea0",
+      "source_record_sha256": "49359e83b09f780f3358af1496381f23ef0566f42f4249557d23751440cb768e",
+      "projection_blob": "5a0479547826a384ee9de359eb599f01d9b6c3c0",
+      "reference_blob": "d31dce852edff7c74089a867d9a4632d4a0ff8c1",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "d7aa12e2ab334954b562d1a8100cb9ca41fe50298968aef31a26f9433e3ba77e",
+      "reader_length": 8002,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 692,
+        "detected_from": 1,
+        "verse": 7,
+        "letters": 58,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1724137931034483,
+        "drop": 0.8275862068965517,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "bbabb9f1c42459ddbc0c34c47240cae37d15078f1170105d0dfb30830dda36fd"
+      },
+      "headings": [
+        "Ministerial Fortitude. ( a. d. 66.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "Ministerial Fortitude. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2TI.2.8-13:16:42917:8089",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-second-timothy-2026-11-14/authors/matthew-henry/2TI/2.json",
+      "source_blob": "2864b938f03ca5db96f30193ca8722885789eea0",
+      "source_record_sha256": "8add8884cacd9782813797fbce98478a86c9a7030bad7c55040157e07289330c",
+      "projection_blob": "5a0479547826a384ee9de359eb599f01d9b6c3c0",
+      "reference_blob": "d31dce852edff7c74089a867d9a4632d4a0ff8c1",
+      "indexed_from": 8,
+      "indexed_to": 13,
+      "reader_sha256": "7c9fe9b71b26ee1e38fd1f4f4ee1b9467862126cfb03985777064d30c08e19c4",
+      "reader_length": 6301,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 41,
+        "end": 618,
+        "detected_from": 8,
+        "verse": 13,
+        "letters": 53,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18867924528301883,
+        "drop": 0.8113207547169812,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b6e1f861c3131c0928c5eb2823f603d528d5e94c3dd48b7af6200006381e8ee6"
+      },
+      "headings": [
+        "Ministerial Encouragements. ( a. d. 66.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "Ministerial Encouragements. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2TI.2.14-18:16:51006:7204",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-second-timothy-2026-11-14/authors/matthew-henry/2TI/2.json",
+      "source_blob": "2864b938f03ca5db96f30193ca8722885789eea0",
+      "source_record_sha256": "ab3143feffbbacc6c500bfb8d60997b349210231a31f591ba457835556e3dad6",
+      "projection_blob": "5a0479547826a384ee9de359eb599f01d9b6c3c0",
+      "reference_blob": "d31dce852edff7c74089a867d9a4632d4a0ff8c1",
+      "indexed_from": 14,
+      "indexed_to": 18,
+      "reader_sha256": "c5294524faed780f563296ef6936f5313107beaff54b9ede00d2e539f29bcea6",
+      "reader_length": 6023,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 37,
+        "end": 602,
+        "detected_from": 14,
+        "verse": 18,
+        "letters": 94,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18085106382978722,
+        "drop": 0.8191489361702128,
+        "prefix": 0.9666666666666667,
+        "reconstruction_ok": true,
+        "slice_sha256": "ebcffc0b201b3c71947c7553f9bce798df49d892c9feb46ad4301b12821275e7"
+      },
+      "headings": [
+        "Cautions against Error. ( a. d. 66.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 31,
+          "text": "Cautions against Error. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2TI.2.19-21:16:58210:5117",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-second-timothy-2026-11-14/authors/matthew-henry/2TI/2.json",
+      "source_blob": "2864b938f03ca5db96f30193ca8722885789eea0",
+      "source_record_sha256": "2f91ca79b4148cea87d11f5576000c3ba99ba475a0815b621d80fd150bc876a9",
+      "projection_blob": "5a0479547826a384ee9de359eb599f01d9b6c3c0",
+      "reference_blob": "d31dce852edff7c74089a867d9a4632d4a0ff8c1",
+      "indexed_from": 19,
+      "indexed_to": 21,
+      "reader_sha256": "f11dfdacf55c441f6aabf2634a75e73dde5b0e037db64e2a6b3e33137b0ab1c6",
+      "reader_length": 4285,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 37,
+        "end": 524,
+        "detected_from": 19,
+        "verse": 21,
+        "letters": 123,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2032520325203252,
+        "drop": 0.7967479674796748,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "fc653484a291d7dffad4bc564c284e1808d942853ab21f04b99bf1d3f56c8284"
+      },
+      "headings": [
+        "Cautions against Error. ( a. d. 66.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 31,
+          "text": "Cautions against Error. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2TI.2.22-26:16:63327:7347",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-second-timothy-2026-11-14/authors/matthew-henry/2TI/2.json",
+      "source_blob": "2864b938f03ca5db96f30193ca8722885789eea0",
+      "source_record_sha256": "6f657cc7550106efff6d09c0db3e64fc4d0f25ee8df7fe67ed9ab6063ca53680",
+      "projection_blob": "5a0479547826a384ee9de359eb599f01d9b6c3c0",
+      "reference_blob": "d31dce852edff7c74089a867d9a4632d4a0ff8c1",
+      "indexed_from": 22,
+      "indexed_to": 26,
+      "reader_sha256": "b06fc25c637ef6a8cfb3c5e26d42055343309aaeeb9362e878a1f7123a44c4b0",
+      "reader_length": 5937,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 42,
+        "end": 606,
+        "detected_from": 22,
+        "verse": 26,
+        "letters": 86,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17441860465116277,
+        "drop": 0.8255813953488372,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "8d2686401ba71198788720a07fe7c73b72f9f291014ac93ef9700eef677ef27b"
+      },
+      "headings": [
+        "Cautions against Contention. ( a. d. 66.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 36,
+          "text": "Cautions against Contention. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2TI.3.1-9:16:71597:13844",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-second-timothy-2026-11-14/authors/matthew-henry/2TI/3.json",
+      "source_blob": "94b448c4d26f20ec155903239aa7f02fdfd4d236",
+      "source_record_sha256": "750d9c511e53f75c36984caaa98ccaafb52358e7eb9550b2631efb6c4961d35d",
+      "projection_blob": "5a0479547826a384ee9de359eb599f01d9b6c3c0",
+      "reference_blob": "d92cbf20173c3dc17db2d14102cf2e39d37bfc34",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "1d1b0f2dead400d9c51c132ab290a54a5b74e7332ca87acf3e0b0be5558ba35e",
+      "reader_length": 11818,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 38,
+        "end": 946,
+        "detected_from": 1,
+        "verse": 9,
+        "letters": 81,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18518518518518523,
+        "drop": 0.8148148148148148,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "666ade0664b266e053fc1c39464d189445d06c73e827c4c2843b72393e009cbd"
+      },
+      "headings": [
+        "Marks of Perilous Times. ( a. d. 66.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "Marks of Perilous Times. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2TI.3.10-17:16:85441:16639",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-second-timothy-2026-11-14/authors/matthew-henry/2TI/3.json",
+      "source_blob": "94b448c4d26f20ec155903239aa7f02fdfd4d236",
+      "source_record_sha256": "932d7c785af1e0cf603d3b70676dfa91fddf5e1e1e3858e9dff659d45f3dd732",
+      "projection_blob": "5a0479547826a384ee9de359eb599f01d9b6c3c0",
+      "reference_blob": "d92cbf20173c3dc17db2d14102cf2e39d37bfc34",
+      "indexed_from": 10,
+      "indexed_to": 17,
+      "reader_sha256": "75dfc83d6cb0dac39e368284455cfb0e84f494408f5a37d612b4d8bd8508fc17",
+      "reader_length": 13707,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 68,
+        "end": 998,
+        "detected_from": 10,
+        "verse": 17,
+        "letters": 61,
+        "full_verse": true,
+        "score": 0.9838709677419355,
+        "after": 0.180327868852459,
+        "drop": 0.8035430988894765,
+        "prefix": 0.9838709677419355,
+        "reconstruction_ok": true,
+        "slice_sha256": "ddb83f09713590d7eca19ec1eaf8a2547430e256d2aebf59128c62aefc25dc5e"
+      },
+      "headings": [
+        "Marks of Perilous Times; Excellence of the Scriptures. ( a. d. 66.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 62,
+          "text": "Marks of Perilous Times; Excellence of the Scriptures. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2TI.4.1-8:16:103361:19087",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-second-timothy-2026-11-14/authors/matthew-henry/2TI/4.json",
+      "source_blob": "75a6c84b91a56d2c515c6b574bd4e19f71918370",
+      "source_record_sha256": "ba354a8022e769d55080a1b42c73d37c45be92f88fbb7a52a8eea807615bfc69",
+      "projection_blob": "5a0479547826a384ee9de359eb599f01d9b6c3c0",
+      "reference_blob": "624c58b938c435b476fdb487a1d4aef399f53b4b",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "5b89e4223af3533454ce939ca41a12433f441699f148c87799bd3ae4c61c51e7",
+      "reader_length": 15451,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 67,
+        "end": 1030,
+        "detected_from": 1,
+        "verse": 8,
+        "letters": 150,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17333333333333334,
+        "drop": 0.8266666666666667,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "212ed405d58c145f12effb0eb2e38815b8cce88fbf5113d8a3cf0f9743d935d4"
+      },
+      "headings": [
+        "Ministerial Duties; The Apostle's Joyful Expectation. ( a. d. 66.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 61,
+          "text": "Ministerial Duties; The Apostle's Joyful Expectation. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2TI.4.9-15:16:122448:6209",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-second-timothy-2026-11-14/authors/matthew-henry/2TI/4.json",
+      "source_blob": "75a6c84b91a56d2c515c6b574bd4e19f71918370",
+      "source_record_sha256": "5724f92ae991d06d24a55913e77763507858225ac93701b5fef9b11bad3a4083",
+      "projection_blob": "5a0479547826a384ee9de359eb599f01d9b6c3c0",
+      "reference_blob": "624c58b938c435b476fdb487a1d4aef399f53b4b",
+      "indexed_from": 9,
+      "indexed_to": 15,
+      "reader_sha256": "96fbb94dd548816e88955b483fcdef585d258059707b5dedbca293a7c0b2c0fe",
+      "reader_length": 5100,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 50,
+        "end": 671,
+        "detected_from": 9,
+        "verse": 15,
+        "letters": 53,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1132075471698113,
+        "drop": 0.8867924528301887,
+        "prefix": 0.9795918367346939,
+        "reconstruction_ok": true,
+        "slice_sha256": "b6b6fac41684d65d99c978f57a02c13a6cb69d4f52ff9040e27165ddc8ed8ba7"
+      },
+      "headings": [
+        "The Apostle's Directions to Timothy. ( a. d. 66.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 44,
+          "text": "The Apostle's Directions to Timothy. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2TI.4.16-22:16:128657:8590",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-second-timothy-2026-11-14/authors/matthew-henry/2TI/4.json",
+      "source_blob": "75a6c84b91a56d2c515c6b574bd4e19f71918370",
+      "source_record_sha256": "5acf5af2f26a3c2b9c1431542d77e930a0ae5d2e21b1752503c0206fc89843b3",
+      "projection_blob": "5a0479547826a384ee9de359eb599f01d9b6c3c0",
+      "reference_blob": "624c58b938c435b476fdb487a1d4aef399f53b4b",
+      "indexed_from": 16,
+      "indexed_to": 22,
+      "reader_sha256": "d27db07f95f94894e68bd608c73f8ca1db65916b16f80944086e9aeb3360b449",
+      "reader_length": 6546,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 80,
+        "end": 873,
+        "detected_from": 16,
+        "verse": 22,
+        "letters": 51,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.13725490196078427,
+        "drop": 0.8627450980392157,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "36e9e9900986a2262bc6d04dcb5f3a23a6cf5b8935e9529030bee7121efc7c7d"
+      },
+      "headings": [
+        "The Apostle's Directions to Timothy; Salutations and Benedictions. ( a. d. 66.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 74,
+          "text": "The Apostle's Directions to Timothy; Salutations and Benedictions. ( a. d."
+        }
+      ]
+    }
+  ]
+}

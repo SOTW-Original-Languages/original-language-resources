@@ -1,0 +1,728 @@
+{
+  "schema_version": "1.0.0",
+  "book": "EST",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "reference_commit": "bba00aeebafa96b9c02d2c8ddeb92c231ddec8e4",
+  "algorithm": "curve-35-v1",
+  "offsets": "UTF-16, end exclusive, trimmed projected reader text",
+  "rows": [
+    {
+      "id": "sword:mhc:EST.1.1-9:17:231:13347",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-esther-2026-11-06/authors/matthew-henry/EST/1.json",
+      "source_blob": "04f21518727279074287ff40edea98335eb13a07",
+      "source_record_sha256": "4daff74f156f851ced8694c311152c4a14b14a5710cc2f1228dfac8705631489",
+      "projection_blob": "2ac4d58ace7a343c3980ae10804030e0f2562301",
+      "reference_blob": "08e8fcf219ff5319465804fa239b823139b6292a",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "2b891d4783a87d51a8cf025eca957e4ddea6e172ed628802b7c2283d29b433a9",
+      "reader_length": 6474,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1471,
+        "detected_from": 1,
+        "verse": 9,
+        "letters": 82,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14634146341463417,
+        "drop": 0.8536585365853658,
+        "prefix": 0.9819819819819819,
+        "reconstruction_ok": true,
+        "slice_sha256": "abe24a451d56786981c846ff1c4120fb13ffc6f75cc2b4f34d19915f43992f9c"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:EST.1.10-22:17:13578:12485",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-esther-2026-11-06/authors/matthew-henry/EST/1.json",
+      "source_blob": "04f21518727279074287ff40edea98335eb13a07",
+      "source_record_sha256": "7971d44c020dc2a02f62b7353f55dc9f7480db6270471ec023e41097dd83850a",
+      "projection_blob": "2ac4d58ace7a343c3980ae10804030e0f2562301",
+      "reference_blob": "08e8fcf219ff5319465804fa239b823139b6292a",
+      "indexed_from": 10,
+      "indexed_to": 22,
+      "reader_sha256": "a1f794582d84c653785dfaacfa57b9e3cf59c98bd52db35be575b52ad547115d",
+      "reader_length": 10030,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 59,
+        "end": 2559,
+        "detected_from": 10,
+        "verse": 22,
+        "letters": 219,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20547945205479456,
+        "drop": 0.7945205479452054,
+        "prefix": 0.9908256880733946,
+        "reconstruction_ok": true,
+        "slice_sha256": "30847874995ce35a19e1c70e7d7ac7b60dde53ef953fc89e881ca29d31b5a6a5"
+      },
+      "headings": [
+        "Vashti's Refusal to Appear; Vashti Divorced. ( b. c. 519.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 52,
+          "text": "Vashti's Refusal to Appear; Vashti Divorced. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EST.2.1-20:17:27083:16427",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-esther-2026-11-06/authors/matthew-henry/EST/2.json",
+      "source_blob": "fd84bc05071a40ded3099bac4a132cc0deda4eb7",
+      "source_record_sha256": "1894abd2ba99f608ad80617d10fc998be4ecae050801e71e842c990a0b6e1e15",
+      "projection_blob": "2ac4d58ace7a343c3980ae10804030e0f2562301",
+      "reference_blob": "e270f34a7b77e48f2be161788936f1c6788444fa",
+      "indexed_from": 1,
+      "indexed_to": 20,
+      "reader_sha256": "980e83d7597058661b8c1155304d804a99ee1118e5e165d3dc165eb6a059e6f8",
+      "reader_length": 13647,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 3943,
+        "detected_from": 1,
+        "verse": 20,
+        "letters": 134,
+        "full_verse": true,
+        "score": 0.9925373134328358,
+        "after": 0.20895522388059706,
+        "drop": 0.7835820895522387,
+        "prefix": 0.9767441860465116,
+        "reconstruction_ok": true,
+        "slice_sha256": "b484478bdc89f45f1928a775872640fa6ef531d0a924f4ff6ec850a2325106c7"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:EST.2.21-23:17:43510:3613",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-esther-2026-11-06/authors/matthew-henry/EST/2.json",
+      "source_blob": "fd84bc05071a40ded3099bac4a132cc0deda4eb7",
+      "source_record_sha256": "d95055e43836cedd413cda0e9d3185a6461e02430e5822c91bbd48c5353ab965",
+      "projection_blob": "2ac4d58ace7a343c3980ae10804030e0f2562301",
+      "reference_blob": "e270f34a7b77e48f2be161788936f1c6788444fa",
+      "indexed_from": 21,
+      "indexed_to": 23,
+      "reader_sha256": "b3c89745d25e688578a3d6ae679e8435d13c10f3b20ebe398b7f6a8e8d0c2166",
+      "reader_length": 2978,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 46,
+        "end": 551,
+        "detected_from": 21,
+        "verse": 23,
+        "letters": 135,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15555555555555556,
+        "drop": 0.8444444444444444,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "3e9db6cec279e2477da317b6db9e5e46d8a7404eedfc7d8e13866183ae1c0197"
+      },
+      "headings": [
+        "Mordecai's Discovery of a Plot. ( b. c. 510.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 39,
+          "text": "Mordecai's Discovery of a Plot. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EST.3.1-6:17:48118:8460",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-esther-2026-11-06/authors/matthew-henry/EST/3.json",
+      "source_blob": "d6e8d3852d9c8aa8cdcbe31e3a851c1845b74251",
+      "source_record_sha256": "347bcc5010da8eff190126a90ac24ac1c88fbc3674ef895d5e3ba2cc1bf3a637",
+      "projection_blob": "2ac4d58ace7a343c3980ae10804030e0f2562301",
+      "reference_blob": "db3dd237b55ee1686d9764788bcccc2c5a906248",
+      "indexed_from": 1,
+      "indexed_to": 6,
+      "reader_sha256": "149a5cec7bea5bd480bc1261cf0060528797d93825d6ecb7136686eccc4d12b8",
+      "reader_length": 6815,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1002,
+        "detected_from": 1,
+        "verse": 6,
+        "letters": 186,
+        "full_verse": true,
+        "score": 0.9946236559139785,
+        "after": 0.23118279569892475,
+        "drop": 0.7634408602150538,
+        "prefix": 0.9946236559139785,
+        "reconstruction_ok": true,
+        "slice_sha256": "1c0afe968a11f42d2f7ab39ba25fb079529582f6bb3510cadd132e98237282d4"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:EST.3.7-15:17:56578:12305",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-esther-2026-11-06/authors/matthew-henry/EST/3.json",
+      "source_blob": "d6e8d3852d9c8aa8cdcbe31e3a851c1845b74251",
+      "source_record_sha256": "659dfc758507cd436111d0ca90e73401faacfd3f7ae038c9ad64ae7c952fa4fe",
+      "projection_blob": "2ac4d58ace7a343c3980ae10804030e0f2562301",
+      "reference_blob": "db3dd237b55ee1686d9764788bcccc2c5a906248",
+      "indexed_from": 7,
+      "indexed_to": 15,
+      "reader_sha256": "afec448c1464432394343fa7d35ab74ad93e42cd4381940ae8a481d4566d13a5",
+      "reader_length": 10335,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 52,
+        "end": 2095,
+        "detected_from": 7,
+        "verse": 15,
+        "letters": 148,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20945945945945943,
+        "drop": 0.7905405405405406,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e8f83f647638ee5cd4d716181f352778ddaf1e9758996c69db89157ec3204cf5"
+      },
+      "headings": [
+        "Haman Obtains Leave to Slay the Jews. ( b. c. 510.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 45,
+          "text": "Haman Obtains Leave to Slay the Jews. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EST.4.1-4:17:70155:5119",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-esther-2026-11-06/authors/matthew-henry/EST/4.json",
+      "source_blob": "435cfaf47f2adf8027093fc9928d0ae81142976d",
+      "source_record_sha256": "b6e637fd4372e5afb78b5b86b90db3c828850c6a499fffde73cbc4df4c3647ef",
+      "projection_blob": "2ac4d58ace7a343c3980ae10804030e0f2562301",
+      "reference_blob": "6568dd4434a99d2dcc2eefeab5c3b58227faf33d",
+      "indexed_from": 1,
+      "indexed_to": 4,
+      "reader_sha256": "1801dab85bd1832228569565b765a18eb0b983139989e4308240bfed497ffb0a",
+      "reader_length": 4206,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 701,
+        "detected_from": 1,
+        "verse": 4,
+        "letters": 164,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19512195121951215,
+        "drop": 0.8048780487804879,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "6d48bb76e29f3c458e011ebcca1350bb9ab9d32729a563f294ea797347d0aa48"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:EST.4.5-17:17:75274:15828",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-esther-2026-11-06/authors/matthew-henry/EST/4.json",
+      "source_blob": "435cfaf47f2adf8027093fc9928d0ae81142976d",
+      "source_record_sha256": "ce3c917be911e311715b9b2d720c0a18e0b0f405d99392c5f3d5abdaf28d6b59",
+      "projection_blob": "2ac4d58ace7a343c3980ae10804030e0f2562301",
+      "reference_blob": "6568dd4434a99d2dcc2eefeab5c3b58227faf33d",
+      "indexed_from": 5,
+      "indexed_to": 17,
+      "reader_sha256": "a769111502ca6f3ea03eb0d1dd921e511315b1d60c648aea3866ab49687721ad",
+      "reader_length": 13310,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 121,
+        "end": 2240,
+        "detected_from": 5,
+        "verse": 17,
+        "letters": 65,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2153846153846154,
+        "drop": 0.7846153846153846,
+        "prefix": 0.9954545454545455,
+        "reconstruction_ok": true,
+        "slice_sha256": "66f652f0b65df8b6b403f4c50715e1b65753b815de84af6d69219e5879efcbae"
+      },
+      "headings": [
+        "Mordecai's Application to Esther; Esther Urged to Petition the King; Esther Resolves to Petition the King. ( b. c. 510.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 114,
+          "text": "Mordecai's Application to Esther; Esther Urged to Petition the King; Esther Resolves to Petition the King. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EST.5.1-8:17:91933:10838",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-esther-2026-11-06/authors/matthew-henry/EST/5.json",
+      "source_blob": "f502dc6de9964f7a3bb84981c90b5449c277b4bd",
+      "source_record_sha256": "0a95df7e1889062e00df283a1aa5afb4ab70519593318424913baeae2a06cf7c",
+      "projection_blob": "2ac4d58ace7a343c3980ae10804030e0f2562301",
+      "reference_blob": "e07a884f9c3d5e802adbb6bfebce587c72ec60ec",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "de2c0422f1996d16bb2624e218214182dd8c42ea59589dc775dd919506d270e2",
+      "reader_length": 8742,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1431,
+        "detected_from": 1,
+        "verse": 8,
+        "letters": 188,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21808510638297873,
+        "drop": 0.7819148936170213,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "916708fae4e23a1e6bbc5ce2ee9195952575c85c096ea900db5e747f75b05f0f"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:EST.5.9-14:17:102771:8262",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-esther-2026-11-06/authors/matthew-henry/EST/5.json",
+      "source_blob": "f502dc6de9964f7a3bb84981c90b5449c277b4bd",
+      "source_record_sha256": "5fe6f560adc0060610581ce5da051df14045de089647c856eee3589c1b0cce3f",
+      "projection_blob": "2ac4d58ace7a343c3980ae10804030e0f2562301",
+      "reference_blob": "e07a884f9c3d5e802adbb6bfebce587c72ec60ec",
+      "indexed_from": 9,
+      "indexed_to": 14,
+      "reader_sha256": "59a47949c7896bd9ca25d508cde7e5c8c073d0a43e4f5769a05502ff7d3570ce",
+      "reader_length": 6931,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 65,
+        "end": 1186,
+        "detected_from": 9,
+        "verse": 14,
+        "letters": 235,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20425531914893613,
+        "drop": 0.7957446808510639,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "8b4d6933949a332d21204d3de8c8d0282c48626c2b91a9e95e72739e04fe5466"
+      },
+      "headings": [
+        "Haman's Joy and Chagrin; Haman's Mediated Revenge. ( b. c. 510.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 58,
+          "text": "Haman's Joy and Chagrin; Haman's Mediated Revenge. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EST.6.1-3:17:112072:8114",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-esther-2026-11-06/authors/matthew-henry/EST/6.json",
+      "source_blob": "772ad3b333283f2f54380bea28a98f7e57a8e69c",
+      "source_record_sha256": "fa9292cebd096db4fdfe30c0bcbabae2f55d4b0fe84723ec4b39973136cd01f0",
+      "projection_blob": "2ac4d58ace7a343c3980ae10804030e0f2562301",
+      "reference_blob": "ea2b6d7315dabe4274f1bae33c01e03edc50d0c9",
+      "indexed_from": 1,
+      "indexed_to": 3,
+      "reader_sha256": "2ba356feede8512b23f49be08f2cff5b931a009b6325d7e3c8878d14d9602eb1",
+      "reader_length": 6882,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 490,
+        "detected_from": 1,
+        "verse": 3,
+        "letters": 132,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.24242424242424243,
+        "drop": 0.7575757575757576,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "971a8644d644eea0d9aa60ce46350bfac2a3f8886dd5859e22cd1fd126a134b2"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:EST.6.4-11:17:120186:8739",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-esther-2026-11-06/authors/matthew-henry/EST/6.json",
+      "source_blob": "772ad3b333283f2f54380bea28a98f7e57a8e69c",
+      "source_record_sha256": "c047dbe186f412ea55d5199db1ce5c46de19ff78ad438f57458793ba03bb4e79",
+      "projection_blob": "2ac4d58ace7a343c3980ae10804030e0f2562301",
+      "reference_blob": "ea2b6d7315dabe4274f1bae33c01e03edc50d0c9",
+      "indexed_from": 4,
+      "indexed_to": 11,
+      "reader_sha256": "4fe1d65a806182b202cd25d592b0449dbed72b79714c0fbd9be7b79dfd978ff3",
+      "reader_length": 7332,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 48,
+        "end": 1563,
+        "detected_from": 4,
+        "verse": 11,
+        "letters": 179,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.24581005586592175,
+        "drop": 0.7541899441340782,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f84f119e0bd7a3f45888ced215751461c2db32c0fa922925a567503f8890b103"
+      },
+      "headings": [
+        "The Honour Conferred on Mordecai. ( b. c. 510.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 41,
+          "text": "The Honour Conferred on Mordecai. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EST.6.12-14:17:128925:4572",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-esther-2026-11-06/authors/matthew-henry/EST/6.json",
+      "source_blob": "772ad3b333283f2f54380bea28a98f7e57a8e69c",
+      "source_record_sha256": "0930b30fcd382d9b928212067190a11a0fa782c5093649b9a89b507592e403e2",
+      "projection_blob": "2ac4d58ace7a343c3980ae10804030e0f2562301",
+      "reference_blob": "ea2b6d7315dabe4274f1bae33c01e03edc50d0c9",
+      "indexed_from": 12,
+      "indexed_to": 14,
+      "reader_sha256": "666522fa48bb4804fad8ed0a04840853f4683067295ec92a2665d267b8df3b79",
+      "reader_length": 3609,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 31,
+        "end": 580,
+        "detected_from": 12,
+        "verse": 14,
+        "letters": 113,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.23008849557522126,
+        "drop": 0.7699115044247787,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "908f464f1d0a613e1e1cbd31244ac67907f983d76c4e61603d2af2bfc1ca020f"
+      },
+      "headings": [
+        "Haman Cast Down. ( b. c. 510.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 24,
+          "text": "Haman Cast Down. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EST.7.1-6:17:134395:7418",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-esther-2026-11-06/authors/matthew-henry/EST/7.json",
+      "source_blob": "3845aed56e5db7ec299decdd40b84ec5cac46fdb",
+      "source_record_sha256": "ce1f0996e3ac75939885539ace40121d5555d65aae1bf2d67d68ca5948b1f0a7",
+      "projection_blob": "2ac4d58ace7a343c3980ae10804030e0f2562301",
+      "reference_blob": "9eecc38ea0e15b4f9c3b1ccf2daa92cb83cc940c",
+      "indexed_from": 1,
+      "indexed_to": 6,
+      "reader_sha256": "ec23dc6d4e06685853e1c72d82f1438d7019674ccc955093379b60a97f51b108",
+      "reader_length": 5907,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 947,
+        "detected_from": 1,
+        "verse": 6,
+        "letters": 92,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17391304347826086,
+        "drop": 0.8260869565217391,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "4c20aabf326a1eca752247ec95c0fe8a5edba683e926ea33e1edfe83a235d165"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:EST.7.7-10:17:141813:10108",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-esther-2026-11-06/authors/matthew-henry/EST/7.json",
+      "source_blob": "3845aed56e5db7ec299decdd40b84ec5cac46fdb",
+      "source_record_sha256": "2c586dd936d90d849e6e3ceaa309a1254b5e00c16c1860c026b955847fab4469",
+      "projection_blob": "2ac4d58ace7a343c3980ae10804030e0f2562301",
+      "reference_blob": "9eecc38ea0e15b4f9c3b1ccf2daa92cb83cc940c",
+      "indexed_from": 7,
+      "indexed_to": 10,
+      "reader_sha256": "89f7d66e3043ea2bfe02c197e666643f38afa789fde50c109bba3c49d07a4803",
+      "reader_length": 8276,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 82,
+        "end": 949,
+        "detected_from": 7,
+        "verse": 10,
+        "letters": 85,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17647058823529416,
+        "drop": 0.8235294117647058,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "d0940596a08b3d26f84e3d06f976d97bd0c32c1c88b6dca1c43b64c9b7635808"
+      },
+      "headings": [
+        "The King Incensed Against Haman; Haman Hanged upon His Own Gallows. ( b. c. 510.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 75,
+          "text": "The King Incensed Against Haman; Haman Hanged upon His Own Gallows. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EST.8.1-2:17:152887:4585",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-esther-2026-11-06/authors/matthew-henry/EST/8.json",
+      "source_blob": "5c2a18d06f2607df9c1c5af1fcae2491a7d50453",
+      "source_record_sha256": "4792be7a33f73044efc4eee9add3663e87413b0f04fbfd6001fc14bd63e8fcb1",
+      "projection_blob": "2ac4d58ace7a343c3980ae10804030e0f2562301",
+      "reference_blob": "8e4fa664bc16a172fafa5f67920456bb6bac8ad0",
+      "indexed_from": 1,
+      "indexed_to": 2,
+      "reader_sha256": "809cf2bba9d761d1a354e1708224d35d13d2746300667b624477cc62c1d68cf6",
+      "reader_length": 3851,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 318,
+        "detected_from": 1,
+        "verse": 2,
+        "letters": 108,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14814814814814814,
+        "drop": 0.8518518518518519,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b96c3747bb9930470f090601ad122d72736b08b495be6f50fd8349905d0ec39b"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:EST.8.3-14:17:157472:13745",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-esther-2026-11-06/authors/matthew-henry/EST/8.json",
+      "source_blob": "5c2a18d06f2607df9c1c5af1fcae2491a7d50453",
+      "source_record_sha256": "5308b61b4c656a062575db8530bab52d14343a7315771634c491ec45200c7673",
+      "projection_blob": "2ac4d58ace7a343c3980ae10804030e0f2562301",
+      "reference_blob": "8e4fa664bc16a172fafa5f67920456bb6bac8ad0",
+      "indexed_from": 3,
+      "indexed_to": 14,
+      "reader_sha256": "d54b61c9729adbeecae5f2cf52ae6ad213b12309a73262c1278293238a85cd34",
+      "reader_length": 11656,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 51,
+        "end": 2717,
+        "detected_from": 3,
+        "verse": 14,
+        "letters": 127,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16535433070866146,
+        "drop": 0.8346456692913385,
+        "prefix": 0.9976525821596244,
+        "reconstruction_ok": true,
+        "slice_sha256": "ae463514c51f4fcca036ad8c5b5128a834e540db17e8a49a361ba938e6451d17"
+      },
+      "headings": [
+        "The Jews Encouraged to Self-Defence. ( b. c. 510.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 44,
+          "text": "The Jews Encouraged to Self-Defence. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EST.8.15-17:17:171217:5098",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-esther-2026-11-06/authors/matthew-henry/EST/8.json",
+      "source_blob": "5c2a18d06f2607df9c1c5af1fcae2491a7d50453",
+      "source_record_sha256": "67a0218ebafc1c9b822c6914d56463a1080788b791b5c4a24887473f99dcbf54",
+      "projection_blob": "2ac4d58ace7a343c3980ae10804030e0f2562301",
+      "reference_blob": "8e4fa664bc16a172fafa5f67920456bb6bac8ad0",
+      "indexed_from": 15,
+      "indexed_to": 17,
+      "reader_sha256": "3156cb22b11e4aba5465aa04c1c00f06185811b9efa1d9a0b294894700c28e41",
+      "reader_length": 3963,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 35,
+        "end": 555,
+        "detected_from": 15,
+        "verse": 17,
+        "letters": 189,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1693121693121693,
+        "drop": 0.8306878306878307,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "065e11348828fe2ac14a9ab2c253f6c875496a7d686d0c4d391d1390fee256f2"
+      },
+      "headings": [
+        "The Joy of the Jews. ( b. c. 510.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "The Joy of the Jews. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EST.9.1-19:17:177897:15930",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-esther-2026-11-06/authors/matthew-henry/EST/9.json",
+      "source_blob": "f70e0d30b8910b33398f68b0bd9892c469c48759",
+      "source_record_sha256": "fd6d2e3910ca2ac5c437171671e7f2b3473dd1c2a84d98935b7b89d7a18757d8",
+      "projection_blob": "2ac4d58ace7a343c3980ae10804030e0f2562301",
+      "reference_blob": "427ae51fec4961ecc03a3fb7075d36ce8b2c4b3a",
+      "indexed_from": 1,
+      "indexed_to": 19,
+      "reader_sha256": "0eab3593ea9059a52c67b4298a6f5b02fd169cfb4a145fbc41a8df0d1a00968f",
+      "reader_length": 12552,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 3079,
+        "detected_from": 1,
+        "verse": 19,
+        "letters": 158,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19620253164556967,
+        "drop": 0.8037974683544303,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "4af81e761b9776d8763caa5612a3e2181cd91acb483274b13bb1ca66c0cd8ec5"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:EST.9.20-32:17:193827:16242",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-esther-2026-11-06/authors/matthew-henry/EST/9.json",
+      "source_blob": "f70e0d30b8910b33398f68b0bd9892c469c48759",
+      "source_record_sha256": "a15814ccb9340d70739c09398bf6befe13b6097559b93c7065a79888298af314",
+      "projection_blob": "2ac4d58ace7a343c3980ae10804030e0f2562301",
+      "reference_blob": "427ae51fec4961ecc03a3fb7075d36ce8b2c4b3a",
+      "indexed_from": 20,
+      "indexed_to": 32,
+      "reader_sha256": "4c0786909e8bef24dfaa92bc076ad6be7b31478a662680449b2492f7c4e7fa23",
+      "reader_length": 12668,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 2393,
+        "detected_from": 20,
+        "verse": 32,
+        "letters": 72,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16666666666666663,
+        "drop": 0.8333333333333334,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "14a32b78b53216d5c33980be20f7b8be9d17dae0ba265f854ceb3175ac3814b3"
+      },
+      "headings": [
+        "The Feast of Purim. ( b. c. 509.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "The Feast of Purim. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EST.10.1-3:17:210747:6333",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-esther-2026-11-06/authors/matthew-henry/EST/10.json",
+      "source_blob": "6baf4c194aafeb4a5f55c3b1c8734dc2fcf7f58b",
+      "source_record_sha256": "83c1feac61729507ef559bb6eea39abf265c55fbe5591a329ab27108e19ff3fc",
+      "projection_blob": "2ac4d58ace7a343c3980ae10804030e0f2562301",
+      "reference_blob": "7d0d3b88c76737c288c478e93d16bb39358b5041",
+      "indexed_from": 1,
+      "indexed_to": 3,
+      "reader_sha256": "2d29a6e9e08660ba5e2c05afcd90176e0300f77d9763c07ed9eca7f18a09bff8",
+      "reader_length": 5049,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 500,
+        "detected_from": 1,
+        "verse": 3,
+        "letters": 154,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22077922077922074,
+        "drop": 0.7792207792207793,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "d03e4294ea64f4f49c9a2514dafd7516dcaf60a3a742c67a720cac6e6eaaaeb9"
+      },
+      "headings": [],
+      "heading_spans": []
+    }
+  ]
+}
