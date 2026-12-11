@@ -1,20 +1,20 @@
-name: Henry Scripture compaction production staging
+name: Matthew Henry Scripture Compaction 50-Record Sample Audit
 on:
   workflow_dispatch:
 permissions:
-  contents: write
+  contents: read
 concurrency:
-  group: henry-compaction-production
+  group: henry-compaction-audit
   cancel-in-progress: false
 jobs:
   pilot:
-    if: github.ref == 'refs/heads/commentary-scripture-compaction-production-v1'
+    if: github.ref == 'refs/heads/commentary-scripture-compaction-audit-v1'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
-          persist-credentials: true
+          persist-credentials: false
       - name: Verify package and tests
         run: |
           set -euo pipefail
@@ -52,20 +52,8 @@ jobs:
           persist-credentials: false
           fetch-depth: 1
           sparse-checkout: data/kjv1769
-      - name: Generate staged metadata
+      - name: Verify all checksums and emit 50 source boundary samples
         run: |
           set -euo pipefail
-          node --check commentary-navigation/scripture-compaction-v2-0/run-production.mjs
-          node commentary-navigation/scripture-compaction-v2-0/run-production.mjs _pilot_inputs/historical _pilot_inputs/kjv commentary-navigation/henry-compaction-v1
-      - name: Persist completed book checkpoints to isolated branch
-        if: always() && github.ref == 'refs/heads/commentary-scripture-compaction-production-v1'
-        run: |
-          set -euo pipefail
-          DIR=commentary-navigation/henry-compaction-v1
-          if [ ! -d "$DIR" ]; then exit 0; fi
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- "$DIR/*.json"
-          if git diff --cached --quiet; then exit 0; fi
-          git commit -m "Persist staged Henry compaction book checkpoints"
-          git push origin HEAD:refs/heads/commentary-scripture-compaction-production-v1
+          node --check commentary-navigation/scripture-compaction-v2-0/run-audit.mjs
+          node commentary-navigation/scripture-compaction-v2-0/run-audit.mjs _pilot_inputs/historical _pilot_inputs/kjv commentary-navigation/henry-compaction-v1
