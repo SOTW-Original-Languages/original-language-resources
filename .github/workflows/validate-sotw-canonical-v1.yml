@@ -1,71 +1,33 @@
-name: Henry 35-35 production staging
+name: Henry internal outline pilot
 on:
   workflow_dispatch:
 permissions:
-  contents: write
-concurrency:
-  group: henry-compaction-production
-  cancel-in-progress: false
+  contents: read
 jobs:
   pilot:
-    if: github.ref == 'refs/heads/commentary-scripture-compaction-production-v2'
+    if: github.ref == 'refs/heads/henry-outline-pilot-v1'
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
-          persist-credentials: true
-      - name: Verify package and tests
-        run: |
-          set -euo pipefail
-          cd commentary-navigation/scripture-compaction-v2-0/
-          sha256sum -c SHA256SUMS.txt
-          node --check sentence-boundary.mjs
-          node --check run-pilot.mjs
-          node test-pilot.mjs
-          node --check word-boundary.mjs
-          node --check run-word-pilot.mjs
-          node test-word-pilot.mjs
-          node --check run-bounded-pilot.mjs
-      - name: Checkout pinned historical Henry and verse routes
-        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           repository: SOTW-Historical-Commentaries/historical-commentary-resources
           ref: 6cf36613ec7929e477bc3aa7e25c61332bdf9470
           path: _pilot_inputs/historical
           persist-credentials: false
-          fetch-depth: 1
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /mobile-bible-beta/index.html
-            /mobile-bible-sotw/index.html
             /api/v3/navigation-coverage/v1/manifest.json
-            /api/v3/navigation-coverage/v1/intro-projection/v1/**
             /api/v3/snapshots/*/authors/matthew-henry/**
-            /api/v3/snapshots/*/index/**
-      - name: Checkout pinned KJV reference
-        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Run review-only outline detection
+        run: |
+          node --check commentary-navigation/henry-outline-pilot/run.mjs
+          node commentary-navigation/henry-outline-pilot/run.mjs
+      - uses: actions/upload-artifact@v4
         with:
-          repository: SOTW-KJV-1769/kjv-1769-resources
-          ref: bba00aeebafa96b9c02d2c8ddeb92c231ddec8e4
-          path: _pilot_inputs/kjv
-          persist-credentials: false
-          fetch-depth: 1
-          sparse-checkout: data/kjv1769
-      - name: Generate staged metadata
-        run: |
-          set -euo pipefail
-          node --check commentary-navigation/scripture-compaction-v2-0/run-production-35.mjs
-          node commentary-navigation/scripture-compaction-v2-0/run-production-35.mjs _pilot_inputs/historical _pilot_inputs/kjv commentary-navigation/henry-compaction-v2
-      - name: Persist completed book checkpoints to isolated branch
-        if: always() && github.ref == 'refs/heads/commentary-scripture-compaction-production-v2'
-        run: |
-          set -euo pipefail
-          DIR=commentary-navigation/henry-compaction-v2
-          if [ ! -d "$DIR" ]; then exit 0; fi
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- "$DIR/*.json"
-          if git diff --cached --quiet; then exit 0; fi
-          git commit -m "Persist staged Henry compaction book checkpoints"
-          git push origin HEAD:refs/heads/commentary-scripture-compaction-production-v2
+          name: henry-outline-pilot-results
+          path: outline-pilot-output/results.json
+          if-no-files-found: error
