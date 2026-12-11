@@ -68,7 +68,7 @@ for(const book of nav.books){
  if(seen.has(e.entry_id))throw Error('duplicate '+e.entry_id);seen.add(e.entry_id);
  const record={id:e.entry_id,chapter,source_path:sp,source_blob:f.blob,source_record_sha256:e.source_record_sha256,projection_blob:pf.blob,reference_blob:bf.blob,indexed_from:e.start_verse,indexed_to:e.end_verse};
  if(e.reader_visible===false||!['verse_commentary','passage_commentary'].includes(e.commentary_kind)){rows.push({...record,status:'NOT_ELIGIBLE',range:null});continue;}
- const n=warnings.length,s=reader.historicalProjectedVerse(d,e,projection).trim();
+ const n=warnings.length;let s;try{s=reader.historicalProjectedVerse(d,e,projection).trim();}catch(err){if(err.message!=='DOM fallback not supported in pilot')throw err;rows.push({...record,status:'DOM_FALLBACK_REQUIRED',range:null});console.error('EXPANDED DOM fallback '+e.entry_id);continue;}
  const input={readerText:s,osis:e.reader_content_osis??e.content_osis??'',from:1,indexed_from:e.start_verse,indexed_to:e.end_verse,verses:bible.verses.map(v=>v.spans.map(x=>x.text).join('')),protectedScope:false,projectionOverride:!!projection.reader_overrides?.[e.entry_id]};
  const result=n!==warnings.length||!s||!Number.isInteger(e.start_verse)||!Number.isInteger(e.end_verse)||e.start_verse<1||e.end_verse>bible.verses.length||e.end_verse<e.start_verse?{status:'UNAVAILABLE_OR_INVALID',diagnostic:false}:recover(input);
  const headings=[...input.osis.matchAll(/<title\b[^>]*>([\s\S]*?)<\/title>/gi)].map(m=>m[1].replace(/<[^>]*>/g,' ').replace(/\s+/g,' ').trim());
