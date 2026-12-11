@@ -1,17 +1,20 @@
-name: Henry Scripture compaction v2.7 bounded cohort pilot (isolated)
+name: Henry Scripture compaction production staging
 on:
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
+concurrency:
+  group: henry-compaction-production
+  cancel-in-progress: false
 jobs:
   pilot:
-    if: github.ref == 'refs/heads/commentary-scripture-compaction-v2-7-pilot-2026-12-10'
+    if: github.ref == 'refs/heads/commentary-scripture-compaction-production-v1'
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
-          persist-credentials: false
+          persist-credentials: true
       - name: Verify package and tests
         run: |
           set -euo pipefail
@@ -49,13 +52,20 @@ jobs:
           persist-credentials: false
           fetch-depth: 1
           sparse-checkout: data/kjv1769
-      - name: Fresh 373-record diagnostics
+      - name: Generate staged metadata
         run: |
           set -euo pipefail
-          SCRIPT=commentary-navigation/scripture-compaction-v2-0/run-bounded-pilot.mjs
-          OUT="$RUNNER_TEMP/henry-bounded-v2-7.json"
-          node "$SCRIPT" _pilot_inputs/historical _pilot_inputs/kjv "$OUT" > /dev/null
-          sha256sum "$OUT"
-          echo BEGIN_PILOT_METADATA
-          cat "$OUT"
-          echo END_PILOT_METADATA
+          node --check commentary-navigation/scripture-compaction-v2-0/run-production.mjs
+          node commentary-navigation/scripture-compaction-v2-0/run-production.mjs _pilot_inputs/historical _pilot_inputs/kjv commentary-navigation/henry-compaction-v1
+      - name: Persist completed book checkpoints to isolated branch
+        if: always() && github.ref == 'refs/heads/commentary-scripture-compaction-production-v1'
+        run: |
+          set -euo pipefail
+          DIR=commentary-navigation/henry-compaction-v1
+          if [ ! -d "$DIR" ]; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- "$DIR/*.json"
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Persist staged Henry compaction book checkpoints"
+          git push origin HEAD:refs/heads/commentary-scripture-compaction-production-v1
