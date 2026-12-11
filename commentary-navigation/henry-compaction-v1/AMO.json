@@ -1,0 +1,800 @@
+{
+  "schema_version": "1.0.0",
+  "book": "AMO",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "reference_commit": "bba00aeebafa96b9c02d2c8ddeb92c231ddec8e4",
+  "algorithm": "v2.7",
+  "offsets": "UTF-16, end exclusive, trimmed projected reader text",
+  "rows": [
+    {
+      "id": "sword:mhc:AMO.1.1-2:30:230:11816",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-amos-2026-11-11/authors/matthew-henry/AMO/1.json",
+      "source_blob": "589e93580f6b164a2a820b9cc750929984f5de90",
+      "source_record_sha256": "4990e578a27122078ed7b229e4ec8be54e94b2d969f3868f393fabb33da732bd",
+      "projection_blob": "a3b16ade1af688d50da886504200f1d5c1bd6cc6",
+      "reference_blob": "0f7bc51fa6bd498454cecfe88dd1c5162661ebbe",
+      "indexed_from": 1,
+      "indexed_to": 2,
+      "reader_sha256": "b3c8edefba80ad1d5f5310f4a67533d190fe18972aca987616c7f49ad11efab7",
+      "reader_length": 5927,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 385,
+        "detected_from": 1,
+        "verse": 2,
+        "letters": 130,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2153846153846154,
+        "drop": 0.7846153846153846,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "4412e4b2d78845822625a7ff6f9a8976d812a600659a3a882fbb76e8b66b9321"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:AMO.1.3-15:30:12046:21760",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-amos-2026-11-11/authors/matthew-henry/AMO/1.json",
+      "source_blob": "589e93580f6b164a2a820b9cc750929984f5de90",
+      "source_record_sha256": "856b94cf8bf7f666e59d73bd61187126d86b4249cabbde200c6e5b6a9f8d029c",
+      "projection_blob": "a3b16ade1af688d50da886504200f1d5c1bd6cc6",
+      "reference_blob": "0f7bc51fa6bd498454cecfe88dd1c5162661ebbe",
+      "indexed_from": 3,
+      "indexed_to": 15,
+      "reader_sha256": "789ab84d1efa03faed2df72e7f775edaddeb68f3934034b16f6d6fcaa72593b1",
+      "reader_length": 16881,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 2182,
+        "detected_from": 3,
+        "verse": 15,
+        "letters": 67,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.29850746268656714,
+        "drop": 0.7014925373134329,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "72c0b8d51336bf3476181159ecded4acf4a97ef6a078d788b7ad4a414dacf842"
+      },
+      "headings": [
+        "Threatenings of Judgment. ( b. c. 790.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "Threatenings of Judgment. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:AMO.2.1-8:30:34970:13974",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-amos-2026-11-11/authors/matthew-henry/AMO/2.json",
+      "source_blob": "a3c92dc10282216b7ef205dfd9fbdfeff9a5afac",
+      "source_record_sha256": "aa17e847eada06fedf8921432790c7edf9196165e184f17d5d4fd3a8bcaccc02",
+      "projection_blob": "a3b16ade1af688d50da886504200f1d5c1bd6cc6",
+      "reference_blob": "91b8ce3c76a6dec9b4f7fcf83eaf5cc6ae39538d",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "91ba7d5996a266b760e7536acdad9bb2ba28363969a5c3b6f1445a1d2b07b9a6",
+      "reader_length": 11344,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 73,
+        "end": 1416,
+        "detected_from": 1,
+        "verse": 8,
+        "letters": 112,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2053571428571429,
+        "drop": 0.7946428571428571,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "bf11bbc055639cf1298c19d3a3070995666de5506a8ae531d05d51186eef67df"
+      },
+      "headings": [
+        "The Judgment of Moab and of Judah; The Judgment of Israel. ( b. c. 790.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 66,
+          "text": "The Judgment of Moab and of Judah; The Judgment of Israel. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:AMO.2.9-16:30:48944:17350",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-amos-2026-11-11/authors/matthew-henry/AMO/2.json",
+      "source_blob": "a3c92dc10282216b7ef205dfd9fbdfeff9a5afac",
+      "source_record_sha256": "5e484494cc8bf51067721a6323ebfd5cebb24f8d4718f9283b2cd34b946ecd39",
+      "projection_blob": "a3b16ade1af688d50da886504200f1d5c1bd6cc6",
+      "reference_blob": "91b8ce3c76a6dec9b4f7fcf83eaf5cc6ae39538d",
+      "indexed_from": 9,
+      "indexed_to": 16,
+      "reader_sha256": "6ee67844e8ea219deb816e0d34e301c8fac4e8caa399bfd70f318e64b0ab0280",
+      "reader_length": 14022,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 46,
+        "end": 1086,
+        "detected_from": 9,
+        "verse": 16,
+        "letters": 74,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14864864864864868,
+        "drop": 0.8513513513513513,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "13c5f0afc265c8dc2a2880b06b6d6037583fef55039d747a9cb1bf68604ab08b"
+      },
+      "headings": [
+        "God's Remonstrance with Israel. ( b. c. 790.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 39,
+          "text": "God's Remonstrance with Israel. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:AMO.3.1-8:30:67115:15452",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-amos-2026-11-11/authors/matthew-henry/AMO/3.json",
+      "source_blob": "57683c2af9e7455757b62a305d034b3c582992ee",
+      "source_record_sha256": "6541cedd86a10b9ffadfc4e9a454b110eb31d6fb2a6046a71e4ec74e0d01b470",
+      "projection_blob": "a3b16ade1af688d50da886504200f1d5c1bd6cc6",
+      "reference_blob": "8463a3912896047fa102a228409b8afbe58a9f2c",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "782ec11444c19b9a1c1fa9fe2203bee7635bd44e5eb9961d1cea3ebce10b0837",
+      "reader_length": 12193,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 46,
+        "end": 943,
+        "detected_from": 1,
+        "verse": 8,
+        "letters": 68,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20588235294117652,
+        "drop": 0.7941176470588235,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "0f3ef1544e64ad34c3584e42f1a84c1988ed0fd64f0276043f4ba52a9d8b3a86"
+      },
+      "headings": [
+        "God's Remonstrance with Israel. ( b. c. 790.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 39,
+          "text": "God's Remonstrance with Israel. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:AMO.3.9-15:30:82567:13904",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-amos-2026-11-11/authors/matthew-henry/AMO/3.json",
+      "source_blob": "57683c2af9e7455757b62a305d034b3c582992ee",
+      "source_record_sha256": "398125b779b3330f2ab37f1201a6433fe9bb950b0d2ac65747eb7594fa2ed200",
+      "projection_blob": "a3b16ade1af688d50da886504200f1d5c1bd6cc6",
+      "reference_blob": "8463a3912896047fa102a228409b8afbe58a9f2c",
+      "indexed_from": 9,
+      "indexed_to": 15,
+      "reader_sha256": "8cb52eb68956efa878a4ddc666e1e07196fa534a84dc9c1c90e7712e3e26d206",
+      "reader_length": 11077,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 46,
+        "end": 1204,
+        "detected_from": 9,
+        "verse": 15,
+        "letters": 118,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1694915254237288,
+        "drop": 0.8305084745762712,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "74ea9d0bcc06fb1b67899c60f6f4d76bbdb4393ab155fb78fe2c9361bd198aba"
+      },
+      "headings": [
+        "Israel Convicted and Condemned. ( b. c. 790.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 39,
+          "text": "Israel Convicted and Condemned. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:AMO.4.1-5:30:97431:11150",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-amos-2026-11-11/authors/matthew-henry/AMO/4.json",
+      "source_blob": "241e6f8604627a6eb617a0eaafbe538d5c4890da",
+      "source_record_sha256": "795d2ad47802f3b4c244976f1345557058cdb1dbe66fd67bfe3a415382461b3d",
+      "projection_blob": "a3b16ade1af688d50da886504200f1d5c1bd6cc6",
+      "reference_blob": "d39c91181229136fe3ecaec0bfaaec93baae8e3e",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "877afa412d9b0a431036becb5c0758b6256dc3b6e215d9e75df658f9e78e5a8a",
+      "reader_length": 8733,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 79,
+        "end": 852,
+        "detected_from": 1,
+        "verse": 5,
+        "letters": 129,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1705426356589147,
+        "drop": 0.8294573643410853,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7626cdf5ca067b2e322cb729fd8edeef9f731f5e53268a0398aa9bd825387745"
+      },
+      "headings": [
+        "Threatenings against Oppressors; Punishment of Proud Oppressors. ( b. c. 790.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 72,
+          "text": "Threatenings against Oppressors; Punishment of Proud Oppressors. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:AMO.4.6-13:30:108581:21833",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-amos-2026-11-11/authors/matthew-henry/AMO/4.json",
+      "source_blob": "241e6f8604627a6eb617a0eaafbe538d5c4890da",
+      "source_record_sha256": "325bd0e52c371e1dbaa8c7698d2e112d219e4ebf8744a150da074d46335a817f",
+      "projection_blob": "a3b16ade1af688d50da886504200f1d5c1bd6cc6",
+      "reference_blob": "d39c91181229136fe3ecaec0bfaaec93baae8e3e",
+      "indexed_from": 6,
+      "indexed_to": 13,
+      "reader_sha256": "30078ca1f4d2ade2e560d4f78e895f2c470c0f2f0dc504af610c12944141cd8c",
+      "reader_length": 17218,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 105,
+        "end": 1677,
+        "detected_from": 6,
+        "verse": 13,
+        "letters": 178,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.202247191011236,
+        "drop": 0.797752808988764,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "56990c9fb329c79673c2df67c40fd7cefba9f6b28cf91c76dd6c5fc21b0ac445"
+      },
+      "headings": [
+        "Incorrigibleness of Israel; Judgments Called to Remembrance; Greater Judgments Threatened. ( b. c. 790.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 98,
+          "text": "Incorrigibleness of Israel; Judgments Called to Remembrance; Greater Judgments Threatened. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:AMO.5.1-3:30:132581:4260",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-amos-2026-11-11/authors/matthew-henry/AMO/5.json",
+      "source_blob": "19f5bf9b38b06d5876a09bc35d1e3f80cdfaa423",
+      "source_record_sha256": "b2872b8db96dcf4d50f9903fc5abdd107addf89fda3026ea9d3db53e045607fa",
+      "projection_blob": "a3b16ade1af688d50da886504200f1d5c1bd6cc6",
+      "reference_blob": "ee0d360b69789f592f7bffe37a920cdbf2fc6ec2",
+      "indexed_from": 1,
+      "indexed_to": 3,
+      "reader_sha256": "09d842592719e251d650531bbb80a55deea655a9fd70bb9d4fcdff5639d5d89b",
+      "reader_length": 3245,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 330,
+        "detected_from": 1,
+        "verse": 3,
+        "letters": 62,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.22580645161290325,
+        "drop": 0.7741935483870968,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7d84d24caa1f0a22ff0651bc87e60d901bf573c1b1171e435dcbe61c4b6f1e89"
+      },
+      "headings": [
+        "Invitations and Warnings. ( b. c. 790.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "Invitations and Warnings. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:AMO.5.4-15:30:136841:27086",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-amos-2026-11-11/authors/matthew-henry/AMO/5.json",
+      "source_blob": "19f5bf9b38b06d5876a09bc35d1e3f80cdfaa423",
+      "source_record_sha256": "d7b11297500d4c6e9fb485aa3c7cd7ab786994fad915192bfcf59d87eae63d30",
+      "projection_blob": "a3b16ade1af688d50da886504200f1d5c1bd6cc6",
+      "reference_blob": "ee0d360b69789f592f7bffe37a920cdbf2fc6ec2",
+      "indexed_from": 4,
+      "indexed_to": 15,
+      "reader_sha256": "bda338637007c18d45224e505fc1ecac784d38ef4ef6785db307287c39f2af49",
+      "reader_length": 21757,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 130,
+        "end": 1788,
+        "detected_from": 4,
+        "verse": 15,
+        "letters": 118,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2457627118644068,
+        "drop": 0.7542372881355932,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "166838bfade81c38be3cf6bcfb38341f3005462e8080dd58df926392e51770cf"
+      },
+      "headings": [
+        "God's Message to Israel; The Aggravated Sins of Israel; Warnings and Exhortations; Exhortations and Encouragements. ( b. c. 790.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 123,
+          "text": "God's Message to Israel; The Aggravated Sins of Israel; Warnings and Exhortations; Exhortations and Encouragements. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:AMO.5.16-20:30:163927:7982",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-amos-2026-11-11/authors/matthew-henry/AMO/5.json",
+      "source_blob": "19f5bf9b38b06d5876a09bc35d1e3f80cdfaa423",
+      "source_record_sha256": "7714252a116c1e50f154c42ed940d5c05517cd4ef2e9413d902555c2cd1e5c60",
+      "projection_blob": "a3b16ade1af688d50da886504200f1d5c1bd6cc6",
+      "reference_blob": "ee0d360b69789f592f7bffe37a920cdbf2fc6ec2",
+      "indexed_from": 16,
+      "indexed_to": 20,
+      "reader_sha256": "45f6e1b2f06def96afeaf33e3b168bd35978cda8b21d4b45252d9908e473e3fe",
+      "reader_length": 6395,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 41,
+        "end": 741,
+        "detected_from": 16,
+        "verse": 20,
+        "letters": 75,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17333333333333334,
+        "drop": 0.8266666666666667,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7a4ad49d35ebd2ea86a27a79d7a308818cc909f5c2bdb49a183e9dcef48986f4"
+      },
+      "headings": [
+        "Threatenings and Reproofs. ( b. c. 790.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "Threatenings and Reproofs. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:AMO.5.21-27:30:171909:11159",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-amos-2026-11-11/authors/matthew-henry/AMO/5.json",
+      "source_blob": "19f5bf9b38b06d5876a09bc35d1e3f80cdfaa423",
+      "source_record_sha256": "c77b868ef10a12718f76ddb74e09ed7b5c014cfce03a12d1737b8678958f2ea2",
+      "projection_blob": "a3b16ade1af688d50da886504200f1d5c1bd6cc6",
+      "reference_blob": "ee0d360b69789f592f7bffe37a920cdbf2fc6ec2",
+      "indexed_from": 21,
+      "indexed_to": 27,
+      "reader_sha256": "31f2b491b0ac12c5820f05f4f9cb8ec380c63fb3b95d885bb9160f11444d6ca1",
+      "reader_length": 8604,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 75,
+        "end": 826,
+        "detected_from": 21,
+        "verse": 27,
+        "letters": 89,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.202247191011236,
+        "drop": 0.797752808988764,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e0cec5df613bf1e428d83dd30b2deb632dfffc40ad99387bbd37870ca86801ac"
+      },
+      "headings": [
+        "Hypocritical Services Rejected; Threatenings against Israel. ( b. c. 790.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 68,
+          "text": "Hypocritical Services Rejected; Threatenings against Israel. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:AMO.6.1-7:30:184250:16239",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-amos-2026-11-11/authors/matthew-henry/AMO/6.json",
+      "source_blob": "5cdc842ee08da700a1bb0eeb4b137b8c2b42e1f9",
+      "source_record_sha256": "1571172fabcc4d36ce4a30cb0c4eb55d775ac3ac384b43bf31490019a601d5d3",
+      "projection_blob": "a3b16ade1af688d50da886504200f1d5c1bd6cc6",
+      "reference_blob": "03f4dfecc3d2943ba358e849afccc1dac4415b3a",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "5e0cf7ff879d0f48a3734d925f34255e3d89b4af958d40a1d6d1cc809906f4bf",
+      "reader_length": 13367,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 44,
+        "end": 625,
+        "detected_from": 1,
+        "verse": 4,
+        "letters": 120,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.25,
+        "drop": 0.75,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "d29ef6ac7f682177b0b826d2ecf5801921f6f5d5d159579a7cb136f1b7277800"
+      },
+      "headings": [
+        "The Danger of False Security. ( b. c. 790.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 37,
+          "text": "The Danger of False Security. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:AMO.6.8-14:30:200489:12180",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-amos-2026-11-11/authors/matthew-henry/AMO/6.json",
+      "source_blob": "5cdc842ee08da700a1bb0eeb4b137b8c2b42e1f9",
+      "source_record_sha256": "e56f47278ff319b831e7a3d0ec7fcc340457bda0ea8b3692958feb2d0f22dee2",
+      "projection_blob": "a3b16ade1af688d50da886504200f1d5c1bd6cc6",
+      "reference_blob": "03f4dfecc3d2943ba358e849afccc1dac4415b3a",
+      "indexed_from": 8,
+      "indexed_to": 14,
+      "reader_sha256": "08209b4d970903b0fd4a6056cb51946c84afb3cd5e5d30e8bb072f321a7a99dd",
+      "reader_length": 9969,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 1192,
+        "detected_from": 8,
+        "verse": 14,
+        "letters": 151,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21192052980132448,
+        "drop": 0.7880794701986755,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "46dc21c07faa0626b5f2d11bd2022fcb5fe39494e871f7db159e6260b23719f5"
+      },
+      "headings": [
+        "Threatenings of Judgment. ( b. c. 790.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "Threatenings of Judgment. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:AMO.7.1-9:30:213934:19477",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-amos-2026-11-11/authors/matthew-henry/AMO/7.json",
+      "source_blob": "3beb1f9486122154a00ebc4cabe1c269ac7f17dd",
+      "source_record_sha256": "d0e9f11b5d2832690aaa33f9f2e06ac3566503c6a4e1d12335d5876dbbe06163",
+      "projection_blob": "a3b16ade1af688d50da886504200f1d5c1bd6cc6",
+      "reference_blob": "559a7fa6ad812a783cf04908ac16a7e3610572d4",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "2acb1a9043c16406c1515995f0cdc9546039a1c14d1722d39ccb01d4c2800263",
+      "reader_length": 15143,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 64,
+        "end": 1304,
+        "detected_from": 1,
+        "verse": 9,
+        "letters": 128,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1640625,
+        "drop": 0.8359375,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "75977ed04038e6b8ad9396c5f8d1213826647ea8ccd20fa09b26f9983834864c"
+      },
+      "headings": [
+        "Intercession for Israel; Ruin of Israel Foretold. ( b. c. 785.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 57,
+          "text": "Intercession for Israel; Ruin of Israel Foretold. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:AMO.7.10-17:30:233411:19625",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-amos-2026-11-11/authors/matthew-henry/AMO/7.json",
+      "source_blob": "3beb1f9486122154a00ebc4cabe1c269ac7f17dd",
+      "source_record_sha256": "40b2738ebaaf5f273f6179b4507fb5256383ebcab5c1ec3e2b56c088ea241be2",
+      "projection_blob": "a3b16ade1af688d50da886504200f1d5c1bd6cc6",
+      "reference_blob": "559a7fa6ad812a783cf04908ac16a7e3610572d4",
+      "indexed_from": 10,
+      "indexed_to": 17,
+      "reader_sha256": "f87efc2e667613977ef4d9a5dc390773f5f9366147ccb4ea7cb4381a5d01fef1",
+      "reader_length": 16412,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 61,
+        "end": 713,
+        "detected_from": 10,
+        "verse": 14,
+        "letters": 76,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.1578947368421053,
+        "drop": 0.8421052631578947,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "6aaf72fa57e31a636e0690ac64381ec4b34637fe99cf4c3f054513e1932d7194"
+      },
+      "headings": [
+        "Amaziah's Charge against Amos; Amaziah's Doom. ( b. c. 785.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 54,
+          "text": "Amaziah's Charge against Amos; Amaziah's Doom. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:AMO.8.1-3:30:254076:6678",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-amos-2026-11-11/authors/matthew-henry/AMO/8.json",
+      "source_blob": "663fce51e87f14d9c11cca5ee47c7f1f2f1826c2",
+      "source_record_sha256": "082ac7e3f503ebfb88406b3561fcf9393060b3a28a425dec0f10c8bff8e9d0f4",
+      "projection_blob": "a3b16ade1af688d50da886504200f1d5c1bd6cc6",
+      "reference_blob": "e8b8e9d5c965412a605472b09b67df2ac1a33ee5",
+      "indexed_from": 1,
+      "indexed_to": 3,
+      "reader_sha256": "0b4ee6392781f3146d7b35bc159e91763eb67abc6936ae1bcc7a1f3d5172794c",
+      "reader_length": 5215,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 42,
+        "end": 476,
+        "detected_from": 1,
+        "verse": 3,
+        "letters": 132,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15909090909090906,
+        "drop": 0.8409090909090909,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "461d9b433cf753ce2b794e52a79b37b255815c9b1351433b9a15c567fc72a9d1"
+      },
+      "headings": [
+        "The Vision of Summer Fruit. ( b. c. 785.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "The Vision of Summer Fruit. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:AMO.8.4-10:30:260754:15705",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-amos-2026-11-11/authors/matthew-henry/AMO/8.json",
+      "source_blob": "663fce51e87f14d9c11cca5ee47c7f1f2f1826c2",
+      "source_record_sha256": "a8d24dd09fef3b7c62dc50359e0e3b24bc9bcf81f4434a34c097e3dbb48e8f89",
+      "projection_blob": "a3b16ade1af688d50da886504200f1d5c1bd6cc6",
+      "reference_blob": "e8b8e9d5c965412a605472b09b67df2ac1a33ee5",
+      "indexed_from": 4,
+      "indexed_to": 10,
+      "reader_sha256": "f62796ec00ab92fd136621f5e6b1e0898bcf30d6ef4c5a66a82855c8b5e568e8",
+      "reader_length": 12602,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 46,
+        "end": 1126,
+        "detected_from": 4,
+        "verse": 10,
+        "letters": 190,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1578947368421053,
+        "drop": 0.8421052631578947,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "6b3b4e41a7c4b38fcadb2ff09147520d1bd41a098890a0b11e652f532925e3c3"
+      },
+      "headings": [
+        "The Sin and Doom of Oppressors. ( b. c. 785.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 39,
+          "text": "The Sin and Doom of Oppressors. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:AMO.8.11-14:30:276459:9724",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-amos-2026-11-11/authors/matthew-henry/AMO/8.json",
+      "source_blob": "663fce51e87f14d9c11cca5ee47c7f1f2f1826c2",
+      "source_record_sha256": "a7eb70e1c9b9628e7b4334734e1bb3c847b02d8526b3cb6d6bb244d3e6e588d0",
+      "projection_blob": "a3b16ade1af688d50da886504200f1d5c1bd6cc6",
+      "reference_blob": "e8b8e9d5c965412a605472b09b67df2ac1a33ee5",
+      "indexed_from": 11,
+      "indexed_to": 14,
+      "reader_sha256": "8ada9f77e9c7dbacbbc85453be850397ff22eed6f313f7327094957d286d2272",
+      "reader_length": 7843,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 65,
+        "end": 625,
+        "detected_from": 11,
+        "verse": 14,
+        "letters": 117,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1709401709401709,
+        "drop": 0.8290598290598291,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "d716ca43f8cb2f48cbaa67ebb36bc3c7f23e08b00cd8122750485436181b9118"
+      },
+      "headings": [
+        "Spiritual Famine Threatened; Judgments Threatened. ( b. c. 785.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 58,
+          "text": "Spiritual Famine Threatened; Judgments Threatened. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:AMO.9.1-10:30:287388:22388",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-amos-2026-11-11/authors/matthew-henry/AMO/9.json",
+      "source_blob": "5d72c2cecdfe539699432f4beff10219a33f64a6",
+      "source_record_sha256": "0a3e4270fd6a666dbeecb4aa60e5702e37ccb8a57c127f7a627436f27263a10b",
+      "projection_blob": "a3b16ade1af688d50da886504200f1d5c1bd6cc6",
+      "reference_blob": "2dc93d72f3a0fad64df80406d452770323e83e48",
+      "indexed_from": 1,
+      "indexed_to": 10,
+      "reader_sha256": "d2c45c049b662e39e871213374df1c6585e66c63da12dd50b1562a24fff74928",
+      "reader_length": 18060,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 50,
+        "end": 1960,
+        "detected_from": 1,
+        "verse": 10,
+        "letters": 84,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.11904761904761907,
+        "drop": 0.8809523809523809,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "90bf1fdf85d5c092b4dcb8ed8d123aaa6c710b3105e2e67505e220dcd040b965"
+      },
+      "headings": [
+        "The Certainty of the Sinner's Doom. ( b. c. 784.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 43,
+          "text": "The Certainty of the Sinner's Doom. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:AMO.9.11-15:30:309776:12286",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-amos-2026-11-11/authors/matthew-henry/AMO/9.json",
+      "source_blob": "5d72c2cecdfe539699432f4beff10219a33f64a6",
+      "source_record_sha256": "6333e72920728155212875aa3c93ad154231eb81aa295ed6c8d8d67e202f6c1b",
+      "projection_blob": "a3b16ade1af688d50da886504200f1d5c1bd6cc6",
+      "reference_blob": "2dc93d72f3a0fad64df80406d452770323e83e48",
+      "indexed_from": 11,
+      "indexed_to": 15,
+      "reader_sha256": "e24076fb6c75df454daae43dbf8538d92d06e6c7c2eece12f963e1c85cac8229",
+      "reader_length": 9602,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 33,
+        "end": 932,
+        "detected_from": 11,
+        "verse": 15,
+        "letters": 109,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19266055045871555,
+        "drop": 0.8073394495412844,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "5df5a5bdf7e908f29a59d8bb7b2ddd350d48fdeec3acd381424fee2b88c6264e"
+      },
+      "headings": [
+        "Promises of Mercy. ( b. c. 784.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 26,
+          "text": "Promises of Mercy. ( b. c."
+        }
+      ]
+    }
+  ]
+}

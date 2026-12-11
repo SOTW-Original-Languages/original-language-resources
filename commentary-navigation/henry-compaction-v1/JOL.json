@@ -1,0 +1,382 @@
+{
+  "schema_version": "1.0.0",
+  "book": "JOL",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "reference_commit": "bba00aeebafa96b9c02d2c8ddeb92c231ddec8e4",
+  "algorithm": "v2.7",
+  "offsets": "UTF-16, end exclusive, trimmed projected reader text",
+  "rows": [
+    {
+      "id": "sword:mhc:JOL.1.1-7:29:230:14011",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-joel-2026-11-11/authors/matthew-henry/JOL/1.json",
+      "source_blob": "3c641eae2ac67a71ed17c5d3f262cbde923a3ad4",
+      "source_record_sha256": "e2203e9c662a49b926cf9bd9d6a79a28a1d2adb883546c447b05670ddb71107e",
+      "projection_blob": "34f7be6580e96aefe38ecef3ee3d3ea42978fed5",
+      "reference_blob": "81e90ed28cc3488207bec84ea4c81a237a8116c1",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "f00b1bd2aa622a61c95bdb3ff335eab5129aab56132e54663c762524e1999db4",
+      "reader_length": 8870,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 486,
+        "detected_from": 1,
+        "verse": 4,
+        "letters": 139,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.12230215827338131,
+        "drop": 0.8776978417266187,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b3672b8bd3063131af4bef6c8ad92f1032ecb1b3c13c801637c02951b2df2db9"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JOL.1.8-13:29:14241:10585",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-joel-2026-11-11/authors/matthew-henry/JOL/1.json",
+      "source_blob": "3c641eae2ac67a71ed17c5d3f262cbde923a3ad4",
+      "source_record_sha256": "5201ebfc30da5964e15871df3653de4516b90ab5349a1c8f536ac3e0c9d78daf",
+      "projection_blob": "34f7be6580e96aefe38ecef3ee3d3ea42978fed5",
+      "reference_blob": "81e90ed28cc3488207bec84ea4c81a237a8116c1",
+      "indexed_from": 8,
+      "indexed_to": 13,
+      "reader_sha256": "a18a94ac3c9758075bd5799bfe8472dd3d858d98623dcbca5f622b6ad3bef628",
+      "reader_length": 8344,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 931,
+        "detected_from": 8,
+        "verse": 13,
+        "letters": 171,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17543859649122806,
+        "drop": 0.8245614035087719,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b121951349f232e24bd0dc93373f2f7aa66517657f9f00b29ce9ee0a20c15310"
+      },
+      "headings": [
+        "Threatenings of Judgment. ( b. c. 720.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "Threatenings of Judgment. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JOL.1.14-20:29:24826:14158",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-joel-2026-11-11/authors/matthew-henry/JOL/1.json",
+      "source_blob": "3c641eae2ac67a71ed17c5d3f262cbde923a3ad4",
+      "source_record_sha256": "d3cc6706f775b073b6a0c659f830ca5f07a5253190a43432860c8aec389d0aad",
+      "projection_blob": "34f7be6580e96aefe38ecef3ee3d3ea42978fed5",
+      "reference_blob": "81e90ed28cc3488207bec84ea4c81a237a8116c1",
+      "indexed_from": 14,
+      "indexed_to": 20,
+      "reader_sha256": "4e577aa8f2cd234b2630a3739d4dae6d2bea0bd6c7cb3f47184129868d0b5b22",
+      "reader_length": 10846,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 67,
+        "end": 984,
+        "detected_from": 14,
+        "verse": 20,
+        "letters": 112,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2321428571428571,
+        "drop": 0.7678571428571429,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c777ee62bcd04c941045e9ada24834d9367138b94fce4f77f6dee7b862f79cc0"
+      },
+      "headings": [
+        "Threatenings of Judgment; A Proclamation for a Fast. ( b. c. 720.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 60,
+          "text": "Threatenings of Judgment; A Proclamation for a Fast. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JOL.2.1-11:29:40589:15934",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-joel-2026-11-11/authors/matthew-henry/JOL/2.json",
+      "source_blob": "0a744ed31e2ea5fc0f1d3017b4ed92964fd108b7",
+      "source_record_sha256": "880b26a2533191f3c5946c69a7c33666ce39c364f7487449bdf0c364b66e0d8d",
+      "projection_blob": "34f7be6580e96aefe38ecef3ee3d3ea42978fed5",
+      "reference_blob": "b8b93f325e119fd011c121b7f28887665a79b20d",
+      "indexed_from": 1,
+      "indexed_to": 11,
+      "reader_sha256": "19a979a823d3d017b84ebd9ad1fd11cd6b39131e1097359ca3396687b8de351c",
+      "reader_length": 11929,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 1807,
+        "detected_from": 1,
+        "verse": 11,
+        "letters": 151,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1854304635761589,
+        "drop": 0.8145695364238411,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7348ba2c62dd84488420e304a48771f7305b1fc082523f10dea8e41f61190c09"
+      },
+      "headings": [
+        "Threatenings of Judgment. ( b. c. 720.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "Threatenings of Judgment. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JOL.2.12-17:29:56523:18350",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-joel-2026-11-11/authors/matthew-henry/JOL/2.json",
+      "source_blob": "0a744ed31e2ea5fc0f1d3017b4ed92964fd108b7",
+      "source_record_sha256": "12c12dfebbf6b44ab887d8abe0f7dbc0b6086891ca03869c4e670bef05f3b43b",
+      "projection_blob": "34f7be6580e96aefe38ecef3ee3d3ea42978fed5",
+      "reference_blob": "b8b93f325e119fd011c121b7f28887665a79b20d",
+      "indexed_from": 12,
+      "indexed_to": 17,
+      "reader_sha256": "daf9cbaf2404d589ba2e7d04850697b240b478901a45deb1247af39fcac56f2e",
+      "reader_length": 15054,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 41,
+        "end": 1048,
+        "detected_from": 12,
+        "verse": 17,
+        "letters": 212,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2547169811320755,
+        "drop": 0.7452830188679245,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c2f2bacbbf32d33320ece3d17c9cf7397e221e14320605ab70e5ad111ed5bb31"
+      },
+      "headings": [
+        "Exhortation to Repentance. ( b. c. 720.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "Exhortation to Repentance. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JOL.2.18-27:29:74873:19921",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-joel-2026-11-11/authors/matthew-henry/JOL/2.json",
+      "source_blob": "0a744ed31e2ea5fc0f1d3017b4ed92964fd108b7",
+      "source_record_sha256": "dc12683a835d4d489a53f333132994362f5cac9fa9a9c9deb9b0e829a4c2bf48",
+      "projection_blob": "34f7be6580e96aefe38ecef3ee3d3ea42978fed5",
+      "reference_blob": "b8b93f325e119fd011c121b7f28887665a79b20d",
+      "indexed_from": 18,
+      "indexed_to": 27,
+      "reader_sha256": "1c454097b394b7d58f63b22aa735c999c247f2b7d1ab643ba19c780f4ab13ef3",
+      "reader_length": 15497,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 32,
+        "end": 1239,
+        "detected_from": 18,
+        "verse": 25,
+        "letters": 69,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.1594202898550725,
+        "drop": 0.8405797101449275,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e3c769fb82d76bc7c6b5dde4086aa8aa0bf9060b8bdbeb8183ecc56ba08ab582"
+      },
+      "headings": [
+        "Promise of Mercy. ( b. c. 720.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 25,
+          "text": "Promise of Mercy. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JOL.2.28-32:29:94794:13616",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-joel-2026-11-11/authors/matthew-henry/JOL/2.json",
+      "source_blob": "0a744ed31e2ea5fc0f1d3017b4ed92964fd108b7",
+      "source_record_sha256": "a280f307cc6b083aa2043a01968fea82ef0c507764b0369f8e9834f5ecb3b8fb",
+      "projection_blob": "34f7be6580e96aefe38ecef3ee3d3ea42978fed5",
+      "reference_blob": "b8b93f325e119fd011c121b7f28887665a79b20d",
+      "indexed_from": 28,
+      "indexed_to": 32,
+      "reader_sha256": "2d197bb7e7dd4f0ce3d4c22c6e3cb73fa9e39cfc28e9e9deba6a48b59d584024",
+      "reader_length": 10667,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 32,
+        "end": 775,
+        "detected_from": 28,
+        "verse": 32,
+        "letters": 174,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16666666666666663,
+        "drop": 0.8333333333333334,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a5a70b5e7ab26148786cc9486281d932c9be48508177bf3520e3525d5009d616"
+      },
+      "headings": [
+        "Promise of Mercy. ( b. c. 720.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 25,
+          "text": "Promise of Mercy. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JOL.3.1-8:29:110357:15170",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-joel-2026-11-11/authors/matthew-henry/JOL/3.json",
+      "source_blob": "ce2ebb5f9b01e29fa30d721d162a44041329a65a",
+      "source_record_sha256": "ffc2af1915e59148d75332996cd0e45541ff412058acc0b814c95bf698659d1e",
+      "projection_blob": "34f7be6580e96aefe38ecef3ee3d3ea42978fed5",
+      "reference_blob": "a1fd813ea4c01b26c0d513fc59339ed3f31a2a76",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "c5be19c79a4ff88a6f57429b2b70ec6912bedd750a9b2014ef64365181cb21d2",
+      "reader_length": 11531,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 53,
+        "end": 459,
+        "detected_from": 1,
+        "verse": 3,
+        "letters": 50,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.12,
+        "drop": 0.88,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ef871a158f330abb147a4957bd0d7d6f31fd2431fa1eb292bf4368259917c3a9"
+      },
+      "headings": [
+        "Threatenings against Israel's Enemies. ( b. c. 720.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 46,
+          "text": "Threatenings against Israel's Enemies. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JOL.3.9-17:29:125527:18462",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-joel-2026-11-11/authors/matthew-henry/JOL/3.json",
+      "source_blob": "ce2ebb5f9b01e29fa30d721d162a44041329a65a",
+      "source_record_sha256": "2c33290abbb0afa6f2993405ec2e048ea46cc30bb46d5eec75742efc1b626d50",
+      "projection_blob": "34f7be6580e96aefe38ecef3ee3d3ea42978fed5",
+      "reference_blob": "a1fd813ea4c01b26c0d513fc59339ed3f31a2a76",
+      "indexed_from": 9,
+      "indexed_to": 17,
+      "reader_sha256": "834059174984367ad38661ee81d6d221f0aeaff5cc0b7f402d29d2ccdab0fceb",
+      "reader_length": 13798,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 53,
+        "end": 1284,
+        "detected_from": 9,
+        "verse": 17,
+        "letters": 131,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16793893129770987,
+        "drop": 0.8320610687022901,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c4abc84c66d1ec3f4c4e0ab506a315df35d0f9efcdcfddcaca1c1058efb68b1a"
+      },
+      "headings": [
+        "Threatenings against Israel's Enemies. ( b. c. 720.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 46,
+          "text": "Threatenings against Israel's Enemies. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JOL.3.18-21:29:143989:10677",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-joel-2026-11-11/authors/matthew-henry/JOL/3.json",
+      "source_blob": "ce2ebb5f9b01e29fa30d721d162a44041329a65a",
+      "source_record_sha256": "cea08fbae3c98b8f9fb277d1518dd8cf2642f7dd80c98b36250c7c60b86f6a9d",
+      "projection_blob": "34f7be6580e96aefe38ecef3ee3d3ea42978fed5",
+      "reference_blob": "a1fd813ea4c01b26c0d513fc59339ed3f31a2a76",
+      "indexed_from": 18,
+      "indexed_to": 21,
+      "reader_sha256": "580a0d54732c8c902870c2d26853c0b85a105e3d7133401165585c1e02e0e344",
+      "reader_length": 8080,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 61,
+        "end": 678,
+        "detected_from": 18,
+        "verse": 21,
+        "letters": 69,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18840579710144922,
+        "drop": 0.8115942028985508,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "315ced66a4bb2abb76658dd356e7e7053094a49530b871977cc7949160e8fb52"
+      },
+      "headings": [
+        "Judgments and Mercies; Promises to the Church. ( b. c. 720.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 54,
+          "text": "Judgments and Mercies; Promises to the Church. ( b. c."
+        }
+      ]
+    }
+  ]
+}

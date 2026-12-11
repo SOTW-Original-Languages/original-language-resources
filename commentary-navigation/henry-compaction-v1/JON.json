@@ -1,0 +1,331 @@
+{
+  "schema_version": "1.0.0",
+  "book": "JON",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "reference_commit": "bba00aeebafa96b9c02d2c8ddeb92c231ddec8e4",
+  "algorithm": "v2.7",
+  "offsets": "UTF-16, end exclusive, trimmed projected reader text",
+  "rows": [
+    {
+      "id": "sword:mhc:JON.1.1-3:32:233:12518",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-jonah-2026-11-11/authors/matthew-henry/JON/1.json",
+      "source_blob": "4818e811a59a227aa5ad167b7a7ed800be28d6f9",
+      "source_record_sha256": "265236a93cf8a120961c4b5543a7f1614335350d42b9e064ad7ddd7ccde50c3d",
+      "projection_blob": "338db59fa827d6551eb3ab12215d6b06df943518",
+      "reference_blob": "acef8d4749cb735e0e0b096759540cdcae54bc77",
+      "indexed_from": 1,
+      "indexed_to": 3,
+      "reader_sha256": "ea6253c5a6d023b083cc62c1f9dc2aa4fe91a0b8c905a8620983b29c00fceb27",
+      "reader_length": 7403,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 423,
+        "detected_from": 1,
+        "verse": 3,
+        "letters": 191,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16753926701570676,
+        "drop": 0.8324607329842932,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "9fda4775267baea6e0ca84ff4bda1c609e84fb35be2ffd29303235f723e72e2f"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JON.1.4-10:32:12751:23455",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-jonah-2026-11-11/authors/matthew-henry/JON/1.json",
+      "source_blob": "4818e811a59a227aa5ad167b7a7ed800be28d6f9",
+      "source_record_sha256": "9598b093856ec2ae8a944f3722d3c772682f5fd9197d97e8a1321c4f15dd9c05",
+      "projection_blob": "338db59fa827d6551eb3ab12215d6b06df943518",
+      "reference_blob": "acef8d4749cb735e0e0b096759540cdcae54bc77",
+      "indexed_from": 4,
+      "indexed_to": 10,
+      "reader_sha256": "b32514bba0758ccec6e0560d365ed79147d38682b82234d96008876502d1f027",
+      "reader_length": 19723,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 74,
+        "end": 1002,
+        "detected_from": 4,
+        "verse": 9,
+        "letters": 21,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.23809523809523814,
+        "drop": 0.7619047619047619,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "dd885c12dc60a10e97b1d7b5c0cbf13e119c97a2a14427f6a428387a9449126e"
+      },
+      "headings": [
+        "The Prophet in the Storm; The Prophet Convicted by the Lot. ( b. c. 840.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 67,
+          "text": "The Prophet in the Storm; The Prophet Convicted by the Lot. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JON.1.11-17:32:36206:21158",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-jonah-2026-11-11/authors/matthew-henry/JON/1.json",
+      "source_blob": "4818e811a59a227aa5ad167b7a7ed800be28d6f9",
+      "source_record_sha256": "6aa2b04303430e53c47866599a3e4865d6c04a0403501ec9c0252145a4613b02",
+      "projection_blob": "338db59fa827d6551eb3ab12215d6b06df943518",
+      "reference_blob": "acef8d4749cb735e0e0b096759540cdcae54bc77",
+      "indexed_from": 11,
+      "indexed_to": 17,
+      "reader_sha256": "eb3561f904d50b5b3b53d674cd39ad7fe268641089e189e76b07bc7cdee555a2",
+      "reader_length": 17562,
+      "status": "NO_OPENING_MATCH",
+      "range": null,
+      "headings": [
+        "The Prophet Confesses His Folly; The Prophet Reads His Own Doom; The Prophet Cast into the Sea; Jonah's Preservation in the Fish's Belly. ( b. c. 840.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 145,
+          "text": "The Prophet Confesses His Folly; The Prophet Reads His Own Doom; The Prophet Cast into the Sea; Jonah's Preservation in the Fish's Belly. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JON.2.1-9:32:59249:29307",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-jonah-2026-11-11/authors/matthew-henry/JON/2.json",
+      "source_blob": "c9bf23212597b2956ea2170e75defa70b98ea339",
+      "source_record_sha256": "2d32077c8515b5a95022c0358344ff3203d5e1468849ab65cb960349e6a5ed63",
+      "projection_blob": "338db59fa827d6551eb3ab12215d6b06df943518",
+      "reference_blob": "929ae85f58beb19396e867b1f465fdc16ee928a3",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "ba0eeef5d215951e7bf73821bd6b6e96202853ffc3b84a728716b2d77579ec1a",
+      "reader_length": 23601,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 63,
+        "end": 1089,
+        "detected_from": 1,
+        "verse": 9,
+        "letters": 97,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15463917525773196,
+        "drop": 0.845360824742268,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "74e1a689fe2f3a60bbb62b5d01ea3445833393a1a1530eee5dfec42ba183e4a8"
+      },
+      "headings": [
+        "Jonah's Prayer; The Prophet in the Fish's Belly. ( b. c. 840.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 56,
+          "text": "Jonah's Prayer; The Prophet in the Fish's Belly. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JON.2.10-10:32:88556:2651",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-jonah-2026-11-11/authors/matthew-henry/JON/2.json",
+      "source_blob": "c9bf23212597b2956ea2170e75defa70b98ea339",
+      "source_record_sha256": "9f54e0c546d24f4af5b89926405ee38bd843347831659796157ab8cf3013c1e6",
+      "projection_blob": "338db59fa827d6551eb3ab12215d6b06df943518",
+      "reference_blob": "929ae85f58beb19396e867b1f465fdc16ee928a3",
+      "indexed_from": 10,
+      "indexed_to": 10,
+      "reader_sha256": "b7086e92473633561b60bc66653b779c2ee41f0825b99fd65f9274fc0b9b3cb2",
+      "reader_length": 2153,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 35,
+        "end": 115,
+        "detected_from": 10,
+        "verse": 10,
+        "letters": 60,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19999999999999996,
+        "drop": 0.8,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "70e9bd79438ab52fc91ecf7e8f4766932b8b0dab3d58faa5e8a7b48b1ad8dc42"
+      },
+      "headings": [
+        "Jonah's Deliverance. ( b. c. 840.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "Jonah's Deliverance. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JON.3.1-4:32:92041:17165",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-jonah-2026-11-11/authors/matthew-henry/JON/3.json",
+      "source_blob": "e288166d6a2eb7f96b9117b3c5e05a076992004a",
+      "source_record_sha256": "60b74a119598f3f262bfa37e297610229cba0d524f39b8ef789d66a59d30c526",
+      "projection_blob": "338db59fa827d6551eb3ab12215d6b06df943518",
+      "reference_blob": "698531321d31d1088506ba99d47b59697d9b2304",
+      "indexed_from": 1,
+      "indexed_to": 4,
+      "reader_sha256": "80e1b7963cbec437a655fa48a380911a9758aae78f0a52c9ca426f4dc8a47dc6",
+      "reader_length": 14777,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 73,
+        "end": 505,
+        "detected_from": 1,
+        "verse": 4,
+        "letters": 99,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1717171717171717,
+        "drop": 0.8282828282828283,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c88b1fb8f115307226be34675d584acad87d9f2f953f65fc6c6a301a37089304"
+      },
+      "headings": [
+        "Jonah's Mission Renewed; The Prophet's Mission to Nineveh. ( b. c. 840.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 66,
+          "text": "Jonah's Mission Renewed; The Prophet's Mission to Nineveh. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JON.3.5-10:32:109206:19509",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-jonah-2026-11-11/authors/matthew-henry/JON/3.json",
+      "source_blob": "e288166d6a2eb7f96b9117b3c5e05a076992004a",
+      "source_record_sha256": "be1f97eb6fb74e09724012ab4a880c93994b2d8405c0942afe04ee4a2bd9e949",
+      "projection_blob": "338db59fa827d6551eb3ab12215d6b06df943518",
+      "reference_blob": "698531321d31d1088506ba99d47b59697d9b2304",
+      "indexed_from": 5,
+      "indexed_to": 10,
+      "reader_sha256": "988577e5eedf452547363ee7f1661e66ded69df1784fecff6198a58598fd9e10",
+      "reader_length": 16768,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 972,
+        "detected_from": 5,
+        "verse": 10,
+        "letters": 119,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18487394957983194,
+        "drop": 0.8151260504201681,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "4bd7522cce3f7b18759db3a8e1a9a844f66a198f22b0b98dfa42bb569f1d7fe0"
+      },
+      "headings": [
+        "Nineveh's Repentance. ( b. c. 840.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "Nineveh's Repentance. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JON.4.1-4:32:130717:13506",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-jonah-2026-11-11/authors/matthew-henry/JON/4.json",
+      "source_blob": "cafe6e9717ef1b60dbaa3570021288b8ed48d1f9",
+      "source_record_sha256": "93752cc3dde410b1b90a343335da90fe1b6a8e920232ee71935abc2fe3624d4f",
+      "projection_blob": "338db59fa827d6551eb3ab12215d6b06df943518",
+      "reference_blob": "fa1ba504518e1fc00a0f53615895005d5522a962",
+      "indexed_from": 1,
+      "indexed_to": 4,
+      "reader_sha256": "e55bb1b77b4f129cba5781c181a12ea7eedc381393fd334f5baf0cc1f3af031c",
+      "reader_length": 11735,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 545,
+        "detected_from": 1,
+        "verse": 4,
+        "letters": 37,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.10810810810810811,
+        "drop": 0.8918918918918919,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "88ee8c6b7b5b257ee2f9b2e9892467ac2bdd3e8dfeb1a7e06ef731719b0cb5bc"
+      },
+      "headings": [
+        "The Prophet's Discontent. ( b. c. 840.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "The Prophet's Discontent. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JON.4.5-11:32:144223:20907",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-jonah-2026-11-11/authors/matthew-henry/JON/4.json",
+      "source_blob": "cafe6e9717ef1b60dbaa3570021288b8ed48d1f9",
+      "source_record_sha256": "8e3faa3b9900847d457be8554fce84acdef85bfb2314d15455168baf348f0cbf",
+      "projection_blob": "338db59fa827d6551eb3ab12215d6b06df943518",
+      "reference_blob": "fa1ba504518e1fc00a0f53615895005d5522a962",
+      "indexed_from": 5,
+      "indexed_to": 11,
+      "reader_sha256": "288610acb848f808317fd8ce61d36369af63a1d4da710c2980a0733628c8e084",
+      "reader_length": 17689,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 109,
+        "end": 1282,
+        "detected_from": 5,
+        "verse": 11,
+        "letters": 150,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.23333333333333328,
+        "drop": 0.7666666666666667,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2487b61a0f3155c5e97b5f1d22d0a6efb4e71f319548708b25e68207b9512f6d"
+      },
+      "headings": [
+        "The Prophet's Discontent; The Withering of the Prophet's Gourd; God's Remonstrance with Jonah. ( b. c. 840.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 102,
+          "text": "The Prophet's Discontent; The Withering of the Prophet's Gourd; God's Remonstrance with Jonah. ( b. c."
+        }
+      ]
+    }
+  ]
+}

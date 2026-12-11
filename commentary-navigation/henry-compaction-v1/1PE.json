@@ -1,0 +1,846 @@
+{
+  "schema_version": "1.0.0",
+  "book": "1PE",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "reference_commit": "bba00aeebafa96b9c02d2c8ddeb92c231ddec8e4",
+  "algorithm": "v2.7",
+  "offsets": "UTF-16, end exclusive, trimmed projected reader text",
+  "rows": [
+    {
+      "id": "sword:mhc:1PE.1.1-2:21:233:19116",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-first-peter-2026-11-15/authors/matthew-henry/1PE/1.json",
+      "source_blob": "0dd47571bd18faa2a1b76b540f47e34fc77ee15a",
+      "source_record_sha256": "812fe9591fb9ca037c0c4a89865e7ce7d72d412adcfefeafd3c66c6dc0652429",
+      "projection_blob": "2a5cbb748185cf9e10558589d00e021b672fad7f",
+      "reference_blob": "c416bc67cddb92a536d0de50ac45be29adbca4a4",
+      "indexed_from": 1,
+      "indexed_to": 2,
+      "reader_sha256": "952189e918b89f2b66a779cce6f65d679c66844f62e75ce6ab200990a49bc689",
+      "reader_length": 11763,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 25,
+        "end": 346,
+        "detected_from": 1,
+        "verse": 2,
+        "letters": 159,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17610062893081757,
+        "drop": 0.8238993710691824,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "15be0ee9eb63d45c1b74eea4c215802d5f81a1066665fb047bdbda3c18faa94b"
+      },
+      "headings": [
+        "Inscription. ( a. d. 66.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 19,
+          "text": "Inscription. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1PE.1.3-5:21:19349:12848",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-first-peter-2026-11-15/authors/matthew-henry/1PE/1.json",
+      "source_blob": "0dd47571bd18faa2a1b76b540f47e34fc77ee15a",
+      "source_record_sha256": "900d2fe8212aa0be84768cb891edc396fc09d6ef9d572f445f7bcfa3f1ce32c0",
+      "projection_blob": "2a5cbb748185cf9e10558589d00e021b672fad7f",
+      "reference_blob": "c416bc67cddb92a536d0de50ac45be29adbca4a4",
+      "indexed_from": 3,
+      "indexed_to": 5,
+      "reader_sha256": "791f2ecc8cbd43a2846584c2e225700436622163df6c8e69ade5f1dafcb0c139",
+      "reader_length": 10761,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 38,
+        "end": 433,
+        "detected_from": 3,
+        "verse": 5,
+        "letters": 80,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21250000000000002,
+        "drop": 0.7875,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ba162582181c03fee7b0333d63f6afa9c7bc155680d3b47421b7527051a75c51"
+      },
+      "headings": [
+        "Privileges of Christians. ( a. d. 66.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "Privileges of Christians. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1PE.1.6-9:21:32197:12491",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-first-peter-2026-11-15/authors/matthew-henry/1PE/1.json",
+      "source_blob": "0dd47571bd18faa2a1b76b540f47e34fc77ee15a",
+      "source_record_sha256": "46cbce9ceb3ee60522ca4022bee5101dc103084d02f40738744966b993b916e6",
+      "projection_blob": "2a5cbb748185cf9e10558589d00e021b672fad7f",
+      "reference_blob": "c416bc67cddb92a536d0de50ac45be29adbca4a4",
+      "indexed_from": 6,
+      "indexed_to": 9,
+      "reader_sha256": "6d830b46e6903452f9b903b777970eb5f68907462492d51f435a550d2814004b",
+      "reader_length": 10486,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 38,
+        "end": 556,
+        "detected_from": 6,
+        "verse": 9,
+        "letters": 53,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18867924528301883,
+        "drop": 0.8113207547169812,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a4f622deeea341b0b4b94e739f6f0063226253e7df3b250c6a8b5b5cf6c15ab1"
+      },
+      "headings": [
+        "Privileges of Christians. ( a. d. 66.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "Privileges of Christians. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1PE.1.10-12:21:44688:10858",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-first-peter-2026-11-15/authors/matthew-henry/1PE/1.json",
+      "source_blob": "0dd47571bd18faa2a1b76b540f47e34fc77ee15a",
+      "source_record_sha256": "416844057c7f6ee17fb34dd51b062cedda88cddf31e9bfbd9f744a9695245320",
+      "projection_blob": "2a5cbb748185cf9e10558589d00e021b672fad7f",
+      "reference_blob": "c416bc67cddb92a536d0de50ac45be29adbca4a4",
+      "indexed_from": 10,
+      "indexed_to": 12,
+      "reader_sha256": "856b8dc06987e427fd26f21074c329c258c0a47df6d6386cd8106b52120c204b",
+      "reader_length": 9391,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 38,
+        "end": 614,
+        "detected_from": 10,
+        "verse": 12,
+        "letters": 209,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20574162679425834,
+        "drop": 0.7942583732057417,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "5512a9698fc840dda32c5aab8f20097fcdf4458c557ce4bb82be13349b5418c1"
+      },
+      "headings": [
+        "Privileges of Christians. ( a. d. 66.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "Privileges of Christians. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1PE.1.13-23:21:55546:21988",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-first-peter-2026-11-15/authors/matthew-henry/1PE/1.json",
+      "source_blob": "0dd47571bd18faa2a1b76b540f47e34fc77ee15a",
+      "source_record_sha256": "1bfccb514258fd81ad17622f0491bd49f8c967591a7a97f6d6a8bc8b0092d434",
+      "projection_blob": "2a5cbb748185cf9e10558589d00e021b672fad7f",
+      "reference_blob": "c416bc67cddb92a536d0de50ac45be29adbca4a4",
+      "indexed_from": 13,
+      "indexed_to": 23,
+      "reader_sha256": "d21df28612be26f5daeac650b771b88b96c9dad7bca001d7205b5285d1104d27",
+      "reader_length": 18674,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 66,
+        "end": 1403,
+        "detected_from": 13,
+        "verse": 23,
+        "letters": 94,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14893617021276595,
+        "drop": 0.851063829787234,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "8d2af821cc9c6a1ca8248cd3dcf6dd6dbab63855b14a41122f17936162031ed5"
+      },
+      "headings": [
+        "Sobriety and Holiness; Exhortation to Brotherly Love. ( a. d. 66.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 60,
+          "text": "Sobriety and Holiness; Exhortation to Brotherly Love. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1PE.1.24-25:21:77534:2211",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-first-peter-2026-11-15/authors/matthew-henry/1PE/1.json",
+      "source_blob": "0dd47571bd18faa2a1b76b540f47e34fc77ee15a",
+      "source_record_sha256": "20ece91d97ce942a53015c71ac644385deb11fcc312a2c7bf25674f68da2ac5b",
+      "projection_blob": "2a5cbb748185cf9e10558589d00e021b672fad7f",
+      "reference_blob": "c416bc67cddb92a536d0de50ac45be29adbca4a4",
+      "indexed_from": 24,
+      "indexed_to": 25,
+      "reader_sha256": "900e07310536809af5eeb022014f518cdc45f2df8392588ea7d6c0a1f4a8841b",
+      "reader_length": 1782,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 285,
+        "detected_from": 24,
+        "verse": 25,
+        "letters": 83,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1325301204819277,
+        "drop": 0.8674698795180723,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b8d85eeb9b96bcb23aaf2a10722e46defa94670897253d8d66fa5fb84708a146"
+      },
+      "headings": [
+        "Vanity of the Natural Man. ( a. d. 66.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "Vanity of the Natural Man. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1PE.2.1-3:21:80545:7986",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-first-peter-2026-11-15/authors/matthew-henry/1PE/2.json",
+      "source_blob": "5cf3d5e8d01e29b761c0054023033e86282f0d89",
+      "source_record_sha256": "9a589fedf1c965cb9584b9b6c62cdce43754b48cb72f100e31908439e68893ea",
+      "projection_blob": "2a5cbb748185cf9e10558589d00e021b672fad7f",
+      "reference_blob": "e8582f4e9ae4d23117144eb92418b33ba11901ba",
+      "indexed_from": 1,
+      "indexed_to": 3,
+      "reader_sha256": "ec57fc5e1866c25d373ae71bcfae41a2259899756b344fc79438b7e2c620ae41",
+      "reader_length": 6515,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 42,
+        "end": 282,
+        "detected_from": 1,
+        "verse": 3,
+        "letters": 39,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15384615384615385,
+        "drop": 0.8461538461538461,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c394d080c7559c40dee871b2fa41df1335e97f40774c06f886d82782b8106dd9"
+      },
+      "headings": [
+        "Against Malice and Hypocrisy. ( a. d. 66.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 36,
+          "text": "Against Malice and Hypocrisy. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1PE.2.4-12:21:88531:23171",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-first-peter-2026-11-15/authors/matthew-henry/1PE/2.json",
+      "source_blob": "5cf3d5e8d01e29b761c0054023033e86282f0d89",
+      "source_record_sha256": "53753607f844f890cd4943f3a0013da53147193d74024bd52ebc8786f5354ce3",
+      "projection_blob": "2a5cbb748185cf9e10558589d00e021b672fad7f",
+      "reference_blob": "e8582f4e9ae4d23117144eb92418b33ba11901ba",
+      "indexed_from": 4,
+      "indexed_to": 12,
+      "reader_sha256": "efb99ce8cbc7d9a9256e8cb9931f679c1b059439092e3b61bcb36ccdfbebd0e7",
+      "reader_length": 20198,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 59,
+        "end": 846,
+        "detected_from": 4,
+        "verse": 9,
+        "letters": 42,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.1428571428571429,
+        "drop": 0.8571428571428571,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e9c76480995a376be29b405494e358bf099b6a459b51ddcb1c1bd9c363cb3922"
+      },
+      "headings": [
+        "The Living Stone; Cautions against Sensuality. ( a. d. 66.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 53,
+          "text": "The Living Stone; Cautions against Sensuality. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1PE.2.13-25:21:111702:19871",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-first-peter-2026-11-15/authors/matthew-henry/1PE/2.json",
+      "source_blob": "5cf3d5e8d01e29b761c0054023033e86282f0d89",
+      "source_record_sha256": "1de6e6dc7d6792df955924668dc7258da4c224ae4f6afc1fa43850649969feb3",
+      "projection_blob": "2a5cbb748185cf9e10558589d00e021b672fad7f",
+      "reference_blob": "e8582f4e9ae4d23117144eb92418b33ba11901ba",
+      "indexed_from": 13,
+      "indexed_to": 25,
+      "reader_sha256": "353bb9b2251309f8904bbf7ed944a183857fb7fadafac881da3ae6c06eab9d87",
+      "reader_length": 15924,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 93,
+        "end": 477,
+        "detected_from": 13,
+        "verse": 16,
+        "letters": 32,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.09375,
+        "drop": 0.90625,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b0ed450e31b7f26ab40881dbbf25d50a9836e0a2348280dbd7a14b5df72b66a5"
+      },
+      "headings": [
+        "Submission to Magistrates; Various Exhortations; Christ's Example as a Sufferer. ( a. d. 66.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 87,
+          "text": "Submission to Magistrates; Various Exhortations; Christ's Example as a Sufferer. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1PE.3.1-7:21:132567:12498",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-first-peter-2026-11-15/authors/matthew-henry/1PE/3.json",
+      "source_blob": "433efc5e8f88e33d72e13e980379d00c1c14ddf7",
+      "source_record_sha256": "2a85a318456af43883113bb3373b94b46f2f824d3b30b983d83fa3eb5e6ac58d",
+      "projection_blob": "2a5cbb748185cf9e10558589d00e021b672fad7f",
+      "reference_blob": "cf000b0a7026f6a0e7070f1596be9b7f6bbae14b",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "3e4ff5cf56d0c8286489270de8ca56967b02018197ba45c9ea6ec837723e136a",
+      "reader_length": 10255,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 42,
+        "end": 1055,
+        "detected_from": 1,
+        "verse": 7,
+        "letters": 162,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18518518518518523,
+        "drop": 0.8148148148148148,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c6a155a3da9fc2c5a6dcdf70342b137e364dbd98c5b280dd046ac26b087c5f4a"
+      },
+      "headings": [
+        "Duties of Husbands and Wives. ( a. d. 66.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 36,
+          "text": "Duties of Husbands and Wives. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1PE.3.8-15:21:145065:13959",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-first-peter-2026-11-15/authors/matthew-henry/1PE/3.json",
+      "source_blob": "433efc5e8f88e33d72e13e980379d00c1c14ddf7",
+      "source_record_sha256": "ee18cbe92ddf5ba1bd8c7f09f8968eb8cd09594b72ade15573544cf7b9ac48d7",
+      "projection_blob": "2a5cbb748185cf9e10558589d00e021b672fad7f",
+      "reference_blob": "cf000b0a7026f6a0e7070f1596be9b7f6bbae14b",
+      "indexed_from": 8,
+      "indexed_to": 15,
+      "reader_sha256": "9a462c9f82e8cc1d7d638d9f1f4fcb4f2f2d854c1bb6fbfedaaeddddc01ab65a",
+      "reader_length": 11160,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 48,
+        "end": 1031,
+        "detected_from": 8,
+        "verse": 15,
+        "letters": 132,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15909090909090906,
+        "drop": 0.8409090909090909,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "da7039c06958ac3bb6cbcc1383aa33f7f76524ecd606546960ccb703ddc8d291"
+      },
+      "headings": [
+        "Duties towards Friends and Enemies. ( a. d. 66.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 42,
+          "text": "Duties towards Friends and Enemies. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1PE.3.16-17:21:159024:2589",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-first-peter-2026-11-15/authors/matthew-henry/1PE/3.json",
+      "source_blob": "433efc5e8f88e33d72e13e980379d00c1c14ddf7",
+      "source_record_sha256": "b0f4e3362df3ade7f12623f69fe975486c90a7c9b2a31da3a369b665c4a5fb8a",
+      "projection_blob": "2a5cbb748185cf9e10558589d00e021b672fad7f",
+      "reference_blob": "cf000b0a7026f6a0e7070f1596be9b7f6bbae14b",
+      "indexed_from": 16,
+      "indexed_to": 17,
+      "reader_sha256": "bcd770423664f6df124a75a05735701feafa2c8f9334fb42db7cda77aeb72f8c",
+      "reader_length": 2264,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 51,
+        "end": 307,
+        "detected_from": 16,
+        "verse": 17,
+        "letters": 71,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.11267605633802813,
+        "drop": 0.8873239436619719,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "be97742fdbf8b2db2af1a1725c4422c9ca96bfbe33a5db8ebfe8f075328e261f"
+      },
+      "headings": [
+        "Good Conscience and Good Conversation. ( a. d. 66.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 45,
+          "text": "Good Conscience and Good Conversation. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1PE.3.18-20:21:161613:6668",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-first-peter-2026-11-15/authors/matthew-henry/1PE/3.json",
+      "source_blob": "433efc5e8f88e33d72e13e980379d00c1c14ddf7",
+      "source_record_sha256": "e2755ebae9044590ffba7aae25c44acb8a72cddcbf8c840e6ee356fbb47e3332",
+      "projection_blob": "2a5cbb748185cf9e10558589d00e021b672fad7f",
+      "reference_blob": "cf000b0a7026f6a0e7070f1596be9b7f6bbae14b",
+      "indexed_from": 18,
+      "indexed_to": 20,
+      "reader_sha256": "e79592a888c78ac9f8adaac9bad16c211e63a63a7ebf56f4a8cf68a1bc5c23e9",
+      "reader_length": 5420,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 33,
+        "end": 449,
+        "detected_from": 18,
+        "verse": 20,
+        "letters": 144,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19444444444444442,
+        "drop": 0.8055555555555556,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "378705d9eca2e5d60a63c1f7e50e5a41ea780a028dce6747388c061341430106"
+      },
+      "headings": [
+        "Christ's Sufferings. ( a. d. 66.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "Christ's Sufferings. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1PE.3.21-22:21:168281:5017",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-first-peter-2026-11-15/authors/matthew-henry/1PE/3.json",
+      "source_blob": "433efc5e8f88e33d72e13e980379d00c1c14ddf7",
+      "source_record_sha256": "eeaa47885dcd31551ecceb48573c7fc273a6a87227b0415e79d42e7595702168",
+      "projection_blob": "2a5cbb748185cf9e10558589d00e021b672fad7f",
+      "reference_blob": "cf000b0a7026f6a0e7070f1596be9b7f6bbae14b",
+      "indexed_from": 21,
+      "indexed_to": 22,
+      "reader_sha256": "564f20455220b9ce95e6a44b7b289bc0e7d9610c33a40fa4010eb6fb415213e5",
+      "reader_length": 4035,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 31,
+        "end": 353,
+        "detected_from": 21,
+        "verse": 22,
+        "letters": 95,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18947368421052635,
+        "drop": 0.8105263157894737,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "3fb255fd362758a963b499097ff16fe59e92f64ba0d717c80e372f7fb54192a8"
+      },
+      "headings": [
+        "Christian Baptism. ( a. d. 66.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 25,
+          "text": "Christian Baptism. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1PE.4.1-3:21:174328:6233",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-first-peter-2026-11-15/authors/matthew-henry/1PE/4.json",
+      "source_blob": "97f9d06d738a0ae81a7c9634f8d153ab3568935c",
+      "source_record_sha256": "c24a18a116fb8beb7ba215d268fc7659c01ed299f1ff642082b71d0eac5a78a5",
+      "projection_blob": "2a5cbb748185cf9e10558589d00e021b672fad7f",
+      "reference_blob": "6c49635198886151cc40890416e42bfa09fcb0dd",
+      "indexed_from": 1,
+      "indexed_to": 3,
+      "reader_sha256": "fa19d9cc2d5496ea2576f7f3a5d9124b41ffea27827fadf68bd254afa7a011a0",
+      "reader_length": 5171,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 38,
+        "end": 513,
+        "detected_from": 1,
+        "verse": 3,
+        "letters": 157,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1719745222929936,
+        "drop": 0.8280254777070064,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "91a5b4f166c5ce5931e4b6607fe5a2feb434e480e43d315f2d93c0faafecede2"
+      },
+      "headings": [
+        "The Mortification of Sin. ( a. d. 66.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "The Mortification of Sin. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1PE.4.4-6:21:180561:5319",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-first-peter-2026-11-15/authors/matthew-henry/1PE/4.json",
+      "source_blob": "97f9d06d738a0ae81a7c9634f8d153ab3568935c",
+      "source_record_sha256": "c438f10ab8b34e473b5e32aa8d76089e9c487cc54a5ee9bae15257fd69f8ca21",
+      "projection_blob": "2a5cbb748185cf9e10558589d00e021b672fad7f",
+      "reference_blob": "6c49635198886151cc40890416e42bfa09fcb0dd",
+      "indexed_from": 4,
+      "indexed_to": 6,
+      "reader_sha256": "b8263f087c6e274ec0baf3fdb4b63845495b71b5bc7baa3332e5ea924b1ee369",
+      "reader_length": 4410,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 44,
+        "end": 401,
+        "detected_from": 4,
+        "verse": 6,
+        "letters": 133,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21052631578947367,
+        "drop": 0.7894736842105263,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f4a5d7a44e533a885ed720a9bb2e8ccb5ae7968b0ee2aa3f9b8ca1229558da9c"
+      },
+      "headings": [
+        "Comfort of the Servants of God. ( a. d. 66.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 38,
+          "text": "Comfort of the Servants of God. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1PE.4.7-11:21:185880:11293",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-first-peter-2026-11-15/authors/matthew-henry/1PE/4.json",
+      "source_blob": "97f9d06d738a0ae81a7c9634f8d153ab3568935c",
+      "source_record_sha256": "1b099267e150a44bf371eb63d95c35d7fb89de807769e8e6a7765772d03887cd",
+      "projection_blob": "2a5cbb748185cf9e10558589d00e021b672fad7f",
+      "reference_blob": "6c49635198886151cc40890416e42bfa09fcb0dd",
+      "indexed_from": 7,
+      "indexed_to": 11,
+      "reader_sha256": "4d101c54ecd3033ee5e163b7f6edc4cf17cccefd3f6566df1403acf3f5a7a69f",
+      "reader_length": 8931,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 73,
+        "end": 694,
+        "detected_from": 7,
+        "verse": 11,
+        "letters": 188,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20744680851063835,
+        "drop": 0.7925531914893617,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2ad3fa49d0416c91565ad9833789c9ab7d614ce37dfbb772bba80e2a624f4817"
+      },
+      "headings": [
+        "Sobriety, Watchfulness, and Charity; Improvement of Talents. ( a. d. 66.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 67,
+          "text": "Sobriety, Watchfulness, and Charity; Improvement of Talents. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1PE.4.12-19:21:197173:13887",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-first-peter-2026-11-15/authors/matthew-henry/1PE/4.json",
+      "source_blob": "97f9d06d738a0ae81a7c9634f8d153ab3568935c",
+      "source_record_sha256": "129c7effaaf7a5493a7f86d6063cad4e5f43fdcc0ec3b45ab5c16dc55154b820",
+      "projection_blob": "2a5cbb748185cf9e10558589d00e021b672fad7f",
+      "reference_blob": "6c49635198886151cc40890416e42bfa09fcb0dd",
+      "indexed_from": 12,
+      "indexed_to": 19,
+      "reader_sha256": "2bc1ca218ad5500b596ee9aebd43398ecacb8ba0ed0555615b2041e2b6e9a431",
+      "reader_length": 11217,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 74,
+        "end": 1159,
+        "detected_from": 12,
+        "verse": 19,
+        "letters": 115,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21739130434782605,
+        "drop": 0.782608695652174,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "914f333b31e25472b0f6f6e7ea637d4425febf0243617c140937dbf655eaf0a8"
+      },
+      "headings": [
+        "Fortitude and Circumspection; Advice to Suffering Christians. ( a. d. 66.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 68,
+          "text": "Fortitude and Circumspection; Advice to Suffering Christians. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1PE.5.1-4:21:211800:7229",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-first-peter-2026-11-15/authors/matthew-henry/1PE/5.json",
+      "source_blob": "89d2d138b377483545ea68c5c80d486e7c67b5d7",
+      "source_record_sha256": "cb9d988e03479745ed4781b4161ffe37d4ee61ad0eaf7e7d6aeba28d26c9e513",
+      "projection_blob": "2a5cbb748185cf9e10558589d00e021b672fad7f",
+      "reference_blob": "2a6c4819b5751ec4b5481c8f801634e39f5c92e5",
+      "indexed_from": 1,
+      "indexed_to": 4,
+      "reader_sha256": "06960e2a2e5542e90470a9e4742d3c5218e190c39fc92d4779f227325fe96bfb",
+      "reader_length": 5942,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 30,
+        "end": 525,
+        "detected_from": 1,
+        "verse": 4,
+        "letters": 78,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16666666666666663,
+        "drop": 0.8333333333333334,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c46e2b35a665ad1666c96bc6d1291a68adc2cc7b9d471579ec69f23be442b1ab"
+      },
+      "headings": [
+        "Advice to Elders. ( a. d. 66.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 24,
+          "text": "Advice to Elders. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1PE.5.5-7:21:219029:6823",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-first-peter-2026-11-15/authors/matthew-henry/1PE/5.json",
+      "source_blob": "89d2d138b377483545ea68c5c80d486e7c67b5d7",
+      "source_record_sha256": "31f33eac5c6dd7d38320140fee7f902fee78ade136e6e0fa4295da5b210e2d5e",
+      "projection_blob": "2a5cbb748185cf9e10558589d00e021b672fad7f",
+      "reference_blob": "2a6c4819b5751ec4b5481c8f801634e39f5c92e5",
+      "indexed_from": 5,
+      "indexed_to": 7,
+      "reader_sha256": "fe933b5a0b13e9793f917a578d5df55a11fa39fc2a28ee21a672b9f5257dca20",
+      "reader_length": 5517,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 377,
+        "detected_from": 5,
+        "verse": 7,
+        "letters": 42,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2142857142857143,
+        "drop": 0.7857142857142857,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "52f29476cbbb8bb4ca64f93a9b2c7f6c1420c01ed90bc30263fcfe5d5e7b6e9b"
+      },
+      "headings": [
+        "Humility Recommended. ( a. d. 66.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "Humility Recommended. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1PE.5.8-9:21:225852:4518",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-first-peter-2026-11-15/authors/matthew-henry/1PE/5.json",
+      "source_blob": "89d2d138b377483545ea68c5c80d486e7c67b5d7",
+      "source_record_sha256": "b24c1c505d585a79a659c24658770d79ec5984aa3716901f671745aab1cc8f2d",
+      "projection_blob": "2a5cbb748185cf9e10558589d00e021b672fad7f",
+      "reference_blob": "2a6c4819b5751ec4b5481c8f801634e39f5c92e5",
+      "indexed_from": 8,
+      "indexed_to": 9,
+      "reader_sha256": "16465821cd3962c5d11196dd95d23550945bb037724381f72e2ffb3cb949d474",
+      "reader_length": 3598,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 45,
+        "end": 293,
+        "detected_from": 8,
+        "verse": 9,
+        "letters": 103,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.27184466019417475,
+        "drop": 0.7281553398058253,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "66ac337db1291bce1e59e89979712672f6dd901f01f6634c360197be802b414f"
+      },
+      "headings": [
+        "Sobriety and Vigilance Enjoined. ( a. d. 66.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 39,
+          "text": "Sobriety and Vigilance Enjoined. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1PE.5.10-14:21:230370:6782",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-first-peter-2026-11-15/authors/matthew-henry/1PE/5.json",
+      "source_blob": "89d2d138b377483545ea68c5c80d486e7c67b5d7",
+      "source_record_sha256": "c8d50f32bbd36ff17433c24fb506971371e1bde3d57d45f7ab86121da08f8e84",
+      "projection_blob": "2a5cbb748185cf9e10558589d00e021b672fad7f",
+      "reference_blob": "2a6c4819b5751ec4b5481c8f801634e39f5c92e5",
+      "indexed_from": 10,
+      "indexed_to": 14,
+      "reader_sha256": "4bded1826b899695816a392bdbddcd30d8c1b08e9885a5aa3e189208fdc14525",
+      "reader_length": 5428,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 633,
+        "detected_from": 10,
+        "verse": 14,
+        "letters": 76,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.23684210526315785,
+        "drop": 0.7631578947368421,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c5b9c3b97891f0b209c24ad54d45ba8f6b031275f67c303705b65e6bd387cfe4"
+      },
+      "headings": [
+        "The Apostle's Prayer. ( a. d. 66.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "The Apostle's Prayer. (a. d."
+        }
+      ]
+    }
+  ]
+}

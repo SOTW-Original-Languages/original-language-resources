@@ -1,0 +1,1446 @@
+{
+  "schema_version": "1.0.0",
+  "book": "2CO",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "reference_commit": "bba00aeebafa96b9c02d2c8ddeb92c231ddec8e4",
+  "algorithm": "v2.7",
+  "offsets": "UTF-16, end exclusive, trimmed projected reader text",
+  "rows": [
+    {
+      "id": "sword:mhc:2CO.1.1-2:8:240:5648",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-second-corinthians-2026-11-12/authors/matthew-henry/2CO/1.json",
+      "source_blob": "26eed697ac20cc2088e598d9fa97670a61c63b02",
+      "source_record_sha256": "2c618bc32e9e2cf79b137b18fc0e66f83793abc81d527d87f0dfc4cfc6544f95",
+      "projection_blob": "8fe01acf6bf1e5ce7c72cd12c705d0d872f1df17",
+      "reference_blob": "a484238ea22a62e6982f779ad22c1da7f867ea31",
+      "indexed_from": 1,
+      "indexed_to": 2,
+      "reader_sha256": "ab79e160e4ab76b8e80a3ab55bbe30009b30e4af2d401ee6d7aa92f61d1775d8",
+      "reader_length": 1924,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 249,
+        "detected_from": 1,
+        "verse": 2,
+        "letters": 61,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14754098360655743,
+        "drop": 0.8524590163934426,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b1c2eb09f012c08768922552e5b2a49f0f31a1ec02ed91e968e4aad900dbabb9"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2CO.1.3-6:8:5888:5066",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-second-corinthians-2026-11-12/authors/matthew-henry/2CO/1.json",
+      "source_blob": "26eed697ac20cc2088e598d9fa97670a61c63b02",
+      "source_record_sha256": "0e9d03759ff8ad182f2eaeefcd6f9ab0564c05d3ffb53af6800740dd29ae0af9",
+      "projection_blob": "8fe01acf6bf1e5ce7c72cd12c705d0d872f1df17",
+      "reference_blob": "a484238ea22a62e6982f779ad22c1da7f867ea31",
+      "indexed_from": 3,
+      "indexed_to": 6,
+      "reader_sha256": "8d3b7d0b2e7071cc953fec00c5ddc1ac93f1499c8e2c8c42356b9640fa09db61",
+      "reader_length": 3735,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 49,
+        "end": 641,
+        "detected_from": 3,
+        "verse": 6,
+        "letters": 178,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1741573033707865,
+        "drop": 0.8258426966292135,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7ced6547676653b85976f6325a7e7de29ed8d45d16096114e99fe863d3edd7da"
+      },
+      "headings": [
+        "Paul's Sufferings and Consolations. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 43,
+          "text": "Paul's Sufferings and Consolations. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CO.1.7-11:8:10954:5677",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-second-corinthians-2026-11-12/authors/matthew-henry/2CO/1.json",
+      "source_blob": "26eed697ac20cc2088e598d9fa97670a61c63b02",
+      "source_record_sha256": "7c5fb7a25721472d8187c422e6ee7ca58b78a5d143551eecb83c66100824d8db",
+      "projection_blob": "8fe01acf6bf1e5ce7c72cd12c705d0d872f1df17",
+      "reference_blob": "a484238ea22a62e6982f779ad22c1da7f867ea31",
+      "indexed_from": 7,
+      "indexed_to": 11,
+      "reader_sha256": "b35c6bc4df68848d008613c9e6ff2bc6bac5aea9a296dba56cb4a5d8a8c51759",
+      "reader_length": 4441,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 46,
+        "end": 739,
+        "detected_from": 7,
+        "verse": 11,
+        "letters": 118,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19491525423728817,
+        "drop": 0.8050847457627118,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "6fca9d76871adb327ddff100f148f63c0e835f683f7f31504e53f849d5af510b"
+      },
+      "headings": [
+        "Paul's Sincerity and Affliction. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 40,
+          "text": "Paul's Sincerity and Affliction. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CO.1.12-14:8:16631:3845",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-second-corinthians-2026-11-12/authors/matthew-henry/2CO/1.json",
+      "source_blob": "26eed697ac20cc2088e598d9fa97670a61c63b02",
+      "source_record_sha256": "c77e817ad0e341908532cf68b0d929d97ddca78beb0dfd5b73e1473513c5fddd",
+      "projection_blob": "8fe01acf6bf1e5ce7c72cd12c705d0d872f1df17",
+      "reference_blob": "a484238ea22a62e6982f779ad22c1da7f867ea31",
+      "indexed_from": 12,
+      "indexed_to": 14,
+      "reader_sha256": "18887dfa55645d4a9c40bde919325820e5a3cc00371108450fe57d0ae750e434",
+      "reader_length": 3280,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 46,
+        "end": 529,
+        "detected_from": 12,
+        "verse": 14,
+        "letters": 95,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16842105263157892,
+        "drop": 0.8315789473684211,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "6495fe209484aa5ba4fc2bea7d510ec484a8e119ec87fddcce36644c586496ea"
+      },
+      "headings": [
+        "Paul's Sincerity and Affliction. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 40,
+          "text": "Paul's Sincerity and Affliction. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CO.1.15-24:8:20476:8499",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-second-corinthians-2026-11-12/authors/matthew-henry/2CO/1.json",
+      "source_blob": "26eed697ac20cc2088e598d9fa97670a61c63b02",
+      "source_record_sha256": "d9d1dd3604eb43056b52542f07310b2dabffc8a983285aa3a5e16baf6e25077c",
+      "projection_blob": "8fe01acf6bf1e5ce7c72cd12c705d0d872f1df17",
+      "reference_blob": "a484238ea22a62e6982f779ad22c1da7f867ea31",
+      "indexed_from": 15,
+      "indexed_to": 24,
+      "reader_sha256": "e64765afa02f713c50af2a8fb216367b076c88446643b890179638eae9a14c86",
+      "reader_length": 6551,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 46,
+        "end": 271,
+        "detected_from": 15,
+        "verse": 16,
+        "letters": 94,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.11702127659574468,
+        "drop": 0.8829787234042553,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7ba21f5c05766abae42b4b5bb7477f287e792299062a2d1001810123d7d82077"
+      },
+      "headings": [
+        "Paul's Sincerity and Affliction. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 40,
+          "text": "Paul's Sincerity and Affliction. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CO.2.1-4:8:29705:2992",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-second-corinthians-2026-11-12/authors/matthew-henry/2CO/2.json",
+      "source_blob": "27d933556c4ad0147f7ce2c7d0cce5ea9ffae2d6",
+      "source_record_sha256": "1f90ab1532e4d041959c41df5e25bf617bd0be9a62cb0580aa15375787fecc46",
+      "projection_blob": "8fe01acf6bf1e5ce7c72cd12c705d0d872f1df17",
+      "reference_blob": "2f9ed2728431d5c9d434f3366fd4bd581272897d",
+      "indexed_from": 1,
+      "indexed_to": 4,
+      "reader_sha256": "079d6c97df1c3dee6b358bcf6c1494fd166dc20a356fc24c74b6bdbff2a56e6e",
+      "reader_length": 2359,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 43,
+        "end": 594,
+        "detected_from": 1,
+        "verse": 4,
+        "letters": 145,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.13103448275862073,
+        "drop": 0.8689655172413793,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2e6aee66bcf68121735f4ccb9b1e52ee5335e25007fa38914960ad0acff99fc7"
+      },
+      "headings": [
+        "Paul Expresses His Affection. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 37,
+          "text": "Paul Expresses His Affection. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CO.2.5-11:8:32697:5487",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-second-corinthians-2026-11-12/authors/matthew-henry/2CO/2.json",
+      "source_blob": "27d933556c4ad0147f7ce2c7d0cce5ea9ffae2d6",
+      "source_record_sha256": "9542a9096b108505423b0c8c73394d8d248593a0f8469ede3aa04701d9f6d0b3",
+      "projection_blob": "8fe01acf6bf1e5ce7c72cd12c705d0d872f1df17",
+      "reference_blob": "2f9ed2728431d5c9d434f3366fd4bd581272897d",
+      "indexed_from": 5,
+      "indexed_to": 11,
+      "reader_sha256": "84d65273abb6f598f4b5f527a8170fa11d9cfad461f34154f87e42d3acb44b14",
+      "reader_length": 4460,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 44,
+        "end": 781,
+        "detected_from": 5,
+        "verse": 11,
+        "letters": 64,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.140625,
+        "drop": 0.859375,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "8e155152e9fcfff0094c64003d3282bbf1a6758c82186b615835f1dcdcfe1a03"
+      },
+      "headings": [
+        "Case of the Incestuous Person. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 38,
+          "text": "Case of the Incestuous Person. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CO.2.12-17:8:38184:8204",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-second-corinthians-2026-11-12/authors/matthew-henry/2CO/2.json",
+      "source_blob": "27d933556c4ad0147f7ce2c7d0cce5ea9ffae2d6",
+      "source_record_sha256": "81c33ccc3633704fb8f327ca1c99d937eebf30f54a8f6e532fa307780c11c067",
+      "projection_blob": "8fe01acf6bf1e5ce7c72cd12c705d0d872f1df17",
+      "reference_blob": "2f9ed2728431d5c9d434f3366fd4bd581272897d",
+      "indexed_from": 12,
+      "indexed_to": 17,
+      "reader_sha256": "798daae5f4154d4885687c49a0abfada4671730e55a8d9eceb024c5703683496",
+      "reader_length": 6355,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 48,
+        "end": 802,
+        "detected_from": 12,
+        "verse": 17,
+        "letters": 97,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19587628865979378,
+        "drop": 0.8041237113402062,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "69af074e360f75e4d67d5ba0f898d054433291282486bf51f99ff9ec07bc3c2e"
+      },
+      "headings": [
+        "Effects of the Christian Ministry. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 42,
+          "text": "Effects of the Christian Ministry. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CO.3.1-5:8:47192:4853",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-second-corinthians-2026-11-12/authors/matthew-henry/2CO/3.json",
+      "source_blob": "1f9f65af608668ebb4a0ed14c37fe7a849f973f6",
+      "source_record_sha256": "b4613a4087131bd498281f781f091b68482f0e2fbf12fe73090255f9eff36ebe",
+      "projection_blob": "8fe01acf6bf1e5ce7c72cd12c705d0d872f1df17",
+      "reference_blob": "dabb716b69b76fad21bb9510aa2e2ddb29c16c52",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "9ed4ea6df165d6690b91ca1d84e94217a80c0fea09eb81df3b3b0d0efc76499d",
+      "reader_length": 3766,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 52,
+        "end": 632,
+        "detected_from": 1,
+        "verse": 5,
+        "letters": 85,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14117647058823535,
+        "drop": 0.8588235294117647,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "9103ed25df35fc03cb54aaba7a3dcf19d0fc180f53225e0926cfeaec546e724b"
+      },
+      "headings": [
+        "Apology for Seeming Self-Commendation. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 46,
+          "text": "Apology for Seeming Self-Commendation. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CO.3.6-11:8:52045:4691",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-second-corinthians-2026-11-12/authors/matthew-henry/2CO/3.json",
+      "source_blob": "1f9f65af608668ebb4a0ed14c37fe7a849f973f6",
+      "source_record_sha256": "274626d195940da7d8dfe600d92bc8af8eed95b3b5a5d6d3505ca57908a3e4f4",
+      "projection_blob": "8fe01acf6bf1e5ce7c72cd12c705d0d872f1df17",
+      "reference_blob": "dabb716b69b76fad21bb9510aa2e2ddb29c16c52",
+      "indexed_from": 6,
+      "indexed_to": 11,
+      "reader_sha256": "70026e71300b6bdcd188dda27f88179e3dc2a32de42799e76d11a03613e75b20",
+      "reader_length": 3690,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 38,
+        "end": 801,
+        "detected_from": 6,
+        "verse": 11,
+        "letters": 71,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18309859154929575,
+        "drop": 0.8169014084507042,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f73687ef07525988455a9bdfb4f92c46c1360697d0d4ec131a333a8336b53a93"
+      },
+      "headings": [
+        "Law and Gospel Compared. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "Law and Gospel Compared. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CO.3.12-18:8:56736:5119",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-second-corinthians-2026-11-12/authors/matthew-henry/2CO/3.json",
+      "source_blob": "1f9f65af608668ebb4a0ed14c37fe7a849f973f6",
+      "source_record_sha256": "582b5113e519f962d441de76bf4529ce76a790feef393aa2bc7b52f0dbaee7f9",
+      "projection_blob": "8fe01acf6bf1e5ce7c72cd12c705d0d872f1df17",
+      "reference_blob": "dabb716b69b76fad21bb9510aa2e2ddb29c16c52",
+      "indexed_from": 12,
+      "indexed_to": 18,
+      "reader_sha256": "d784154bfa9641ac141e550101c976ebdb9aaed866fc3fb69abe03d00ac66fdb",
+      "reader_length": 3971,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 826,
+        "detected_from": 12,
+        "verse": 18,
+        "letters": 124,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19354838709677424,
+        "drop": 0.8064516129032258,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "bcd2e96c5b892f135246d33b033459a74e7c26432b7f9669d178cf852cf79859"
+      },
+      "headings": [
+        "Superiority of the Gospel. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "Superiority of the Gospel. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CO.4.1-7:8:62821:11653",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-second-corinthians-2026-11-12/authors/matthew-henry/2CO/4.json",
+      "source_blob": "11162ebf617bd72fdfea2e39691abf31551e5559",
+      "source_record_sha256": "615a75aafda66e11a0f493951ebe2ba81bfdb5a0db8d119ee0b608ee49ca507e",
+      "projection_blob": "8fe01acf6bf1e5ce7c72cd12c705d0d872f1df17",
+      "reference_blob": "3c743530b83129b35580735400d2f3c84fcb3de1",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "0c9bde2915b7a2ba4faf9d6788fed9a88d65ad1065e9f57d4c5161a6660767e2",
+      "reader_length": 9830,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 79,
+        "end": 1013,
+        "detected_from": 1,
+        "verse": 7,
+        "letters": 84,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20238095238095233,
+        "drop": 0.7976190476190477,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "88f9d35193ed73bf81429d7cd5bfb5e923f7f4834f545391d1c2015b985cab30"
+      },
+      "headings": [
+        "Constancy and Sincerity of the Apostles; The Apostle's Integrity. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 73,
+          "text": "Constancy and Sincerity of the Apostles; The Apostle's Integrity. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CO.4.8-18:8:74474:11747",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-second-corinthians-2026-11-12/authors/matthew-henry/2CO/4.json",
+      "source_blob": "11162ebf617bd72fdfea2e39691abf31551e5559",
+      "source_record_sha256": "770dac6053038be57835296ea584d3f6b3f3768f903c2af839a1252a64b3dadb",
+      "projection_blob": "8fe01acf6bf1e5ce7c72cd12c705d0d872f1df17",
+      "reference_blob": "3c743530b83129b35580735400d2f3c84fcb3de1",
+      "indexed_from": 8,
+      "indexed_to": 18,
+      "reader_sha256": "b916e9e488a7e5add7d1ea26ad9d4922f134bf98f324a535f60c7ee0042d6a3d",
+      "reader_length": 9167,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 52,
+        "end": 1324,
+        "detected_from": 8,
+        "verse": 18,
+        "letters": 138,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21739130434782605,
+        "drop": 0.782608695652174,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "bf01e7ada155568a9eed8fb63bf86a4545c0efeb4169b3e1ada53439c4702ae4"
+      },
+      "headings": [
+        "The Apostles' Sufferings and Supports. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 46,
+          "text": "The Apostles' Sufferings and Supports. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CO.5.1-11:8:87242:12859",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-second-corinthians-2026-11-12/authors/matthew-henry/2CO/5.json",
+      "source_blob": "a5f0e02ebca8b1dfb4e04190fbe6540ad4b805a6",
+      "source_record_sha256": "1b767f2c90b32cadc068bd54996d4b8917cd3fbba6a36fca61913d768fc953f9",
+      "projection_blob": "8fe01acf6bf1e5ce7c72cd12c705d0d872f1df17",
+      "reference_blob": "9a338531a460dcc2f97aabfb51acc7e2d19786f5",
+      "indexed_from": 1,
+      "indexed_to": 11,
+      "reader_sha256": "9a43c053939af202da02de934407d1132ee58d08e88190e149b77d843b7bf008",
+      "reader_length": 10173,
+      "status": "FUZZY_REVIEW_ONLY",
+      "range": {
+        "start": 45,
+        "end": 205,
+        "detected_from": 1,
+        "verse": 1,
+        "letters": 121,
+        "full_verse": true,
+        "score": 0.9917355371900827,
+        "after": 0.20661157024793386,
+        "drop": 0.7851239669421488,
+        "prefix": 0.9834710743801653,
+        "reconstruction_ok": true,
+        "slice_sha256": "378d0396bc0b7718d9dce391ae99073631f229862bdda3febdacd6042cf1a3d1"
+      },
+      "headings": [
+        "The Believer's Prospect beyond Death. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 45,
+          "text": "The Believer's Prospect beyond Death. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CO.5.12-15:8:100101:4927",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-second-corinthians-2026-11-12/authors/matthew-henry/2CO/5.json",
+      "source_blob": "a5f0e02ebca8b1dfb4e04190fbe6540ad4b805a6",
+      "source_record_sha256": "2845685c7f2461ad59dcb49ac86256fb89506c5586f8ca9db18c60108a8bb7d1",
+      "projection_blob": "8fe01acf6bf1e5ce7c72cd12c705d0d872f1df17",
+      "reference_blob": "9a338531a460dcc2f97aabfb51acc7e2d19786f5",
+      "indexed_from": 12,
+      "indexed_to": 15,
+      "reader_sha256": "bf27e57eeb228b297f774d4ac3bee1fdf0d368ffff9a9b0277f04fc545ef997e",
+      "reader_length": 3962,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 52,
+        "end": 586,
+        "detected_from": 12,
+        "verse": 15,
+        "letters": 111,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1351351351351351,
+        "drop": 0.8648648648648649,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "45986384cc845ec9b08e734592fde87a44e67119c9a97e49afd18af693d9c338"
+      },
+      "headings": [
+        "Apology for Seeming Self-Commendation. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 46,
+          "text": "Apology for Seeming Self-Commendation. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CO.5.16-21:8:105028:8265",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-second-corinthians-2026-11-12/authors/matthew-henry/2CO/5.json",
+      "source_blob": "a5f0e02ebca8b1dfb4e04190fbe6540ad4b805a6",
+      "source_record_sha256": "a26c7ec02da790c262e9c73a26b99e130231eaef6292394c5b1913cf725062c9",
+      "projection_blob": "8fe01acf6bf1e5ce7c72cd12c705d0d872f1df17",
+      "reference_blob": "9a338531a460dcc2f97aabfb51acc7e2d19786f5",
+      "indexed_from": 16,
+      "indexed_to": 21,
+      "reader_sha256": "51e04725bfc9705bac7dc6c3b68fd9b3bdd4f001e5ae6aec9be5d9a4a295d986",
+      "reader_length": 6859,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 858,
+        "detected_from": 16,
+        "verse": 21,
+        "letters": 83,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19277108433734935,
+        "drop": 0.8072289156626506,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "3bf9a87846c7c28b9f283f2b9a50be38e559e4148f16a2462f6ddc2e06db0497"
+      },
+      "headings": [
+        "Ministry of the Apostles. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "Ministry of the Apostles. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CO.6.1-10:8:113879:10773",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-second-corinthians-2026-11-12/authors/matthew-henry/2CO/6.json",
+      "source_blob": "8a2cc6a32c74cc8d9071de1b6fbee77c3b4d0218",
+      "source_record_sha256": "e2514a842e7b0795ce63c562486ae5b7259a744c49d31d773a0c5bbe79941389",
+      "projection_blob": "8fe01acf6bf1e5ce7c72cd12c705d0d872f1df17",
+      "reference_blob": "b772ef4d8f0389c0bbfe065b529f1d23e6842f37",
+      "indexed_from": 1,
+      "indexed_to": 10,
+      "reader_sha256": "e054e50e8a83e7052a34f0879db8b31f77bcc07e4b44cc92fc121b4f4447c6f0",
+      "reader_length": 9259,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 1111,
+        "detected_from": 1,
+        "verse": 10,
+        "letters": 91,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15384615384615385,
+        "drop": 0.8461538461538461,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "beac002028a5673956f55e840121871ee0914f4bf797a667388e4d9df9f0ef4f"
+      },
+      "headings": [
+        "Ministry of the Apostles. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "Ministry of the Apostles. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CO.6.11-18:8:124652:7667",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-second-corinthians-2026-11-12/authors/matthew-henry/2CO/6.json",
+      "source_blob": "8a2cc6a32c74cc8d9071de1b6fbee77c3b4d0218",
+      "source_record_sha256": "1f313ccc315d2052e562fff326114f11194f6dee32b814938b38778460ab943e",
+      "projection_blob": "8fe01acf6bf1e5ce7c72cd12c705d0d872f1df17",
+      "reference_blob": "b772ef4d8f0389c0bbfe065b529f1d23e6842f37",
+      "indexed_from": 11,
+      "indexed_to": 18,
+      "reader_sha256": "caaccdde488a44a7b7e7c0575c1b90df16a06232973e0c726d7d2589491db953",
+      "reader_length": 6304,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 57,
+        "end": 991,
+        "detected_from": 11,
+        "verse": 18,
+        "letters": 73,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1643835616438356,
+        "drop": 0.8356164383561644,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "18ddf4b64fd024b4a10d8b890d3d1f3186ea79aa44f3d916824841ce31029f46"
+      },
+      "headings": [
+        "Cautions against Mingling with Unbelievers. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 51,
+          "text": "Cautions against Mingling with Unbelievers. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CO.7.1-4:8:133281:5765",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-second-corinthians-2026-11-12/authors/matthew-henry/2CO/7.json",
+      "source_blob": "7bffd622e2849f7ae95dfad5be5e1a2be464bb3f",
+      "source_record_sha256": "820fb23053bda13a8ec7eec9cdf1d3d72c8de579ff2db0448558cf69164a4098",
+      "projection_blob": "8fe01acf6bf1e5ce7c72cd12c705d0d872f1df17",
+      "reference_blob": "aaa9992a38f3b04434738a34339f192cd8086248",
+      "indexed_from": 1,
+      "indexed_to": 4,
+      "reader_sha256": "89057bbfb5dc01d0d1666e5b9c149e581bc1284e44e7bedb575df254aaf01de1",
+      "reader_length": 4543,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 35,
+        "end": 542,
+        "detected_from": 1,
+        "verse": 4,
+        "letters": 113,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19469026548672563,
+        "drop": 0.8053097345132744,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ba22f0fa361982cf0c5047d98880f00d72a19e540064419d4ffc2b60e1a97386"
+      },
+      "headings": [
+        "Progressive Holiness. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "Progressive Holiness. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CO.7.5-11:8:139046:9215",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-second-corinthians-2026-11-12/authors/matthew-henry/2CO/7.json",
+      "source_blob": "7bffd622e2849f7ae95dfad5be5e1a2be464bb3f",
+      "source_record_sha256": "345acccde198c57f44f882ed7cb1de0b0f0b9b098ece229b574bfda09e5ef816",
+      "projection_blob": "8fe01acf6bf1e5ce7c72cd12c705d0d872f1df17",
+      "reference_blob": "aaa9992a38f3b04434738a34339f192cd8086248",
+      "indexed_from": 5,
+      "indexed_to": 11,
+      "reader_sha256": "3cbe553875e0096595bc0d043ad092c1ad9cd3d28110fb48cecc1f96616b7fa4",
+      "reader_length": 7580,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 35,
+        "end": 1253,
+        "detected_from": 5,
+        "verse": 11,
+        "letters": 242,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2024793388429752,
+        "drop": 0.7975206611570248,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "0ab142f14e0631eb278ecb6544c6637cccbf86e195831d6eed4e0de1b1a1f858"
+      },
+      "headings": [
+        "Various Exhortations. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "Various Exhortations. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CO.7.12-16:8:148261:3766",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-second-corinthians-2026-11-12/authors/matthew-henry/2CO/7.json",
+      "source_blob": "7bffd622e2849f7ae95dfad5be5e1a2be464bb3f",
+      "source_record_sha256": "a6f475c5c7ac871a194a78848271150f808c31520fbb32fb8ebf01dba19b57b0",
+      "projection_blob": "8fe01acf6bf1e5ce7c72cd12c705d0d872f1df17",
+      "reference_blob": "aaa9992a38f3b04434738a34339f192cd8086248",
+      "indexed_from": 12,
+      "indexed_to": 16,
+      "reader_sha256": "555d1299968ff30f8f0b64746b0c62cd62ddbbd9074977b981669675175e8c3b",
+      "reader_length": 3109,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 789,
+        "detected_from": 12,
+        "verse": 16,
+        "letters": 52,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1923076923076923,
+        "drop": 0.8076923076923077,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "efa8ecb24807325465b7bed2404d54c297722d879437e5b3cd27281a2465ce51"
+      },
+      "headings": [
+        "Case of Incestuous Person. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "Case of Incestuous Person. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CO.8.1-6:8:153726:7100",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-second-corinthians-2026-11-12/authors/matthew-henry/2CO/8.json",
+      "source_blob": "e3284ac5d07684edd644682aa14c69948bb0bf40",
+      "source_record_sha256": "66abe51820ef805414a7d4c12026b281d0fc098ea14eb72b68ae8b424cd7ea40",
+      "projection_blob": "8fe01acf6bf1e5ce7c72cd12c705d0d872f1df17",
+      "reference_blob": "03c287e9deb4355c1b4a5dcdb533cb7ae37c7acb",
+      "indexed_from": 1,
+      "indexed_to": 6,
+      "reader_sha256": "1856b180dca28df147f87a9be2724f7070f69a484bb1eb3865ee75384f3da19d",
+      "reader_length": 5764,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 41,
+        "end": 727,
+        "detected_from": 1,
+        "verse": 6,
+        "letters": 82,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18292682926829273,
+        "drop": 0.8170731707317073,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7ee9d9c44c4c95d33c83737cab363b1fc29b46b1194b04faccc855d731ed907a"
+      },
+      "headings": [
+        "Charity of the Macedonians. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "Charity of the Macedonians. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CO.8.7-15:8:160826:10748",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-second-corinthians-2026-11-12/authors/matthew-henry/2CO/8.json",
+      "source_blob": "e3284ac5d07684edd644682aa14c69948bb0bf40",
+      "source_record_sha256": "236619a82ca207d00ac3a6b1a4f7ff23e408d4e55ff3aa74739ad3be697b1444",
+      "projection_blob": "8fe01acf6bf1e5ce7c72cd12c705d0d872f1df17",
+      "reference_blob": "03c287e9deb4355c1b4a5dcdb533cb7ae37c7acb",
+      "indexed_from": 7,
+      "indexed_to": 15,
+      "reader_sha256": "de9ed9ddce8fb8147ac2a257c81d5eab33c9447cb645faf32018943a7068c53b",
+      "reader_length": 9001,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 28,
+        "end": 1217,
+        "detected_from": 7,
+        "verse": 15,
+        "letters": 83,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19277108433734935,
+        "drop": 0.8072289156626506,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b2a500726fb81d1dc49578145bffc6f2d782498dffba27028529bf06c1df4719"
+      },
+      "headings": [
+        "Charity Urged. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 22,
+          "text": "Charity Urged. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CO.8.16-24:8:171574:6324",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-second-corinthians-2026-11-12/authors/matthew-henry/2CO/8.json",
+      "source_blob": "e3284ac5d07684edd644682aa14c69948bb0bf40",
+      "source_record_sha256": "b488e5bb7f889f2e9ad147cf44eb7350b599910fd9e253c6cfba02bee88c9875",
+      "projection_blob": "8fe01acf6bf1e5ce7c72cd12c705d0d872f1df17",
+      "reference_blob": "03c287e9deb4355c1b4a5dcdb533cb7ae37c7acb",
+      "indexed_from": 16,
+      "indexed_to": 24,
+      "reader_sha256": "6401692c6043b312c6cd445ced6419f5e78a3825b946947dcba44e3cdd194926",
+      "reader_length": 4810,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 48,
+        "end": 1081,
+        "detected_from": 16,
+        "verse": 23,
+        "letters": 144,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2152777777777778,
+        "drop": 0.7847222222222222,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "9c1ed1ec2308e5b9e1a541f1eb2ccdf6130df62b6f3d4de33a77bd185eb68c40"
+      },
+      "headings": [
+        "Commendations of Titus and Others. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 42,
+          "text": "Commendations of Titus and Others. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CO.9.1-5:8:178507:3411",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-second-corinthians-2026-11-12/authors/matthew-henry/2CO/9.json",
+      "source_blob": "485b3fc5c7e8e10a769447c395864a7c357d8189",
+      "source_record_sha256": "155a16fd622fa3d0f615d1ba690911edaf233897dbafa75207f10b7269165e61",
+      "projection_blob": "8fe01acf6bf1e5ce7c72cd12c705d0d872f1df17",
+      "reference_blob": "5338a95e4ff0782f1c897095d19bd6d9d5f9bc7a",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "a2abf94161272e448a013de5069ae9f578423bd79e8bc21b90be448ccf536456",
+      "reader_length": 2696,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 28,
+        "end": 797,
+        "detected_from": 1,
+        "verse": 5,
+        "letters": 190,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21052631578947367,
+        "drop": 0.7894736842105263,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2f3fa26763550cf06a493da08371ca660573a9f795ecb3d437b50bda0572a96e"
+      },
+      "headings": [
+        "Charity Urged. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 22,
+          "text": "Charity Urged. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CO.9.6-15:8:181918:10765",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-second-corinthians-2026-11-12/authors/matthew-henry/2CO/9.json",
+      "source_blob": "485b3fc5c7e8e10a769447c395864a7c357d8189",
+      "source_record_sha256": "4a31b8563dcc469d39bea88b09e584297738cba2b4e0670dd59f463be7e731a3",
+      "projection_blob": "8fe01acf6bf1e5ce7c72cd12c705d0d872f1df17",
+      "reference_blob": "5338a95e4ff0782f1c897095d19bd6d9d5f9bc7a",
+      "indexed_from": 6,
+      "indexed_to": 15,
+      "reader_sha256": "84b27244453809a9226babbf89699ba92794d80defda30378b38b2d30ac776be",
+      "reader_length": 8586,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 28,
+        "end": 1268,
+        "detected_from": 6,
+        "verse": 15,
+        "letters": 36,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.11111111111111116,
+        "drop": 0.8888888888888888,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "56d6884760a78e3f09613e540e3835a1c5673932ab9e4d21a0c50e50e6180eee"
+      },
+      "headings": [
+        "Charity Urged. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 22,
+          "text": "Charity Urged. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CO.10.1-6:8:194121:6836",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-second-corinthians-2026-11-12/authors/matthew-henry/2CO/10.json",
+      "source_blob": "fc6e7e3aceff770928e47aa4a79970dde1343d54",
+      "source_record_sha256": "e167496077421dd7cf91e15dc9bcd1fd7527a836edd04686aa45d100e8239a09",
+      "projection_blob": "8fe01acf6bf1e5ce7c72cd12c705d0d872f1df17",
+      "reference_blob": "5bf6564aa472d712bd661387b9587bf3a9f84855",
+      "indexed_from": 1,
+      "indexed_to": 6,
+      "reader_sha256": "245fc5933498c11fc4b72a4609508af84217232e697661c05b38b4d579176d16",
+      "reader_length": 5660,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 48,
+        "end": 817,
+        "detected_from": 1,
+        "verse": 6,
+        "letters": 73,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1095890410958904,
+        "drop": 0.8904109589041096,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a99a74ff2895d4f224b89bd3f2aa09a1f0c0ab7edf906ea234ae505d3b4bfdf2"
+      },
+      "headings": [
+        "The Apostle's Spiritual Authority. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 42,
+          "text": "The Apostle's Spiritual Authority. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CO.10.7-11:8:200957:5364",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-second-corinthians-2026-11-12/authors/matthew-henry/2CO/10.json",
+      "source_blob": "fc6e7e3aceff770928e47aa4a79970dde1343d54",
+      "source_record_sha256": "121fe61800c11c60ad932063cf2cf618400e226b15be2292d6997a8f080b225b",
+      "projection_blob": "8fe01acf6bf1e5ce7c72cd12c705d0d872f1df17",
+      "reference_blob": "5bf6564aa472d712bd661387b9587bf3a9f84855",
+      "indexed_from": 7,
+      "indexed_to": 11,
+      "reader_sha256": "d92f0e671ac8db5250207cb17a5a1c4b145a214f7cc2fd1e76c58dfa2b2fdb17",
+      "reader_length": 4343,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 48,
+        "end": 716,
+        "detected_from": 7,
+        "verse": 11,
+        "letters": 104,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14423076923076927,
+        "drop": 0.8557692307692307,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "533d0bc975070fd57f844f9eebf370d15fd0caab6a432b8fe7369e9943fbb315"
+      },
+      "headings": [
+        "The Apostle's Spiritual Authority. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 42,
+          "text": "The Apostle's Spiritual Authority. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CO.10.12-18:8:206321:6141",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-second-corinthians-2026-11-12/authors/matthew-henry/2CO/10.json",
+      "source_blob": "fc6e7e3aceff770928e47aa4a79970dde1343d54",
+      "source_record_sha256": "96f0979c7023a63097e183ff7b167977321cf4b4f44501730eb4a2efd3657ef0",
+      "projection_blob": "8fe01acf6bf1e5ce7c72cd12c705d0d872f1df17",
+      "reference_blob": "5bf6564aa472d712bd661387b9587bf3a9f84855",
+      "indexed_from": 12,
+      "indexed_to": 18,
+      "reader_sha256": "db8dd26826443b1dc2d75433485699d9be901fccd70ebe6bd1008aca887184fb",
+      "reader_length": 4785,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 45,
+        "end": 1027,
+        "detected_from": 12,
+        "verse": 18,
+        "letters": 63,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19047619047619047,
+        "drop": 0.8095238095238095,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a7de7da88a084b8ef3fbdc61713145c73caecc771c53fc93658035196273fa69"
+      },
+      "headings": [
+        "The Apostle Asserts His Claims. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 39,
+          "text": "The Apostle Asserts His Claims. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CO.11.1-4:8:213661:3914",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-second-corinthians-2026-11-12/authors/matthew-henry/2CO/11.json",
+      "source_blob": "8cc7686e8d68f9849027f7b6909ff30ec32f143c",
+      "source_record_sha256": "fb123fe9af6ee97f739ccb452cf0dc8fc3b7c4a48c8a50c7c1f89bb66d800881",
+      "projection_blob": "8fe01acf6bf1e5ce7c72cd12c705d0d872f1df17",
+      "reference_blob": "ce59ab94b48cbe5ec110f8f7deeeb31b959bd932",
+      "indexed_from": 1,
+      "indexed_to": 4,
+      "reader_sha256": "406177f34e5af04cce07f1daa345880122f954c14328a5933f4ed3d9c9567902",
+      "reader_length": 3185,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 45,
+        "end": 639,
+        "detected_from": 1,
+        "verse": 4,
+        "letters": 166,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1807228915662651,
+        "drop": 0.8192771084337349,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "df4739b4eae9d94fc9d047e3bd04784f27469561d1d4fc9dcfa86c46ac3b1571"
+      },
+      "headings": [
+        "The Apostle Asserts His Claims. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 39,
+          "text": "The Apostle Asserts His Claims. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CO.11.5-15:8:217575:7258",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-second-corinthians-2026-11-12/authors/matthew-henry/2CO/11.json",
+      "source_blob": "8cc7686e8d68f9849027f7b6909ff30ec32f143c",
+      "source_record_sha256": "7f595542cd49a4bbfd9e6a3e1baccbfc905bff1778bd65012a00ea8a1d120602",
+      "projection_blob": "8fe01acf6bf1e5ce7c72cd12c705d0d872f1df17",
+      "reference_blob": "ce59ab94b48cbe5ec110f8f7deeeb31b959bd932",
+      "indexed_from": 5,
+      "indexed_to": 15,
+      "reader_sha256": "6434cdd8dd459e59c6664f310b89ba70add7ba9a2aa2e528ccbf173573b5cfbc",
+      "reader_length": 5814,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 45,
+        "end": 185,
+        "detected_from": 5,
+        "verse": 6,
+        "letters": 54,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.18518518518518523,
+        "drop": 0.8148148148148148,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "91ca457f24a9ef52768226ef601fc7e43385069ccefc66f6db9af09c73ba6531"
+      },
+      "headings": [
+        "The Apostle Asserts His Claims. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 39,
+          "text": "The Apostle Asserts His Claims. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CO.11.16-21:8:224833:4681",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-second-corinthians-2026-11-12/authors/matthew-henry/2CO/11.json",
+      "source_blob": "8cc7686e8d68f9849027f7b6909ff30ec32f143c",
+      "source_record_sha256": "0340c0bef69998453abfa980b8b28d058dbe71d8998488808bd789cedc21841c",
+      "projection_blob": "8fe01acf6bf1e5ce7c72cd12c705d0d872f1df17",
+      "reference_blob": "ce59ab94b48cbe5ec110f8f7deeeb31b959bd932",
+      "indexed_from": 16,
+      "indexed_to": 21,
+      "reader_sha256": "d11e51e54ee1847cfae8b6af558c335bd86360703a656d9178fb5049da90d355",
+      "reader_length": 3694,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 45,
+        "end": 683,
+        "detected_from": 16,
+        "verse": 21,
+        "letters": 102,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17647058823529416,
+        "drop": 0.8235294117647058,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a0a2945870e30872e4237b92112c7025b438e58cab4b4fba4fb3c162b993d5e0"
+      },
+      "headings": [
+        "The Apostle Asserts His Claims. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 39,
+          "text": "The Apostle Asserts His Claims. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CO.11.22-33:8:229514:9961",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-second-corinthians-2026-11-12/authors/matthew-henry/2CO/11.json",
+      "source_blob": "8cc7686e8d68f9849027f7b6909ff30ec32f143c",
+      "source_record_sha256": "bdec9ff5afe0baa0b1007d38921e06af608c27ae36343addcfbca7e59b540a6e",
+      "projection_blob": "8fe01acf6bf1e5ce7c72cd12c705d0d872f1df17",
+      "reference_blob": "ce59ab94b48cbe5ec110f8f7deeeb31b959bd932",
+      "indexed_from": 22,
+      "indexed_to": 33,
+      "reader_sha256": "5e13d93522c9f148fd451c8db793edfe490504cf4bb36e3bbd3a1c4a733a5b72",
+      "reader_length": 7702,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 50,
+        "end": 1414,
+        "detected_from": 22,
+        "verse": 33,
+        "letters": 64,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15625,
+        "drop": 0.84375,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "efdd9c9436a4bb95edca218d9df646ab699b0eac488dc60748aeb01af8007a8c"
+      },
+      "headings": [
+        "The Apostle Recounts His Sufferings. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 44,
+          "text": "The Apostle Recounts His Sufferings. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CO.12.1-10:8:240460:12793",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-second-corinthians-2026-11-12/authors/matthew-henry/2CO/12.json",
+      "source_blob": "c2ca5920239242258e1acdff450d9673fe856b67",
+      "source_record_sha256": "3c7527954c211a80c7beadb84aed78bb78d3a6edc97422f6b811fc50b66e2258",
+      "projection_blob": "8fe01acf6bf1e5ce7c72cd12c705d0d872f1df17",
+      "reference_blob": "91c1d434c29db6895938d3472d81f89e70644460",
+      "indexed_from": 1,
+      "indexed_to": 10,
+      "reader_sha256": "87108f007f3cf7275b6392bd3ffd939d69f99748a087cf675779e49c585ecd9b",
+      "reader_length": 10866,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 1475,
+        "detected_from": 1,
+        "verse": 10,
+        "letters": 127,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21259842519685035,
+        "drop": 0.7874015748031497,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "aa1e5f6d92badafe4311ae57fac3c3e1342768dfd3927160e5c1f4a173529dba"
+      },
+      "headings": [
+        "The Apostle's Rapture. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "The Apostle's Rapture. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CO.12.11-21:8:253253:8622",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-second-corinthians-2026-11-12/authors/matthew-henry/2CO/12.json",
+      "source_blob": "c2ca5920239242258e1acdff450d9673fe856b67",
+      "source_record_sha256": "d75ae1a39f9ae92de5edfe7074b35415e9d7c423788e835bd4d0748c80f02eca",
+      "projection_blob": "8fe01acf6bf1e5ce7c72cd12c705d0d872f1df17",
+      "reference_blob": "91c1d434c29db6895938d3472d81f89e70644460",
+      "indexed_from": 11,
+      "indexed_to": 21,
+      "reader_sha256": "ee407c9f56fcec8b706dd23b102d498670e01b6edf5a1a0d08519f070441d1da",
+      "reader_length": 7253,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 1683,
+        "detected_from": 11,
+        "verse": 21,
+        "letters": 178,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1853932584269663,
+        "drop": 0.8146067415730337,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "4f567d750b143e7058c3dae19091aac0b10c9c3f06c30aa54e79b5a88cbe7145"
+      },
+      "headings": [
+        "Paul's Expostulations. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "Paul's Expostulations. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CO.13.1-6:8:262548:7559",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-second-corinthians-2026-11-12/authors/matthew-henry/2CO/13.json",
+      "source_blob": "582e3a27f8084758113805722335b49c6ebda517",
+      "source_record_sha256": "5983520d995736c86e128b6705cb38fddf8177d1cbf49ca025621fd30d770850",
+      "projection_blob": "8fe01acf6bf1e5ce7c72cd12c705d0d872f1df17",
+      "reference_blob": "36dd37a4218c550a24ee5f71fea2b98d87380340",
+      "indexed_from": 1,
+      "indexed_to": 6,
+      "reader_sha256": "a66c1969f4ce244f2d512c192019b63c69e9ff9ca7a1d7b2cf0a9c75d1cd86c5",
+      "reader_length": 6161,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 45,
+        "end": 860,
+        "detected_from": 1,
+        "verse": 6,
+        "letters": 46,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21739130434782605,
+        "drop": 0.782608695652174,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "da6f02fd55cf26352a256f04fb3352128d8bb0c2cc2c444a1bc789b79e48c49a"
+      },
+      "headings": [
+        "The Apostle Asserts His Claims. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 39,
+          "text": "The Apostle Asserts His Claims. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CO.13.7-10:8:270107:4891",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-second-corinthians-2026-11-12/authors/matthew-henry/2CO/13.json",
+      "source_blob": "582e3a27f8084758113805722335b49c6ebda517",
+      "source_record_sha256": "285dcc61aae69ed21f82922dddcc6d8c0f641cd597d61569e1c531a47ae0420a",
+      "projection_blob": "8fe01acf6bf1e5ce7c72cd12c705d0d872f1df17",
+      "reference_blob": "36dd37a4218c550a24ee5f71fea2b98d87380340",
+      "indexed_from": 7,
+      "indexed_to": 10,
+      "reader_sha256": "4673123b43a808984603c1e8c421b94b4ef2e46a12c5a91b0c260a7c4470b937",
+      "reader_length": 3884,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 45,
+        "end": 538,
+        "detected_from": 7,
+        "verse": 10,
+        "letters": 146,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1986301369863014,
+        "drop": 0.8013698630136986,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "50443ad1a47d61fc16e0a58ed5f045d1d333f927fed3b66c48977926e19ac86e"
+      },
+      "headings": [
+        "The Apostle Asserts His Claims. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 39,
+          "text": "The Apostle Asserts His Claims. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CO.13.11-14:8:274998:4975",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-second-corinthians-2026-11-12/authors/matthew-henry/2CO/13.json",
+      "source_blob": "582e3a27f8084758113805722335b49c6ebda517",
+      "source_record_sha256": "9840b8d72c67cb1d649aadfcedfc42dbcb05e3581236f6d8f149eb2883e02e0b",
+      "projection_blob": "8fe01acf6bf1e5ce7c72cd12c705d0d872f1df17",
+      "reference_blob": "36dd37a4218c550a24ee5f71fea2b98d87380340",
+      "indexed_from": 11,
+      "indexed_to": 14,
+      "reader_sha256": "269266cea0e06afeadc419dff66347935cc400015db826d387f99794a079aab2",
+      "reader_length": 3990,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 211,
+        "detected_from": 11,
+        "verse": 12,
+        "letters": 20,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.25,
+        "drop": 0.75,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "8fcac64811b5dc145130bb7f751d90828b31f5265d1e4815e0825cf745d91b6a"
+      },
+      "headings": [
+        "The Apostolic Benediction. ( a. d. 57.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "The Apostolic Benediction. ( a. d."
+        }
+      ]
+    }
+  ]
+}

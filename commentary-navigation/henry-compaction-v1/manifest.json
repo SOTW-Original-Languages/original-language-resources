@@ -1,0 +1,412 @@
+{
+  "schema_version": "1.0.0",
+  "status": "STAGED_NOT_INSTALLED",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "reference_commit": "bba00aeebafa96b9c02d2c8ddeb92c231ddec8e4",
+  "reader_helper_sha256": "b015b389d4ccf9966cb18d0f0418d1f9277d4e52cd475a5ca84b83cf08a852b0",
+  "algorithm": "v2.7",
+  "totals": {
+    "records": 4250,
+    "candidates": 4209,
+    "expanded": 41,
+    "books": 66
+  },
+  "files": [
+    {
+      "file": "GEN.json",
+      "sha256": "2a285d01795d3462eac276fefb6cc6a3e2c342c68aae8abce60e19fe868114f8",
+      "records": 239,
+      "candidates": 238
+    },
+    {
+      "file": "EXO.json",
+      "sha256": "8d0d231d1da96a66a8957935f20ecd90981e4faf9055286bf187e37c2d2e49e1",
+      "records": 136,
+      "candidates": 136
+    },
+    {
+      "file": "LEV.json",
+      "sha256": "cb93e77a20c9548ceb04e3bb786136704d4ba77d036d176ba82a985b853f0cb1",
+      "records": 88,
+      "candidates": 88
+    },
+    {
+      "file": "NUM.json",
+      "sha256": "a94f86e6a9f5b5777278dcdfbef550fdb2f590f710e0d533794fe65fa5bd755b",
+      "records": 107,
+      "candidates": 107
+    },
+    {
+      "file": "DEU.json",
+      "sha256": "42d6696183626226dbaaefddace993ca34742ee234d7227f380dd4e90d370455",
+      "records": 101,
+      "candidates": 101
+    },
+    {
+      "file": "JOS.json",
+      "sha256": "fdd6dfa921832f9179bb9bd9c0d4cbd2dfb75ac89f241f9a42746c72b0114dd7",
+      "records": 74,
+      "candidates": 73
+    },
+    {
+      "file": "JDG.json",
+      "sha256": "d8a84d0ccbe32c97bc103119befc5c02e47aa583434e1226a56cd436b5c6fe0b",
+      "records": 72,
+      "candidates": 72
+    },
+    {
+      "file": "RUT.json",
+      "sha256": "32dc75bec094a8f774cf94eed1a9c622b7ecf6b4e51d58bd9af937db3f4f4a77",
+      "records": 12,
+      "candidates": 11
+    },
+    {
+      "file": "1SA.json",
+      "sha256": "51160b8745a1fe98e1449162f4e938fcaab3e541abb6f6395f6fd23b72d0aae7",
+      "records": 102,
+      "candidates": 102
+    },
+    {
+      "file": "2SA.json",
+      "sha256": "4dcb365dfeb55e179983747906ad9ae3841f0496ff661e4eae50cd1b36499602",
+      "records": 76,
+      "candidates": 76
+    },
+    {
+      "file": "1KI.json",
+      "sha256": "44a54540a8aa21bbb0e4fe7cd3da9ad23ffb4d610277331ccb681a7d34db34e4",
+      "records": 74,
+      "candidates": 74
+    },
+    {
+      "file": "2KI.json",
+      "sha256": "504f53146d4aa60000e65f55ddc4652363bc3dd07de8f8d93ef68a2da691879d",
+      "records": 82,
+      "candidates": 82
+    },
+    {
+      "file": "1CH.json",
+      "sha256": "dfb4682890b3602efc1862a44fb31bd0adb0c1b58acf0fdaca28a3bcdbd7d10a",
+      "records": 66,
+      "candidates": 66
+    },
+    {
+      "file": "2CH.json",
+      "sha256": "5f25f8d33355e00ed56b9a6537a38cbefd4fc1a8696fe467fd46270bba27eb93",
+      "records": 84,
+      "candidates": 83
+    },
+    {
+      "file": "EZR.json",
+      "sha256": "af5712026da55afd08adfefd155a14ac24ffcba49c0c45ab3f9d081b68113e60",
+      "records": 26,
+      "candidates": 26
+    },
+    {
+      "file": "NEH.json",
+      "sha256": "a1947720eb9d69072c6e9bcc207454c05422fe655c6bd47948a8285f24af863a",
+      "records": 32,
+      "candidates": 32
+    },
+    {
+      "file": "EST.json",
+      "sha256": "2bac2d2cf79601c0936514d876cbc6e352327d9e5714c562ad9f64f0700c32d9",
+      "records": 21,
+      "candidates": 21
+    },
+    {
+      "file": "JOB.json",
+      "sha256": "21045c832f5345461ab1dec20c2345b3268e43fc297c2b411c2318cbb543f100",
+      "records": 134,
+      "candidates": 134
+    },
+    {
+      "file": "PSA.json",
+      "sha256": "f98217e101999e6c573ec1acdf32624c58e1a2bf5578377235c8e23c22e8ce90",
+      "records": 445,
+      "candidates": 442
+    },
+    {
+      "file": "PRO.json",
+      "sha256": "e8164f403c9e7b0dfadce51ee7e0358b1f8b30ba1eeb7d953e668a30941dd3c6",
+      "records": 536,
+      "candidates": 509
+    },
+    {
+      "file": "ECC.json",
+      "sha256": "f1a27dfcbc51c28d8ff498b4f3ca4455fc07d6aaa8ab961239f418763b80b76a",
+      "records": 42,
+      "candidates": 42
+    },
+    {
+      "file": "SNG.json",
+      "sha256": "21487fd8a66b440c560f53f01f8b00a482576d0be01d336f2823089ba3d9deaa",
+      "records": 26,
+      "candidates": 26
+    },
+    {
+      "file": "ISA.json",
+      "sha256": "bbaa9c2da4a266e36bee0c09ba550034523758e82fb179034e539d67dcefd95f",
+      "records": 192,
+      "candidates": 192
+    },
+    {
+      "file": "JER.json",
+      "sha256": "f4b57bdb3414c50a624e9aaf71e60299e1a03ff294824af5402a05e67ecb3c24",
+      "records": 148,
+      "candidates": 148
+    },
+    {
+      "file": "LAM.json",
+      "sha256": "d266341e582ee79323a7ea63b5bf2cdd3c37e4ffeed1b3dd7eacb79daf1415c7",
+      "records": 14,
+      "candidates": 14
+    },
+    {
+      "file": "EZK.json",
+      "sha256": "72539b33cd96c102daa7698a943d7c1e119652d2238422be7ba3ecd4099767c3",
+      "records": 133,
+      "candidates": 132
+    },
+    {
+      "file": "DAN.json",
+      "sha256": "fd9ea19aef6b462631a6589744eb14022fcc0e2a85dd7980a3c05332dc1a0f9f",
+      "records": 40,
+      "candidates": 40
+    },
+    {
+      "file": "HOS.json",
+      "sha256": "8507b359dc4ef063802db5ec0012ddd1f5036f304ce9cfdf65dd9e20d90cc0f1",
+      "records": 33,
+      "candidates": 33
+    },
+    {
+      "file": "JOL.json",
+      "sha256": "baec02471ca0647fe9b486748a944481e680b8cad5364cdb32dd7b60339a49c1",
+      "records": 10,
+      "candidates": 10
+    },
+    {
+      "file": "AMO.json",
+      "sha256": "074c8c2d0110702cd39f866155d5305c2d0a941771e57e8d0c65b7353fe78700",
+      "records": 21,
+      "candidates": 21
+    },
+    {
+      "file": "OBA.json",
+      "sha256": "4e392050fbebed08aecb42cb6f82a551be849603d9bdbbe85643ce29cd424f9b",
+      "records": 3,
+      "candidates": 3
+    },
+    {
+      "file": "JON.json",
+      "sha256": "b902b50e5a81b6fadb3065cc522d17454db78647ce9589de70529d4f5cd3c785",
+      "records": 9,
+      "candidates": 8
+    },
+    {
+      "file": "MIC.json",
+      "sha256": "26769dca1e4d5343ac79ad9d2f8555db66d0fac2444392e4b32a81b95af72d43",
+      "records": 17,
+      "candidates": 17
+    },
+    {
+      "file": "NAM.json",
+      "sha256": "89d39249849b52feefb7b28b395736e555fb118b20bfcd7f86f933ec92a38bec",
+      "records": 7,
+      "candidates": 7
+    },
+    {
+      "file": "HAB.json",
+      "sha256": "1966af8ec881bc7d8eed38e91cc7987836577983654f65bd432087a3f7153ae3",
+      "records": 9,
+      "candidates": 9
+    },
+    {
+      "file": "ZEP.json",
+      "sha256": "a62493b77f133b09df540adb654be44b6de8b4a0c21571692c6c8ffd20173b5e",
+      "records": 10,
+      "candidates": 10
+    },
+    {
+      "file": "HAG.json",
+      "sha256": "ad683854039fe3931c959b3283f0010a0161a26e977f94abd2ddb04684220179",
+      "records": 5,
+      "candidates": 5
+    },
+    {
+      "file": "ZEC.json",
+      "sha256": "a88417143683248ed91d0e55310f4ce6f3f619858a2cc7777245b9bb2b674a4e",
+      "records": 34,
+      "candidates": 34
+    },
+    {
+      "file": "MAL.json",
+      "sha256": "a0f9f4703bce241ae0dd220f0c4010eea09acee233c10395d6ac408d22f8cf9e",
+      "records": 9,
+      "candidates": 9
+    },
+    {
+      "file": "MAT.json",
+      "sha256": "bff406deacc6b6de3a200f9c96fc52d776ba311916e77da4ab882737ce0f852f",
+      "records": 131,
+      "candidates": 131
+    },
+    {
+      "file": "MRK.json",
+      "sha256": "3f88131eb729862fd2d436606dc8f271c6faa68e2a301d9914695a7fd35d079a",
+      "records": 69,
+      "candidates": 69
+    },
+    {
+      "file": "LUK.json",
+      "sha256": "603907950023e115ac3f2fab869205a28e8409a6bfa610c8f1a9ec4eb37f8e7f",
+      "records": 109,
+      "candidates": 109
+    },
+    {
+      "file": "JHN.json",
+      "sha256": "7d11bdc26d02bf7d138e6f022a5cbf0e50d3079f6bfbd654f6e127fc637d04e7",
+      "records": 96,
+      "candidates": 96
+    },
+    {
+      "file": "ACT.json",
+      "sha256": "0ba15dfda7a9a8fc61b3c1f31ff0d594c1183c68af938d80f5fdbf6a8bcbb878",
+      "records": 109,
+      "candidates": 109
+    },
+    {
+      "file": "ROM.json",
+      "sha256": "30386c4f5b78d5f9910c9aa54e0c3535cc88c1cd70822dc473dce73318b19729",
+      "records": 48,
+      "candidates": 45
+    },
+    {
+      "file": "1CO.json",
+      "sha256": "bc7e5f619ce2a890a82896062764c07cfc5b99ba94223b5022957dd9d64b44bf",
+      "records": 67,
+      "candidates": 67
+    },
+    {
+      "file": "2CO.json",
+      "sha256": "a28d3b113fbeb6c566dd26b877d1c3e68337a9a421ab475193e8e2470f5c1323",
+      "records": 38,
+      "candidates": 38
+    },
+    {
+      "file": "GAL.json",
+      "sha256": "e99edaca63278e064391b2f0edddd382c6f858d05ec04e0420151a6ae0e62eb8",
+      "records": 18,
+      "candidates": 18
+    },
+    {
+      "file": "EPH.json",
+      "sha256": "a91e7b6408fcaf1fa987bc015d2b83203f397220f166142b78db70ad2ece8706",
+      "records": 18,
+      "candidates": 18
+    },
+    {
+      "file": "PHP.json",
+      "sha256": "7cf7bc27f5d4b43d2eb424c527fb4b4d17ee0e8488519e92bf738fde7599e9be",
+      "records": 19,
+      "candidates": 19
+    },
+    {
+      "file": "COL.json",
+      "sha256": "38e2be4eb6b78bd9e9486754823b9f18814637c2dec6a67a96288206e93dab98",
+      "records": 17,
+      "candidates": 17
+    },
+    {
+      "file": "1TH.json",
+      "sha256": "8f3888688399598b2ac7633752b102d2861b58a510906d65004c74c54e6b280e",
+      "records": 18,
+      "candidates": 18
+    },
+    {
+      "file": "2TH.json",
+      "sha256": "25b35ec9a98ffb16337f3a6216f33c1859d1a383e95714d7febda9efe9a93dc1",
+      "records": 9,
+      "candidates": 9
+    },
+    {
+      "file": "1TI.json",
+      "sha256": "eeb99766757333ecdb1a8664596c985a9635431523a42bbe31436e08d43863be",
+      "records": 17,
+      "candidates": 17
+    },
+    {
+      "file": "2TI.json",
+      "sha256": "654f57069439d521cef575c877c6503aa42fa46d29f792d2403de5437c035b32",
+      "records": 13,
+      "candidates": 13
+    },
+    {
+      "file": "TIT.json",
+      "sha256": "bd7c628a19bb8cbd22d6dc6caabaf6c71ea97a42123b54f75ea47d96b92c0ae9",
+      "records": 8,
+      "candidates": 6
+    },
+    {
+      "file": "PHM.json",
+      "sha256": "cc84640f641ce9e5e40b12dbc38ffc061d6a726b4929fef0493daee548831f9a",
+      "records": 2,
+      "candidates": 2
+    },
+    {
+      "file": "HEB.json",
+      "sha256": "ef9990936dc3285f92e0f9bc02cb54ba95f84cdc52a7f83b35e43f7563a5cdcb",
+      "records": 33,
+      "candidates": 33
+    },
+    {
+      "file": "JAS.json",
+      "sha256": "4a6435859ff249ad43693ed98d067b5a32fdc5df0114778fa2bd596fdca08047",
+      "records": 13,
+      "candidates": 13
+    },
+    {
+      "file": "1PE.json",
+      "sha256": "d0734791902694e3ee8df4d90156889ce2be68ae5a90d35d83f1ab5ced073c1a",
+      "records": 22,
+      "candidates": 22
+    },
+    {
+      "file": "2PE.json",
+      "sha256": "9b54c92893b81b826036f74781b94acda2f807e1aa6cd55ba6ca3e206080d5e5",
+      "records": 13,
+      "candidates": 13
+    },
+    {
+      "file": "1JN.json",
+      "sha256": "c4c1f2fabe3a0d75708133ed2450e82f2a9b9f4699b18fec897ca2527dbe7096",
+      "records": 26,
+      "candidates": 26
+    },
+    {
+      "file": "2JN.json",
+      "sha256": "9cb74895e6ce0012621805394470a6d5d5494a0227946174fc31772db2ed6ede",
+      "records": 5,
+      "candidates": 5
+    },
+    {
+      "file": "3JN.json",
+      "sha256": "2f94d5375d58ee14c7307ed7c50237af3460d34826716c1e07010de19d943f61",
+      "records": 4,
+      "candidates": 4
+    },
+    {
+      "file": "JUD.json",
+      "sha256": "6e4686aedf05e9bb3052ae7e649b80e6941b0d3901e12c10d6f72bb09b014297",
+      "records": 4,
+      "candidates": 4
+    },
+    {
+      "file": "REV.json",
+      "sha256": "9323e99ec66f40217222db65c322bab8e9573dd4134cdffbfefe78865691b407",
+      "records": 55,
+      "candidates": 55
+    }
+  ]
+}

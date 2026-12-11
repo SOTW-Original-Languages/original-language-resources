@@ -1,0 +1,3496 @@
+{
+  "schema_version": "1.0.0",
+  "book": "JHN",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "reference_commit": "bba00aeebafa96b9c02d2c8ddeb92c231ddec8e4",
+  "algorithm": "v2.7",
+  "offsets": "UTF-16, end exclusive, trimmed projected reader text",
+  "rows": [
+    {
+      "id": "sword:mhc:JHN.1.1-5:4:226:22757",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/1.json",
+      "source_blob": "b7ec201309fb2a9aa25ff943147a678a6401ba54",
+      "source_record_sha256": "4e3249e8afde512b7a417d902ba977a9630d32d9a6b7f18f06094fcfc9da7d22",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "1a3fc9a9956469ac4ca072f5e2331a15b1b28b04",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "3eea9661d1c6ca5afc02efcb2e7de7b21c3ba0fe0f6bdceacf05502ae1d95812",
+      "reader_length": 11647,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 337,
+        "detected_from": 1,
+        "verse": 5,
+        "letters": 59,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15254237288135597,
+        "drop": 0.847457627118644,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7160273de8a14f3c6d03ead64e046f3423b8eb00104be8e36108372c1a0bf59f"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JHN.1.6-14:4:22983:38958",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/1.json",
+      "source_blob": "b7ec201309fb2a9aa25ff943147a678a6401ba54",
+      "source_record_sha256": "4bc34105603d82c5c29278fe538c146c8656d14d90fccac6315960795e443d91",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "1a3fc9a9956469ac4ca072f5e2331a15b1b28b04",
+      "indexed_from": 6,
+      "indexed_to": 14,
+      "reader_sha256": "72db5ec4b8394e9a10a2d0f86109066101be5660aaca6e6078084fcb4235dd08",
+      "reader_length": 28517,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 53,
+        "end": 867,
+        "detected_from": 6,
+        "verse": 14,
+        "letters": 113,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16814159292035402,
+        "drop": 0.831858407079646,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c68bf857152ec39dd603efe047e25d38a4cd29cdae18e203cdb03f84192bb45d"
+      },
+      "headings": [
+        "The Testimony of John Baptist; Christ's Incarnation."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 52,
+          "text": "The Testimony of John Baptist; Christ's Incarnation."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.1.15-18:4:61941:23860",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/1.json",
+      "source_blob": "b7ec201309fb2a9aa25ff943147a678a6401ba54",
+      "source_record_sha256": "167405b0f0cd7ae1297a649c2857b25d5d3c8a05a9de16ed9b87f101751fa4bf",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "1a3fc9a9956469ac4ca072f5e2331a15b1b28b04",
+      "indexed_from": 15,
+      "indexed_to": 18,
+      "reader_sha256": "fec8b056a785e53f71201ec87a8214aa55b639c10aeb6e66e64360e6c5ec79aa",
+      "reader_length": 16033,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 28,
+        "end": 435,
+        "detected_from": 15,
+        "verse": 18,
+        "letters": 88,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19318181818181823,
+        "drop": 0.8068181818181818,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7f773b76bf571fa71d15065c2a008122f91860387eb76563c67e7749265432b9"
+      },
+      "headings": [
+        "John's Testimony to Christ."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "John's Testimony to Christ."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.1.19-28:4:85801:22413",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/1.json",
+      "source_blob": "b7ec201309fb2a9aa25ff943147a678a6401ba54",
+      "source_record_sha256": "a925eec21f601ae382c080a255f2eb6575df46f2d7d08df8723b45138131da3a",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "1a3fc9a9956469ac4ca072f5e2331a15b1b28b04",
+      "indexed_from": 19,
+      "indexed_to": 28,
+      "reader_sha256": "e6fde770661fb9d3669c617f2bc535e476d22335afea88978566b2a865c1cf00",
+      "reader_length": 17380,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 58,
+        "end": 1076,
+        "detected_from": 19,
+        "verse": 28,
+        "letters": 63,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1428571428571429,
+        "drop": 0.8571428571428571,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "80723239957db644d4279b916c3bb5173ab3d6fa8336bc7ad19f3067f576b2cd"
+      },
+      "headings": [
+        "John's Testimony to Christ; John Examined by the Priests."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 57,
+          "text": "John's Testimony to Christ; John Examined by the Priests."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.1.29-36:4:108214:23910",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/1.json",
+      "source_blob": "b7ec201309fb2a9aa25ff943147a678a6401ba54",
+      "source_record_sha256": "af7f6a213d4a3cecfde12724ef3fd217668211a0155eff3dc5dfe9a784892239",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "1a3fc9a9956469ac4ca072f5e2331a15b1b28b04",
+      "indexed_from": 29,
+      "indexed_to": 36,
+      "reader_sha256": "e202347a04cda0b2dc19f8d654c8dbdaebdf11df1bf7b78338b1c21eafd63be5",
+      "reader_length": 18453,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 28,
+        "end": 887,
+        "detected_from": 29,
+        "verse": 36,
+        "letters": 54,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.11111111111111116,
+        "drop": 0.8888888888888888,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "1140d010fee5596a532bd6166c9b8bdb055b5a5e2d09cc199989e78f055574ff"
+      },
+      "headings": [
+        "John's Testimony to Christ."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "John's Testimony to Christ."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.1.37-42:4:132124:17643",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/1.json",
+      "source_blob": "b7ec201309fb2a9aa25ff943147a678a6401ba54",
+      "source_record_sha256": "68644b89d684ba19a64db3608e79e841f4d58c52a58919f1e2af9364f7706f45",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "1a3fc9a9956469ac4ca072f5e2331a15b1b28b04",
+      "indexed_from": 37,
+      "indexed_to": 42,
+      "reader_sha256": "338e531c5ddcb8ae9e57d3ec0acfd8f49553e526eb7d65291ad9120e7aecfb57",
+      "reader_length": 13466,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 30,
+        "end": 796,
+        "detected_from": 37,
+        "verse": 42,
+        "letters": 125,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18400000000000005,
+        "drop": 0.816,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "6767a09df97d40797e929a0cb708d71b0beb76fe13fd713538178e46ff542f9b"
+      },
+      "headings": [
+        "The Call of Andrew and Peter."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "The Call of Andrew and Peter."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.1.43-51:4:149767:27550",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/1.json",
+      "source_blob": "b7ec201309fb2a9aa25ff943147a678a6401ba54",
+      "source_record_sha256": "094159b153e5eeee76c84eb8f7979e1456a4e723b526435fdfe4898feb1d9caa",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "1a3fc9a9956469ac4ca072f5e2331a15b1b28b04",
+      "indexed_from": 43,
+      "indexed_to": 51,
+      "reader_sha256": "dbc2b8250b6897b39ac9e7c322183ed4fe08937bd381dbc1d203b6bd5137172a",
+      "reader_length": 20747,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 1167,
+        "detected_from": 43,
+        "verse": 51,
+        "letters": 123,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21138211382113825,
+        "drop": 0.7886178861788617,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "13adb19725e4aa5cb60a3c53b874701d035f224ea98d7ab595656aec56a9b577"
+      },
+      "headings": [
+        "The Call of Philip and Nathanael."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "The Call of Philip and Nathanael."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.2.1-11:4:178582:35722",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/2.json",
+      "source_blob": "7e2ca886e425fe7700c61cbbf5fcb46b3ab64e6b",
+      "source_record_sha256": "abb46bbb09dbb28d5fc0abfee5452aef9a15c61ef8015e1eec759741ba37f371",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "6c18766a7776644c765f8892f81e8b20bc2143ab",
+      "indexed_from": 1,
+      "indexed_to": 11,
+      "reader_sha256": "2cdfd3b6d853c0b0339161f0872c5baecfa7227648f5ffd2f202ef0fbd5b3d9c",
+      "reader_length": 26514,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1233,
+        "detected_from": 1,
+        "verse": 11,
+        "letters": 100,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19999999999999996,
+        "drop": 0.8,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "afecaaf8f7f2b82d3cde89beaef3622245ff6f3efca796ef546e85c7b956751e"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JHN.2.12-22:4:214304:34759",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/2.json",
+      "source_blob": "7e2ca886e425fe7700c61cbbf5fcb46b3ab64e6b",
+      "source_record_sha256": "795388d9436b57d124a10a5ccdbbcddaa04d9762355b4d47dcfc76eaba54ad98",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "6c18766a7776644c765f8892f81e8b20bc2143ab",
+      "indexed_from": 12,
+      "indexed_to": 22,
+      "reader_sha256": "cc1fb9abad43dc6968ad08238a30de04ceeb3ed8c5ff19abed6bb9d2507f4bd3",
+      "reader_length": 25445,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 71,
+        "end": 654,
+        "detected_from": 12,
+        "verse": 16,
+        "letters": 70,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.15714285714285714,
+        "drop": 0.8428571428571429,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "038e6d4cfd04333f7a16da2d380d150f51024190e6c5faa5a31aa1fc07ca77e9"
+      },
+      "headings": [
+        "Temple-Merchandise Punished; Christ's Death and Resurrection Foretold."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 70,
+          "text": "Temple-Merchandise Punished; Christ's Death and Resurrection Foretold."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.2.23-25:4:249063:7466",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/2.json",
+      "source_blob": "7e2ca886e425fe7700c61cbbf5fcb46b3ab64e6b",
+      "source_record_sha256": "5da09101f967cfb78a0c476041f0dd06adf5ff340f2fe956ab2795b516c82ecc",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "6c18766a7776644c765f8892f81e8b20bc2143ab",
+      "indexed_from": 23,
+      "indexed_to": 25,
+      "reader_sha256": "7fc1a479c7b2ea99f4f1d14bdcf4c321b7be1a287c59bdb492eee6d7a0351823",
+      "reader_length": 5405,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 319,
+        "detected_from": 23,
+        "verse": 25,
+        "letters": 58,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1724137931034483,
+        "drop": 0.8275862068965517,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c6270b80c34317213161a830a20883f04cf648f3e98807dcc9adc76f22da0675"
+      },
+      "headings": [
+        "The Success of Christ's Ministry."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "The Success of Christ's Ministry."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.3.1-21:4:257220:80167",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/3.json",
+      "source_blob": "1449dc55f15ff94620e2402242ae7ca2f1e1cdb2",
+      "source_record_sha256": "556050b261ea8437097c86b91608fcd2465c63cf28524842b601ff5bf6bce320",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "23255ba3624adf0d70bee1c9cd4d95c6fca26ab8",
+      "indexed_from": 1,
+      "indexed_to": 21,
+      "reader_sha256": "10b55c1dc5a0d077de7ff10bc565fd622d77095a261b1d007566960a1e56658f",
+      "reader_length": 57848,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 2475,
+        "detected_from": 1,
+        "verse": 21,
+        "letters": 87,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1839080459770115,
+        "drop": 0.8160919540229885,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a35b3e37381fc47a00b9fe6a62c118f3274a1049991357adad769c6c604c9372"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JHN.3.22-36:4:337387:48193",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/3.json",
+      "source_blob": "1449dc55f15ff94620e2402242ae7ca2f1e1cdb2",
+      "source_record_sha256": "3a923ef3ef8928f3312db990c46ee1b8b601a1f1838d18c55de54bcd872720b0",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "23255ba3624adf0d70bee1c9cd4d95c6fca26ab8",
+      "indexed_from": 22,
+      "indexed_to": 36,
+      "reader_sha256": "6ded38a64a1c628497a0e2ac133c65fe44ee55d883a58b4ae08bd45fe972c2a1",
+      "reader_length": 36417,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 28,
+        "end": 1653,
+        "detected_from": 22,
+        "verse": 36,
+        "letters": 112,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1964285714285714,
+        "drop": 0.8035714285714286,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7f43ea4ce939f6fd88904f781362ac95a8bd6d70c454df0df916246a607df4e3"
+      },
+      "headings": [
+        "John's Testimony to Christ."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "John's Testimony to Christ."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.4.1-3:4:387195:7899",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/4.json",
+      "source_blob": "01420efabad8736703b8eb2eca3f421d6c60b827",
+      "source_record_sha256": "e1111b31c0536027bf357c2487e5f567a2621ed38d729e6d41e0af9a6ac8aa00",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "af9f057e9bec7c4681ce59656e82b45700f845c5",
+      "indexed_from": 1,
+      "indexed_to": 3,
+      "reader_sha256": "93f1849c0900a2201f5bf9a63ef53e4508cd096de722126653616f2b289322d1",
+      "reader_length": 5899,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 221,
+        "detected_from": 1,
+        "verse": 3,
+        "letters": 38,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.13157894736842102,
+        "drop": 0.868421052631579,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "05ec4962f81bd230715a147a5be22f64082a995aacfe94efd4d68e3206159199"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JHN.4.4-26:4:395094:69104",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/4.json",
+      "source_blob": "01420efabad8736703b8eb2eca3f421d6c60b827",
+      "source_record_sha256": "6f0ceb5202b4e250cc2ddc0a0d04b1eb62ad7db88f93d4fc099a1d81a7df216f",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "af9f057e9bec7c4681ce59656e82b45700f845c5",
+      "indexed_from": 4,
+      "indexed_to": 26,
+      "reader_sha256": "5a88ef27c06d9471a82c431ffa29a7a487b9daa0aceedf2503ebef2c81ccba44",
+      "reader_length": 50095,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 31,
+        "end": 2622,
+        "detected_from": 4,
+        "verse": 26,
+        "letters": 39,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.10256410256410253,
+        "drop": 0.8974358974358975,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "6450a544d683e5daa0015d39bcaa08d8b95a2304a4727af77f48310093d6925f"
+      },
+      "headings": [
+        "Christ at the Well of Samaria."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "Christ at the Well of Samaria."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.4.27-42:4:464198:47813",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/4.json",
+      "source_blob": "01420efabad8736703b8eb2eca3f421d6c60b827",
+      "source_record_sha256": "f0f3a6af9a1131c7394b31a05c1377db6dc97181d4c4b6102a5bb4bddc1b0b03",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "af9f057e9bec7c4681ce59656e82b45700f845c5",
+      "indexed_from": 27,
+      "indexed_to": 42,
+      "reader_sha256": "a539972452a09f50f774c1aac077b262336cf512a78f3e9f8c82a699fddb897c",
+      "reader_length": 35943,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 31,
+        "end": 1715,
+        "detected_from": 27,
+        "verse": 42,
+        "letters": 130,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16923076923076918,
+        "drop": 0.8307692307692308,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "3a696eabb4317b72785aa3e5a68fd06541fd8e64c764bafb15b78f0a37c185ff"
+      },
+      "headings": [
+        "Christ at the Well of Samaria."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "Christ at the Well of Samaria."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.4.43-54:4:512011:29664",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/4.json",
+      "source_blob": "01420efabad8736703b8eb2eca3f421d6c60b827",
+      "source_record_sha256": "fa516e368fbff04ca323440ec69bd5ee2640f51511adf3ed176817472d89e6ce",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "af9f057e9bec7c4681ce59656e82b45700f845c5",
+      "indexed_from": 43,
+      "indexed_to": 54,
+      "reader_sha256": "71d86992a5c41d0085f35a7c0fd1b02519f078722300108d296cb1b42fd8d850",
+      "reader_length": 22406,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 29,
+        "end": 1414,
+        "detected_from": 43,
+        "verse": 54,
+        "letters": 73,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1643835616438356,
+        "drop": 0.8356164383561644,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "09211b6934dbce7e2b4d34d719631edc49ae6d2d0d83504971911afa131afaf3"
+      },
+      "headings": [
+        "The Nobleman's Son Restored."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "The Nobleman's Son Restored."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.5.1-16:4:542902:41965",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/5.json",
+      "source_blob": "92e70661735738634bd08c2b81bf76af6900e883",
+      "source_record_sha256": "9ce14351ac619451acf00219702c4ffbdb78383e5dd0736d911f2037eefe377e",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "f67923746da4e250e2b7748e6dfd38fa577cd173",
+      "indexed_from": 1,
+      "indexed_to": 16,
+      "reader_sha256": "f208258cc8439da7de3447b06c144cfc1396f63793ddbe0a8a8f6a86f47cd5a5",
+      "reader_length": 31899,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1812,
+        "detected_from": 1,
+        "verse": 16,
+        "letters": 96,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19791666666666663,
+        "drop": 0.8020833333333334,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "3f0e4524846c04d1beae7693bdd896934ce4bc24e6e5da4bcdf3b5f9917e0b23"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JHN.5.17-30:4:584867:52110",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/5.json",
+      "source_blob": "92e70661735738634bd08c2b81bf76af6900e883",
+      "source_record_sha256": "0f990e40319843ce951e61fdb283fe1ce39fdeff6f86765bf9993e6445028715",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "f67923746da4e250e2b7748e6dfd38fa577cd173",
+      "indexed_from": 17,
+      "indexed_to": 30,
+      "reader_sha256": "a67750decc144e28b170fc09c1bb25a7f193d671a3dc209d77fb829f7e5ab9f9",
+      "reader_length": 37267,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 91,
+        "end": 572,
+        "detected_from": 17,
+        "verse": 20,
+        "letters": 27,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.14814814814814814,
+        "drop": 0.8518518518518519,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "86a93fe13cd6df13038821d48320ce40162471bf9c33320654b2dbf930c0454a"
+      },
+      "headings": [
+        "Christ's Discourse with the Jews; All Judgment Committed to Christ; The Christian Charter."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 90,
+          "text": "Christ's Discourse with the Jews; All Judgment Committed to Christ; The Christian Charter."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.5.31-47:4:636977:47306",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/5.json",
+      "source_blob": "92e70661735738634bd08c2b81bf76af6900e883",
+      "source_record_sha256": "9e75002954ff6a092f7fdc642598f564ba2023923b64da61f9e8164ebce9871e",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "f67923746da4e250e2b7748e6dfd38fa577cd173",
+      "indexed_from": 31,
+      "indexed_to": 47,
+      "reader_sha256": "8153a1ce82983cf82cf533ebc2bfa34be0ae66ce275aa6ad482a9045bd8a9fdb",
+      "reader_length": 35467,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 67,
+        "end": 1634,
+        "detected_from": 31,
+        "verse": 47,
+        "letters": 52,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15384615384615385,
+        "drop": 0.8461538461538461,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "07bec6cd388efdbc69c6f39295cf7f8edfb780ab4f26ebb780c7101bd56f9f87"
+      },
+      "headings": [
+        "Christ Proves His Divine Mission; Infidelity of the Jews Reproved."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 66,
+          "text": "Christ Proves His Divine Mission; Infidelity of the Jews Reproved."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.6.1-14:4:685566:26945",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/6.json",
+      "source_blob": "8b8d0895f68991b3885f6c1ca035290c21959d23",
+      "source_record_sha256": "a5a1e5f764bc9256370ead9c1290d68ca1b8ecaa64e8738f1115d38501284323",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "e06809560f67fd45cf0a617aceaff8e7f38e3b16",
+      "indexed_from": 1,
+      "indexed_to": 14,
+      "reader_sha256": "cebdc1cfb6061b34f00327909206bfab37d1b8a955f11857eaae6a758c635660",
+      "reader_length": 20311,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1584,
+        "detected_from": 1,
+        "verse": 14,
+        "letters": 104,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21153846153846156,
+        "drop": 0.7884615384615384,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "afd2319e8268b5a5a0b4d89fcff650c0c3bc0af5efc76c1d1168111ddfcc9870"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JHN.6.15-21:4:712511:14538",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/6.json",
+      "source_blob": "8b8d0895f68991b3885f6c1ca035290c21959d23",
+      "source_record_sha256": "3cd47bb36d7b168bf3d43fa9f0e89824b391b3218d1b0b2e1b39ce8fbdfa012a",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "e06809560f67fd45cf0a617aceaff8e7f38e3b16",
+      "indexed_from": 15,
+      "indexed_to": 21,
+      "reader_sha256": "08c37dfa34d7f30e99626a9b719ff4ed937b4b212c5d59b84afa49f9ffe298ae",
+      "reader_length": 11447,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 27,
+        "end": 740,
+        "detected_from": 15,
+        "verse": 21,
+        "letters": 87,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22988505747126442,
+        "drop": 0.7701149425287356,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a51a82938bdf20c15b1e1df343ff932818846281e7325874c3e708833dbc08b3"
+      },
+      "headings": [
+        "Christ Walks on the Water."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 26,
+          "text": "Christ Walks on the Water."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.6.22-27:4:727049:17857",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/6.json",
+      "source_blob": "8b8d0895f68991b3885f6c1ca035290c21959d23",
+      "source_record_sha256": "af251d55501e5245179f368c1b0d1e45edc5dda3aec8723234dfefce52723cdb",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "e06809560f67fd45cf0a617aceaff8e7f38e3b16",
+      "indexed_from": 22,
+      "indexed_to": 27,
+      "reader_sha256": "9504945a46ef1fd054555255e753592624f1a9553da4f6452f212003444eee3d",
+      "reader_length": 13428,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 1053,
+        "detected_from": 22,
+        "verse": 27,
+        "letters": 139,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16546762589928055,
+        "drop": 0.8345323741007195,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "13a6e55edcd2b1dc88217c721421f6cd8f88d38368c3cdc160f8ad107384def9"
+      },
+      "headings": [
+        "Christ's Discourse with the Multitude."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 38,
+          "text": "Christ's Discourse with the Multitude."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.6.28-59:4:744906:81790",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/6.json",
+      "source_blob": "8b8d0895f68991b3885f6c1ca035290c21959d23",
+      "source_record_sha256": "c49adb94c42f1694eb527eef2ee73f0c5c49389a67ce1c29afcb8a1cb039e466",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "e06809560f67fd45cf0a617aceaff8e7f38e3b16",
+      "indexed_from": 28,
+      "indexed_to": 59,
+      "reader_sha256": "1b8090f531975f0238936081d83016de11ddb533218700de93c53fc10a188a1f",
+      "reader_length": 58712,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 107,
+        "end": 337,
+        "detected_from": 28,
+        "verse": 30,
+        "letters": 32,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.1875,
+        "drop": 0.8125,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "547d509ae30e4919df94566e69855ac96befd8cf69f030665a83db2dc2d81c55"
+      },
+      "headings": [
+        "Christ the True Bread from Heaven; Christ Welcomes All that Come to Him; Necessity of Feeding upon Christ."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 106,
+          "text": "Christ the True Bread from Heaven; Christ Welcomes All that Come to Him; Necessity of Feeding upon Christ."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.6.60-71:4:826696:34690",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/6.json",
+      "source_blob": "8b8d0895f68991b3885f6c1ca035290c21959d23",
+      "source_record_sha256": "ec0c6625eca8961b5bfa6636f875476de208480a06915380e1242a58ba74d0ef",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "e06809560f67fd45cf0a617aceaff8e7f38e3b16",
+      "indexed_from": 60,
+      "indexed_to": 71,
+      "reader_sha256": "7f8ad11dad0318c65c721ac498efddab2ec13faa73e98b4985f37158f3853825",
+      "reader_length": 26127,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 97,
+        "end": 174,
+        "detected_from": 60,
+        "verse": 60,
+        "letters": 58,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.18965517241379315,
+        "drop": 0.8103448275862069,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "79e713f0939193cfa0d6df28623fb3ad65913369a262128b8bb4c488305a5826"
+      },
+      "headings": [
+        "Christ's Discourse with His Disciples; The Effect of Christ's Discourse; The Character of Judas."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 96,
+          "text": "Christ's Discourse with His Disciples; The Effect of Christ's Discourse; The Character of Judas."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.7.1-13:4:863069:29649",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/7.json",
+      "source_blob": "f59394feaf795112a9a1d0d3a9f86240208177a4",
+      "source_record_sha256": "b20263dbb2a66b2a46412b284115d3d5efa9ed421acce53c46a106e7402df91e",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "ca0a3fb630603f0aa992db12ef9ea773957b26b5",
+      "indexed_from": 1,
+      "indexed_to": 13,
+      "reader_sha256": "04900e59a1cb9999ea5599c3edbafb1fe6f21db889d5479f73c729763da826ac",
+      "reader_length": 22507,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 418,
+        "detected_from": 1,
+        "verse": 4,
+        "letters": 93,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.21505376344086025,
+        "drop": 0.7849462365591398,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "642159d9d14886a0967f5c2e8afdb2233c628b4ed84cd8e024c97a56f4747f95"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JHN.7.14-36:4:892718:55603",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/7.json",
+      "source_blob": "f59394feaf795112a9a1d0d3a9f86240208177a4",
+      "source_record_sha256": "2c43f29b3152ba75a498e4518d9811411e6c6884bbbb58fff7560ddc78507854",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "ca0a3fb630603f0aa992db12ef9ea773957b26b5",
+      "indexed_from": 14,
+      "indexed_to": 36,
+      "reader_sha256": "d1c15f3a2ab0b827932105e852c133f0fcdf3554068fd4c424539ae7f952ea57",
+      "reader_length": 42744,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 2580,
+        "detected_from": 14,
+        "verse": 36,
+        "letters": 94,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17021276595744683,
+        "drop": 0.8297872340425532,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "750ab5a88a2f8adb2b844bf1458ef06274375c2d3863af11724cb87de69a50e3"
+      },
+      "headings": [
+        "Christ at the Feast of Tabernacles."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "Christ at the Feast of Tabernacles."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.7.37-44:4:948321:25947",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/7.json",
+      "source_blob": "f59394feaf795112a9a1d0d3a9f86240208177a4",
+      "source_record_sha256": "a996ab9b9873aeaa1967386b03dc60784bcf121f498d8a224f2c4c2c370f5206",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "ca0a3fb630603f0aa992db12ef9ea773957b26b5",
+      "indexed_from": 37,
+      "indexed_to": 44,
+      "reader_sha256": "1ba6e05c73827a88ce81a68a947f3c7d12940c60457eb47b314b8944589ca80b",
+      "reader_length": 18761,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 23,
+        "end": 868,
+        "detected_from": 37,
+        "verse": 44,
+        "letters": 52,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17307692307692313,
+        "drop": 0.8269230769230769,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "66f5aafb1dc8dc21b062068024ebf22f07935cd535675283ccce73f05f3aa735"
+      },
+      "headings": [
+        "The Gospel Invitation."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 22,
+          "text": "The Gospel Invitation."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.7.45-53:4:974268:23000",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/7.json",
+      "source_blob": "f59394feaf795112a9a1d0d3a9f86240208177a4",
+      "source_record_sha256": "7df387b55d30eb978bcb82ac36e0519f5f65637f89f62a3d43c2bcd0ff71fc92",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "ca0a3fb630603f0aa992db12ef9ea773957b26b5",
+      "indexed_from": 45,
+      "indexed_to": 53,
+      "reader_sha256": "7951ae7a6bc6744d12bdaa5ec72df906a3374d2793a82752c4fa0e287970e063",
+      "reader_length": 17707,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 35,
+        "end": 703,
+        "detected_from": 45,
+        "verse": 53,
+        "letters": 30,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16666666666666663,
+        "drop": 0.8333333333333334,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "797cdd42c4724ff3998aa4f1d3656f572201b90d99cf2a217df0cf80ec1beaba"
+      },
+      "headings": [
+        "The Officers' Testimony of Christ."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "The Officers' Testimony of Christ."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.8.1-11:4:998564:35010",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/8.json",
+      "source_blob": "061370244395b0d4a9daa657d10d0dd7c54a6caf",
+      "source_record_sha256": "fefa1f80abc79767d1b57d7856e94dd3063bd7e4aa24bf3b81b6ab5bb68e2785",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "28982be89d2a0e85278209dc89a3c17a4e6a65ad",
+      "indexed_from": 1,
+      "indexed_to": 11,
+      "reader_sha256": "eeee12e38655adb9b24c961ee71b702522e240105927e2354ea9ed9fc6206d00",
+      "reader_length": 26956,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1258,
+        "detected_from": 1,
+        "verse": 11,
+        "letters": 70,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17142857142857137,
+        "drop": 0.8285714285714286,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "3ebd62a4c2ea1299b0e6ef20ac79867373da96b33e6b9be0a04f45d101883c11"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JHN.8.12-20:4:1033574:25649",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/8.json",
+      "source_blob": "061370244395b0d4a9daa657d10d0dd7c54a6caf",
+      "source_record_sha256": "498df68662455dbb524b90b16dc259c5f307aba0dedd4b1ae1b1a006fb465d7a",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "28982be89d2a0e85278209dc89a3c17a4e6a65ad",
+      "indexed_from": 12,
+      "indexed_to": 20,
+      "reader_sha256": "aef43e47ea632178759069979d3cd355b26c6d71c281e193868645cc2979decd",
+      "reader_length": 19142,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 1082,
+        "detected_from": 12,
+        "verse": 20,
+        "letters": 99,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.202020202020202,
+        "drop": 0.797979797979798,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "0078af8f7e7c657d5f5e7b1bf2f198551bb78be3768bb4cc720e74b03e8d0cad"
+      },
+      "headings": [
+        "Christ's Discourse with the Pharisees."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 38,
+          "text": "Christ's Discourse with the Pharisees."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.8.21-30:4:1059223:35060",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/8.json",
+      "source_blob": "061370244395b0d4a9daa657d10d0dd7c54a6caf",
+      "source_record_sha256": "53589d9a88213d4441f673c54684a28c4fef891bc6f9a9d8548fd2b81ab59b57",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "28982be89d2a0e85278209dc89a3c17a4e6a65ad",
+      "indexed_from": 21,
+      "indexed_to": 30,
+      "reader_sha256": "a3cfe92a97c19faf991f73b083c8829d1db753502ca435971b09fbe21e4b5e96",
+      "reader_length": 25178,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 1179,
+        "detected_from": 21,
+        "verse": 30,
+        "letters": 36,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.13888888888888884,
+        "drop": 0.8611111111111112,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "bdf981e45834104751857bbde083dd61674fdfb39e5e7a2541427c21214ea8a5"
+      },
+      "headings": [
+        "Christ's Discourse with the Pharisees."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 38,
+          "text": "Christ's Discourse with the Pharisees."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.8.31-37:4:1094283:30691",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/8.json",
+      "source_blob": "061370244395b0d4a9daa657d10d0dd7c54a6caf",
+      "source_record_sha256": "0f25e9589ceefe4a562dd2075f416fe45b36d3117db01d2df1270c91bf8737f5",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "28982be89d2a0e85278209dc89a3c17a4e6a65ad",
+      "indexed_from": 31,
+      "indexed_to": 37,
+      "reader_sha256": "b3ca4bc1178f266213fda4b57f6e7ca6edc6ccaebac2b97b000f4465dbea4bb3",
+      "reader_length": 23068,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 697,
+        "detected_from": 31,
+        "verse": 37,
+        "letters": 72,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.13888888888888884,
+        "drop": 0.8611111111111112,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "d4efd4aee292d053ad33bececc6a850bc23fdb5f556d238babb915e9f573f429"
+      },
+      "headings": [
+        "Christ's Discourse with the Pharisees."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 38,
+          "text": "Christ's Discourse with the Pharisees."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.8.38-47:4:1124974:43388",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/8.json",
+      "source_blob": "061370244395b0d4a9daa657d10d0dd7c54a6caf",
+      "source_record_sha256": "2df43e71ca512dfb4c0dcc10fed0b56da3931f80eb88ab4d5a7aa1b2693d1b6e",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "28982be89d2a0e85278209dc89a3c17a4e6a65ad",
+      "indexed_from": 38,
+      "indexed_to": 47,
+      "reader_sha256": "b87c9e9d6e6685a866b5198b3de19d4a96aa737e0d03dc04d1b8266b18f673c2",
+      "reader_length": 32145,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 1255,
+        "detected_from": 38,
+        "verse": 47,
+        "letters": 71,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19718309859154926,
+        "drop": 0.8028169014084507,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e881d2e05c50bb17fd2cd7a4ea9454a6df075443039107d47cd750059353cf94"
+      },
+      "headings": [
+        "Christ's Discourse with the Pharisees."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 38,
+          "text": "Christ's Discourse with the Pharisees."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.8.48-50:4:1168362:10369",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/8.json",
+      "source_blob": "061370244395b0d4a9daa657d10d0dd7c54a6caf",
+      "source_record_sha256": "969a91829707f8a02d556724daf83ec38f571e5506879530b3802679b095fe12",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "28982be89d2a0e85278209dc89a3c17a4e6a65ad",
+      "indexed_from": 48,
+      "indexed_to": 50,
+      "reader_sha256": "a4266a18a6473f73f208629f05c042928c76c62268a2a6a5c5d37a94129b39cb",
+      "reader_length": 8119,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 305,
+        "detected_from": 48,
+        "verse": 50,
+        "letters": 54,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2592592592592593,
+        "drop": 0.7407407407407407,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "05b8b4648dd23a9532e62a297120d15c75ac8a068b50a839d38f7897e92fd8dc"
+      },
+      "headings": [
+        "Christ's Discourse with the Pharisees."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 38,
+          "text": "Christ's Discourse with the Pharisees."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.8.51-59:4:1178731:40222",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/8.json",
+      "source_blob": "061370244395b0d4a9daa657d10d0dd7c54a6caf",
+      "source_record_sha256": "72843366665c61a9eb34d04212a7e7125ce695e7cedf95b73ea88f872be9a22d",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "28982be89d2a0e85278209dc89a3c17a4e6a65ad",
+      "indexed_from": 51,
+      "indexed_to": 59,
+      "reader_sha256": "190938d697d6c98f16af92d840ddb8cd4074449de15c17388db0cea3d56d316a",
+      "reader_length": 30064,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 38,
+        "end": 1097,
+        "detected_from": 51,
+        "verse": 59,
+        "letters": 109,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1834862385321101,
+        "drop": 0.8165137614678899,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ccf2f3565b5edafd275cbc4abba4ff0ef00fd17a0417fb4ccdbb06b10f1753d4"
+      },
+      "headings": [
+        "Christ's Discourse with the Pharisees"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 37,
+          "text": "Christ's Discourse with the Pharisees"
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.9.1-7:4:1220547:31772",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/9.json",
+      "source_blob": "92a44aedf529623423753ee4a26621661ffd7ebd",
+      "source_record_sha256": "3d8963892c475c50071c76cfe139104742f8397bdd4cdf0edd36098d3adf56f6",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "a532b78aa751d290be39cf6c5276f4b73209e2ce",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "5bbc0e86ba2d1fd56bc8a8ee42e5e57ee6229f0fc9aa9cb9a6f4e09c78996d85",
+      "reader_length": 24383,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 748,
+        "detected_from": 1,
+        "verse": 7,
+        "letters": 107,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19626168224299068,
+        "drop": 0.8037383177570093,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "6e8c24e7cd554c8415a87e6b7a81837164a48c0e38e8433ad7ef4ede86fe842d"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JHN.9.8-12:4:1252319:9452",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/9.json",
+      "source_blob": "92a44aedf529623423753ee4a26621661ffd7ebd",
+      "source_record_sha256": "21f7922e19dd653d04590efcd5dcf490e70b9906193f0f8292a870392f6b104f",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "a532b78aa751d290be39cf6c5276f4b73209e2ce",
+      "indexed_from": 8,
+      "indexed_to": 12,
+      "reader_sha256": "504d93a09fc0d21ac3c8cd7eafdd297bbbb8d69bf3c35ecae84c49056e2d7ec1",
+      "reader_length": 7552,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 31,
+        "end": 539,
+        "detected_from": 8,
+        "verse": 12,
+        "letters": 42,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1428571428571429,
+        "drop": 0.8571428571428571,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "bcaba82ffd306e6361e65c9567f9ba37225c0425c76b75c9fd6c31149d20961f"
+      },
+      "headings": [
+        "Sight Given to One Born Blind."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "Sight Given to One Born Blind."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.9.13-34:4:1261771:63665",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/9.json",
+      "source_blob": "92a44aedf529623423753ee4a26621661ffd7ebd",
+      "source_record_sha256": "d54ca073f35020f3e51af29f97615836b106fe0c4b7f26ab3a3df20f3024ade8",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "a532b78aa751d290be39cf6c5276f4b73209e2ce",
+      "indexed_from": 13,
+      "indexed_to": 34,
+      "reader_sha256": "0b1d3cdc5d66f13e436723e05c89d17e0d97a15741c93d8bf25480b43098ff72",
+      "reader_length": 51708,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 72,
+        "end": 2594,
+        "detected_from": 13,
+        "verse": 34,
+        "letters": 89,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1460674157303371,
+        "drop": 0.8539325842696629,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "49140807055f35abc08ca205de1f80fc96e4484f5e362cad76cf5e5279a87ee5"
+      },
+      "headings": [
+        "The Cavilling of the Pharisees; The Cavilling of the Pharisees Refuted."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 71,
+          "text": "The Cavilling of the Pharisees; The Cavilling of the Pharisees Refuted."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.9.35-38:4:1325436:11129",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/9.json",
+      "source_blob": "92a44aedf529623423753ee4a26621661ffd7ebd",
+      "source_record_sha256": "32704745f56e9507339efcc561b97880644aea876f4ae4fd7668b12c49d95adb",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "a532b78aa751d290be39cf6c5276f4b73209e2ce",
+      "indexed_from": 35,
+      "indexed_to": 38,
+      "reader_sha256": "7aef44748fb3a4a54524e00b14f465e38126f2ffa39b7c3c69b0b7850d1c0f85",
+      "reader_length": 9038,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 49,
+        "end": 390,
+        "detected_from": 35,
+        "verse": 38,
+        "letters": 39,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15384615384615385,
+        "drop": 0.8461538461538461,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7ae0b0bd41a30289e2648648ff473178ea84f9d14b26c7d1f5e435a7f4bb6798"
+      },
+      "headings": [
+        "Christ's Address to the Man that Had Been Blind."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 48,
+          "text": "Christ's Address to the Man that Had Been Blind."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.9.39-41:4:1336565:10445",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/9.json",
+      "source_blob": "92a44aedf529623423753ee4a26621661ffd7ebd",
+      "source_record_sha256": "dd63e44aba946a042c6e4699ec3b84931acb0ec415a29f3eccaaa98dfd9a8047",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "a532b78aa751d290be39cf6c5276f4b73209e2ce",
+      "indexed_from": 39,
+      "indexed_to": 41,
+      "reader_sha256": "1d89cdbb0272f7ea12e70e5494942649de6e2f14c28b2ddf9b3b565e2947caac",
+      "reader_length": 8299,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 35,
+        "end": 399,
+        "detected_from": 39,
+        "verse": 41,
+        "letters": 88,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1477272727272727,
+        "drop": 0.8522727272727273,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "8da7f527dab1b5313bf6ab95dcc72508b471b7ff4f54b3a130de157bb7f307cd"
+      },
+      "headings": [
+        "Christ's Address to the Pharisees."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "Christ's Address to the Pharisees."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.10.1-18:4:1347781:53833",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/10.json",
+      "source_blob": "6a638d3dff7eaadb25342f368e2418df42629708",
+      "source_record_sha256": "1db1a4a6236119940d40e46ee5d850bdbc03502be3e11e49c251f03f491b178a",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "5f60fd4be02a846927c075c5e7b7e2935306e334",
+      "indexed_from": 1,
+      "indexed_to": 18,
+      "reader_sha256": "9159576c3937b426f25e35a6ce6806de23bfb2a75f3c83a7ca491da080274539",
+      "reader_length": 39102,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1190,
+        "detected_from": 1,
+        "verse": 11,
+        "letters": 57,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2807017543859649,
+        "drop": 0.7192982456140351,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c8bbb0bdd5c569c940fce3248ff5ead83f81d2cb6449f67ccca39d2d1cbb602d"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JHN.10.19-21:4:1401614:4887",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/10.json",
+      "source_blob": "6a638d3dff7eaadb25342f368e2418df42629708",
+      "source_record_sha256": "ae5e343fefc8dce2b70df8b198371a98671b95bc93465cc233853d637dc9f27f",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "5f60fd4be02a846927c075c5e7b7e2935306e334",
+      "indexed_from": 19,
+      "indexed_to": 21,
+      "reader_sha256": "10c882f0801e29f81bc5e8e31e3f6efe02212443b1e753ef0bb8e9b73da49bee",
+      "reader_length": 4107,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 30,
+        "end": 281,
+        "detected_from": 19,
+        "verse": 21,
+        "letters": 78,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16666666666666663,
+        "drop": 0.8333333333333334,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "96585be2d3d70ddc11dff3e9fc03176f6208a449d9c2494efb5849a0fb8c2aa6"
+      },
+      "headings": [
+        "Sentiments Concerning Christ."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "Sentiments Concerning Christ."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.10.22-38:4:1406501:44355",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/10.json",
+      "source_blob": "6a638d3dff7eaadb25342f368e2418df42629708",
+      "source_record_sha256": "ba915a9a2e4e2b60b3add1d6baebf8e384b52df5eb9de77d41292d274740a85a",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "5f60fd4be02a846927c075c5e7b7e2935306e334",
+      "indexed_from": 22,
+      "indexed_to": 38,
+      "reader_sha256": "b8814c88e6d230b2badd51ac9fa923566fbb579e01fcdf1649819bcb722ca286",
+      "reader_length": 34106,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 35,
+        "end": 916,
+        "detected_from": 22,
+        "verse": 32,
+        "letters": 35,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.08571428571428574,
+        "drop": 0.9142857142857143,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "55ca2456d9d8631cebffa3dab3388aaea0107562cc6bcebb66c473eb7b8ac3a5"
+      },
+      "headings": [
+        "Christ's Conference with the Jews."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "Christ's Conference with the Jews."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.10.39-42:4:1450856:10759",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/10.json",
+      "source_blob": "6a638d3dff7eaadb25342f368e2418df42629708",
+      "source_record_sha256": "bd16bd2d57e4a5aaeb0572525c237ec97ac9cf5d916cec7be416a1d306eb815d",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "5f60fd4be02a846927c075c5e7b7e2935306e334",
+      "indexed_from": 39,
+      "indexed_to": 42,
+      "reader_sha256": "966fa37721a539f35694350ad5dd7d88b978c03857e9627dc1a1c20878eaa0fa",
+      "reader_length": 8585,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 30,
+        "end": 360,
+        "detected_from": 39,
+        "verse": 42,
+        "letters": 25,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19999999999999996,
+        "drop": 0.8,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "facda833e59c6cf775f9ce3fee69581c11be45ac8105834d9fedf41346e32abe"
+      },
+      "headings": [
+        "Christ Retires beyond Jordan."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "Christ Retires beyond Jordan."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.11.1-16:4:1463411:38063",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/11.json",
+      "source_blob": "33747a5ba3abb41d9ed1e4560201b641cc6d7ea2",
+      "source_record_sha256": "da8b906db0d5ea4f03443ab586c479e7e1ab321942bf4c064fa6842b621d851a",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "95620ad729e63869e75adc0d785ede23cc8c1c75",
+      "indexed_from": 1,
+      "indexed_to": 16,
+      "reader_sha256": "a44ddba41e9bc7201d064a1db34374f464a794baaa1155f489fc762b997a0ee8",
+      "reader_length": 29604,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1607,
+        "detected_from": 1,
+        "verse": 16,
+        "letters": 86,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17441860465116277,
+        "drop": 0.8255813953488372,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "02948ca9718e5282cf9dc660ba44a803ba545f76f9150d7eaf3098604d4e35fc"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JHN.11.17-32:4:1501474:42248",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/11.json",
+      "source_blob": "33747a5ba3abb41d9ed1e4560201b641cc6d7ea2",
+      "source_record_sha256": "e062a3fff662ce8f59fb533b77f42a50748d1946ebf3dfbcf57dea6e15d302e7",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "95620ad729e63869e75adc0d785ede23cc8c1c75",
+      "indexed_from": 17,
+      "indexed_to": 32,
+      "reader_sha256": "54ce5579bb70acabcfd99766f10d2ec438573fff5eb42ce5729ea104806452d9",
+      "reader_length": 33438,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 19,
+        "end": 1662,
+        "detected_from": 17,
+        "verse": 32,
+        "letters": 116,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18965517241379315,
+        "drop": 0.8103448275862069,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e2bcb261d9f98d7932dd8d6fa250f10cb32c79b55ddaeaaac479abc59854657a"
+      },
+      "headings": [
+        "Christ at Bethany."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 18,
+          "text": "Christ at Bethany."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.11.33-44:4:1543722:43363",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/11.json",
+      "source_blob": "33747a5ba3abb41d9ed1e4560201b641cc6d7ea2",
+      "source_record_sha256": "705615ff031574b7abe5c53af4a24f86190fb135b685182b695ecffa5b20b68e",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "95620ad729e63869e75adc0d785ede23cc8c1c75",
+      "indexed_from": 33,
+      "indexed_to": 44,
+      "reader_sha256": "6a27c89d23488d8b2da111b50e867249f75bacad357b96c88d46f3b91afae36a",
+      "reader_length": 33849,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 61,
+        "end": 1400,
+        "detected_from": 33,
+        "verse": 44,
+        "letters": 128,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1796875,
+        "drop": 0.8203125,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c6fe3a6a84e13fc11d7b487983ba86af453cda0cdbfd439124f8ebf0a1931927"
+      },
+      "headings": [
+        "Christ at the Grave of Lazarus; The Resurrection of Lazarus."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 60,
+          "text": "Christ at the Grave of Lazarus; The Resurrection of Lazarus."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.11.45-57:4:1587085:45149",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/11.json",
+      "source_blob": "33747a5ba3abb41d9ed1e4560201b641cc6d7ea2",
+      "source_record_sha256": "784f3468745d67cb7d1abec4b4cd228bcbbadaeacbb515ad69d2aadda67ea405",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "95620ad729e63869e75adc0d785ede23cc8c1c75",
+      "indexed_from": 45,
+      "indexed_to": 57,
+      "reader_sha256": "ef80798b7a1a068a9359242630b2367c220706b5ca6bb43d4377839b45edf0ce",
+      "reader_length": 35218,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 90,
+        "end": 1676,
+        "detected_from": 45,
+        "verse": 57,
+        "letters": 92,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.17391304347826086,
+        "drop": 0.8260869565217391,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "3fdf8e78402d2bcad8ccecb2a6699e806be743e589378e1c6ed126b9ca1fc48d"
+      },
+      "headings": [
+        "The Consultation of the Pharisees; The Prophecy of Caiaphas; A Conspiracy against Christ."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 89,
+          "text": "The Consultation of the Pharisees; The Prophecy of Caiaphas; A Conspiracy against Christ."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.12.1-11:4:1634181:30576",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/12.json",
+      "source_blob": "fcfcc5826e8a6d1083c7a30e3cf4cb2bdc6a1018",
+      "source_record_sha256": "c69fb07c0781673b3dab0b5553269630ec5783e358d87ccdd6aacfc0b562d9a8",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "1dcdc541c74d4ce607e40921f697bb458667e4c8",
+      "indexed_from": 1,
+      "indexed_to": 11,
+      "reader_sha256": "538716bbf4edd01f231e629f08259a2c5ae5613895f252dcca1b8c1548389881",
+      "reader_length": 24835,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1204,
+        "detected_from": 1,
+        "verse": 11,
+        "letters": 63,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.12698412698412698,
+        "drop": 0.873015873015873,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "4dce08cd7c28ffc96f37101b73b80c8f6e12ba2e00e3ea186e00e4fc77b70e7f"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JHN.12.12-19:4:1664757:22839",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/12.json",
+      "source_blob": "fcfcc5826e8a6d1083c7a30e3cf4cb2bdc6a1018",
+      "source_record_sha256": "d52bb65ab2819e411f0313db23797ac7a1a8bc5c3046c4ee3ed31f64e4f1815b",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "1dcdc541c74d4ce607e40921f697bb458667e4c8",
+      "indexed_from": 12,
+      "indexed_to": 19,
+      "reader_sha256": "dfb71e804ca774ab900547cac047e32d7a908bcd7e012009285955d48bc32800",
+      "reader_length": 18134,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 33,
+        "end": 987,
+        "detected_from": 12,
+        "verse": 19,
+        "letters": 97,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20618556701030932,
+        "drop": 0.7938144329896907,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "822911bc3e71726cbe5f066f11d21f6e5860ba71b73ff5cfd98836c4c5cdce74"
+      },
+      "headings": [
+        "Christ's Entrance into Jerusalem"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "Christ's Entrance into Jerusalem"
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.12.20-26:4:1687596:21914",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/12.json",
+      "source_blob": "fcfcc5826e8a6d1083c7a30e3cf4cb2bdc6a1018",
+      "source_record_sha256": "b0c02fba1dd119fac4a2b2a2713ab91b30372bc85f4c94eefb756aed67c15dc2",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "1dcdc541c74d4ce607e40921f697bb458667e4c8",
+      "indexed_from": 20,
+      "indexed_to": 26,
+      "reader_sha256": "bfa37b55499a6514e55f26fd86d6bd2438e2d35589f8dd54b1d7d4eb931ccc78",
+      "reader_length": 17591,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 73,
+        "end": 856,
+        "detected_from": 20,
+        "verse": 26,
+        "letters": 101,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.12871287128712872,
+        "drop": 0.8712871287128713,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "4286980cddd67657bb899b288aadd577bbde88936b56cac90f452e9039fc7ac9"
+      },
+      "headings": [
+        "Certain Greeks Desire to See Jesus; The Recompence of Christ's Servants."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 72,
+          "text": "Certain Greeks Desire to See Jesus; The Recompence of Christ's Servants."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.12.27-36:4:1709510:38036",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/12.json",
+      "source_blob": "fcfcc5826e8a6d1083c7a30e3cf4cb2bdc6a1018",
+      "source_record_sha256": "cee98fe37aed86ca6b15783a3e969069249a406fb2cfced67aef863fd8ddbf9b",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "1dcdc541c74d4ce607e40921f697bb458667e4c8",
+      "indexed_from": 27,
+      "indexed_to": 36,
+      "reader_sha256": "b38a48f575530d4fc010d446606f7d6ed03a4e9ecaf309baa57d6836bb5c1cb6",
+      "reader_length": 30806,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 70,
+        "end": 1243,
+        "detected_from": 27,
+        "verse": 36,
+        "letters": 119,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2016806722689075,
+        "drop": 0.7983193277310925,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "0615f965cbb053de650139c104ec87effe3588f94934ab0c4746549accff02c1"
+      },
+      "headings": [
+        "The Divine Attestation to Christ; Christ's Discourse with the People."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 69,
+          "text": "The Divine Attestation to Christ; Christ's Discourse with the People."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.12.37-41:4:1747546:14258",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/12.json",
+      "source_blob": "fcfcc5826e8a6d1083c7a30e3cf4cb2bdc6a1018",
+      "source_record_sha256": "1fbd884a6f38d2cee1d82b29a80b213a1fbd4c84672bd6ddc7b7b625dcacfd26",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "1dcdc541c74d4ce607e40921f697bb458667e4c8",
+      "indexed_from": 37,
+      "indexed_to": 41,
+      "reader_sha256": "46f418b60da509fd5e5a398be1566e30a40f817102e658eb492c374dc79c95ec",
+      "reader_length": 11172,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 28,
+        "end": 591,
+        "detected_from": 37,
+        "verse": 41,
+        "letters": 51,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.11764705882352944,
+        "drop": 0.8823529411764706,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "21a669e856dc21a2eab0610c924272523b32a185149e977ef0fba276c63c4723"
+      },
+      "headings": [
+        "The Unbelief of the People."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "The Unbelief of the People."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.12.42-43:4:1761804:5700",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/12.json",
+      "source_blob": "fcfcc5826e8a6d1083c7a30e3cf4cb2bdc6a1018",
+      "source_record_sha256": "8c1731f979d13c1736a5798a8811af61e9f78586226a891ac13473838541916c",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "1dcdc541c74d4ce607e40921f697bb458667e4c8",
+      "indexed_from": 42,
+      "indexed_to": 43,
+      "reader_sha256": "2a916ff3cbe7497c6ae13ce8ddf88fe21c7a235eaf8435729e3785f28379ac56",
+      "reader_length": 4828,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 29,
+        "end": 260,
+        "detected_from": 42,
+        "verse": 43,
+        "letters": 48,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.125,
+        "drop": 0.875,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "bdf6df2a4a4e298a2172ea0ddfbf1f232ee563577e6f2f0619b36beb45035546"
+      },
+      "headings": [
+        "The Cowardice of the Rulers."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "The Cowardice of the Rulers."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.12.44-50:4:1767504:17562",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/12.json",
+      "source_blob": "fcfcc5826e8a6d1083c7a30e3cf4cb2bdc6a1018",
+      "source_record_sha256": "dc8e20cd2b2092b582e420dd5aad8dd6ff7e310e1da003e024b0d11d2fba1100",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "1dcdc541c74d4ce607e40921f697bb458667e4c8",
+      "indexed_from": 44,
+      "indexed_to": 50,
+      "reader_sha256": "926a01581d1b5257b9997d361dc1ec226f4153f3a6e22bc633967c161c8612b3",
+      "reader_length": 14050,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 823,
+        "detected_from": 44,
+        "verse": 50,
+        "letters": 101,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15841584158415845,
+        "drop": 0.8415841584158416,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "79b3646ed301a19a7f14f6b53da4e27bb42f94152007cbef3f8155dee5d3dd63"
+      },
+      "headings": [
+        "Christ's Last Discourse with the Jews."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 38,
+          "text": "Christ's Last Discourse with the Jews."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.13.1-17:4:1786273:57222",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/13.json",
+      "source_blob": "4e4e79160744861661ccc9e96bb6c1cc0f9ad13d",
+      "source_record_sha256": "60c9a88bffd29ea99099474f990ce6fb1029e4df52b98e730d30aa7e31da9819",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "4ddd3cf12a012cc0598e1cd76f5ed69efc56860c",
+      "indexed_from": 1,
+      "indexed_to": 17,
+      "reader_sha256": "3cf44e7e956fa3e2b354f187d7ff54a9816b3a75014b6dceb2b685c63d5c4b0f",
+      "reader_length": 45237,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1846,
+        "detected_from": 1,
+        "verse": 17,
+        "letters": 39,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.10256410256410253,
+        "drop": 0.8974358974358975,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "4a110eb9170ea7eeb5a950f1ece8480993694ac543b634e95fa8ac6cffaa05ce"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JHN.13.18-30:4:1843495:34159",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/13.json",
+      "source_blob": "4e4e79160744861661ccc9e96bb6c1cc0f9ad13d",
+      "source_record_sha256": "5b901eebdaed686d6daa5d78a4de3afb1a1f849489d94029b97451131c1ba83b",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "4ddd3cf12a012cc0598e1cd76f5ed69efc56860c",
+      "indexed_from": 18,
+      "indexed_to": 30,
+      "reader_sha256": "182c3508ed937de98a787cdf38d399040fb1b8c15235527d35c9aeaaa442ac48",
+      "reader_length": 28347,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 63,
+        "end": 1513,
+        "detected_from": 18,
+        "verse": 30,
+        "letters": 57,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21052631578947367,
+        "drop": 0.7894736842105263,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e1a5e640929f54d39ae95510a9970e102841dbecd7eaae6cc76ed53f9dbf67e5"
+      },
+      "headings": [
+        "The Treachery of Judas Foretold; The Anxiety of the Disciples."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 62,
+          "text": "The Treachery of Judas Foretold; The Anxiety of the Disciples."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.13.31-35:4:1877654:21256",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/13.json",
+      "source_blob": "4e4e79160744861661ccc9e96bb6c1cc0f9ad13d",
+      "source_record_sha256": "36700fbf76def9417eba71a8318bac85ca3d6447548c0619f8199a8922a1f014",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "4ddd3cf12a012cc0598e1cd76f5ed69efc56860c",
+      "indexed_from": 31,
+      "indexed_to": 35,
+      "reader_sha256": "970484bbd438f1e6ffdaa3c62a094d604cfab81363e85b16c6b5aed74436331d",
+      "reader_length": 17458,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 30,
+        "end": 600,
+        "detected_from": 31,
+        "verse": 35,
+        "letters": 65,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15384615384615385,
+        "drop": 0.8461538461538461,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "3629f31715c798e68b05ca89c606ed6152db8b854aee972123357e43705ded5b"
+      },
+      "headings": [
+        "Christ's Departure Predicted."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "Christ's Departure Predicted."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.13.36-38:4:1898910:10780",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/13.json",
+      "source_blob": "4e4e79160744861661ccc9e96bb6c1cc0f9ad13d",
+      "source_record_sha256": "7a962718c51c593af1ca2bdfe28448a55d3b3b08504fc560abe177da1e2886d0",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "4ddd3cf12a012cc0598e1cd76f5ed69efc56860c",
+      "indexed_from": 36,
+      "indexed_to": 38,
+      "reader_sha256": "c434415e57d2b5d990982ffe2feb9bcd1377900ef449447441553bc6dc989bb7",
+      "reader_length": 9081,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 25,
+        "end": 434,
+        "detected_from": 36,
+        "verse": 38,
+        "letters": 116,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18103448275862066,
+        "drop": 0.8189655172413793,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "8bf77c7541d87869cbffbda72dd2927585fac1d993bd54cac2b6f318f0d81c35"
+      },
+      "headings": [
+        "Peter's Self-Confidence."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 24,
+          "text": "Peter's Self-Confidence."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.14.1-3:4:1911712:16704",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/14.json",
+      "source_blob": "48f7f6b1daf229d11e51fa52209f895998e985ff",
+      "source_record_sha256": "5dc4447eb760d376850464daa25038fd31388d2b1b7a87478103bc81ae26925f",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "c08548792e5d1e3547d6e484539b4fc6dd3a8513",
+      "indexed_from": 1,
+      "indexed_to": 3,
+      "reader_sha256": "4261153ef41d53a42959afe5dd26d174b0e4f294452efa78e5c608c6cb3f4c81",
+      "reader_length": 13388,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 319,
+        "detected_from": 1,
+        "verse": 3,
+        "letters": 95,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.13684210526315788,
+        "drop": 0.8631578947368421,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "735b422439651bd13d9b91574917bac9b5d99de9c57825b061b6a68ab7687d1a"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JHN.14.4-11:4:1928416:23983",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/14.json",
+      "source_blob": "48f7f6b1daf229d11e51fa52209f895998e985ff",
+      "source_record_sha256": "a322f04f4a96c87a318071f78410e004b36ee6b05a9cdc2126f5f2e471fd6929",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "c08548792e5d1e3547d6e484539b4fc6dd3a8513",
+      "indexed_from": 4,
+      "indexed_to": 11,
+      "reader_sha256": "aa08be53dfd7d2735dd80925286086c2235a7beca9bffa178a536a984b52cf23",
+      "reader_length": 17990,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 32,
+        "end": 419,
+        "detected_from": 4,
+        "verse": 8,
+        "letters": 22,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.09090909090909094,
+        "drop": 0.9090909090909091,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "eceef156e15ba08e8815780f2237c598f8fe19804131f6b832fdcd4a190d4ba0"
+      },
+      "headings": [
+        "Christ's Consolatory Discourse."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 31,
+          "text": "Christ's Consolatory Discourse."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.14.12-14:4:1952399:10344",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/14.json",
+      "source_blob": "48f7f6b1daf229d11e51fa52209f895998e985ff",
+      "source_record_sha256": "323c66fba7a9138897d8b190cc1695466b7c9febc75227ede8ddd88ed066c197",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "c08548792e5d1e3547d6e484539b4fc6dd3a8513",
+      "indexed_from": 12,
+      "indexed_to": 14,
+      "reader_sha256": "b8bcf305115a3c66fb0a1ded9f512931cac347baf98aacf6e3f48b503327280f",
+      "reader_length": 7964,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 32,
+        "end": 359,
+        "detected_from": 12,
+        "verse": 14,
+        "letters": 37,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16216216216216217,
+        "drop": 0.8378378378378378,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "bef03d1eb5b313254ee3a752c1e165d4d8d6de517516577f4362763ac6e2f20a"
+      },
+      "headings": [
+        "Christ's Consolatory Discourse."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 31,
+          "text": "Christ's Consolatory Discourse."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.14.15-17:4:1962743:12607",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/14.json",
+      "source_blob": "48f7f6b1daf229d11e51fa52209f895998e985ff",
+      "source_record_sha256": "f7ef689b10cc7a0bbaf9059b0ae23434fe0c43fbfb27e333a5461a20a358aac9",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "c08548792e5d1e3547d6e484539b4fc6dd3a8513",
+      "indexed_from": 15,
+      "indexed_to": 17,
+      "reader_sha256": "37792e2f8772860e033763e2de73f4c13589c7be8325aab6ca5c8cf824f25b36",
+      "reader_length": 9830,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 32,
+        "end": 351,
+        "detected_from": 15,
+        "verse": 17,
+        "letters": 129,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1937984496124031,
+        "drop": 0.8062015503875969,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ba935de63f23eb91de40af3092c0fbaea5998f1eeedf5101e4d22da4def9140c"
+      },
+      "headings": [
+        "Christ's Consolatory Discourse."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 31,
+          "text": "Christ's Consolatory Discourse."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.14.18-24:4:1975350:21414",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/14.json",
+      "source_blob": "48f7f6b1daf229d11e51fa52209f895998e985ff",
+      "source_record_sha256": "96c08a0387eb561f168c8da7e261fdf8ca0fd3e0fa351ed07ccf9d49c7b2a455",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "c08548792e5d1e3547d6e484539b4fc6dd3a8513",
+      "indexed_from": 18,
+      "indexed_to": 24,
+      "reader_sha256": "bfbb18dd3bc4f2cd4d06bf4be155b6810cbaf9eb98296e5bc57de3227a080e36",
+      "reader_length": 16759,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 32,
+        "end": 860,
+        "detected_from": 18,
+        "verse": 24,
+        "letters": 90,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15555555555555556,
+        "drop": 0.8444444444444444,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "88df7b2b0e39a4182381a961690466dadc7ece992cdab31c2194ec3689301191"
+      },
+      "headings": [
+        "Christ's Consolatory Discourse."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 31,
+          "text": "Christ's Consolatory Discourse."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.14.25-27:4:1996764:9149",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/14.json",
+      "source_blob": "48f7f6b1daf229d11e51fa52209f895998e985ff",
+      "source_record_sha256": "8150d00a369c362aa3548dcddc38db4eecb657e85fcd505371688934c8ec095b",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "c08548792e5d1e3547d6e484539b4fc6dd3a8513",
+      "indexed_from": 25,
+      "indexed_to": 27,
+      "reader_sha256": "40b6a49360581560dfa09c6dc1d9c3b6416ea6c175ec3f1452bd3f39320f6a38",
+      "reader_length": 7312,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 32,
+        "end": 443,
+        "detected_from": 25,
+        "verse": 27,
+        "letters": 113,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20353982300884954,
+        "drop": 0.7964601769911505,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "97ebf352e05463b1ab86c08f29283aae45981929502a2b6a548c0589386ac664"
+      },
+      "headings": [
+        "Christ's Consolatory Discourse."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 31,
+          "text": "Christ's Consolatory Discourse."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.14.28-31:4:2005913:14720",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/14.json",
+      "source_blob": "48f7f6b1daf229d11e51fa52209f895998e985ff",
+      "source_record_sha256": "88ee5da2de54aefcc1134f9f8b801a4ce03632340780d8e53e75fc6aea85202b",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "c08548792e5d1e3547d6e484539b4fc6dd3a8513",
+      "indexed_from": 28,
+      "indexed_to": 31,
+      "reader_sha256": "3fef66e5e52010d0471220f4bd28a2f058c44ff9c2211991b6b19be9b6ba735a",
+      "reader_length": 12030,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 32,
+        "end": 547,
+        "detected_from": 28,
+        "verse": 31,
+        "letters": 97,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17525773195876293,
+        "drop": 0.8247422680412371,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "1a84d7767a2972e3d796d00b92de4dcc3d1262100bc8c3e408ee67f77b3385dd"
+      },
+      "headings": [
+        "Christ's Consolatory Discourse."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 31,
+          "text": "Christ's Consolatory Discourse."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.15.1-8:4:2022127:21631",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/15.json",
+      "source_blob": "e9b3b8884fed0e5f05108d810959845a73cb9c9e",
+      "source_record_sha256": "13c79ad7158eca346cb557ee0d07dffffb29a0eabbf06d7eb30725dcaa639349",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "1d68b933aa2af30c2aa1a27414327fac1b7395e4",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "64448c97603da5c6c023755c52c8b30d52dfc1dca930974eed5a09ba493008da",
+      "reader_length": 16447,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 892,
+        "detected_from": 1,
+        "verse": 8,
+        "letters": 66,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2727272727272727,
+        "drop": 0.7272727272727273,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "12877bd02497ff062dcb899350a894f61bc309aaa636a1e4e6792e168c3a66c6"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JHN.15.9-17:4:2043758:25170",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/15.json",
+      "source_blob": "e9b3b8884fed0e5f05108d810959845a73cb9c9e",
+      "source_record_sha256": "e40726bf5c491a00d9ccc553acddca0dbd9f004f2000f6b64ffb1d3a22bc2cb2",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "1d68b933aa2af30c2aa1a27414327fac1b7395e4",
+      "indexed_from": 9,
+      "indexed_to": 17,
+      "reader_sha256": "34fb54c7bc6343d78ed7a161a3119cbbe7dd0cba766cfc989148ee9f53763a10",
+      "reader_length": 19399,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 32,
+        "end": 1024,
+        "detected_from": 9,
+        "verse": 17,
+        "letters": 42,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1428571428571429,
+        "drop": 0.8571428571428571,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "42a627f089d01330ef4c869f266c2f741a2e087ab9b6b34935e3eec653ee6cd7"
+      },
+      "headings": [
+        "Christ's Love to His Disciples."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 31,
+          "text": "Christ's Love to His Disciples."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.15.18-25:4:2068928:26249",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/15.json",
+      "source_blob": "e9b3b8884fed0e5f05108d810959845a73cb9c9e",
+      "source_record_sha256": "0541cfb38184c96a9abebfa5cf2a5a9c48d282378171e38e04a8512f74ce9a05",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "1d68b933aa2af30c2aa1a27414327fac1b7395e4",
+      "indexed_from": 18,
+      "indexed_to": 25,
+      "reader_sha256": "985ded062191dc56d04709e7921e65d20fb603c9fffa5a4bf19b1ca5015c425d",
+      "reader_length": 21192,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 33,
+        "end": 662,
+        "detected_from": 18,
+        "verse": 22,
+        "letters": 62,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.19354838709677424,
+        "drop": 0.8064516129032258,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "5c1f4d1b586e59deca8f640aec4df83eb23a95cc6c69b16ef6a76e4371407985"
+      },
+      "headings": [
+        "Hatred and Persecution Foretold."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "Hatred and Persecution Foretold."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.15.26-27:4:2095177:10674",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/15.json",
+      "source_blob": "e9b3b8884fed0e5f05108d810959845a73cb9c9e",
+      "source_record_sha256": "7d3ad6df503942dfea0847ca788ab8ffc735f21d2685d3a3fbc37de52f431ccc",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "1d68b933aa2af30c2aa1a27414327fac1b7395e4",
+      "indexed_from": 26,
+      "indexed_to": 27,
+      "reader_sha256": "b2f116573b8c21ef13127f0559fbff9afa6aa71a7a0407040551e78fb66b1fc1",
+      "reader_length": 8281,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 25,
+        "end": 270,
+        "detected_from": 26,
+        "verse": 27,
+        "letters": 64,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.109375,
+        "drop": 0.890625,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c2b0c1a49c64ae11697e0f86a745182590c0b58584e17928f4f3b2669ca3d1f5"
+      },
+      "headings": [
+        "The Comforter Announced."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 24,
+          "text": "The Comforter Announced."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.16.1-6:4:2107255:15010",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/16.json",
+      "source_blob": "9c236e884ab2e95bbd1d61d92b1b1416f1662f8d",
+      "source_record_sha256": "0bb41647e710dadbc2ac97aa13e333777b221bae0e4650a4841f6bbd2fb9f247",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "7fd31821c8d309df5088e30f414b2ab9119d4418",
+      "indexed_from": 1,
+      "indexed_to": 6,
+      "reader_sha256": "1b0eecccb4b4d5acb92e0b3f98b53324e39a26a659a0f4db664a3f7934b5feac",
+      "reader_length": 11890,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 648,
+        "detected_from": 1,
+        "verse": 6,
+        "letters": 62,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.11290322580645162,
+        "drop": 0.8870967741935484,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b5d7c59d3700629d61fdebd2680ee2867a8eb59c64348a79e5dc99f0b5397a5e"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JHN.16.7-15:4:2122265:28153",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/16.json",
+      "source_blob": "9c236e884ab2e95bbd1d61d92b1b1416f1662f8d",
+      "source_record_sha256": "7bcddb57b90ec48eecce0b7956fbec3c25bedf9900e9d81ba73ca729ae5efb81",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "7fd31821c8d309df5088e30f414b2ab9119d4418",
+      "indexed_from": 7,
+      "indexed_to": 15,
+      "reader_sha256": "7a1099a4ebe8fd3b6bef80334e9d96e0c5fe3f6911b67cc27a5265c66b97a966",
+      "reader_length": 21781,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 65,
+        "end": 767,
+        "detected_from": 7,
+        "verse": 13,
+        "letters": 137,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.24087591240875916,
+        "drop": 0.7591240875912408,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "fc8b2678c5264adf612544f09385edae7ec47774d68372d40d8252da126e9157"
+      },
+      "headings": [
+        "The Expediency of Christ's Departure; The Promise of the Spirit."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 64,
+          "text": "The Expediency of Christ's Departure; The Promise of the Spirit."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.16.16-22:4:2150418:25604",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/16.json",
+      "source_blob": "9c236e884ab2e95bbd1d61d92b1b1416f1662f8d",
+      "source_record_sha256": "dea528d1b10c95c53160a7bafbc4e7a0aa09fdbd0cf36ba3f0b87c4f73676a11",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "7fd31821c8d309df5088e30f414b2ab9119d4418",
+      "indexed_from": 16,
+      "indexed_to": 22,
+      "reader_sha256": "1869b0622f7e0dae26a3533da34d4a512ea04d976c9ea5e54931d9a82a7183cc",
+      "reader_length": 19047,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 56,
+        "end": 1187,
+        "detected_from": 16,
+        "verse": 22,
+        "letters": 98,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19387755102040816,
+        "drop": 0.8061224489795918,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "174dd1bb72b020213946e5edb9c435dc9486852a71f24dde73788bb6d659e063"
+      },
+      "headings": [
+        "Christ's Departure and Return; Sorrow and Joy Foretold."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 55,
+          "text": "Christ's Departure and Return; Sorrow and Joy Foretold."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.16.23-27:4:2176022:18629",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/16.json",
+      "source_blob": "9c236e884ab2e95bbd1d61d92b1b1416f1662f8d",
+      "source_record_sha256": "d014f5cb92f1cb639132782c5abc6a1a2aa9c951a2e9a9f447514496bdc91d40",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "7fd31821c8d309df5088e30f414b2ab9119d4418",
+      "indexed_from": 23,
+      "indexed_to": 27,
+      "reader_sha256": "d235f1ee1d4695641204b6666eb3643ab82937e3a2619eee590a66b6db1582c7",
+      "reader_length": 14796,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 25,
+        "end": 402,
+        "detected_from": 23,
+        "verse": 25,
+        "letters": 102,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.10784313725490191,
+        "drop": 0.8921568627450981,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "5e00359427c8f56f1bbc38ef995ba097663eb1a4958191068a56369e229c57cf"
+      },
+      "headings": [
+        "Encouragement to Prayer."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 24,
+          "text": "Encouragement to Prayer."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.16.28-33:4:2194651:21842",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/16.json",
+      "source_blob": "9c236e884ab2e95bbd1d61d92b1b1416f1662f8d",
+      "source_record_sha256": "4738e85e9f8e93f8b810848c4f3ebde622fd1bae501efa59024047a12f356ce8",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "7fd31821c8d309df5088e30f414b2ab9119d4418",
+      "indexed_from": 28,
+      "indexed_to": 33,
+      "reader_sha256": "616d2a214a29bd6fdc8ead2a33a0af6efd86ff32a7c4b122e3e52e6540a33e57",
+      "reader_length": 17218,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 33,
+        "end": 757,
+        "detected_from": 28,
+        "verse": 33,
+        "letters": 122,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21311475409836067,
+        "drop": 0.7868852459016393,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "fd1cfed5e552f9b52a76c84e9dba53a28faef84209ca486fb21cfbd7cac437ed"
+      },
+      "headings": [
+        "Christ's Discoveries of Himself."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "Christ's Discoveries of Himself."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.17.1-5:4:2217983:36650",
+      "chapter": 17,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/17.json",
+      "source_blob": "fe34bee9592b8b179546a36ba282c7764b6aa3be",
+      "source_record_sha256": "314c3eebbc8eadca86ab6119f70757757cb03a2769c4c692aecac43c14a6f162",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "cb5c6e388175a51fd6a1e0c2ad4b32146939d069",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "939f68bd7a86a4d96e5ce2c1e2ae1e18866a68d333e1b246d380e4b60452947d",
+      "reader_length": 28814,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 583,
+        "detected_from": 1,
+        "verse": 5,
+        "letters": 88,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19318181818181823,
+        "drop": 0.8068181818181818,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "3fcde5265082618d9f8ef0c560601745898ca4d3abf950ff904769e39d500955"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JHN.17.6-10:4:2254633:23923",
+      "chapter": 17,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/17.json",
+      "source_blob": "fe34bee9592b8b179546a36ba282c7764b6aa3be",
+      "source_record_sha256": "63c62ae15800db5072af05a8ea9cba250e623519892c4984b113cac2d48e4d9e",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "cb5c6e388175a51fd6a1e0c2ad4b32146939d069",
+      "indexed_from": 6,
+      "indexed_to": 10,
+      "reader_sha256": "4262fed62096e3a53229aa74a4353a4d24c1c2d3b7ea86fa104bc685e43d723f",
+      "reader_length": 18297,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 30,
+        "end": 628,
+        "detected_from": 6,
+        "verse": 10,
+        "letters": 54,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14814814814814814,
+        "drop": 0.8518518518518519,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "bf4462635a480fa29aacac0b888e1bf5f67175e6d16a82f31d31ad54c46a6889"
+      },
+      "headings": [
+        "Christ's Intercessory Prayer."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "Christ's Intercessory Prayer."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.17.11-16:4:2278556:31464",
+      "chapter": 17,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/17.json",
+      "source_blob": "fe34bee9592b8b179546a36ba282c7764b6aa3be",
+      "source_record_sha256": "b2427c1c907927a9fdac79f8046bf217f26611b0200825eefbe17522a2fb3660",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "cb5c6e388175a51fd6a1e0c2ad4b32146939d069",
+      "indexed_from": 11,
+      "indexed_to": 16,
+      "reader_sha256": "1a38783c6adaa8824dbdbbaf2f806fff696f87801ce17ea72012cfd271dc1f87",
+      "reader_length": 25641,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 30,
+        "end": 833,
+        "detected_from": 11,
+        "verse": 16,
+        "letters": 42,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.11904761904761907,
+        "drop": 0.8809523809523809,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "78e69d8d85d689f5ef7e593107ef33643efec86a49cabfc547a5ae58df2b2745"
+      },
+      "headings": [
+        "Christ's Intercessory Prayer."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "Christ's Intercessory Prayer."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.17.17-19:4:2310020:12104",
+      "chapter": 17,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/17.json",
+      "source_blob": "fe34bee9592b8b179546a36ba282c7764b6aa3be",
+      "source_record_sha256": "068f29f331bfd43d82acb27d1230e834b6551fa44d6ddad533fa8bc414535154",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "cb5c6e388175a51fd6a1e0c2ad4b32146939d069",
+      "indexed_from": 17,
+      "indexed_to": 19,
+      "reader_sha256": "0e2e06efe6e762d89a9d167dbfd5977d002175118f383df35721de0d321439e6",
+      "reader_length": 9202,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 30,
+        "end": 170,
+        "detected_from": 17,
+        "verse": 18,
+        "letters": 63,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2222222222222222,
+        "drop": 0.7777777777777778,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "d3ee33c377c9381f58ea7db59444ffba9f0d7b1a8fa3847bc41b1081d5db6b75"
+      },
+      "headings": [
+        "Christ's Intercessory Prayer."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "Christ's Intercessory Prayer."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.17.20-23:4:2322124:20539",
+      "chapter": 17,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/17.json",
+      "source_blob": "fe34bee9592b8b179546a36ba282c7764b6aa3be",
+      "source_record_sha256": "e8995f828b40c9a1000e32422cabcb68c6576d8ba4bc549f2c8e2f45acbda08d",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "cb5c6e388175a51fd6a1e0c2ad4b32146939d069",
+      "indexed_from": 20,
+      "indexed_to": 23,
+      "reader_sha256": "6fb84ae989189c5fb1ead51ae188f7f55436f01c9690d96a3254e57dcdb99978",
+      "reader_length": 16222,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 30,
+        "end": 547,
+        "detected_from": 20,
+        "verse": 23,
+        "letters": 120,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18333333333333335,
+        "drop": 0.8166666666666667,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7931a63f0ec0676f69948137bc11eef3c9d76636da4486a82372db9fb71845dc"
+      },
+      "headings": [
+        "Christ's Intercessory Prayer."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "Christ's Intercessory Prayer."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.17.24-26:4:2342663:17954",
+      "chapter": 17,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/17.json",
+      "source_blob": "fe34bee9592b8b179546a36ba282c7764b6aa3be",
+      "source_record_sha256": "179720bfbd9f3e33552ef70ad15b6b187830f1e24a39a64db4564ee884f3810a",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "cb5c6e388175a51fd6a1e0c2ad4b32146939d069",
+      "indexed_from": 24,
+      "indexed_to": 26,
+      "reader_sha256": "64668e5f2c3b721807e757f6920c3d72c4b8849fa59f6f4b70d1bb73913b2b14",
+      "reader_length": 13862,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 30,
+        "end": 484,
+        "detected_from": 24,
+        "verse": 26,
+        "letters": 103,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1747572815533981,
+        "drop": 0.8252427184466019,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e8ba2d26ff17787c1be3f12509311e126e3bb7cf8036ed6e5b69c32740df98f5"
+      },
+      "headings": [
+        "Christ's Intercessory Prayer."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "Christ's Intercessory Prayer."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.18.1-12:4:2361849:42686",
+      "chapter": 18,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/18.json",
+      "source_blob": "32d464f33df45cb1c47c265210a3da0530ae078c",
+      "source_record_sha256": "8682de394d0218556d16903638259183db24ea77808ea0340866c29b682523b9",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "d94f64ec3e94584f423538bd5796e58468a7cfde",
+      "indexed_from": 1,
+      "indexed_to": 12,
+      "reader_sha256": "5d10292a70352dcc446ec2abd15508523de2ba114b8b6709bacd5592dac40e57",
+      "reader_length": 34335,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1372,
+        "detected_from": 1,
+        "verse": 12,
+        "letters": 64,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.234375,
+        "drop": 0.765625,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "6da180d38387f19afa99f3c1d044c5fe88c18d09e642c8d62da7ed05a74a8dc8"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JHN.18.13-27:4:2404535:44076",
+      "chapter": 18,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/18.json",
+      "source_blob": "32d464f33df45cb1c47c265210a3da0530ae078c",
+      "source_record_sha256": "a45797d41abc2193407eb408bc9848536c573c65fab588e618d13b26e4fd420f",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "d94f64ec3e94584f423538bd5796e58468a7cfde",
+      "indexed_from": 13,
+      "indexed_to": 27,
+      "reader_sha256": "556c8c4b83f8137a10c9a7a1c315f8cb691649dadc2ade2bb514d414f434da5e",
+      "reader_length": 36198,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 98,
+        "end": 1980,
+        "detected_from": 13,
+        "verse": 27,
+        "letters": 45,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15555555555555556,
+        "drop": 0.8444444444444444,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "0f00a12c6548b71c61ca835aedced641e00faf0540a729e43fe948091a0e1700"
+      },
+      "headings": [
+        "Christ before Annas and Caiaphas; The Fall of Peter; Christ Arraigned; Peter Again Denies Christ."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 97,
+          "text": "Christ before Annas and Caiaphas; The Fall of Peter; Christ Arraigned; Peter Again Denies Christ."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.18.28-40:4:2448611:41039",
+      "chapter": 18,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/18.json",
+      "source_blob": "32d464f33df45cb1c47c265210a3da0530ae078c",
+      "source_record_sha256": "c376848114d14cad07de72ffeeb629d406b26528069c491ff941c7e7b33e8ff4",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "d94f64ec3e94584f423538bd5796e58468a7cfde",
+      "indexed_from": 28,
+      "indexed_to": 40,
+      "reader_sha256": "51e0f3e4b130cecf5e58a50285a86174e70b513a7cb57e62b85d18e4d5dc2544",
+      "reader_length": 32996,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 61,
+        "end": 1906,
+        "detected_from": 28,
+        "verse": 40,
+        "letters": 69,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.13043478260869568,
+        "drop": 0.8695652173913043,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "5d43b4ed41268bff0b1b88e0041ac5693044695f469ce4d9f305bdc957c5ab93"
+      },
+      "headings": [
+        "Christ in the Judgment-Hall; Christ Arraigned before Pilate."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 60,
+          "text": "Christ in the Judgment-Hall; Christ Arraigned before Pilate."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.19.1-15:4:2491466:47780",
+      "chapter": 19,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/19.json",
+      "source_blob": "03deb226147bd7fe7cd416bd4717593a232ba812",
+      "source_record_sha256": "6f3577f6fbb7a647a07c2d587190aa6d90e819b25262b2bd2d32ab825e515c87",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "f3976944496f97724a73bcfd255f253313a3513c",
+      "indexed_from": 1,
+      "indexed_to": 15,
+      "reader_sha256": "af78441680521a433323bfd2610c3c5cf4a422a1665d621f11b5cdd3b5539d1e",
+      "reader_length": 38161,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1933,
+        "detected_from": 1,
+        "verse": 15,
+        "letters": 130,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16153846153846152,
+        "drop": 0.8384615384615385,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "3e7bcb80768b79f6b640d6a924912f6320f1b2908464612a334d2421af3db654"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JHN.19.16-18:4:2539246:11773",
+      "chapter": 19,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/19.json",
+      "source_blob": "03deb226147bd7fe7cd416bd4717593a232ba812",
+      "source_record_sha256": "97f9b656bdc18be62f3b457f9affcbaf2c5d3c2aa9748a5161cb11b9eccd8270",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "f3976944496f97724a73bcfd255f253313a3513c",
+      "indexed_from": 16,
+      "indexed_to": 18,
+      "reader_sha256": "38cffc863ce0d00735e63cfce23db1f6f91b858177af78e102c1a0af20879049",
+      "reader_length": 9920,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 35,
+        "end": 353,
+        "detected_from": 16,
+        "verse": 18,
+        "letters": 72,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20833333333333337,
+        "drop": 0.7916666666666666,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c5d35dace7640dd9947d4b81e0ae1fc32c1e4a47c2502a338759faf6b6de2c18"
+      },
+      "headings": [
+        "Christ Condemned; The Crucifixion."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "Christ Condemned; The Crucifixion."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.19.19-30:4:2551019:33518",
+      "chapter": 19,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/19.json",
+      "source_blob": "03deb226147bd7fe7cd416bd4717593a232ba812",
+      "source_record_sha256": "b4ef39358dd4461ed8dc329f51a7525937336e8c3e1857c376855a5b1eeb568d",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "f3976944496f97724a73bcfd255f253313a3513c",
+      "indexed_from": 19,
+      "indexed_to": 30,
+      "reader_sha256": "81235f1c8a302c6376e4a336e95f6b395fb26e33b4273ce6720ccbadc036ff66",
+      "reader_length": 26964,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 47,
+        "end": 1531,
+        "detected_from": 19,
+        "verse": 29,
+        "letters": 48,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.125,
+        "drop": 0.875,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "040e4bfcc66a13bee10ae07f01ce39177c7ced205742f7f38582922beea72c3f"
+      },
+      "headings": [
+        "The Inscription on the Cross; The Crucifixion."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 46,
+          "text": "The Inscription on the Cross; The Crucifixion."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.19.31-37:4:2584537:19389",
+      "chapter": 19,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/19.json",
+      "source_blob": "03deb226147bd7fe7cd416bd4717593a232ba812",
+      "source_record_sha256": "cf69c5a68e7a3fdf740ee4c02c0a0d5dac5fe95dc8233014dac0b1e08120b6cc",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "f3976944496f97724a73bcfd255f253313a3513c",
+      "indexed_from": 31,
+      "indexed_to": 37,
+      "reader_sha256": "a2eed3370792c3140f49a2a8f72c3d6c61db02685138e34c1d94bec9f7898826",
+      "reader_length": 14375,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 17,
+        "end": 168,
+        "detected_from": 31,
+        "verse": 31,
+        "letters": 118,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.22033898305084743,
+        "drop": 0.7796610169491526,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "27decf0433c9877a72bee806f806409ab9c81518668e7645a8688608d7497b4a"
+      },
+      "headings": [
+        "The Crucifixion."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 16,
+          "text": "The Crucifixion."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.19.38-42:4:2603926:16696",
+      "chapter": 19,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/19.json",
+      "source_blob": "03deb226147bd7fe7cd416bd4717593a232ba812",
+      "source_record_sha256": "ec959614b5bcb8b67a69af1660c084941fea95a69fa8ce766bcb790e5e9f8a1c",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "f3976944496f97724a73bcfd255f253313a3513c",
+      "indexed_from": 38,
+      "indexed_to": 42,
+      "reader_sha256": "e4de18abe734fb2923c99a5e11296e82c58ea86d34540068fab1d03255336b52",
+      "reader_length": 14273,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 22,
+        "end": 49,
+        "detected_from": 38,
+        "verse": 38,
+        "letters": 20,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.09999999999999998,
+        "drop": 0.9,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "934160052b4ed7aad48820ef185fa8145c9d62df5a6623663a1a10a2e95141f1"
+      },
+      "headings": [
+        "The Burial of Christ."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 21,
+          "text": "The Burial of Christ."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.20.1-10:4:2621987:27625",
+      "chapter": 20,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/20.json",
+      "source_blob": "a38bd8f1ffc4f0f216cd06124d3a57b6e4808a6e",
+      "source_record_sha256": "d53c948133d3044715355e6892d332c81988233d7454bf5c9ca03612577eef06",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "0017577a045eefff8f9f8d275fdd80b3a8583fba",
+      "indexed_from": 1,
+      "indexed_to": 10,
+      "reader_sha256": "38bc3bc4508cf3a73cc43a6fc6e0f8d649486a734feb0d7cc9fce4b7877ceae4",
+      "reader_length": 23704,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1095,
+        "detected_from": 1,
+        "verse": 10,
+        "letters": 45,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2222222222222222,
+        "drop": 0.7777777777777778,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "99a44bcffba1e0f179bf77b2ce7069f7cec477a77e9f70ad9785a44a2251f91a"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JHN.20.11-18:4:2649612:33727",
+      "chapter": 20,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/20.json",
+      "source_blob": "a38bd8f1ffc4f0f216cd06124d3a57b6e4808a6e",
+      "source_record_sha256": "907180bc544dc21ba19cf198b5ce8393388cfb24376f489a024f99990e9b8302",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "0017577a045eefff8f9f8d275fdd80b3a8583fba",
+      "indexed_from": 11,
+      "indexed_to": 18,
+      "reader_sha256": "98fed21719560c781522a8b22d113975accc4caeb44b0f36ebc677142bdba8a5",
+      "reader_length": 26895,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 18,
+        "end": 1158,
+        "detected_from": 11,
+        "verse": 18,
+        "letters": 93,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19354838709677424,
+        "drop": 0.8064516129032258,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ab9b05491f3f1f1402799054154adcd6cc3ac888f019e3fc25c4e47602cfa651"
+      },
+      "headings": [
+        "The Resurrection."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 17,
+          "text": "The Resurrection."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.20.19-25:4:2683339:31905",
+      "chapter": 20,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/20.json",
+      "source_blob": "a38bd8f1ffc4f0f216cd06124d3a57b6e4808a6e",
+      "source_record_sha256": "4d0207263f0efa947a57638ffa98b0fe818036b5d28d39d5e0333ee575c2c4e8",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "0017577a045eefff8f9f8d275fdd80b3a8583fba",
+      "indexed_from": 19,
+      "indexed_to": 25,
+      "reader_sha256": "98a76b517301f84d954cd15b675682dbb0443b3f90232964ace6ca6730e9512d",
+      "reader_length": 26250,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 27,
+        "end": 280,
+        "detected_from": 19,
+        "verse": 20,
+        "letters": 20,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.15000000000000002,
+        "drop": 0.85,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "324f7751c281441dd15104263aac3f2048aea68581a88d5333d722bd751fdf83"
+      },
+      "headings": [
+        "Christ with His Disciples."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 26,
+          "text": "Christ with His Disciples."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.20.26-31:4:2715244:24199",
+      "chapter": 20,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/20.json",
+      "source_blob": "a38bd8f1ffc4f0f216cd06124d3a57b6e4808a6e",
+      "source_record_sha256": "0132013eed616f750b09710e793749955df04f914172ea65f8942b84138eb569",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "0017577a045eefff8f9f8d275fdd80b3a8583fba",
+      "indexed_from": 26,
+      "indexed_to": 31,
+      "reader_sha256": "723b94cf846a65af63be8be1aa23a4de6341f60d799e258b7f70eb07e3e6189a",
+      "reader_length": 20006,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 27,
+        "end": 821,
+        "detected_from": 26,
+        "verse": 31,
+        "letters": 112,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1785714285714286,
+        "drop": 0.8214285714285714,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "4a3b8f93d11d30a0d087f449da5f5539abf44a9ae2fcbe3049cac5c0503a1ada"
+      },
+      "headings": [
+        "The Incredulity of Thomas."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 26,
+          "text": "The Incredulity of Thomas."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.21.1-14:4:2740851:36663",
+      "chapter": 21,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/21.json",
+      "source_blob": "13580f121c2b1551909f4105915260aed83cb819",
+      "source_record_sha256": "686285d2528f09d388255d1a6414c7fad28f0a2cf54b076da44496d2f0293cf2",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "94e9087b61c518f62871f0e11fd5f10cc8be3f16",
+      "indexed_from": 1,
+      "indexed_to": 14,
+      "reader_sha256": "d45d37357b2a56e873434cf3ae6387c56fa20c69bbd0994a7f28c57f0e487017",
+      "reader_length": 30695,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 125,
+        "end": 1438,
+        "detected_from": 2,
+        "verse": 11,
+        "letters": 53,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.18867924528301883,
+        "drop": 0.8113207547169812,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ee013c0ad6dddc9e915b4d106fea57725021a6a95bb0e32c6c2baea045c9c361"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:JHN.21.15-19:4:2777514:30059",
+      "chapter": 21,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/21.json",
+      "source_blob": "13580f121c2b1551909f4105915260aed83cb819",
+      "source_record_sha256": "8961474a4ed62fa2f049d71d8364d5f46069a5883a9d00664f5aff0c7b643f88",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "94e9087b61c518f62871f0e11fd5f10cc8be3f16",
+      "indexed_from": 15,
+      "indexed_to": 19,
+      "reader_sha256": "6176c223acc075ddc965b9a1e37de1189f2e63118fb5d3137ef6233d90a39b83",
+      "reader_length": 24688,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 31,
+        "end": 1054,
+        "detected_from": 15,
+        "verse": 19,
+        "letters": 94,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14893617021276595,
+        "drop": 0.851063829787234,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a7bc2787d03aaa40764904886054feb6c4d38428e71cf5309e905e46aa9e57d1"
+      },
+      "headings": [
+        "Christ's Discourse with Peter."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "Christ's Discourse with Peter."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JHN.21.20-25:4:2807573:29988",
+      "chapter": 21,
+      "source_path": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/21.json",
+      "source_blob": "13580f121c2b1551909f4105915260aed83cb819",
+      "source_record_sha256": "1f3bf44198322e90c3b208f80b230c55fc11f7c8d8b1f008eea60dd60a0bbc43",
+      "projection_blob": "cad787492a39e59ebf7dbae8a74b1ad678951968",
+      "reference_blob": "94e9087b61c518f62871f0e11fd5f10cc8be3f16",
+      "indexed_from": 20,
+      "indexed_to": 25,
+      "reader_sha256": "e512ed9e851ffc16e1f96f2abc4688a0921d23f5c6739567fd1aa8ca813ddc54",
+      "reader_length": 25525,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 63,
+        "end": 919,
+        "detected_from": 20,
+        "verse": 25,
+        "letters": 156,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21794871794871795,
+        "drop": 0.782051282051282,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "82737b32bda75e08ae38b30036aaa44cca3755a2c0421f9c535fe6a80f1c8244"
+      },
+      "headings": [
+        "Christ's Conference with Peter; Conclusion of John's Gospel.",
+        "Unabridged"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 60,
+          "text": "Christ's Conference with Peter; Conclusion of John's Gospel."
+        },
+        {
+          "start": 25515,
+          "end": 25525,
+          "text": "Unabridged"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,998 @@
+{
+  "schema_version": "1.0.0",
+  "book": "1JN",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "reference_commit": "bba00aeebafa96b9c02d2c8ddeb92c231ddec8e4",
+  "algorithm": "v2.7",
+  "offsets": "UTF-16, end exclusive, trimmed projected reader text",
+  "rows": [
+    {
+      "id": "sword:mhc:1JN.1.1-4:23:235:21149",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-first-john-2026-11-15/authors/matthew-henry/1JN/1.json",
+      "source_blob": "d31c75d2a330431a6b8754a7645789f95c918740",
+      "source_record_sha256": "2533448b27edfe6ec0be5f7c5b56c4b1f44b62ce765b8fbaf031103bddbdcd79",
+      "projection_blob": "a5fbd4bb7b08b789b7c42a25148ec1ccae41b0ca",
+      "reference_blob": "2eca0bbf8443915498d61b0f3a7b3b7e8600804d",
+      "indexed_from": 1,
+      "indexed_to": 4,
+      "reader_sha256": "80c04a62f38a05b15b342f7d7906cd6cbc0e3ebc563c2afa6c95abb997345aeb",
+      "reader_length": 13071,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 38,
+        "end": 280,
+        "detected_from": 1,
+        "verse": 2,
+        "letters": 55,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.12727272727272732,
+        "drop": 0.8727272727272727,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ac39701c642812fa80b8216723d1faea160e33f3c1d09d7f297f536dc821337b"
+      },
+      "headings": [
+        "The Apostolic Testimony. ( a. d. 80.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "The Apostolic Testimony. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1JN.1.5-7:23:21384:7482",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-first-john-2026-11-15/authors/matthew-henry/1JN/1.json",
+      "source_blob": "d31c75d2a330431a6b8754a7645789f95c918740",
+      "source_record_sha256": "6625f8a1d23436ce9734a82c38f8bfb3258878dcae4e0afc39ca350bd6d09eb8",
+      "projection_blob": "a5fbd4bb7b08b789b7c42a25148ec1ccae41b0ca",
+      "reference_blob": "2eca0bbf8443915498d61b0f3a7b3b7e8600804d",
+      "indexed_from": 5,
+      "indexed_to": 7,
+      "reader_sha256": "6874d48f0b60e3bb2a8ec952459faf7cf90f2b807d8cbb94afaa6ba09b115b13",
+      "reader_length": 6619,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 38,
+        "end": 421,
+        "detected_from": 5,
+        "verse": 7,
+        "letters": 118,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19491525423728817,
+        "drop": 0.8050847457627118,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "da27db9f7c09eb2bbc9b174f27b91d8e4e569b60b3e33d39f6a693b2d2f0d6f6"
+      },
+      "headings": [
+        "The Apostolic Testimony. ( a. d. 80.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "The Apostolic Testimony. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1JN.1.8-10:23:28866:4727",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-first-john-2026-11-15/authors/matthew-henry/1JN/1.json",
+      "source_blob": "d31c75d2a330431a6b8754a7645789f95c918740",
+      "source_record_sha256": "4c7c93d1d1a51494b4e00aba5f38b1f3a6cb663a69a736d116de9f329e8b94ea",
+      "projection_blob": "a5fbd4bb7b08b789b7c42a25148ec1ccae41b0ca",
+      "reference_blob": "2eca0bbf8443915498d61b0f3a7b3b7e8600804d",
+      "indexed_from": 8,
+      "indexed_to": 10,
+      "reader_sha256": "11186ab45bf689e7a5dbb7083f128c849c7eaa55257cae01fc68cf54b6aee5f2",
+      "reader_length": 3798,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 41,
+        "end": 326,
+        "detected_from": 8,
+        "verse": 10,
+        "letters": 59,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22033898305084743,
+        "drop": 0.7796610169491526,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "651b85dc324725f5aeebe064b446a08db1ab58dee2ac47a6f122c745caaad49c"
+      },
+      "headings": [
+        "Confession and Forgiveness. ( a. d. 80.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "Confession and Forgiveness. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1JN.2.1-2:23:34612:8168",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-first-john-2026-11-15/authors/matthew-henry/1JN/2.json",
+      "source_blob": "7a0051e163e3a03412a5314f98f22822e8dda5c4",
+      "source_record_sha256": "d4f89ee27430fc8b9081f3e62bdcca0a280b5df62ce24a02b046d495b22996f0",
+      "projection_blob": "a5fbd4bb7b08b789b7c42a25148ec1ccae41b0ca",
+      "reference_blob": "dd4763d2a65034184a30b5c2a639030670cb3b2c",
+      "indexed_from": 1,
+      "indexed_to": 2,
+      "reader_sha256": "4a2fd64be362afb41c7d172083bd53127471181996613ce7b4df9e157a1e6830",
+      "reader_length": 6978,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 38,
+        "end": 300,
+        "detected_from": 1,
+        "verse": 2,
+        "letters": 81,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2098765432098766,
+        "drop": 0.7901234567901234,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "1fd91c3149bbbe83e30d8b7029b1a6adfbd3e48f60bad659692dae84e17b86cb"
+      },
+      "headings": [
+        "Christ the Propitiation. ( a. d. 80.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "Christ the Propitiation. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1JN.2.3-6:23:42780:6702",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-first-john-2026-11-15/authors/matthew-henry/1JN/2.json",
+      "source_blob": "7a0051e163e3a03412a5314f98f22822e8dda5c4",
+      "source_record_sha256": "ea499faa4a08265b2abd490cda399fd3ada0c2850b3b2d173986c41c08c2f62b",
+      "projection_blob": "a5fbd4bb7b08b789b7c42a25148ec1ccae41b0ca",
+      "reference_blob": "dd4763d2a65034184a30b5c2a639030670cb3b2c",
+      "indexed_from": 3,
+      "indexed_to": 6,
+      "reader_sha256": "a2f0f54b7effea2db4427a381f9db3e83131fe41ce788b828424fd420db78269",
+      "reader_length": 5543,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 400,
+        "detected_from": 3,
+        "verse": 6,
+        "letters": 63,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15873015873015872,
+        "drop": 0.8412698412698413,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f3a8d00ac1b96a8c7a13567d3497bb1864f826103f649880fcf99f76a6e9193c"
+      },
+      "headings": [
+        "The Believer's Duty. ( a. d. 80.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "The Believer's Duty. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1JN.2.7-11:23:49482:8813",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-first-john-2026-11-15/authors/matthew-henry/1JN/2.json",
+      "source_blob": "7a0051e163e3a03412a5314f98f22822e8dda5c4",
+      "source_record_sha256": "803d5c32e6acf3e85111e598e8dfc38edecf6b083496e12d57605d30d85fb88b",
+      "projection_blob": "a5fbd4bb7b08b789b7c42a25148ec1ccae41b0ca",
+      "reference_blob": "dd4763d2a65034184a30b5c2a639030670cb3b2c",
+      "indexed_from": 7,
+      "indexed_to": 11,
+      "reader_sha256": "f2755660df658da1ea6c65578bf38be5c8f0d6306331305bcd60c44973dafa46",
+      "reader_length": 7259,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 30,
+        "end": 697,
+        "detected_from": 7,
+        "verse": 11,
+        "letters": 121,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19834710743801653,
+        "drop": 0.8016528925619835,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "8f224d1ff0992d32b759595ffe41f523ed5863b2f3c2914b6030ddcef5d0463a"
+      },
+      "headings": [
+        "The Law of Love. ( a. d. 80.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 24,
+          "text": "The Law of Love. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1JN.2.12-17:23:58295:14656",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-first-john-2026-11-15/authors/matthew-henry/1JN/2.json",
+      "source_blob": "7a0051e163e3a03412a5314f98f22822e8dda5c4",
+      "source_record_sha256": "91604799a5024c79102fc72ccd3944fbc13cd6b6c1ab48dad343848c5ab9536a",
+      "projection_blob": "a5fbd4bb7b08b789b7c42a25148ec1ccae41b0ca",
+      "reference_blob": "dd4763d2a65034184a30b5c2a639030670cb3b2c",
+      "indexed_from": 12,
+      "indexed_to": 17,
+      "reader_sha256": "c008eae6864a1b938bbd77774b9deb8eaae8a4128cc73422fc7e4395fd222d78",
+      "reader_length": 11711,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 44,
+        "end": 966,
+        "detected_from": 12,
+        "verse": 17,
+        "letters": 79,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21518987341772156,
+        "drop": 0.7848101265822784,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e88f5b4621eacb91cc0caed41f21ebcd167ea49bffe3052bb5d7978de3fe6367"
+      },
+      "headings": [
+        "Against the Love of the World. ( a. d. 80.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 38,
+          "text": "Against the Love of the World. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1JN.2.18-19:23:72951:6364",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-first-john-2026-11-15/authors/matthew-henry/1JN/2.json",
+      "source_blob": "7a0051e163e3a03412a5314f98f22822e8dda5c4",
+      "source_record_sha256": "f181f2536b53ef8726060a438f58993b25834f2b80b373f9f1ec366bb902a501",
+      "projection_blob": "a5fbd4bb7b08b789b7c42a25148ec1ccae41b0ca",
+      "reference_blob": "dd4763d2a65034184a30b5c2a639030670cb3b2c",
+      "indexed_from": 18,
+      "indexed_to": 19,
+      "reader_sha256": "ea9aefadbb2e042586383ee7f3d6f0b6d5230dc0f2be65c054b30fadddf7a9dc",
+      "reader_length": 4960,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 409,
+        "detected_from": 18,
+        "verse": 19,
+        "letters": 153,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18300653594771243,
+        "drop": 0.8169934640522876,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "cf07f8ce6e65c99ff8533389bd29850ddd909d32a68d56fd6d8dbc024b94cd5c"
+      },
+      "headings": [
+        "Concerning Antichrist. ( a. d. 80.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "Concerning Antichrist. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1JN.2.20-27:23:79315:14822",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-first-john-2026-11-15/authors/matthew-henry/1JN/2.json",
+      "source_blob": "7a0051e163e3a03412a5314f98f22822e8dda5c4",
+      "source_record_sha256": "6514280629776c08525afd3e06d6353094e9eef1b31e877f9876c9b90e56091e",
+      "projection_blob": "a5fbd4bb7b08b789b7c42a25148ec1ccae41b0ca",
+      "reference_blob": "dd4763d2a65034184a30b5c2a639030670cb3b2c",
+      "indexed_from": 20,
+      "indexed_to": 27,
+      "reader_sha256": "4d5d7a41fde0785c83ddaab3a88a4a733a28a1dd7a4ae3513a0ae269adb40ab0",
+      "reader_length": 11918,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 1047,
+        "detected_from": 20,
+        "verse": 27,
+        "letters": 185,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20540540540540542,
+        "drop": 0.7945945945945946,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "3e5a3a010794acbff2f1a2ceacc4333f331ff2213948c228c30bc58942752e6a"
+      },
+      "headings": [
+        "Concerning Antichrist. ( a. d. 80.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "Concerning Antichrist. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1JN.2.28-29:23:94137:6235",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-first-john-2026-11-15/authors/matthew-henry/1JN/2.json",
+      "source_blob": "7a0051e163e3a03412a5314f98f22822e8dda5c4",
+      "source_record_sha256": "98a4b45f56f7ca39d1abb3aea97cedf9e2b3e2071c4e266cba5c94577b521f8c",
+      "projection_blob": "a5fbd4bb7b08b789b7c42a25148ec1ccae41b0ca",
+      "reference_blob": "dd4763d2a65034184a30b5c2a639030670cb3b2c",
+      "indexed_from": 28,
+      "indexed_to": 29,
+      "reader_sha256": "2b8addd9ad4c4fa97d335afd996a813e4d03c5430dbc6761a2c7e5d3ff6e1624",
+      "reader_length": 5123,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 41,
+        "end": 280,
+        "detected_from": 28,
+        "verse": 29,
+        "letters": 76,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21052631578947367,
+        "drop": 0.7894736842105263,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "822ccea5ee6030ec359cb418614a30be7b162ea6f4b3269e693c01c3f8cb63c9"
+      },
+      "headings": [
+        "Christ's Second Appearance. ( a. d. 80.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "Christ's Second Appearance. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1JN.3.1-3:23:101206:9391",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-first-john-2026-11-15/authors/matthew-henry/1JN/3.json",
+      "source_blob": "0b96ea8c5202b9753aec0f3f4990c244c216f6e2",
+      "source_record_sha256": "e14be06d5bebad0dd9028541091123e73b8f58808c046260758dac57d2fff69d",
+      "projection_blob": "a5fbd4bb7b08b789b7c42a25148ec1ccae41b0ca",
+      "reference_blob": "d1fdc95c04a794c1dd2c6d189b4483790ce8570b",
+      "indexed_from": 1,
+      "indexed_to": 3,
+      "reader_sha256": "a3441647f796d0fa27bccbc455edbb0b49509ee5faf0486f5fc961c91bcd767c",
+      "reader_length": 7549,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 23,
+        "end": 448,
+        "detected_from": 1,
+        "verse": 3,
+        "letters": 62,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14516129032258063,
+        "drop": 0.8548387096774194,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "8ccc9224d7fe43f354d65c9a6da9ef749ad663a3d72fcc251264aac9319597ff"
+      },
+      "headings": [
+        "Adoption. ( a. d. 80.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 17,
+          "text": "Adoption. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1JN.3.4-10:23:110597:14608",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-first-john-2026-11-15/authors/matthew-henry/1JN/3.json",
+      "source_blob": "0b96ea8c5202b9753aec0f3f4990c244c216f6e2",
+      "source_record_sha256": "dc6164d93dbc0d3c619535eb3a6e345d6aec6a8da031304f5b915c83a5e5dd3b",
+      "projection_blob": "a5fbd4bb7b08b789b7c42a25148ec1ccae41b0ca",
+      "reference_blob": "d1fdc95c04a794c1dd2c6d189b4483790ce8570b",
+      "indexed_from": 4,
+      "indexed_to": 10,
+      "reader_sha256": "83bdbe329f62aed1c0b488c6fc110ba138c18a030e20fc6408a128c711eb20c3",
+      "reader_length": 12061,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 41,
+        "end": 892,
+        "detected_from": 4,
+        "verse": 10,
+        "letters": 129,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1705426356589147,
+        "drop": 0.8294573643410853,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e5b92bb4c6f34e006c93eb96e972c6f01f4a162b382e01209adee37abc25ec8e"
+      },
+      "headings": [
+        "The Mark of God's Children. ( a. d. 80.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "The Mark of God's Children. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1JN.3.11-13:23:125205:3213",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-first-john-2026-11-15/authors/matthew-henry/1JN/3.json",
+      "source_blob": "0b96ea8c5202b9753aec0f3f4990c244c216f6e2",
+      "source_record_sha256": "4b7532130e1a491df2fa4ab8a7dee664614dca5c947ab94f02d6d94b84ec45c4",
+      "projection_blob": "a5fbd4bb7b08b789b7c42a25148ec1ccae41b0ca",
+      "reference_blob": "d1fdc95c04a794c1dd2c6d189b4483790ce8570b",
+      "indexed_from": 11,
+      "indexed_to": 13,
+      "reader_sha256": "2edc673b7c16653c7c1e7add024ee1c4a72a8065f1073510c8be0690edd8d67c",
+      "reader_length": 2405,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 29,
+        "end": 328,
+        "detected_from": 11,
+        "verse": 13,
+        "letters": 36,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16666666666666663,
+        "drop": 0.8333333333333334,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "6d48345eac5548a74cd25c99a33d0d9f3ebdb57d99c7e3e6e9b9f8961ac77add"
+      },
+      "headings": [
+        "Brotherly Love. ( a. d. 80.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 23,
+          "text": "Brotherly Love. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1JN.3.14-19:23:128418:13579",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-first-john-2026-11-15/authors/matthew-henry/1JN/3.json",
+      "source_blob": "0b96ea8c5202b9753aec0f3f4990c244c216f6e2",
+      "source_record_sha256": "67528673d3a85140402700e6cd702999e72bdaa75b61854bae749c118a6f41b9",
+      "projection_blob": "a5fbd4bb7b08b789b7c42a25148ec1ccae41b0ca",
+      "reference_blob": "d1fdc95c04a794c1dd2c6d189b4483790ce8570b",
+      "indexed_from": 14,
+      "indexed_to": 19,
+      "reader_sha256": "5d0fd23350ca0de5a49e48246d5ab31d4b98fb4a9a7efdfdba1dac84b372a4e4",
+      "reader_length": 11121,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 29,
+        "end": 739,
+        "detected_from": 14,
+        "verse": 19,
+        "letters": 66,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18181818181818177,
+        "drop": 0.8181818181818182,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "773a618cc82a709e3d1eead40054c2828ee9d6f24cc7d9322304156a097d883c"
+      },
+      "headings": [
+        "Brotherly Love. ( a. d. 80.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 23,
+          "text": "Brotherly Love. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1JN.3.20-22:23:141997:6579",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-first-john-2026-11-15/authors/matthew-henry/1JN/3.json",
+      "source_blob": "0b96ea8c5202b9753aec0f3f4990c244c216f6e2",
+      "source_record_sha256": "354b9899af7fef36dccd41b3a81d681f43fb93927ff2abd8fe6f36e525363d95",
+      "projection_blob": "a5fbd4bb7b08b789b7c42a25148ec1ccae41b0ca",
+      "reference_blob": "d1fdc95c04a794c1dd2c6d189b4483790ce8570b",
+      "indexed_from": 20,
+      "indexed_to": 22,
+      "reader_sha256": "8f4c567744fda380bcaff19ff971d4961d757aac5acfff2f6e18f4bbbf80ca77",
+      "reader_length": 5269,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 42,
+        "end": 336,
+        "detected_from": 20,
+        "verse": 22,
+        "letters": 101,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.12871287128712872,
+        "drop": 0.8712871287128713,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2a72a0f6a6fcf1423fed36c19855f76d0e4a3c1f9870c28157bc3a4b17cd04a9"
+      },
+      "headings": [
+        "The Testimony of Conscience. ( a. d. 80.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 36,
+          "text": "The Testimony of Conscience. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1JN.3.23-24:23:148576:4476",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-first-john-2026-11-15/authors/matthew-henry/1JN/3.json",
+      "source_blob": "0b96ea8c5202b9753aec0f3f4990c244c216f6e2",
+      "source_record_sha256": "5126e506f925da810e255078daa282791ef5b8db2a25f14f212d8fe65e850c75",
+      "projection_blob": "a5fbd4bb7b08b789b7c42a25148ec1ccae41b0ca",
+      "reference_blob": "d1fdc95c04a794c1dd2c6d189b4483790ce8570b",
+      "indexed_from": 23,
+      "indexed_to": 24,
+      "reader_sha256": "bbea2a8aef972b90ce92b4b965b0843bae62ed049e9c2c733bdd1d4ab6823e64",
+      "reader_length": 3445,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 33,
+        "end": 325,
+        "detected_from": 23,
+        "verse": 24,
+        "letters": 115,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22608695652173916,
+        "drop": 0.7739130434782608,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "726b69485dc5453f773ece9598431d20f00c1c6dff11f2d6d6fed504fd70ced5"
+      },
+      "headings": [
+        "God's Commandments. ( a. d. 80.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "God's Commandments. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1JN.4.1-3:23:153770:6505",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-first-john-2026-11-15/authors/matthew-henry/1JN/4.json",
+      "source_blob": "6bba592f3d59836110cefc7c62e34c72be877b94",
+      "source_record_sha256": "529cc56ec0b4e38e6f643f8d485e8c848af0d7cf8acb6cef5588848685b7c13f",
+      "projection_blob": "a5fbd4bb7b08b789b7c42a25148ec1ccae41b0ca",
+      "reference_blob": "508e666b9b3c15f4ea2f8ce6da0e7b14cd192018",
+      "indexed_from": 1,
+      "indexed_to": 3,
+      "reader_sha256": "c912dd0bab723f2656273ae6627ff7376800b92c98164eb225036664b559670b",
+      "reader_length": 5524,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 505,
+        "detected_from": 1,
+        "verse": 3,
+        "letters": 168,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19047619047619047,
+        "drop": 0.8095238095238095,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "42c2403ad41db9b3fa6a4e4bc317f7758113a6a59da16aa6411e12baad0917e2"
+      },
+      "headings": [
+        "Concerning Antichrist. ( a. d. 80.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "Concerning Antichrist. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1JN.4.4-6:23:160275:4580",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-first-john-2026-11-15/authors/matthew-henry/1JN/4.json",
+      "source_blob": "6bba592f3d59836110cefc7c62e34c72be877b94",
+      "source_record_sha256": "be46a7bd490e5e19614c0f5b073c45cd97160c03b54056ada2667d02f62070d5",
+      "projection_blob": "a5fbd4bb7b08b789b7c42a25148ec1ccae41b0ca",
+      "reference_blob": "508e666b9b3c15f4ea2f8ce6da0e7b14cd192018",
+      "indexed_from": 4,
+      "indexed_to": 6,
+      "reader_sha256": "ca9647a4cdb7242e75397938c31b512dc57732b524655b6c57eb9da5532e25b7",
+      "reader_length": 3643,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 45,
+        "end": 406,
+        "detected_from": 4,
+        "verse": 6,
+        "letters": 110,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2090909090909091,
+        "drop": 0.7909090909090909,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "95048d2c35953d04ca129215abcd6fcd53f87ff481f733734bc1de0f3651bac4"
+      },
+      "headings": [
+        "Danger of Antichristian Spirit. ( a. d. 80.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 39,
+          "text": "Danger of Antichristian Spirit. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1JN.4.7-13:23:164855:11803",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-first-john-2026-11-15/authors/matthew-henry/1JN/4.json",
+      "source_blob": "6bba592f3d59836110cefc7c62e34c72be877b94",
+      "source_record_sha256": "05be04b4e8e86bf268e81ca53927ce9c6d47ac60c5a59c7b3cb638372a73fe18",
+      "projection_blob": "a5fbd4bb7b08b789b7c42a25148ec1ccae41b0ca",
+      "reference_blob": "508e666b9b3c15f4ea2f8ce6da0e7b14cd192018",
+      "indexed_from": 7,
+      "indexed_to": 13,
+      "reader_sha256": "94a88971e2db6b87032da086e3997642a2a86dd5de0b21caac36e15b62f0b9ae",
+      "reader_length": 9226,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 29,
+        "end": 735,
+        "detected_from": 7,
+        "verse": 13,
+        "letters": 68,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1470588235294118,
+        "drop": 0.8529411764705882,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "20e4abcc5a15209899bc18f761549f5aa880949ef4b3bf03c6b29da9930c8cb7"
+      },
+      "headings": [
+        "Brotherly Love. ( a. d. 80.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 23,
+          "text": "Brotherly Love. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1JN.4.14-16:23:176658:8501",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-first-john-2026-11-15/authors/matthew-henry/1JN/4.json",
+      "source_blob": "6bba592f3d59836110cefc7c62e34c72be877b94",
+      "source_record_sha256": "6cb84f4105cf1c053772ea3973834bbe5a2f6c50b6b7c561240c33bc7052f4c5",
+      "projection_blob": "a5fbd4bb7b08b789b7c42a25148ec1ccae41b0ca",
+      "reference_blob": "508e666b9b3c15f4ea2f8ce6da0e7b14cd192018",
+      "indexed_from": 14,
+      "indexed_to": 16,
+      "reader_sha256": "e5a8e25e523a3378126f5dca632f009138cd591446bfde2f701ea50a0c24d232",
+      "reader_length": 7249,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 30,
+        "end": 357,
+        "detected_from": 14,
+        "verse": 16,
+        "letters": 103,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21359223300970875,
+        "drop": 0.7864077669902912,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "cc729e87232b78f83483c765913854b20879411184fb28f8c42f6ca9471147c8"
+      },
+      "headings": [
+        "The Divine Love. ( a. d. 80.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 24,
+          "text": "The Divine Love. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1JN.4.17-21:23:185159:10525",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-first-john-2026-11-15/authors/matthew-henry/1JN/4.json",
+      "source_blob": "6bba592f3d59836110cefc7c62e34c72be877b94",
+      "source_record_sha256": "8c59991c08fa8f68ee7585104a4a3534c9e03e9f1717d852e8cfd05268766953",
+      "projection_blob": "a5fbd4bb7b08b789b7c42a25148ec1ccae41b0ca",
+      "reference_blob": "508e666b9b3c15f4ea2f8ce6da0e7b14cd192018",
+      "indexed_from": 17,
+      "indexed_to": 21,
+      "reader_sha256": "ba20aef9b1c5beea18ae994e03ec44c49c3457e52bbe8a30a2daa98b5595b7fe",
+      "reader_length": 8735,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 30,
+        "end": 589,
+        "detected_from": 17,
+        "verse": 21,
+        "letters": 67,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17910447761194026,
+        "drop": 0.8208955223880597,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "9b600713cf214aadef9673962f6eb5bbff5153bd49be48ba93804fa36b98702b"
+      },
+      "headings": [
+        "The Divine Love. ( a. d. 80.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 24,
+          "text": "The Divine Love. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1JN.5.1-5:23:196943:12161",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-first-john-2026-11-15/authors/matthew-henry/1JN/5.json",
+      "source_blob": "f647981e449132f0de04616989a6644d21a1b3cd",
+      "source_record_sha256": "1412b6869734a69fff707927495e4daf77f357274854858cfb976c47fc9f1d7e",
+      "projection_blob": "a5fbd4bb7b08b789b7c42a25148ec1ccae41b0ca",
+      "reference_blob": "9061718f881d7a33c07f15d8fc27646417b265d9",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "74f82cc69517965ef5c5e3ebd17d2ae93ca17eaa5a3d8aa15a1ae3efb5cb5b5f",
+      "reader_length": 10291,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 29,
+        "end": 583,
+        "detected_from": 1,
+        "verse": 5,
+        "letters": 69,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.23188405797101452,
+        "drop": 0.7681159420289855,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "941b72362886a634efb3003caba089c8c872cfa8a027960ad6ea9aa0cb878882"
+      },
+      "headings": [
+        "Love and Faith. ( a. d. 80.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 23,
+          "text": "Love and Faith. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1JN.5.6-9:23:209104:35462",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-first-john-2026-11-15/authors/matthew-henry/1JN/5.json",
+      "source_blob": "f647981e449132f0de04616989a6644d21a1b3cd",
+      "source_record_sha256": "f1264dbf233baa17cfe3757e076e90102ab2cf269d85e42efd99ccf9a7964b9b",
+      "projection_blob": "a5fbd4bb7b08b789b7c42a25148ec1ccae41b0ca",
+      "reference_blob": "9061718f881d7a33c07f15d8fc27646417b265d9",
+      "indexed_from": 6,
+      "indexed_to": 9,
+      "reader_sha256": "f8282593fe78a3ccd0304b0cf84496aba96cb3f7e1d7eeecf21b033bc9ad37e3",
+      "reader_length": 28000,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 51,
+        "end": 600,
+        "detected_from": 6,
+        "verse": 9,
+        "letters": 102,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17647058823529416,
+        "drop": 0.8235294117647058,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2ac4e4850e72f784fd228b794e911b3a7dd1de33364d1c7fd81ff325133ce879"
+      },
+      "headings": [
+        "The Witnesses in Heaven and on Earth. ( a. d. 80.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 45,
+          "text": "The Witnesses in Heaven and on Earth. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1JN.5.10-13:23:244566:8249",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-first-john-2026-11-15/authors/matthew-henry/1JN/5.json",
+      "source_blob": "f647981e449132f0de04616989a6644d21a1b3cd",
+      "source_record_sha256": "f1b8d08c6e4e327f81209bb3f079ab4cc4bb3af1cc4abcd3e0c1d9cfe596e311",
+      "projection_blob": "a5fbd4bb7b08b789b7c42a25148ec1ccae41b0ca",
+      "reference_blob": "9061718f881d7a33c07f15d8fc27646417b265d9",
+      "indexed_from": 10,
+      "indexed_to": 13,
+      "reader_sha256": "ba5417ab363a09d1a8497f011c14cd8f6f3a7e14defe8a80f82342f78c5e906b",
+      "reader_length": 6951,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 581,
+        "detected_from": 10,
+        "verse": 13,
+        "letters": 138,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21014492753623193,
+        "drop": 0.7898550724637681,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2ee80a2ea09c34623f3367d86bb0ac276062493bcb3e2ac043138abea2d5384a"
+      },
+      "headings": [
+        "The Believer's Privilege. ( a. d. 80.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "The Believer's Privilege. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1JN.5.14-17:23:252815:9841",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-first-john-2026-11-15/authors/matthew-henry/1JN/5.json",
+      "source_blob": "f647981e449132f0de04616989a6644d21a1b3cd",
+      "source_record_sha256": "55d2216404381410de4af41294bb77b860e7d6e128fc74127d04a2d00b510aa7",
+      "projection_blob": "a5fbd4bb7b08b789b7c42a25148ec1ccae41b0ca",
+      "reference_blob": "9061718f881d7a33c07f15d8fc27646417b265d9",
+      "indexed_from": 14,
+      "indexed_to": 17,
+      "reader_sha256": "196781a4cde0028438f6c613b0685e76e5a76026c76b9eeaf3addcd6f83448a7",
+      "reader_length": 8351,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 33,
+        "end": 533,
+        "detected_from": 14,
+        "verse": 17,
+        "letters": 49,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.10204081632653061,
+        "drop": 0.8979591836734694,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "cb006a5c221053b1920ea85c2a1dbb69b9fe03db02f9b53c2d811f805ab35cda"
+      },
+      "headings": [
+        "The Sin unto Death. ( a. d. 80.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "The Sin unto Death. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1JN.5.18-21:23:262656:9225",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-first-john-2026-11-15/authors/matthew-henry/1JN/5.json",
+      "source_blob": "f647981e449132f0de04616989a6644d21a1b3cd",
+      "source_record_sha256": "64ece0f564380f7d46f8f7a28abd6109facf29f6d09b82e34455b46998639c79",
+      "projection_blob": "a5fbd4bb7b08b789b7c42a25148ec1ccae41b0ca",
+      "reference_blob": "9061718f881d7a33c07f15d8fc27646417b265d9",
+      "indexed_from": 18,
+      "indexed_to": 21,
+      "reader_sha256": "8bed81fb02a42334dc71a41ee113fa22092ba28b962dfb3c7896f7498ff00c2b",
+      "reader_length": 7585,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 38,
+        "end": 524,
+        "detected_from": 18,
+        "verse": 21,
+        "letters": 41,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14634146341463417,
+        "drop": 0.8536585365853658,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "d33653aada8e47b0129fd7676d5137e805359e78a3048577623031e5bbf1b11c"
+      },
+      "headings": [
+        "Privileges of Believers. ( a. d. 80.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "Privileges of Believers. ( a. d."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2504 @@
+{
+  "schema_version": "1.0.0",
+  "book": "MRK",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "reference_commit": "bba00aeebafa96b9c02d2c8ddeb92c231ddec8e4",
+  "algorithm": "v2.7",
+  "offsets": "UTF-16, end exclusive, trimmed projected reader text",
+  "rows": [
+    {
+      "id": "sword:mhc:MRK.1.1-8:2:226:21062",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/1.json",
+      "source_blob": "b4c14561e588f3c4413ceea8c46c7d21bb2f8965",
+      "source_record_sha256": "3c9db6ff89c7b7fd1c2b95e5d5b2489f1909f37c60f4939fec851002fa24917b",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "fa19cd03908a53b58761e43ee0c186e3d5f8f34a",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "3a82c0850f445da2e503dc2c574537573fde5ba2c1cdb11150012ec4865a0011",
+      "reader_length": 9194,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 890,
+        "detected_from": 1,
+        "verse": 8,
+        "letters": 67,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14925373134328357,
+        "drop": 0.8507462686567164,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "4ff22b4a7bd2a704b2457ea7a8f8eb9e117506ce9aa4aa9c7dcfb9d8d21dca94"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:MRK.1.9-13:2:21288:7865",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/1.json",
+      "source_blob": "b4c14561e588f3c4413ceea8c46c7d21bb2f8965",
+      "source_record_sha256": "58c06eaaf88bb2e6997ab95e92c9767ff09fb5e706c6d311b53ee94f255a30cd",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "fa19cd03908a53b58761e43ee0c186e3d5f8f34a",
+      "indexed_from": 9,
+      "indexed_to": 13,
+      "reader_sha256": "1fd5210d6dbb2260fc1ae4fd7dbe62c230ce6863a179e857d1cb63d7ceb7b646",
+      "reader_length": 5177,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 22,
+        "end": 554,
+        "detected_from": 9,
+        "verse": 13,
+        "letters": 103,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2038834951456311,
+        "drop": 0.7961165048543689,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "cb34ce582c806915a559abf59514ff0e3996388182330ff9b2fb90b1d17093de"
+      },
+      "headings": [
+        "The Baptism of Jesus."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 21,
+          "text": "The Baptism of Jesus."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MRK.1.14-22:2:29153:12756",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/1.json",
+      "source_blob": "b4c14561e588f3c4413ceea8c46c7d21bb2f8965",
+      "source_record_sha256": "6e6deefede1e0323e45b0d08e6a471e109f6ff6a2aa3caa6ed6d47632fa311d7",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "fa19cd03908a53b58761e43ee0c186e3d5f8f34a",
+      "indexed_from": 14,
+      "indexed_to": 22,
+      "reader_sha256": "bb13c5ce7fc9be3e7223d41fa9cd9b71243574a902179e1bccdf4d9075d53b97",
+      "reader_length": 9727,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 1040,
+        "detected_from": 14,
+        "verse": 22,
+        "letters": 88,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.13636363636363635,
+        "drop": 0.8636363636363636,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "9601881ec73ba294993fd73d069961b8a15305855ff5860800e15021aa09d454"
+      },
+      "headings": [
+        "The Opening of Christ's Ministry."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "The Opening of Christ's Ministry."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MRK.1.23-28:2:41909:10744",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/1.json",
+      "source_blob": "b4c14561e588f3c4413ceea8c46c7d21bb2f8965",
+      "source_record_sha256": "c49c5a0be06362093e0ddb764a61b696ecf07e8a833df0f4345e56feb2e70566",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "fa19cd03908a53b58761e43ee0c186e3d5f8f34a",
+      "indexed_from": 23,
+      "indexed_to": 28,
+      "reader_sha256": "aa09a1efb92fe0aaff57b613196e398b3f08555c951ca6d23dea113903eb45d4",
+      "reader_length": 7828,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 31,
+        "end": 736,
+        "detected_from": 23,
+        "verse": 28,
+        "letters": 72,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18055555555555558,
+        "drop": 0.8194444444444444,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "5040d62c56fb92098410b60796b748d0cf47d7bb77a248f37c3a846a2a706978"
+      },
+      "headings": [
+        "The Expulsion of Evil Spirits."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "The Expulsion of Evil Spirits."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MRK.1.29-39:2:52653:11165",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/1.json",
+      "source_blob": "b4c14561e588f3c4413ceea8c46c7d21bb2f8965",
+      "source_record_sha256": "706af2e8e54cf0c0fbf558d94ccb7ea51c9a12472237f6968f2f8f16902c96fc",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "fa19cd03908a53b58761e43ee0c186e3d5f8f34a",
+      "indexed_from": 29,
+      "indexed_to": 39,
+      "reader_sha256": "a6ab83e9a22278d60388da29fb3f2d48be54979c2067ad26b7d222822b571c96",
+      "reader_length": 7775,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 30,
+        "end": 1152,
+        "detected_from": 29,
+        "verse": 39,
+        "letters": 66,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18181818181818177,
+        "drop": 0.8181818181818182,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "cdb011676bf609e2d553ebae215d8a4036784a464f5ef21237bb8e4926432bd4"
+      },
+      "headings": [
+        "Christ Healing Many Patients."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "Christ Healing Many Patients."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MRK.1.40-45:2:63818:9371",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/1.json",
+      "source_blob": "b4c14561e588f3c4413ceea8c46c7d21bb2f8965",
+      "source_record_sha256": "566602dea03fa231a17406f59df46cc760687c212cb9b49abe02a761f03beef8",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "fa19cd03908a53b58761e43ee0c186e3d5f8f34a",
+      "indexed_from": 40,
+      "indexed_to": 45,
+      "reader_sha256": "7bf5a7473af8579f02f178d59b7d867462f314758b3ea2a07e4645ffe2c479ef",
+      "reader_length": 6554,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 24,
+        "end": 507,
+        "detected_from": 40,
+        "verse": 44,
+        "letters": 51,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.17647058823529416,
+        "drop": 0.8235294117647058,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f92efdd75c37e87dd417c58f76221127430c5e1b8589f0f494a907d3f5de732b"
+      },
+      "headings": [
+        "The Healing of a Leper."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 23,
+          "text": "The Healing of a Leper."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MRK.2.1-12:2:74073:12686",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/2.json",
+      "source_blob": "083765756e09ed81d643127d8a1c3e11acc40e0f",
+      "source_record_sha256": "fb8b824d2d501ccfd849665177c731488e188a1f44e2466e41c9191bfbfce72c",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "78931e085e2c3be87d2a256b619d8c808f038e82",
+      "indexed_from": 1,
+      "indexed_to": 12,
+      "reader_sha256": "6532792832a4886ca7006031b19a8714cc87fb41612d76f07d31bd9aa562aabf",
+      "reader_length": 9589,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1459,
+        "detected_from": 1,
+        "verse": 12,
+        "letters": 133,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21052631578947367,
+        "drop": 0.7894736842105263,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c0a998146244966326917ef53c76f43154f48b6ec081f5ff8c15a26968b64062"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:MRK.2.13-17:2:86759:9348",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/2.json",
+      "source_blob": "083765756e09ed81d643127d8a1c3e11acc40e0f",
+      "source_record_sha256": "6ef8dff9064359249425278b2283d8548bb4f85a1c6fce033bdb073a02d30441",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "78931e085e2c3be87d2a256b619d8c808f038e82",
+      "indexed_from": 13,
+      "indexed_to": 17,
+      "reader_sha256": "8a65d3cc9aa916fa01470c29e1805499647e87fd68637bcf099a78847c17ce46",
+      "reader_length": 7079,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 828,
+        "detected_from": 13,
+        "verse": 17,
+        "letters": 137,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22627737226277367,
+        "drop": 0.7737226277372263,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "54f0f618812bef38e21832257945b79091ebb300951a378657ab295bd5875461"
+      },
+      "headings": [
+        "Christ among Publicans and Sinners."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "Christ among Publicans and Sinners."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MRK.2.18-28:2:96107:15163",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/2.json",
+      "source_blob": "083765756e09ed81d643127d8a1c3e11acc40e0f",
+      "source_record_sha256": "21885b721bbee9b56b7dc5485906d08a4e84ba2e510f7ca8e8ee96bfe6aa2819",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "78931e085e2c3be87d2a256b619d8c808f038e82",
+      "indexed_from": 18,
+      "indexed_to": 28,
+      "reader_sha256": "237a431d921ee4e1f92bf3d9b74773eb03e6a886e3f635f68b92173d34a70518",
+      "reader_length": 11482,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 42,
+        "end": 1329,
+        "detected_from": 18,
+        "verse": 26,
+        "letters": 70,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.22857142857142854,
+        "drop": 0.7714285714285715,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b887ec00cf0d7a9cd1f0fad67765f037e27e1c31ae725747ede85717c5152f8b"
+      },
+      "headings": [
+        "The Hypocritical Rigour of the Pharisees."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 41,
+          "text": "The Hypocritical Rigour of the Pharisees."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MRK.3.1-12:2:112351:15774",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/3.json",
+      "source_blob": "d89e577743ba69ad4d3ac241e6abbc5a2c34ffac",
+      "source_record_sha256": "e5cabfe5c8f43b63123d4edd9829a4c7ec1b24ab698a24bf603c406a94e30106",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "c8eec31a7dbb03ab41ec2c5a8b0993a9bc503a9b",
+      "indexed_from": 1,
+      "indexed_to": 12,
+      "reader_sha256": "0d64287ff1116edbb3d631b19b8e3adcefd68698490987b090eea409e923e083",
+      "reader_length": 11761,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 904,
+        "detected_from": 1,
+        "verse": 8,
+        "letters": 23,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.17391304347826086,
+        "drop": 0.8260869565217391,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "eb6d68251ae4b32544b7899084b99f9a5e8b7a570037861941721f939e3cd81a"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:MRK.3.13-21:2:128125:11257",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/3.json",
+      "source_blob": "d89e577743ba69ad4d3ac241e6abbc5a2c34ffac",
+      "source_record_sha256": "4bc6b9e8e7e017b9797e394758046d261a897ade17c44196ca6e923fba48c80e",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "c8eec31a7dbb03ab41ec2c5a8b0993a9bc503a9b",
+      "indexed_from": 13,
+      "indexed_to": 21,
+      "reader_sha256": "6830a2ec8cb636186bd3bc22c829494b6987f206c83d795832d62e8d4ed662f6",
+      "reader_length": 8226,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 29,
+        "end": 540,
+        "detected_from": 13,
+        "verse": 18,
+        "letters": 67,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.23880597014925375,
+        "drop": 0.7611940298507462,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b1470197f771f1093f9596876fe9ffa97475643c3513dd606c765fc3dd9242e6"
+      },
+      "headings": [
+        "The Calling of the Apostles."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "The Calling of the Apostles."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MRK.3.22-30:2:139382:6980",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/3.json",
+      "source_blob": "d89e577743ba69ad4d3ac241e6abbc5a2c34ffac",
+      "source_record_sha256": "abf3daffded87370c20ff122b567f4ef5cb3f2b1bde0e8f4c845080595790cba",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "c8eec31a7dbb03ab41ec2c5a8b0993a9bc503a9b",
+      "indexed_from": 22,
+      "indexed_to": 30,
+      "reader_sha256": "f7389a060e0fc3052ad0a84dad98148645303bbfdd2534ec0aeb64db0d1fb9d6",
+      "reader_length": 5171,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 30,
+        "end": 928,
+        "detected_from": 22,
+        "verse": 30,
+        "letters": 36,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.25,
+        "drop": 0.75,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2039d29424ec8b19411ed76bb6a8888c2b5f1507429c525c801c2735f7e76d78"
+      },
+      "headings": [
+        "The Blasphemy of the Scribes."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "The Blasphemy of the Scribes."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MRK.3.31-35:2:146362:3693",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/3.json",
+      "source_blob": "d89e577743ba69ad4d3ac241e6abbc5a2c34ffac",
+      "source_record_sha256": "7beb346f018f0a6ae768f5973d67a0f7901057c8b994319b017a308858216738",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "c8eec31a7dbb03ab41ec2c5a8b0993a9bc503a9b",
+      "indexed_from": 31,
+      "indexed_to": 35,
+      "reader_sha256": "0397400566117505d505db8d2eb7ebec94ea81ce3a3d09f503e9ca6c0215878b",
+      "reader_length": 2731,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 22,
+        "end": 502,
+        "detected_from": 31,
+        "verse": 35,
+        "letters": 69,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17391304347826086,
+        "drop": 0.8260869565217391,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "8d35b0d5448d268e6ed69b9daf8a1c35bd0ed902b0bfd19a42a53a7dca537639"
+      },
+      "headings": [
+        "The Family of Christ."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 21,
+          "text": "The Family of Christ."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MRK.4.1-20:2:150982:20312",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/4.json",
+      "source_blob": "e9dc0004f66bacb3dd2052dc193cb27c8e57c191",
+      "source_record_sha256": "0458e4f62bd90487477b291e59bd3c25b0a696ba612bbad6074a875d930db601",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "6e55b92e56d4653ae49125b112ad5b1d36ca0e74",
+      "indexed_from": 1,
+      "indexed_to": 20,
+      "reader_sha256": "1dc1fd2f31f515e311a50c7811f7b5ec35f9840e2e9ee03544204cd90f929ed9",
+      "reader_length": 14914,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 898,
+        "detected_from": 1,
+        "verse": 8,
+        "letters": 109,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.1651376146788991,
+        "drop": 0.8348623853211009,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "eb7bfd507136d25b775c7ae782fd11364fd078b608519afb3fa4e9189d56821b"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:MRK.4.21-34:2:171294:18159",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/4.json",
+      "source_blob": "e9dc0004f66bacb3dd2052dc193cb27c8e57c191",
+      "source_record_sha256": "fb600cdf4324e1f277b26a6d0c0b88eafa47549dc5e7abf9b3c65615422da8b3",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "6e55b92e56d4653ae49125b112ad5b1d36ca0e74",
+      "indexed_from": 21,
+      "indexed_to": 34,
+      "reader_sha256": "e7c58daa9cf258d702e0838096bd29b359d344c6dce57f6316074b1600e1952e",
+      "reader_length": 13140,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 35,
+        "end": 1625,
+        "detected_from": 21,
+        "verse": 34,
+        "letters": 90,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1444444444444445,
+        "drop": 0.8555555555555555,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "8f04d1d146c89325b5d2df698ea31e308f0b705e1bdec92ddd1401d52421bf74"
+      },
+      "headings": [
+        "The Gradual Advance of the Gospel."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "The Gradual Advance of the Gospel."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MRK.4.35-41:2:189453:13600",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/4.json",
+      "source_blob": "e9dc0004f66bacb3dd2052dc193cb27c8e57c191",
+      "source_record_sha256": "1cbee3ba7fea1b34c6503e93c6245bc4dcce1966d944a16e79f8dd0797bd0992",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "6e55b92e56d4653ae49125b112ad5b1d36ca0e74",
+      "indexed_from": 35,
+      "indexed_to": 41,
+      "reader_sha256": "c953734c0afa3a4a499abbe59812fc2587f0a70e7423353bbdb8581b7b3c78c4",
+      "reader_length": 9789,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 859,
+        "detected_from": 35,
+        "verse": 41,
+        "letters": 95,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1473684210526316,
+        "drop": 0.8526315789473684,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "03f097f237853963a2eef6d2244a15efc4eac225726bd73c81fb6ebf85195f27"
+      },
+      "headings": [
+        "Christ and His Disciples in the Storm."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 38,
+          "text": "Christ and His Disciples in the Storm."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MRK.5.1-20:2:203828:24054",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/5.json",
+      "source_blob": "610ecb0a5d1b6a94e4eab1eb68da3d640b65aafd",
+      "source_record_sha256": "af86b4441c177b7cf97d3cc4f6eb80cc5b0cd8159e52e716ccee93e415926b87",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "5a16a7f82a3b1c0026aae3e96225b913a6d55506",
+      "indexed_from": 1,
+      "indexed_to": 20,
+      "reader_sha256": "efe4cd69694b618d452efa8ad51a583a82a1d0fe83c2c4025f2496285a766ffd",
+      "reader_length": 18162,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 2326,
+        "detected_from": 1,
+        "verse": 20,
+        "letters": 91,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.25274725274725274,
+        "drop": 0.7472527472527473,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f5c067a8e64547aebc5709804732ee9ff13d381769be6cc2b1ab07e80287d948"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:MRK.5.21-34:2:227882:12172",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/5.json",
+      "source_blob": "610ecb0a5d1b6a94e4eab1eb68da3d640b65aafd",
+      "source_record_sha256": "044d43430743911b81792218202f117719edcaca1822e348d039c17d56b1e2f9",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "5a16a7f82a3b1c0026aae3e96225b913a6d55506",
+      "indexed_from": 21,
+      "indexed_to": 34,
+      "reader_sha256": "619eab19dd96390798ee754d4d3a5bfe9f040835b813d901323c4f5902c1a6a8",
+      "reader_length": 9273,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 33,
+        "end": 1559,
+        "detected_from": 21,
+        "verse": 34,
+        "letters": 79,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17721518987341767,
+        "drop": 0.8227848101265823,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "5098573bffd37fbeb7b19bf749fe0d0a87910d37f889262d863b8a246fc2a607"
+      },
+      "headings": [
+        "The Healing of the Bloody Issue."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "The Healing of the Bloody Issue."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MRK.5.35-43:2:240054:11899",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/5.json",
+      "source_blob": "610ecb0a5d1b6a94e4eab1eb68da3d640b65aafd",
+      "source_record_sha256": "b51d79b669b76ea6632a81e83ae7bcc7d384325aeaed208c285b26ab13cc4da2",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "5a16a7f82a3b1c0026aae3e96225b913a6d55506",
+      "indexed_from": 35,
+      "indexed_to": 43,
+      "reader_sha256": "62332fc5bd885b2718a4f84eec8c38557286b4df9d4d15679c4c087024d33bc1",
+      "reader_length": 8875,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 41,
+        "end": 1240,
+        "detected_from": 35,
+        "verse": 43,
+        "letters": 91,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1648351648351648,
+        "drop": 0.8351648351648352,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2b5881eae1247e0f4d50d4efa13a0e634503421be7ca2b0e5e4a2a0ad690a066"
+      },
+      "headings": [
+        "The Daughter of Jairus Restored to Life."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 40,
+          "text": "The Daughter of Jairus Restored to Life."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MRK.6.1-6:2:253362:9939",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/6.json",
+      "source_blob": "66e4ac516c1043d557ebaa01eaf897d13da03127",
+      "source_record_sha256": "b46df093e1b21220dec7d9c889a2748abff40506733bb6cf56656251c2065882",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "96f3085f5819036d7c7f62f57b645ac196c4baa0",
+      "indexed_from": 1,
+      "indexed_to": 6,
+      "reader_sha256": "0748b340446a6de179017b4686bb15669ddcbfad838afd2342e20826e4d74ef3",
+      "reader_length": 7475,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 856,
+        "detected_from": 1,
+        "verse": 6,
+        "letters": 74,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16216216216216217,
+        "drop": 0.8378378378378378,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "66ac52fc41e4848dc1f65d6a0d9f507d109279b1320e57b532c8f7739aa8c560"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:MRK.6.7-13:2:263301:8970",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/6.json",
+      "source_blob": "66e4ac516c1043d557ebaa01eaf897d13da03127",
+      "source_record_sha256": "b04393d1987771a523ba053d013b99a6b1da1e0d2c74575c3bbdbd5413bc3b29",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "96f3085f5819036d7c7f62f57b645ac196c4baa0",
+      "indexed_from": 7,
+      "indexed_to": 13,
+      "reader_sha256": "1112388d94c166819ba238e67d385b1d51da1bdb37dcd12b58b0d7f40af820af",
+      "reader_length": 6818,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 26,
+        "end": 864,
+        "detected_from": 7,
+        "verse": 13,
+        "letters": 71,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18309859154929575,
+        "drop": 0.8169014084507042,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "5aa4bf07463b8fbce89e912e914374ef598cf60e90c01ab09c9fd9163cb5d391"
+      },
+      "headings": [
+        "The Apostolic Commission."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 25,
+          "text": "The Apostolic Commission."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MRK.6.14-29:2:272271:17852",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/6.json",
+      "source_blob": "66e4ac516c1043d557ebaa01eaf897d13da03127",
+      "source_record_sha256": "25549dbef93888742d6d46996a30ae62167a95163501a48b2f86d624d9e1d9f2",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "96f3085f5819036d7c7f62f57b645ac196c4baa0",
+      "indexed_from": 14,
+      "indexed_to": 29,
+      "reader_sha256": "85bfdb844fe4660caf4af8db141d2b0a9fc25c7fe5653201294c427ee45b9da1",
+      "reader_length": 13805,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 31,
+        "end": 186,
+        "detected_from": 14,
+        "verse": 14,
+        "letters": 118,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.23728813559322037,
+        "drop": 0.7627118644067796,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "026f9b7022966983cf4f5d71d08c961575c4b7df11bb841e26ec828eb219e93c"
+      },
+      "headings": [
+        "The Death of John the Baptist."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "The Death of John the Baptist."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MRK.6.30-44:2:290123:17739",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/6.json",
+      "source_blob": "66e4ac516c1043d557ebaa01eaf897d13da03127",
+      "source_record_sha256": "9781fa32a1af27d297b085df98f77954faa29af514f91855ba96a27bd099e3e0",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "96f3085f5819036d7c7f62f57b645ac196c4baa0",
+      "indexed_from": 30,
+      "indexed_to": 44,
+      "reader_sha256": "6a3c12e88faf22e3faee525764d97a633f99f40b5cbb8d882a79a08c435ac4f9",
+      "reader_length": 13798,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 38,
+        "end": 1822,
+        "detected_from": 30,
+        "verse": 44,
+        "letters": 52,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21153846153846156,
+        "drop": 0.7884615384615384,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f872c213ffe44e1da3d6a367059b2e9b70d6ed526d594e30dc86befae38ac610"
+      },
+      "headings": [
+        "The Miracle of the Loaves and Fishes."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 37,
+          "text": "The Miracle of the Loaves and Fishes."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MRK.6.45-56:2:307862:13564",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/6.json",
+      "source_blob": "66e4ac516c1043d557ebaa01eaf897d13da03127",
+      "source_record_sha256": "0df0f1e95ffbc3fe31844f391443045db843d92d82d1242002b3b949dc7de576",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "96f3085f5819036d7c7f62f57b645ac196c4baa0",
+      "indexed_from": 45,
+      "indexed_to": 56,
+      "reader_sha256": "8698b98ef4b7f16d1fd7786301fc65449e37d50be4b2b227eb958f9a99daea6b",
+      "reader_length": 10471,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 27,
+        "end": 1518,
+        "detected_from": 45,
+        "verse": 56,
+        "letters": 179,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17877094972067042,
+        "drop": 0.8212290502793296,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ec60529f8bfc40ba433fa17df50746b2890b850b5b2f1e52ba3944e96006ff3e"
+      },
+      "headings": [
+        "Christ Walking on the Sea."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 26,
+          "text": "Christ Walking on the Sea."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MRK.7.1-23:2:322239:25689",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/7.json",
+      "source_blob": "87b726dff41e7a5bbbc815d4164ce3612adba861",
+      "source_record_sha256": "f426dcf1e5a6689899d152c59e8436d8513fbd3f2fe96346a8ceae3a4a757aac",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "5c1dba0cbfbff7d17883620c16d3e48dfa36ea2e",
+      "indexed_from": 1,
+      "indexed_to": 23,
+      "reader_sha256": "4b81079f5a1c57be57d45d643d59948c0ee7f7ce28d66b7a15f9e9582e0673e4",
+      "reader_length": 19788,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 2718,
+        "detected_from": 1,
+        "verse": 23,
+        "letters": 47,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21276595744680848,
+        "drop": 0.7872340425531915,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "4c7bf45895026caee5fde20e84189865ef81e1c2f78119d5fcde48a06b0f463a"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:MRK.7.24-30:2:347928:9234",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/7.json",
+      "source_blob": "87b726dff41e7a5bbbc815d4164ce3612adba861",
+      "source_record_sha256": "27323cb4129431d0a8ee1554163572fa5cb1b72e5a7afc6d6ab715157920a8c2",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "5c1dba0cbfbff7d17883620c16d3e48dfa36ea2e",
+      "indexed_from": 24,
+      "indexed_to": 30,
+      "reader_sha256": "ab34d19245f32aa00fe00227092a142502dff2c702e888a0b45a69f4dd772882",
+      "reader_length": 7098,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 25,
+        "end": 117,
+        "detected_from": 24,
+        "verse": 24,
+        "letters": 70,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.15714285714285714,
+        "drop": 0.8428571428571429,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "0890284afc9c9e8684fce4844a5451acf4f5a62990c42ae44d1fd8ff0f9fd2f6"
+      },
+      "headings": [
+        "The Syrophenician Woman."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 24,
+          "text": "The Syrophenician Woman."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MRK.7.31-37:2:357162:11396",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/7.json",
+      "source_blob": "87b726dff41e7a5bbbc815d4164ce3612adba861",
+      "source_record_sha256": "4aa83e31b6e87928fae508169abb270c17881fa098817ac79550d2a91d46b9b3",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "5c1dba0cbfbff7d17883620c16d3e48dfa36ea2e",
+      "indexed_from": 31,
+      "indexed_to": 37,
+      "reader_sha256": "4e4e9fdee5e0b101d4788031cdaafb3cc86a547b9d15be9593e8a459aab2f3ab",
+      "reader_length": 8522,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 878,
+        "detected_from": 31,
+        "verse": 37,
+        "letters": 101,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18811881188118806,
+        "drop": 0.8118811881188119,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b117803b5e0f30ec8cc607b2231eca2c08a3c7244a922a583ba20d52abae595f"
+      },
+      "headings": [
+        "The Cure of a Deaf and Dumb Person."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "The Cure of a Deaf and Dumb Person."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MRK.8.1-9:2:369684:8074",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/8.json",
+      "source_blob": "ce921e1eda0df387f1e08d6d7a436fb051515763",
+      "source_record_sha256": "4356d380c7a3090f6580a6cadb1f20be02caa9907d6f307ae8ceb0d9f00c31cf",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "bc3dc1740237dc769bb2f7b479f507f4b609998b",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "c081f49a8811c8593db36afbcc7404cbf6586751c31f58f812e7c05e69db9a69",
+      "reader_length": 5933,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1009,
+        "detected_from": 1,
+        "verse": 9,
+        "letters": 57,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19298245614035092,
+        "drop": 0.8070175438596491,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "41e57d5034f478f814a91e923556fda7285847897ed9188ce44c3b3ced31a204"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:MRK.8.10-21:2:377758:11744",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/8.json",
+      "source_blob": "ce921e1eda0df387f1e08d6d7a436fb051515763",
+      "source_record_sha256": "1f31d7f4eabd03c161b374d8a4bc6fbe8c7163d66d4ec8320f17c2252d34d20c",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "bc3dc1740237dc769bb2f7b479f507f4b609998b",
+      "indexed_from": 10,
+      "indexed_to": 21,
+      "reader_sha256": "3ba97f339a2934f70cfb514655838fddce595b3a28042b82f9e76064d7cf6662",
+      "reader_length": 9187,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 70,
+        "end": 1378,
+        "detected_from": 10,
+        "verse": 21,
+        "letters": 45,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19999999999999996,
+        "drop": 0.8,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "20135714dfd925dc7d2320903a07ab35d4d0f90230fcf80f373cd5ddb81ca2bc"
+      },
+      "headings": [
+        "The Leaven of Herod and the Pharisees; Christ Reproves His Disciples."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 69,
+          "text": "The Leaven of Herod and the Pharisees; Christ Reproves His Disciples."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MRK.8.22-26:2:389502:7862",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/8.json",
+      "source_blob": "ce921e1eda0df387f1e08d6d7a436fb051515763",
+      "source_record_sha256": "8c5fbcaefe5869b7a6c3a7f42d764f243c6f2beca57f3fc8271cdf5b921ae18f",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "bc3dc1740237dc769bb2f7b479f507f4b609998b",
+      "indexed_from": 22,
+      "indexed_to": 26,
+      "reader_sha256": "0a05c29187e6cd5c3e536f2f87b3293ea59400c75fadb701fbece26905d7e252",
+      "reader_length": 5598,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 31,
+        "end": 578,
+        "detected_from": 22,
+        "verse": 26,
+        "letters": 75,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22666666666666668,
+        "drop": 0.7733333333333333,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "3f6cc7906aeaba7863695bee206437101e8ffa7fcd0134106230645f4f93a936"
+      },
+      "headings": [
+        "A Blind Man Restored to Sight."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "A Blind Man Restored to Sight."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MRK.8.27-38:2:397364:21949",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/8.json",
+      "source_blob": "ce921e1eda0df387f1e08d6d7a436fb051515763",
+      "source_record_sha256": "36070e511d10ed42becc35be704ae2d5bf3f79d2b35f0bc8c67ee8d56b5d06cb",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "bc3dc1740237dc769bb2f7b479f507f4b609998b",
+      "indexed_from": 27,
+      "indexed_to": 38,
+      "reader_sha256": "930ca72ea319f95d5cb3a2d06e448fe48d38e766e78a0ba494d1d6e7f6037a3f",
+      "reader_length": 16966,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 46,
+        "end": 1624,
+        "detected_from": 27,
+        "verse": 38,
+        "letters": 167,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21556886227544914,
+        "drop": 0.7844311377245509,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "0d92f9fde8d377fccfc0a190999095c820788098967b4f9042ac1b85859ab40e"
+      },
+      "headings": [
+        "Peter's Enlightened Testimony; Peter Rebuked."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 45,
+          "text": "Peter's Enlightened Testimony; Peter Rebuked."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MRK.9.1-13:2:420624:16894",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/9.json",
+      "source_blob": "5559b28003698000876b6517b2b7c99d0b928f04",
+      "source_record_sha256": "ad94f3c0c0c371a82b01a484454be8063faa08194ac004358a7f384f8664edea",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "86913794ad9c1619811a7084f261f9321038213f",
+      "indexed_from": 1,
+      "indexed_to": 13,
+      "reader_sha256": "97aab1a83400b1f3b91c2102bb8e0a4a4728f58d698ae2d5af82ef0b15dfe1e4",
+      "reader_length": 13212,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 277,
+        "detected_from": 1,
+        "verse": 2,
+        "letters": 74,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.17567567567567566,
+        "drop": 0.8243243243243243,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "df4560dbc77e2b2ae14c22e30a295944596a50a4a38641c27f0a2dc8be5de7b1"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:MRK.9.14-29:2:437518:16757",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/9.json",
+      "source_blob": "5559b28003698000876b6517b2b7c99d0b928f04",
+      "source_record_sha256": "39e40b7aec371e64dbca7fab6d774f264ce0e8886281817461aa76b8203070a5",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "86913794ad9c1619811a7084f261f9321038213f",
+      "indexed_from": 14,
+      "indexed_to": 29,
+      "reader_sha256": "aa5f6acbf34a9e5b7582a2ccaff9860b4a0a87077e32c57888ed6e41bc6baf22",
+      "reader_length": 12759,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 33,
+        "end": 1931,
+        "detected_from": 14,
+        "verse": 29,
+        "letters": 67,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.13432835820895528,
+        "drop": 0.8656716417910447,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ca85efe008dcf211d9084caf25238067da73f27b1175ba6bff5d04372f12a502"
+      },
+      "headings": [
+        "The Expulsion of an Evil Spirit."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "The Expulsion of an Evil Spirit."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MRK.9.30-40:2:454275:13619",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/9.json",
+      "source_blob": "5559b28003698000876b6517b2b7c99d0b928f04",
+      "source_record_sha256": "8de280da1bc3e451d165e0d0038a726304a1657c7830a7d93212ba60ee60ff80",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "86913794ad9c1619811a7084f261f9321038213f",
+      "indexed_from": 30,
+      "indexed_to": 40,
+      "reader_sha256": "e3cba630aab7b79739870b6d6c656e02fec9f56b902ec0b601bab0a3ae9b0bb0",
+      "reader_length": 10923,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 23,
+        "end": 1355,
+        "detected_from": 30,
+        "verse": 40,
+        "letters": 34,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.23529411764705888,
+        "drop": 0.7647058823529411,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "551998484b330bb24ebfd206195874b4a2543c7e4648b7c46f48b34a10232bf6"
+      },
+      "headings": [
+        "The Apostles Reproved."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 22,
+          "text": "The Apostles Reproved."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MRK.9.41-50:2:467894:16674",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/9.json",
+      "source_blob": "5559b28003698000876b6517b2b7c99d0b928f04",
+      "source_record_sha256": "3a0db164cc4b3f85064dec1185436b7fdb693307bfac7715d784d0ad5e8f5f49",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "86913794ad9c1619811a7084f261f9321038213f",
+      "indexed_from": 41,
+      "indexed_to": 50,
+      "reader_sha256": "cf8ab7f8cb3ba26b163c5507dc410d68467d8b488c04c46d0d3f585a503eedd4",
+      "reader_length": 12506,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 29,
+        "end": 1286,
+        "detected_from": 41,
+        "verse": 50,
+        "letters": 110,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21818181818181814,
+        "drop": 0.7818181818181819,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "39b582fd34aff7da52a689a08ba134573830e862f25e4f7aa60f8a71b238df79"
+      },
+      "headings": [
+        "Pain to Be Preferred to Sin."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "Pain to Be Preferred to Sin."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MRK.10.1-12:2:486073:10290",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/10.json",
+      "source_blob": "22ecc93f4590e4088aa5431cc36202d0b95a0f43",
+      "source_record_sha256": "9128959edc20254aafdbb2029df4afed0886e96800d59d3edeac47e592e1554e",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "ee4157bbd8c78d52f512130a7821c168afc56121",
+      "indexed_from": 1,
+      "indexed_to": 12,
+      "reader_sha256": "471422602e926ce2b07e6c5f1d6882819ab0d35f6f6602f32ca9bb0c13bc7ce8",
+      "reader_length": 7490,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1120,
+        "detected_from": 1,
+        "verse": 12,
+        "letters": 75,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1466666666666666,
+        "drop": 0.8533333333333334,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "71a836bc4e7f0f5b7a2e1d5432e484e8dae39c6bc86c2d6dc36b4da0f26eaef1"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:MRK.10.13-16:2:496363:8398",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/10.json",
+      "source_blob": "22ecc93f4590e4088aa5431cc36202d0b95a0f43",
+      "source_record_sha256": "e5585cefa24a9981281b10ba4174a066ccf70c3ce8482faeccab361b9dd2d481",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "ee4157bbd8c78d52f512130a7821c168afc56121",
+      "indexed_from": 13,
+      "indexed_to": 16,
+      "reader_sha256": "2af895bf8a1cd492a0c2b51df330bf3a18e2e9ab7d0b49a06ad3b0cb4be393c0",
+      "reader_length": 6607,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 523,
+        "detected_from": 13,
+        "verse": 16,
+        "letters": 57,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17543859649122806,
+        "drop": 0.8245614035087719,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ea58964f730ab31098b4b423739013bc14003cc7d72bb01af6635e5e8372cd5d"
+      },
+      "headings": [
+        "Christ's Love to Little Children."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "Christ's Love to Little Children."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MRK.10.17-31:2:504761:25970",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/10.json",
+      "source_blob": "22ecc93f4590e4088aa5431cc36202d0b95a0f43",
+      "source_record_sha256": "0f4c8aa20b7cc77ba987160c1f4f03b3d3efec2e8199be30b7cdf0b04c451b5e",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "ee4157bbd8c78d52f512130a7821c168afc56121",
+      "indexed_from": 17,
+      "indexed_to": 31,
+      "reader_sha256": "bbbf1d7e136c6e35dfb47ea74ba64490655ab1089927746ba596cdc8c6c11f97",
+      "reader_length": 19807,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 41,
+        "end": 1794,
+        "detected_from": 17,
+        "verse": 29,
+        "letters": 149,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2348993288590604,
+        "drop": 0.7651006711409396,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "67ae59b6f4676f7cc18edc8d8960f482f74043ec686a633a69af2051987f516f"
+      },
+      "headings": [
+        "A Hopeful Youth Falling Short of Heaven."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 40,
+          "text": "A Hopeful Youth Falling Short of Heaven."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MRK.10.32-45:2:530731:13825",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/10.json",
+      "source_blob": "22ecc93f4590e4088aa5431cc36202d0b95a0f43",
+      "source_record_sha256": "18e9968a139f87aa99c485672678eaad919030551ca710c94f8f8b5585dce6c1",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "ee4157bbd8c78d52f512130a7821c168afc56121",
+      "indexed_from": 32,
+      "indexed_to": 45,
+      "reader_sha256": "ec1cf51e22908af696b7be17a4b98666d58eed694b2963bd8b55e06bb27e4c96",
+      "reader_length": 10614,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 1965,
+        "detected_from": 32,
+        "verse": 45,
+        "letters": 86,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17441860465116277,
+        "drop": 0.8255813953488372,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7e4cca3f8b8ef524551f5d2b7b6fbed39c1e63c405301b60277ab09e0ffce0f3"
+      },
+      "headings": [
+        "Christ's Prediction of His Sufferings."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 38,
+          "text": "Christ's Prediction of His Sufferings."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MRK.10.46-52:2:544556:6933",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/10.json",
+      "source_blob": "22ecc93f4590e4088aa5431cc36202d0b95a0f43",
+      "source_record_sha256": "7fb97568786b131d1fdee928feeb2b1159d564a6419dc10b184f3f8d7dd67f01",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "ee4157bbd8c78d52f512130a7821c168afc56121",
+      "indexed_from": 46,
+      "indexed_to": 52,
+      "reader_sha256": "3182b6a4e518812738a2a2731a2e9552cba573e694f7a881f93715377084eacc",
+      "reader_length": 5195,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 30,
+        "end": 961,
+        "detected_from": 46,
+        "verse": 52,
+        "letters": 108,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2314814814814815,
+        "drop": 0.7685185185185185,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7e8949c16ba6bc64027d9f36aeb52c36c1aa34ee1efcf4d8a507bb1ccb0d4501"
+      },
+      "headings": [
+        "The Eyes of Bartimeus Opened."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "The Eyes of Bartimeus Opened."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MRK.11.1-11:2:552480:11283",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/11.json",
+      "source_blob": "4fb0fc07109b4b7a5b5f444bb2e606ab49a24908",
+      "source_record_sha256": "131bb7a4100fa562c59b7dd1823e0b0fcfb634f138ec78fa4f9cc40ebcd08551",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "14d8fa5eb1bc392c889a413075b166da1d310c81",
+      "indexed_from": 1,
+      "indexed_to": 11,
+      "reader_sha256": "75fbc56b82574e2dc0e2dcd37d6d8ba7c356f9f2f0758b47ab741bff63b1abc5",
+      "reader_length": 8180,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1353,
+        "detected_from": 1,
+        "verse": 11,
+        "letters": 142,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1901408450704225,
+        "drop": 0.8098591549295775,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "44ceb201bdf6a01c3fc71933a6b1e8124060ae89ab138ea8c861f08c1b199bbd"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:MRK.11.12-26:2:563763:20329",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/11.json",
+      "source_blob": "4fb0fc07109b4b7a5b5f444bb2e606ab49a24908",
+      "source_record_sha256": "292898a73b5abeb35765f223944b0db4aa829939142b69935dacdf2ec4bb26b7",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "14d8fa5eb1bc392c889a413075b166da1d310c81",
+      "indexed_from": 12,
+      "indexed_to": 26,
+      "reader_sha256": "67fc6f75938f2bdfcebaa3cba95b0fcafabba02d9e44a3874fff7845179e264a",
+      "reader_length": 15356,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 28,
+        "end": 1957,
+        "detected_from": 12,
+        "verse": 26,
+        "letters": 76,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19736842105263153,
+        "drop": 0.8026315789473685,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "74edc2f66c77b71ff097ad185584f4ed059cb865246a4dd8a1a2ed1c9cbf720c"
+      },
+      "headings": [
+        "The Barren Fig-Tree Cursed."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "The Barren Fig-Tree Cursed."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MRK.11.27-33:2:584092:8044",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/11.json",
+      "source_blob": "4fb0fc07109b4b7a5b5f444bb2e606ab49a24908",
+      "source_record_sha256": "82fd585027b0c45081cbc39abfdbbc3668a4e80d2234637d18f5213e8a99bd3e",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "14d8fa5eb1bc392c889a413075b166da1d310c81",
+      "indexed_from": 27,
+      "indexed_to": 33,
+      "reader_sha256": "1d56b63f7419b0a333835229c03ddf5dcb24e8363a2fe18549362679750018a9",
+      "reader_length": 6231,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 26,
+        "end": 891,
+        "detected_from": 27,
+        "verse": 33,
+        "letters": 119,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19327731092436973,
+        "drop": 0.8067226890756303,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e2816c582762508ac735a95a356aa5344db4c459b4b6f1ffce9b3022138bd9c4"
+      },
+      "headings": [
+        "The Pharisees Nonplussed."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 25,
+          "text": "The Pharisees Nonplussed."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MRK.12.1-12:2:593440:11437",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/12.json",
+      "source_blob": "ca6331a02c0c7f1059fdd790d325fbf147639cbb",
+      "source_record_sha256": "0316221e511ba0489c2a4370098a0d914183c09127a837fdbed0f157ea141f6f",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "a8e65601087b16c8925874e8820b6f327d748ffb",
+      "indexed_from": 1,
+      "indexed_to": 12,
+      "reader_sha256": "4be1c2af177ea9a64ab99b667b24c90ea3ed9f0fd48ca3f291faa634ea2b27aa",
+      "reader_length": 8146,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 90,
+        "detected_from": 1,
+        "verse": 1,
+        "letters": 69,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.1594202898550725,
+        "drop": 0.8405797101449275,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "23d869bca1b61751c3489f0a406e84307943123ca995c48e31bc3a1913bffb62"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:MRK.12.13-17:2:604877:8434",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/12.json",
+      "source_blob": "ca6331a02c0c7f1059fdd790d325fbf147639cbb",
+      "source_record_sha256": "4270248c2b5284dabe4406e7f1e979f0980520b751fabe0cb6ebc98962c400cc",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "a8e65601087b16c8925874e8820b6f327d748ffb",
+      "indexed_from": 13,
+      "indexed_to": 17,
+      "reader_sha256": "47089f4bb7be10e4acdfc16dd546ba624a8fb4d8c78e2121bcd2a241ba275a33",
+      "reader_length": 6909,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 33,
+        "end": 778,
+        "detected_from": 13,
+        "verse": 17,
+        "letters": 113,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18584070796460173,
+        "drop": 0.8141592920353983,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "6db8d4895028685fece532a80625ac8a68425846f9ef1f0819f43625f6e0903e"
+      },
+      "headings": [
+        "The Question Respecting Tribute."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "The Question Respecting Tribute."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MRK.12.18-27:2:613311:10895",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/12.json",
+      "source_blob": "ca6331a02c0c7f1059fdd790d325fbf147639cbb",
+      "source_record_sha256": "ddb576bd58bcb5e31ace89137143d72c2c1ff39d5cb9087bd519924a8b3d9fef",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "a8e65601087b16c8925874e8820b6f327d748ffb",
+      "indexed_from": 18,
+      "indexed_to": 27,
+      "reader_sha256": "2705c20b46678c263292256ed76a1f9e5d33a827054a1b133fb36d313c19333c",
+      "reader_length": 8815,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 31,
+        "end": 1232,
+        "detected_from": 18,
+        "verse": 27,
+        "letters": 65,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18461538461538463,
+        "drop": 0.8153846153846154,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "d91ac49c56296043eeec3e862d2766e4ba3eadb7ea3514e3ee1e4f78f32ec32d"
+      },
+      "headings": [
+        "The Question of the Sadducees."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "The Question of the Sadducees."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MRK.12.28-34:2:624206:12025",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/12.json",
+      "source_blob": "ca6331a02c0c7f1059fdd790d325fbf147639cbb",
+      "source_record_sha256": "590e5950c71ff57956daf7d62b9cae43924cfe5008959dfdbcb052771e8e0bf8",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "a8e65601087b16c8925874e8820b6f327d748ffb",
+      "indexed_from": 28,
+      "indexed_to": 34,
+      "reader_sha256": "3d446ee39c9acae1833ae59588306352dc14473869c91328cd7820d67ac2847c",
+      "reader_length": 9511,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 20,
+        "end": 1101,
+        "detected_from": 28,
+        "verse": 34,
+        "letters": 123,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2032520325203252,
+        "drop": 0.7967479674796748,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "9186f515b7d47e9077cafa3523deeb77d6f963c06f5026c90fcc4325ff10e332"
+      },
+      "headings": [
+        "The Hopeful Scribe."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 19,
+          "text": "The Hopeful Scribe."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MRK.12.35-40:2:636231:8746",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/12.json",
+      "source_blob": "ca6331a02c0c7f1059fdd790d325fbf147639cbb",
+      "source_record_sha256": "2012eaa2b96cc939945da68622c2e08887c01dedfaa83feec6d6f451b0fd4f46",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "a8e65601087b16c8925874e8820b6f327d748ffb",
+      "indexed_from": 35,
+      "indexed_to": 40,
+      "reader_sha256": "5171af5218c3ea42642255e083a8543401339555246971d3d1f709e4bb01a03c",
+      "reader_length": 6642,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 732,
+        "detected_from": 35,
+        "verse": 40,
+        "letters": 86,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2093023255813954,
+        "drop": 0.7906976744186046,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "95d241a907b45b7d7868f436f7860a81cf3ce29f74c31ee70dedc1c1dfc5342c"
+      },
+      "headings": [
+        "Christ the Son and Lord of David."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "Christ the Son and Lord of David."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MRK.12.41-44:2:644977:7628",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/12.json",
+      "source_blob": "ca6331a02c0c7f1059fdd790d325fbf147639cbb",
+      "source_record_sha256": "3eaea90624ff405895acdbfd1a5dde226818dbaa42073119e24d53ac35ab0642",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "a8e65601087b16c8925874e8820b6f327d748ffb",
+      "indexed_from": 41,
+      "indexed_to": 44,
+      "reader_sha256": "b51c92fdf7b21a4e9b8b532d43b539e4eecc6b55e8aeafc69033ddad1f3076b1",
+      "reader_length": 5956,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 555,
+        "detected_from": 41,
+        "verse": 44,
+        "letters": 88,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19318181818181823,
+        "drop": 0.8068181818181818,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "969b46ba125d209f2d592eba57962786a7767190ee63f2c83b24c91e3d839c0f"
+      },
+      "headings": [
+        "Christ Commendeth the Poor Widow."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "Christ Commendeth the Poor Widow."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MRK.13.1-4:2:654298:4577",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/13.json",
+      "source_blob": "1ce18c59b5780a45e6798dc07a4985a42fab5bfa",
+      "source_record_sha256": "3db0c09df692bb519f1587b948fbddb0e481fff72ebc666c849b8a3694325af4",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "0dd448c125bee3eecc0258be6ba532821387e6f4",
+      "indexed_from": 1,
+      "indexed_to": 4,
+      "reader_sha256": "ab053cc19fa00e35768ca75156c47079ebb8b006c9cb8a54127c6498a36df04d",
+      "reader_length": 3577,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 516,
+        "detected_from": 1,
+        "verse": 4,
+        "letters": 83,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1807228915662651,
+        "drop": 0.8192771084337349,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "99368b731ab0cb6ceb3e56aa844cf26e60a33d3eb611268348700907c03f0c3f"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:MRK.13.5-13:2:658875:14666",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/13.json",
+      "source_blob": "1ce18c59b5780a45e6798dc07a4985a42fab5bfa",
+      "source_record_sha256": "0b5e1d1348f6db7b74df7cb6012ecf009647f4d597b2ff2ef3af130c43d126b7",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "0dd448c125bee3eecc0258be6ba532821387e6f4",
+      "indexed_from": 5,
+      "indexed_to": 13,
+      "reader_sha256": "3f1d4e67d9cc1c7d1f37d648a8c2722b55d5c7387f39bec66f7b38ecac0a7c15",
+      "reader_length": 10899,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 28,
+        "end": 1311,
+        "detected_from": 5,
+        "verse": 13,
+        "letters": 88,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.11363636363636365,
+        "drop": 0.8863636363636364,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "0bffed5228333a2283db2796fddd96de89f48522a68ac400599eab384c58806d"
+      },
+      "headings": [
+        "Great Afflictions Foretold."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "Great Afflictions Foretold."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MRK.13.14-23:2:673541:13857",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/13.json",
+      "source_blob": "1ce18c59b5780a45e6798dc07a4985a42fab5bfa",
+      "source_record_sha256": "78a32087778b38ea378d7a33e1900c6836d258fbacbb0ab9b54b2d8ca24e390a",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "0dd448c125bee3eecc0258be6ba532821387e6f4",
+      "indexed_from": 14,
+      "indexed_to": 23,
+      "reader_sha256": "53455bce830a79cdd474a35b9c4298e16052e00f16ec098572636bb03905a634",
+      "reader_length": 10250,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 1053,
+        "detected_from": 14,
+        "verse": 22,
+        "letters": 48,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.10416666666666663,
+        "drop": 0.8958333333333334,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ed50539ae8b64335d6b005f2a9f75a530a83d5d8b4c644bb94b067cf0bfda8b3"
+      },
+      "headings": [
+        "The Destruction of the Temple Foretold."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 39,
+          "text": "The Destruction of the Temple Foretold."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MRK.13.24-27:2:687398:4156",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/13.json",
+      "source_blob": "1ce18c59b5780a45e6798dc07a4985a42fab5bfa",
+      "source_record_sha256": "c2a8df5499bf4dc548f5fe026ee9d2f69380ee6dd1c50a4fc6d8127880eccc0c",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "0dd448c125bee3eecc0258be6ba532821387e6f4",
+      "indexed_from": 24,
+      "indexed_to": 27,
+      "reader_sha256": "c1213163dfb1f9f25eecd77dea26d8013b9141e9f70f384d79a0905ecb9c7ea0",
+      "reader_length": 3037,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 38,
+        "end": 495,
+        "detected_from": 24,
+        "verse": 27,
+        "letters": 129,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17829457364341084,
+        "drop": 0.8217054263565892,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "5de5477e1832f4865b411438beafeda64042e005910a08b4bf06551007995376"
+      },
+      "headings": [
+        "The Afflictions of the Jews Foretold."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 37,
+          "text": "The Afflictions of the Jews Foretold."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MRK.13.28-37:2:691554:12670",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/13.json",
+      "source_blob": "1ce18c59b5780a45e6798dc07a4985a42fab5bfa",
+      "source_record_sha256": "713b479c5166f10bae132bc1b89efd05e6652e22c313553eb11dc94ba1a0177f",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "0dd448c125bee3eecc0258be6ba532821387e6f4",
+      "indexed_from": 28,
+      "indexed_to": 37,
+      "reader_sha256": "963bd0b56cfb17c4c5a91b21bf5b9878352f9ff11e1985ad39c3c81f042ca3a9",
+      "reader_length": 9713,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 25,
+        "end": 1028,
+        "detected_from": 28,
+        "verse": 37,
+        "letters": 34,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.08823529411764708,
+        "drop": 0.9117647058823529,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "94578bb5b0603fcb4b4e7834b5cf38365cab35664da1a1c45354c2add622a49e"
+      },
+      "headings": [
+        "Watchfulness Inculcated."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 24,
+          "text": "Watchfulness Inculcated."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MRK.14.1-11:2:705885:15162",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/14.json",
+      "source_blob": "014290bd79a35f7f8e9e31b5a076489ba25460e8",
+      "source_record_sha256": "f055b53c17b5e89ecea1b3837b59f521676b880c2a927edfa7beec8c79af2ac5",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "651e92b389c7f133e58d4f57c4d46eb8d8016ea5",
+      "indexed_from": 1,
+      "indexed_to": 11,
+      "reader_sha256": "69b0d77660225db4bfcc446a00e9407332384d896ee3af646dcb5b29310ed5cd",
+      "reader_length": 10678,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1378,
+        "detected_from": 1,
+        "verse": 11,
+        "letters": 97,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1649484536082474,
+        "drop": 0.8350515463917526,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "d1454a9d80b2ec1baf552171a2d6ceb8a71b8468331570aa565d03c993ea9c41"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:MRK.14.12-31:2:721047:29873",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/14.json",
+      "source_blob": "014290bd79a35f7f8e9e31b5a076489ba25460e8",
+      "source_record_sha256": "bfc13ce74b8ef0aa5aa882d49522507809240b77932102c93cbf1b7f0d0b2b6f",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "651e92b389c7f133e58d4f57c4d46eb8d8016ea5",
+      "indexed_from": 12,
+      "indexed_to": 31,
+      "reader_sha256": "550493c6d7b83503cbcf3c8a28e29a73cd7b0e8f75f322107225580a500cd7f8",
+      "reader_length": 20640,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 38,
+        "end": 539,
+        "detected_from": 12,
+        "verse": 14,
+        "letters": 128,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1875,
+        "drop": 0.8125,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "bd306f1db2c1beca6a699da79f1df85e5f05f0468a5220972b7cad34ef5f4f8f"
+      },
+      "headings": [
+        "The Institution of the Lord's Supper."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 37,
+          "text": "The Institution of the Lord's Supper."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MRK.14.32-42:2:750920:21889",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/14.json",
+      "source_blob": "014290bd79a35f7f8e9e31b5a076489ba25460e8",
+      "source_record_sha256": "984e73bec708c0a49f4d2553752e94af35a06b551ee7232e941d1d19b2991d2f",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "651e92b389c7f133e58d4f57c4d46eb8d8016ea5",
+      "indexed_from": 32,
+      "indexed_to": 42,
+      "reader_sha256": "46a050c413838c84c8873c5402e62b8ee6e7c5114432f400e32af8950f5c0e7d",
+      "reader_length": 15115,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 25,
+        "end": 1261,
+        "detected_from": 32,
+        "verse": 42,
+        "letters": 40,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15000000000000002,
+        "drop": 0.85,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "6be2cf168c0cc1cb645b2fb2729a9004b67815ee5c25238253316c26593fcbdd"
+      },
+      "headings": [
+        "The Agony in the Garden."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 24,
+          "text": "The Agony in the Garden."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MRK.14.43-52:2:772809:16186",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/14.json",
+      "source_blob": "014290bd79a35f7f8e9e31b5a076489ba25460e8",
+      "source_record_sha256": "2e46408d1ae61d7841cba797b0718bcba98dc3adaab035cefa19f70c3f98192c",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "651e92b389c7f133e58d4f57c4d46eb8d8016ea5",
+      "indexed_from": 43,
+      "indexed_to": 52,
+      "reader_sha256": "a238b18df88d2f706dfb0a1b5e0c2ca6e4275f30f2c08a574eb6637cc03993bd",
+      "reader_length": 12232,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 24,
+        "end": 1059,
+        "detected_from": 43,
+        "verse": 52,
+        "letters": 42,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2142857142857143,
+        "drop": 0.7857142857142857,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f32946698ecc105690a80e868b44b8381b7b817e3e8ae6c92c3affbd45a2fb05"
+      },
+      "headings": [
+        "The Treachery of Judas."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 23,
+          "text": "The Treachery of Judas."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MRK.14.53-65:2:788995:12529",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/14.json",
+      "source_blob": "014290bd79a35f7f8e9e31b5a076489ba25460e8",
+      "source_record_sha256": "5963031b64bcf399b7a2ff06edffd67ef643c0eab2e51aeff1c1e86a008496e3",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "651e92b389c7f133e58d4f57c4d46eb8d8016ea5",
+      "indexed_from": 53,
+      "indexed_to": 65,
+      "reader_sha256": "58758fff08f578445ff33a1c39fb9d0532185245564757675ceba7a24a9b8698",
+      "reader_length": 8821,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 1534,
+        "detected_from": 53,
+        "verse": 65,
+        "letters": 127,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19685039370078738,
+        "drop": 0.8031496062992126,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a339ec56f0c3fceea8bd0b6609f83f4a3eb589b47468d7e356de7310c658578d"
+      },
+      "headings": [
+        "Christ Brought before the High Priest."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 38,
+          "text": "Christ Brought before the High Priest."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MRK.14.66-72:2:801524:7196",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/14.json",
+      "source_blob": "014290bd79a35f7f8e9e31b5a076489ba25460e8",
+      "source_record_sha256": "2ecdb1ee060a683b5dff6a744d3b3acb980c88eeb09f5af1f8a81177cb980c8f",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "651e92b389c7f133e58d4f57c4d46eb8d8016ea5",
+      "indexed_from": 66,
+      "indexed_to": 72,
+      "reader_sha256": "e2c4b289f7e6df222b6a972a7be38e8c23eda27db5ed70f7f3e4635f0fce8585",
+      "reader_length": 5296,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 14,
+        "end": 572,
+        "detected_from": 66,
+        "verse": 70,
+        "letters": 97,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.19587628865979378,
+        "drop": 0.8041237113402062,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "acbeaa52468bcef6cc0cf98f72b1996fe00f72c5bcc6ccdc17e0e415ceb6a298"
+      },
+      "headings": [
+        "Peter's Fall."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 13,
+          "text": "Peter's Fall."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MRK.15.1-14:2:810492:12074",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/15.json",
+      "source_blob": "0fc14c2831de2c9624a837a7dfd7896b2e9be256",
+      "source_record_sha256": "0d674f4e7e37750680c29b7d5d82dfae0bcd3b42e7a0830ba7bdccd4589e7e8a",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "dce85911d4494d84b0eefad27cb4bddfe828819c",
+      "indexed_from": 1,
+      "indexed_to": 14,
+      "reader_sha256": "1963450a656c26c25453dc6f3d30a8ce8d29bc891b74960136328a415be34425",
+      "reader_length": 9034,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1389,
+        "detected_from": 1,
+        "verse": 14,
+        "letters": 86,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2325581395348837,
+        "drop": 0.7674418604651163,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "5b7255224bb7f341b7ddd86f413c915036ea1c6f7e2d2aeccf54d82d42ecf660"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:MRK.15.15-21:2:822566:10876",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/15.json",
+      "source_blob": "0fc14c2831de2c9624a837a7dfd7896b2e9be256",
+      "source_record_sha256": "7aaa19c1cd41202f8ad80873836d49a99e760e9e3b1e0e43915a52099f493954",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "dce85911d4494d84b0eefad27cb4bddfe828819c",
+      "indexed_from": 15,
+      "indexed_to": 21,
+      "reader_sha256": "c9461fa80c68dc2e1a9c36afce36176638316fb351159625290f8635483331e8",
+      "reader_length": 8201,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 31,
+        "end": 802,
+        "detected_from": 15,
+        "verse": 21,
+        "letters": 104,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.125,
+        "drop": 0.875,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "56df2e8b0ec1761dc6e6a5be6e228635bf55af82b151714beaeda4e7c67aaea8"
+      },
+      "headings": [
+        "Christ Insulted and Condemned."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "Christ Insulted and Condemned."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MRK.15.22-32:2:833442:12849",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/15.json",
+      "source_blob": "0fc14c2831de2c9624a837a7dfd7896b2e9be256",
+      "source_record_sha256": "d74001cf76be108b21cd2917efd4f1cbc51eb5aa3bb973315a59c2acac0d28db",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "dce85911d4494d84b0eefad27cb4bddfe828819c",
+      "indexed_from": 22,
+      "indexed_to": 32,
+      "reader_sha256": "c05e771505d9a79ff4cb98edff5547d3cd6bf28306549901a9925f37b6b64f1b",
+      "reader_length": 9568,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 17,
+        "end": 1089,
+        "detected_from": 22,
+        "verse": 32,
+        "letters": 109,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17431192660550454,
+        "drop": 0.8256880733944955,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "0782dabc7391577adf8dfb0c1b2cbe8ccafb73f6973d825d01e5bd7d0502bff9"
+      },
+      "headings": [
+        "The Crucifixion."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 16,
+          "text": "The Crucifixion."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MRK.15.33-41:2:846291:14753",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/15.json",
+      "source_blob": "0fc14c2831de2c9624a837a7dfd7896b2e9be256",
+      "source_record_sha256": "3f46a1ca3e2b79f5178ea7e0d8e0f6056d7b8ba181d49fa360397c90f45e5ea0",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "dce85911d4494d84b0eefad27cb4bddfe828819c",
+      "indexed_from": 33,
+      "indexed_to": 41,
+      "reader_sha256": "4ec4cebdcc690853fd1bfbe022020c2a9db25d34c5d4ae0d76bc36c9d7ec4afe",
+      "reader_length": 11066,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 17,
+        "end": 367,
+        "detected_from": 33,
+        "verse": 35,
+        "letters": 63,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15873015873015872,
+        "drop": 0.8412698412698413,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b83dbe5fdeffd5850e92a2a8d88f56895864bbbcf4e578b4dace241cf21fe60e"
+      },
+      "headings": [
+        "The Crucifixion."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 16,
+          "text": "The Crucifixion."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MRK.15.42-47:2:861044:11833",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/15.json",
+      "source_blob": "0fc14c2831de2c9624a837a7dfd7896b2e9be256",
+      "source_record_sha256": "54147cf02ef68140bff94c375125d14b8586f68c06f1f0812379ac162d9229bf",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "dce85911d4494d84b0eefad27cb4bddfe828819c",
+      "indexed_from": 42,
+      "indexed_to": 47,
+      "reader_sha256": "6d993984d1f18a66d9aa9055caef59f14fa17fb8b084dda887b38db35bffdce0",
+      "reader_length": 9129,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 50,
+        "end": 153,
+        "detected_from": 42,
+        "verse": 42,
+        "letters": 78,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16666666666666663,
+        "drop": 0.8333333333333334,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f6533a88f7dc5a0d743052d096fc3fa7c411d91484732140d264377c9411e4c9"
+      },
+      "headings": [
+        "The Burial of Christ; The Women at the Sepulchre."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 49,
+          "text": "The Burial of Christ; The Women at the Sepulchre."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MRK.16.1-8:2:874234:15463",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/16.json",
+      "source_blob": "1ee4cb3493307d8a55079b1f2db74f01360f7527",
+      "source_record_sha256": "12bdd5d00cf4fb684d320660cfeba30432f1daa5987e16bf95b1678464d1ab15",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "a0a575573e0aa42bdd6b7e1bda5eea6cec2b2879",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "0ccd00f9ba367a9e469461fac8977d8a8359b35b397572a795dba7d6576f87c6",
+      "reader_length": 12110,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1042,
+        "detected_from": 1,
+        "verse": 8,
+        "letters": 120,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18333333333333335,
+        "drop": 0.8166666666666667,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "8cea8c2d61343d8f58da696d98b279063836a815fe882ac7534e0f917d34d7e8"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:MRK.16.9-13:2:889697:5781",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/16.json",
+      "source_blob": "1ee4cb3493307d8a55079b1f2db74f01360f7527",
+      "source_record_sha256": "d59406dbd16ed6b6b5b9a51942f26990982afe073ff6abb550299e7535425908",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "a0a575573e0aa42bdd6b7e1bda5eea6cec2b2879",
+      "indexed_from": 9,
+      "indexed_to": 13,
+      "reader_sha256": "b8d8578c2f1ccc1dbfbc12e28e9b38f3f440f67f88fcd98f64613e624899c2a6",
+      "reader_length": 3994,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 62,
+        "end": 546,
+        "detected_from": 9,
+        "verse": 13,
+        "letters": 57,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1228070175438597,
+        "drop": 0.8771929824561403,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "fff56cff4fb64719af6a08606736a1de8d3aaa0239729ef9fd27c238572b211a"
+      },
+      "headings": [
+        "Christ's Appearances to Mary Magdalene and the Two Disciples."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 61,
+          "text": "Christ's Appearances to Mary Magdalene and the Two Disciples."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MRK.16.14-18:2:895478:12030",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/16.json",
+      "source_blob": "1ee4cb3493307d8a55079b1f2db74f01360f7527",
+      "source_record_sha256": "02ca34ecb886c67171267ce725498138989978a4ee15dd12a08b1b70a7fa9d93",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "a0a575573e0aa42bdd6b7e1bda5eea6cec2b2879",
+      "indexed_from": 14,
+      "indexed_to": 18,
+      "reader_sha256": "9507cf43b1e3175ceec9221a19d982faf07238a60089c860fe50a199d6327ce3",
+      "reader_length": 8977,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 35,
+        "end": 692,
+        "detected_from": 14,
+        "verse": 18,
+        "letters": 114,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20175438596491224,
+        "drop": 0.7982456140350878,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b1b8d3122da486a1e9b921615f06a4b297f1dd309ac70b483307c24cdf3e06b1"
+      },
+      "headings": [
+        "Christ's Appearance to the Eleven."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "Christ's Appearance to the Eleven."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MRK.16.19-20:2:907508:3846",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/16.json",
+      "source_blob": "1ee4cb3493307d8a55079b1f2db74f01360f7527",
+      "source_record_sha256": "8ba6b6710a3a07c30258d6dfd17a59d28ba57fa251796c5b89f522ba1b960992",
+      "projection_blob": "b17d4b3b429d121345c185839d44642b2c68b993",
+      "reference_blob": "a0a575573e0aa42bdd6b7e1bda5eea6cec2b2879",
+      "indexed_from": 19,
+      "indexed_to": 20,
+      "reader_sha256": "524b6f6c26cfeff6e71a0bf60c7b9ded6eede2779c120fc249b1763e7f90f1cb",
+      "reader_length": 2554,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 15,
+        "end": 258,
+        "detected_from": 19,
+        "verse": 20,
+        "letters": 101,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18811881188118806,
+        "drop": 0.8118811881188119,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "383fdac6aae08a78a2ce4e29dce4afff0d6dcf120e1b8812fcb2181a4d149f24"
+      },
+      "headings": [
+        "The Ascension."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 14,
+          "text": "The Ascension."
+        }
+      ]
+    }
+  ]
+}

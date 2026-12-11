@@ -1,0 +1,1190 @@
+{
+  "schema_version": "1.0.0",
+  "book": "ZEC",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "reference_commit": "bba00aeebafa96b9c02d2c8ddeb92c231ddec8e4",
+  "algorithm": "v2.7",
+  "offsets": "UTF-16, end exclusive, trimmed projected reader text",
+  "rows": [
+    {
+      "id": "sword:mhc:ZEC.1.1-6:38:235:19675",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-zechariah-2026-11-11/authors/matthew-henry/ZEC/1.json",
+      "source_blob": "28c7f074f0476c3e07c93f533a88ad2383a2bbb7",
+      "source_record_sha256": "1bb5367f29dc9621aeffd8f107aac29dbf8dee3bd174c17f29d3b387cd278733",
+      "projection_blob": "6207a46cafe90272f6024b8405ef50af7a8a6d1d",
+      "reference_blob": "e686e0e9b56498f70561245547a56b4a9c034c1f",
+      "indexed_from": 1,
+      "indexed_to": 6,
+      "reader_sha256": "a30c5e4865ab4b9db409405fe279a37c81342ae673d39e6cdf80f5cda5e15afa",
+      "reader_length": 13735,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 938,
+        "detected_from": 1,
+        "verse": 6,
+        "letters": 209,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19138755980861244,
+        "drop": 0.8086124401913876,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f608bc61fcdaf668ec689c044b6b8e91008afd34d4408286e29811744f2037e4"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:ZEC.1.7-17:38:19910:23548",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-zechariah-2026-11-11/authors/matthew-henry/ZEC/1.json",
+      "source_blob": "28c7f074f0476c3e07c93f533a88ad2383a2bbb7",
+      "source_record_sha256": "c2435a4a752367b4b9c2205ffa6fa8bdfccf3b1e502ffc23d1fb9fff5c3c9579",
+      "projection_blob": "6207a46cafe90272f6024b8405ef50af7a8a6d1d",
+      "reference_blob": "e686e0e9b56498f70561245547a56b4a9c034c1f",
+      "indexed_from": 7,
+      "indexed_to": 17,
+      "reader_sha256": "6c3316ffc96a499e98cfddcfc718359229d7d42fa513e21de1accfa5c379f520",
+      "reader_length": 18043,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 79,
+        "end": 1903,
+        "detected_from": 7,
+        "verse": 17,
+        "letters": 137,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2043795620437956,
+        "drop": 0.7956204379562044,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "1c33df26301d2a1365f88cff645edfca40977de8ef7241c97fb942eb8bc87c12"
+      },
+      "headings": [
+        "The Vision of the Horse and Myrtles; Intercession for Jerusalem. ( b. c. 520.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 72,
+          "text": "The Vision of the Horse and Myrtles; Intercession for Jerusalem. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ZEC.1.18-21:38:43458:6458",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-zechariah-2026-11-11/authors/matthew-henry/ZEC/1.json",
+      "source_blob": "28c7f074f0476c3e07c93f533a88ad2383a2bbb7",
+      "source_record_sha256": "e8eb0e571fdd2c4c47fdae74c254db8d26da33dfa213f14b12132862703c177b",
+      "projection_blob": "6207a46cafe90272f6024b8405ef50af7a8a6d1d",
+      "reference_blob": "e686e0e9b56498f70561245547a56b4a9c034c1f",
+      "indexed_from": 18,
+      "indexed_to": 21,
+      "reader_sha256": "0e8aa23d16b592176a0f9520519b305e05b72e17f2ffcc881168632847e2ca7d",
+      "reader_length": 4936,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 37,
+        "end": 581,
+        "detected_from": 18,
+        "verse": 21,
+        "letters": 214,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19626168224299068,
+        "drop": 0.8037383177570093,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ddaa2b8ac0d35d44a2994976e1ce157b81e2ffa79df766faf95da3d28b881c08"
+      },
+      "headings": [
+        "Comfort for Jerusalem. ( b. c. 520.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "Comfort for Jerusalem. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ZEC.2.1-5:38:51133:9819",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-zechariah-2026-11-11/authors/matthew-henry/ZEC/2.json",
+      "source_blob": "e9d408d96b3b32ef0ac94b4d1050c1b4dfabc8a9",
+      "source_record_sha256": "8fcab22c4533445c1ea148b192a893f6f12bc44632f2425e13ded9dbcf2d84a3",
+      "projection_blob": "6207a46cafe90272f6024b8405ef50af7a8a6d1d",
+      "reference_blob": "cc6db5e10671ded60257b87d579daa5e5bbd6ab5",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "7563ac33988a57f9917a9dee55b2c4892ab8ee61ba4abab1832c62ad42804832",
+      "reader_length": 7587,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 607,
+        "detected_from": 1,
+        "verse": 5,
+        "letters": 82,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1707317073170732,
+        "drop": 0.8292682926829268,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "4fbd3e818cbaf63d3d4354b3b72793b61578d09807171e0dba5fcbdc5b0ceea8"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:ZEC.2.6-9:38:60952:11585",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-zechariah-2026-11-11/authors/matthew-henry/ZEC/2.json",
+      "source_blob": "e9d408d96b3b32ef0ac94b4d1050c1b4dfabc8a9",
+      "source_record_sha256": "28e8191fa35574c33e88d338b3516604923b6362c70218d4d9872c4d77ca4bb0",
+      "projection_blob": "6207a46cafe90272f6024b8405ef50af7a8a6d1d",
+      "reference_blob": "cc6db5e10671ded60257b87d579daa5e5bbd6ab5",
+      "indexed_from": 6,
+      "indexed_to": 9,
+      "reader_sha256": "0afc49449a21dc5714119d9ab549a79bfc4a01db94859c3d9cde38aff8373d9a",
+      "reader_length": 9464,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 573,
+        "detected_from": 6,
+        "verse": 9,
+        "letters": 112,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1785714285714286,
+        "drop": 0.8214285714285714,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "0c6f0f2cc5fc87ded3cb0325de1c69a394d65b9cab75e27e184b5848602ed7a9"
+      },
+      "headings": [
+        "Zion Invited to Liberty. ( b. c. 520.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "Zion Invited to Liberty. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ZEC.2.10-13:38:72537:9332",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-zechariah-2026-11-11/authors/matthew-henry/ZEC/2.json",
+      "source_blob": "e9d408d96b3b32ef0ac94b4d1050c1b4dfabc8a9",
+      "source_record_sha256": "8c6e5dab022749508919c688085415791e4364324ebf4804753197b980b9d4c1",
+      "projection_blob": "6207a46cafe90272f6024b8405ef50af7a8a6d1d",
+      "reference_blob": "cc6db5e10671ded60257b87d579daa5e5bbd6ab5",
+      "indexed_from": 10,
+      "indexed_to": 13,
+      "reader_sha256": "e8ee5386f5841199b58c044faa54c9c17acbe581447d40fa05bc42db0bfcd4f1",
+      "reader_length": 7300,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 43,
+        "end": 540,
+        "detected_from": 10,
+        "verse": 13,
+        "letters": 67,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19402985074626866,
+        "drop": 0.8059701492537313,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b87851e7a53e3b216c79a5ef9e175b3fb5165af68df78d797d06f0bd48159e5b"
+      },
+      "headings": [
+        "Zion's Prosperity Predicted. ( b. c. 520.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 36,
+          "text": "Zion's Prosperity Predicted. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ZEC.3.1-7:38:83395:20570",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-zechariah-2026-11-11/authors/matthew-henry/ZEC/3.json",
+      "source_blob": "08b75bf3201561e74f5d60d84907b1c17bee8235",
+      "source_record_sha256": "bba9e4cdc121bcf03813f8feed71e8844af161192edd8de576f0d264bb87136f",
+      "projection_blob": "6207a46cafe90272f6024b8405ef50af7a8a6d1d",
+      "reference_blob": "442b5b2822cdf557cd7db9836f747fd218743aab",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "ceb87cf196296fe937ec29aee3fa769426bd691813b029717d83fe7a4331f00a",
+      "reader_length": 17198,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1052,
+        "detected_from": 1,
+        "verse": 7,
+        "letters": 172,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16279069767441856,
+        "drop": 0.8372093023255814,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c898f59076acf8989d09a4d18b3f7ee26906d4833c34602eb4c66d2cd37a4ecc"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:ZEC.3.8-10:38:103965:11673",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-zechariah-2026-11-11/authors/matthew-henry/ZEC/3.json",
+      "source_blob": "08b75bf3201561e74f5d60d84907b1c17bee8235",
+      "source_record_sha256": "e096b33211d7b1c15b684286066a4480e3e4a0a07df15584ca8d57eb8b46fe39",
+      "projection_blob": "6207a46cafe90272f6024b8405ef50af7a8a6d1d",
+      "reference_blob": "442b5b2822cdf557cd7db9836f747fd218743aab",
+      "indexed_from": 8,
+      "indexed_to": 10,
+      "reader_sha256": "8d43d384512a87b5ec264654de6312cc979bee251069eb882a37082b373825cb",
+      "reader_length": 9447,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 73,
+        "end": 573,
+        "detected_from": 8,
+        "verse": 10,
+        "letters": 89,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1460674157303371,
+        "drop": 0.8539325842696629,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "3f2115ad07c834b0b8ccee002e341235cacc14d70fbc4ba0749ad34dcaceb91e"
+      },
+      "headings": [
+        "Advent of Christ Predicted; Prediction Relating to Christ. ( b. c. 520.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 66,
+          "text": "Advent of Christ Predicted; Prediction Relating to Christ. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ZEC.4.1-10:38:117116:22366",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-zechariah-2026-11-11/authors/matthew-henry/ZEC/4.json",
+      "source_blob": "078f8a73ac0f82c9df062f6b87aa79417ee39a89",
+      "source_record_sha256": "7a6f8e0b44c1da5ed2678a33fec420904b1d54e38b097e7e9eac811dcbb0692f",
+      "projection_blob": "6207a46cafe90272f6024b8405ef50af7a8a6d1d",
+      "reference_blob": "6bc4a84919ff77eac4692c3e6e09008dfa9e6e47",
+      "indexed_from": 1,
+      "indexed_to": 10,
+      "reader_sha256": "020fbad48cd7763bcdb03186033a86e4b1210a9bf5af801ab459aa1490f5e210",
+      "reader_length": 18016,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1440,
+        "detected_from": 1,
+        "verse": 10,
+        "letters": 171,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2222222222222222,
+        "drop": 0.7777777777777778,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "086683575c234a1ef618112c66f34a0347629aefff2857c980aa1b8140eae408"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:ZEC.4.11-14:38:139482:8069",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-zechariah-2026-11-11/authors/matthew-henry/ZEC/4.json",
+      "source_blob": "078f8a73ac0f82c9df062f6b87aa79417ee39a89",
+      "source_record_sha256": "e85d52ce98522723f913cfbe805fe65199fa35efef53f39e352e05d581a14c3b",
+      "projection_blob": "6207a46cafe90272f6024b8405ef50af7a8a6d1d",
+      "reference_blob": "6bc4a84919ff77eac4692c3e6e09008dfa9e6e47",
+      "indexed_from": 11,
+      "indexed_to": 14,
+      "reader_sha256": "dd46265660be05e89199d89740926f8c66b8087ab8651f12909a8100bb80bccd",
+      "reader_length": 6243,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 45,
+        "end": 519,
+        "detected_from": 11,
+        "verse": 14,
+        "letters": 69,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.23188405797101452,
+        "drop": 0.7681159420289855,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "9f3f8c1205adaaa37712a356dfa85cf1a16b362434e2ca51c42492d934027434"
+      },
+      "headings": [
+        "The Vision of the Olive-Trees. ( b. c. 520.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 38,
+          "text": "The Vision of the Olive-Trees. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ZEC.5.1-4:38:149287:11924",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-zechariah-2026-11-11/authors/matthew-henry/ZEC/5.json",
+      "source_blob": "21b0c0299ef22c742c7bec516f9d18025180f857",
+      "source_record_sha256": "0615d3565fed6d1441dbc13c213841a2159d90b8fb0dfea409d7a8ebee2acd30",
+      "projection_blob": "6207a46cafe90272f6024b8405ef50af7a8a6d1d",
+      "reference_blob": "55175e9f2faa6d73a46157c64a2967c16e424270",
+      "indexed_from": 1,
+      "indexed_to": 4,
+      "reader_sha256": "d75e4afa47746c4e1193d925ed4211868a892d8352a939c9c68cc57cb169ab32",
+      "reader_length": 9354,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 752,
+        "detected_from": 1,
+        "verse": 4,
+        "letters": 212,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21226415094339623,
+        "drop": 0.7877358490566038,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c5df27cd3f2e59ef2c0f70a12afb225f70be5a4bfcf8fbf124caffd8bdfe31be"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:ZEC.5.5-11:38:161211:9955",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-zechariah-2026-11-11/authors/matthew-henry/ZEC/5.json",
+      "source_blob": "21b0c0299ef22c742c7bec516f9d18025180f857",
+      "source_record_sha256": "32d745e081d2ae11cd63b4341d18cfb0cc8e147d9040c493bb4f05bcc8e1d549",
+      "projection_blob": "6207a46cafe90272f6024b8405ef50af7a8a6d1d",
+      "reference_blob": "55175e9f2faa6d73a46157c64a2967c16e424270",
+      "indexed_from": 5,
+      "indexed_to": 11,
+      "reader_sha256": "2721560f066cae13d2e0f55c41001eb0290596ae2212e564778cef6904b3e6f6",
+      "reader_length": 7541,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 899,
+        "detected_from": 5,
+        "verse": 11,
+        "letters": 25,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.07999999999999996,
+        "drop": 0.92,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "1be9f75f87be6ee72556a5a904588cb08cc95a812018798317fa6ca21ccaaf7f"
+      },
+      "headings": [
+        "The Vision of the Ephah. ( b. c. 520.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "The Vision of the Ephah. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ZEC.6.1-8:38:172190:13826",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-zechariah-2026-11-11/authors/matthew-henry/ZEC/6.json",
+      "source_blob": "9c9d5c4b6006826aa1926869d22e5c5d7ba9b57c",
+      "source_record_sha256": "305197e2b73ce571143d27bdc9da5b53d5d3b2b8d003f5cc622e5c075fc800c0",
+      "projection_blob": "6207a46cafe90272f6024b8405ef50af7a8a6d1d",
+      "reference_blob": "16499aa4de5b5405554d2c0a634ac6b95a678971",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "375361277c18e901481262d2a71c842485428f61e30d73bad4c6c91980da94a8",
+      "reader_length": 10501,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1075,
+        "detected_from": 1,
+        "verse": 8,
+        "letters": 111,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18918918918918914,
+        "drop": 0.8108108108108109,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "679cf42895588be9104901a0f4dbd2a9ecf5458c3b724d0b49ff3ca0626b8a20"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:ZEC.6.9-15:38:186016:20735",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-zechariah-2026-11-11/authors/matthew-henry/ZEC/6.json",
+      "source_blob": "9c9d5c4b6006826aa1926869d22e5c5d7ba9b57c",
+      "source_record_sha256": "305684380e3f054d114db43d0d8fc1e7aea9f73804b9340fdbc0a84cfa6c37d0",
+      "projection_blob": "6207a46cafe90272f6024b8405ef50af7a8a6d1d",
+      "reference_blob": "16499aa4de5b5405554d2c0a634ac6b95a678971",
+      "indexed_from": 9,
+      "indexed_to": 15,
+      "reader_sha256": "07659c8717e373531ee0aaa88d284333801ccabe7f6f0ca5e84f6ff312fc5947",
+      "reader_length": 16695,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 67,
+        "end": 1209,
+        "detected_from": 9,
+        "verse": 15,
+        "letters": 174,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1839080459770115,
+        "drop": 0.8160919540229885,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c3582e190160858651d36f770b1294a7b88a08e9eb17237235083403102c084b"
+      },
+      "headings": [
+        "The Coronation of Joshua; Prediction of the Messiah. ( b. c. 520.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 60,
+          "text": "The Coronation of Joshua; Prediction of the Messiah. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ZEC.7.1-7:38:208494:20676",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-zechariah-2026-11-11/authors/matthew-henry/ZEC/7.json",
+      "source_blob": "e300f97926129b59423f904880508aa849e40b06",
+      "source_record_sha256": "482b661f7ad893ff072315147087434ab1b8db51d05516058cc2f7c019cddb15",
+      "projection_blob": "6207a46cafe90272f6024b8405ef50af7a8a6d1d",
+      "reference_blob": "253f0da2c67de43a751ba7bac74b8605f3b8060e",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "391ea5d1353a709f1e2d0395a485dc956a4b60d47a06e55b0f8dce5b14880cb7",
+      "reader_length": 16890,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1033,
+        "detected_from": 1,
+        "verse": 7,
+        "letters": 170,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19999999999999996,
+        "drop": 0.8,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "701b4f12a30dfa9a591ca81c4029a89945cea0425875493ef62ca4997a066a5b"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:ZEC.7.8-14:38:229170:13068",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-zechariah-2026-11-11/authors/matthew-henry/ZEC/7.json",
+      "source_blob": "e300f97926129b59423f904880508aa849e40b06",
+      "source_record_sha256": "aab8cd5557a8e6509cfc4c866c9434ff06da324d07c9cc4e7ebbf838183eddfd",
+      "projection_blob": "6207a46cafe90272f6024b8405ef50af7a8a6d1d",
+      "reference_blob": "253f0da2c67de43a751ba7bac74b8605f3b8060e",
+      "indexed_from": 8,
+      "indexed_to": 14,
+      "reader_sha256": "8863814004bf71b70972905d1006507b8bf65f620593f13758ee1ad8a9384fa0",
+      "reader_length": 10620,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 75,
+        "end": 1077,
+        "detected_from": 8,
+        "verse": 14,
+        "letters": 162,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20370370370370372,
+        "drop": 0.7962962962962963,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "62d48b36fc9583a9d181ec3c35276a8bca7a5625662a3a90e6da21a345e771c2"
+      },
+      "headings": [
+        "Wilful Disobedience of Israel; Consequences of Disobedience. ( b. c. 520.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 68,
+          "text": "Wilful Disobedience of Israel; Consequences of Disobedience. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ZEC.8.1-8:38:244038:15776",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-zechariah-2026-11-11/authors/matthew-henry/ZEC/8.json",
+      "source_blob": "c0130cf64f61287f220f3a32e86d0ad92acf742f",
+      "source_record_sha256": "72583ad64d288f1f3309ab34c70f299fe7532e2ac559bfaf63774bb5e6cb4e83",
+      "projection_blob": "6207a46cafe90272f6024b8405ef50af7a8a6d1d",
+      "reference_blob": "aaf1265dd39893a713cec66f4abdd79c4f41acd7",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "3f1aa015cbef616de556824aa5671c5343aa4fc8d1afffe2dfcc98504c02b86e",
+      "reader_length": 12370,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1072,
+        "detected_from": 1,
+        "verse": 8,
+        "letters": 120,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15833333333333333,
+        "drop": 0.8416666666666667,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "9330c9d56ea8e039c4c0012333e720ae413ca3e325fd729a4ef0f038f0c933f6"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:ZEC.8.9-17:38:259814:16501",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-zechariah-2026-11-11/authors/matthew-henry/ZEC/8.json",
+      "source_blob": "c0130cf64f61287f220f3a32e86d0ad92acf742f",
+      "source_record_sha256": "38f090f82132ab6697a6e155fb390cb21e387958fa02461d21a2179e185440f0",
+      "projection_blob": "6207a46cafe90272f6024b8405ef50af7a8a6d1d",
+      "reference_blob": "aaf1265dd39893a713cec66f4abdd79c4f41acd7",
+      "indexed_from": 9,
+      "indexed_to": 17,
+      "reader_sha256": "71fbc5c854ece3a876108c846d81f728b03af303fd82ed0ecd376846387f0c5d",
+      "reader_length": 13404,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 37,
+        "end": 1571,
+        "detected_from": 9,
+        "verse": 17,
+        "letters": 116,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22413793103448276,
+        "drop": 0.7758620689655172,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "290fec541046bc4191ecd5942562e6563cdf027381789cc6d71486de72b711d3"
+      },
+      "headings": [
+        "Encouraging Prospects. ( b. c. 517.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "Encouraging Prospects. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ZEC.8.18-23:38:276315:12452",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-zechariah-2026-11-11/authors/matthew-henry/ZEC/8.json",
+      "source_blob": "c0130cf64f61287f220f3a32e86d0ad92acf742f",
+      "source_record_sha256": "3450e841c75129a1ae91b25a850058edb72adaa6017eb387c79e46b66fa0fd1e",
+      "projection_blob": "6207a46cafe90272f6024b8405ef50af7a8a6d1d",
+      "reference_blob": "aaf1265dd39893a713cec66f4abdd79c4f41acd7",
+      "indexed_from": 18,
+      "indexed_to": 23,
+      "reader_sha256": "73a21941c7587be183e82f9fcf6f9b335b2e8a115921bb71583b6f2e99f9f46d",
+      "reader_length": 9784,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 37,
+        "end": 1010,
+        "detected_from": 18,
+        "verse": 23,
+        "letters": 196,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16836734693877553,
+        "drop": 0.8316326530612245,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b826885a6e19cdc1369ef39784eaadf2e4455137f5f3e5e90737528d0006f6e5"
+      },
+      "headings": [
+        "Encouraging Prospects. ( b. c. 517.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "Encouraging Prospects. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ZEC.9.1-8:38:290512:17027",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-zechariah-2026-11-11/authors/matthew-henry/ZEC/9.json",
+      "source_blob": "720ca65fbf1553ff77cf22334e5f42af7c38351b",
+      "source_record_sha256": "cbe7c97d968cb56881c14c5a644b169efee2e24848624cd9c9a26496140251c7",
+      "projection_blob": "6207a46cafe90272f6024b8405ef50af7a8a6d1d",
+      "reference_blob": "39728cc056e0d8aeca14ef3835adafa829191707",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "34ac35f6502d8fe8c5a468b479e81ba267bcf176e6ab9ef17d05a1f3aa313545",
+      "reader_length": 13322,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1219,
+        "detected_from": 1,
+        "verse": 8,
+        "letters": 165,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19999999999999996,
+        "drop": 0.8,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "3833b299dfb30c83cb036a5ac19f77577482e50cc5c4642198ff9c6e4b89b22f"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:ZEC.9.9-11:38:307539:10808",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-zechariah-2026-11-11/authors/matthew-henry/ZEC/9.json",
+      "source_blob": "720ca65fbf1553ff77cf22334e5f42af7c38351b",
+      "source_record_sha256": "07aa2208d53d2dd85bc5e23c0d132013aff9c0f627fa0b7fef466f4fae948bbd",
+      "projection_blob": "6207a46cafe90272f6024b8405ef50af7a8a6d1d",
+      "reference_blob": "39728cc056e0d8aeca14ef3835adafa829191707",
+      "indexed_from": 9,
+      "indexed_to": 11,
+      "reader_sha256": "1d4052ca55c305a7f7c34778995935908d151f6af927b2ff2a570b93740ab385",
+      "reader_length": 8505,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 47,
+        "end": 627,
+        "detected_from": 9,
+        "verse": 11,
+        "letters": 89,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1797752808988764,
+        "drop": 0.8202247191011236,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c993eb799ab08b93e8a709c21d96d573123053e31cf49f64ceeacc1572f73686"
+      },
+      "headings": [
+        "Predictions Relating to Messiah. ( b. c. 510.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 40,
+          "text": "Predictions Relating to Messiah. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ZEC.9.12-17:38:318347:18840",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-zechariah-2026-11-11/authors/matthew-henry/ZEC/9.json",
+      "source_blob": "720ca65fbf1553ff77cf22334e5f42af7c38351b",
+      "source_record_sha256": "bf4c21dc3461368be6ba9a9753424bf418c68513043c02d19afde49a2db3987c",
+      "projection_blob": "6207a46cafe90272f6024b8405ef50af7a8a6d1d",
+      "reference_blob": "39728cc056e0d8aeca14ef3835adafa829191707",
+      "indexed_from": 12,
+      "indexed_to": 17,
+      "reader_sha256": "6810f9d3fa3ef2dfba4d944533ab79e49a90712e78666ef35b1e4e479691edf1",
+      "reader_length": 14844,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 70,
+        "end": 1034,
+        "detected_from": 12,
+        "verse": 17,
+        "letters": 96,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16666666666666663,
+        "drop": 0.8333333333333334,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "fffdaeed11356bccf652fe403358a8a5aecbc3dc6ea9a4e4f24f167bf188bd19"
+      },
+      "headings": [
+        "Gospel Invitations; Promises of God's Favour to Israel. ( b. c. 510.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 63,
+          "text": "Gospel Invitations; Promises of God's Favour to Israel. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ZEC.10.1-4:38:338232:9106",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-zechariah-2026-11-11/authors/matthew-henry/ZEC/10.json",
+      "source_blob": "f7376dee2e09f7d07fd0ed533449df75dc5cfdd4",
+      "source_record_sha256": "afe64231dfb8738ff966b261eb7740e34d588fb7d674a2c46f47873a24828a12",
+      "projection_blob": "6207a46cafe90272f6024b8405ef50af7a8a6d1d",
+      "reference_blob": "048cee5a0de201b561b8ce4f66a84ad1f58164fa",
+      "indexed_from": 1,
+      "indexed_to": 4,
+      "reader_sha256": "8392fe780b7de2e14b2bb32cadd8dfe32b2a519dea7aa9ce5f8da91035c95437",
+      "reader_length": 7020,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 686,
+        "detected_from": 1,
+        "verse": 4,
+        "letters": 91,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1428571428571429,
+        "drop": 0.8571428571428571,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "81cf40e619ceb2090ab3ca9c36eb0be0a52e7df93f62713751bac0ebe6987b28"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:ZEC.10.5-12:38:347338:19596",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-zechariah-2026-11-11/authors/matthew-henry/ZEC/10.json",
+      "source_blob": "f7376dee2e09f7d07fd0ed533449df75dc5cfdd4",
+      "source_record_sha256": "8480d32326bc28446f8434df43e1bc9aa6fcd29348e6861de3c96a8b1ddc7f7d",
+      "projection_blob": "6207a46cafe90272f6024b8405ef50af7a8a6d1d",
+      "reference_blob": "048cee5a0de201b561b8ce4f66a84ad1f58164fa",
+      "indexed_from": 5,
+      "indexed_to": 12,
+      "reader_sha256": "11ad06cecc7ceb44e1f67114bca799cdcec99dee35cace5632bec8aea38a58d2",
+      "reader_length": 15216,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 59,
+        "end": 1481,
+        "detected_from": 5,
+        "verse": 12,
+        "letters": 77,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18181818181818177,
+        "drop": 0.8181818181818182,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "37754332b517897f936909758f65491bc8fe6be72be620b7ebe123b3632f4b1f"
+      },
+      "headings": [
+        "Evangelical Promises; Encouraging Prospects. ( b. c. 510.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 52,
+          "text": "Evangelical Promises; Encouraging Prospects. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ZEC.11.1-3:38:369139:5074",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-zechariah-2026-11-11/authors/matthew-henry/ZEC/11.json",
+      "source_blob": "49e20f5e7f47caac221d02008bd4070948d76eb9",
+      "source_record_sha256": "dfb609fea0a79a6f3d3a94b2a7b9ff41633faa2810b530ee88234a841df5cf16",
+      "projection_blob": "6207a46cafe90272f6024b8405ef50af7a8a6d1d",
+      "reference_blob": "e2871a0e38572f73060a452ad2475de8b24e875f",
+      "indexed_from": 1,
+      "indexed_to": 3,
+      "reader_sha256": "a7ab163dcf629a8d343bf7f09f9999a8ea46130fa335ed7e187f8645dda9e3f1",
+      "reader_length": 4130,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 366,
+        "detected_from": 1,
+        "verse": 3,
+        "letters": 119,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1512605042016807,
+        "drop": 0.8487394957983193,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "412466c42fcf1b43cd36424af32e72861ddab7bda09446757ccec56fb36a292d"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:ZEC.11.4-14:38:374213:25680",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-zechariah-2026-11-11/authors/matthew-henry/ZEC/11.json",
+      "source_blob": "49e20f5e7f47caac221d02008bd4070948d76eb9",
+      "source_record_sha256": "989ef7ada54982a7d3c9b0d10747768302cbdd06fd89b86f2ac5c4372d62e7c5",
+      "projection_blob": "6207a46cafe90272f6024b8405ef50af7a8a6d1d",
+      "reference_blob": "e2871a0e38572f73060a452ad2475de8b24e875f",
+      "indexed_from": 4,
+      "indexed_to": 14,
+      "reader_sha256": "9c496331590a0b66f6f22c9e36345166eb25f9bf5c04295616662c5b712dbab9",
+      "reader_length": 20316,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 48,
+        "end": 766,
+        "detected_from": 4,
+        "verse": 8,
+        "letters": 44,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.18181818181818177,
+        "drop": 0.8181818181818182,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "0545573058dc31bc9aa649b6f9a149094d99624f439aadb2d6654b2ba71c4fda"
+      },
+      "headings": [
+        "Judgments Predicted and Typified. ( b. c. 510.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 41,
+          "text": "Judgments Predicted and Typified. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ZEC.11.15-17:38:399893:6828",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-zechariah-2026-11-11/authors/matthew-henry/ZEC/11.json",
+      "source_blob": "49e20f5e7f47caac221d02008bd4070948d76eb9",
+      "source_record_sha256": "159eb4b35a81362ac6967953b75eabd94b59d26ded912e226ef2b23c5b52b32f",
+      "projection_blob": "6207a46cafe90272f6024b8405ef50af7a8a6d1d",
+      "reference_blob": "e2871a0e38572f73060a452ad2475de8b24e875f",
+      "indexed_from": 15,
+      "indexed_to": 17,
+      "reader_sha256": "c01651fdffaacce47c19b0d9df2a9df204c56af5290b75873f9324c92b98847f",
+      "reader_length": 5117,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 48,
+        "end": 589,
+        "detected_from": 15,
+        "verse": 17,
+        "letters": 143,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1678321678321678,
+        "drop": 0.8321678321678322,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ae0a03a32c5dcaa4475306d943ad79a61f719fb4bb56444e2a99d2b15b3b1cf0"
+      },
+      "headings": [
+        "Judgments Predicted and Typified. ( b. c. 510.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 41,
+          "text": "Judgments Predicted and Typified. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ZEC.12.1-8:38:408833:25057",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-zechariah-2026-11-11/authors/matthew-henry/ZEC/12.json",
+      "source_blob": "a35bedf2d7f8e4d3859966dc455566cfb9843960",
+      "source_record_sha256": "bc6ea5d8d3716c473bec51693b17fca952ccf24a292121b3e62eff5c6af4028b",
+      "projection_blob": "6207a46cafe90272f6024b8405ef50af7a8a6d1d",
+      "reference_blob": "7cff298f6c162ee20e6e33ff6f62b55f8cd3e1c0",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "79c60dce6f98a843a7137e2e0f705e870017ee859d27bcd1c9b65c0182f5d8c7",
+      "reader_length": 19799,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 948,
+        "detected_from": 1,
+        "verse": 6,
+        "letters": 42,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.19047619047619047,
+        "drop": 0.8095238095238095,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "302103ab63e38304f7f4a7c5222e7aada1b56f45b1cb4c84ae42ccff5f9391d1"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:ZEC.12.9-14:38:433890:17471",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-zechariah-2026-11-11/authors/matthew-henry/ZEC/12.json",
+      "source_blob": "a35bedf2d7f8e4d3859966dc455566cfb9843960",
+      "source_record_sha256": "19bca8d49b19e87df8942ec6588b76b24fc1c21328273adc6a216c7e38ecaf6a",
+      "projection_blob": "6207a46cafe90272f6024b8405ef50af7a8a6d1d",
+      "reference_blob": "7cff298f6c162ee20e6e33ff6f62b55f8cd3e1c0",
+      "indexed_from": 9,
+      "indexed_to": 14,
+      "reader_sha256": "f4babeef56bf10512cfad31d446adc81d4e7082cc5acf9a27e3934d7e5ebff65",
+      "reader_length": 13815,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 58,
+        "end": 983,
+        "detected_from": 9,
+        "verse": 14,
+        "letters": 58,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22413793103448276,
+        "drop": 0.7758620689655172,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "fc7a8a95aea2311285d23bcc099d497133f98e8313f45d6f20b2031eba4c1750"
+      },
+      "headings": [
+        "Promises to Judah; Evangelical Predictions. ( b. c. 500.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 51,
+          "text": "Promises to Judah; Evangelical Predictions. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ZEC.13.1-6:38:452335:16663",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-zechariah-2026-11-11/authors/matthew-henry/ZEC/13.json",
+      "source_blob": "76b7e9912f63b52aae78b496ea0bc5ea44855822",
+      "source_record_sha256": "5f0f68980fef367a5a950c0e831ea924714b52839e97c2d09ad7f4462293e91b",
+      "projection_blob": "6207a46cafe90272f6024b8405ef50af7a8a6d1d",
+      "reference_blob": "61eb4aff107e65d61f49f94388bdbbd4b403a2cd",
+      "indexed_from": 1,
+      "indexed_to": 6,
+      "reader_sha256": "df38ca8d5fbe4a48bde496f6af0713f00e630d7ead902c9d9751610c876da517",
+      "reader_length": 13631,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 892,
+        "detected_from": 1,
+        "verse": 5,
+        "letters": 29,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.1724137931034483,
+        "drop": 0.8275862068965517,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f9d9b3ae5c5dab26a21430d0bcdb5fab630792bbde607759e32f8c9cf7223ec5"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:ZEC.13.7-9:38:468998:9589",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-zechariah-2026-11-11/authors/matthew-henry/ZEC/13.json",
+      "source_blob": "76b7e9912f63b52aae78b496ea0bc5ea44855822",
+      "source_record_sha256": "666cc0149b6a0d6c2d4cb1f1c554f1ff58df3d5f119e93f3a6d2b3db7b20d452",
+      "projection_blob": "6207a46cafe90272f6024b8405ef50af7a8a6d1d",
+      "reference_blob": "61eb4aff107e65d61f49f94388bdbbd4b403a2cd",
+      "indexed_from": 7,
+      "indexed_to": 9,
+      "reader_sha256": "d7c455a6e7ab71dcda79b57fb0a032b9e6dad6f2e239078a589b932d501fcffa",
+      "reader_length": 7082,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 46,
+        "end": 649,
+        "detected_from": 7,
+        "verse": 9,
+        "letters": 186,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19892473118279574,
+        "drop": 0.8010752688172043,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "8d6e333db2bcb1183912f2025b650d27a34788716ee90ce22ae2d68843b194c0"
+      },
+      "headings": [
+        "Sufferings of Christ Predicted. ( b. c. 500.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 39,
+          "text": "Sufferings of Christ Predicted. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ZEC.14.1-7:38:480914:17028",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-zechariah-2026-11-11/authors/matthew-henry/ZEC/14.json",
+      "source_blob": "3ce60b79fe36ae14c6cfdb2033e641c0dc42f949",
+      "source_record_sha256": "16838a20bca851f6eea94c7be7667f10d5a786e8fab6e0ce28de3bb4f2df7981",
+      "projection_blob": "6207a46cafe90272f6024b8405ef50af7a8a6d1d",
+      "reference_blob": "ff9e6dd8a29325fc6add5b55fbc2f59c8a77fe2d",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "97aef0a5cf4d935485463a952b8057ac093080dcff161e7bbf1335aacfd8ae05",
+      "reader_length": 12794,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1281,
+        "detected_from": 1,
+        "verse": 7,
+        "letters": 109,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15596330275229353,
+        "drop": 0.8440366972477065,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "6ee9dbcc4f91a2a1cdd094badb0b9c1e0e5ece7ac5aa85093be93160ef143bb2"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:ZEC.14.8-15:38:497942:16654",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-zechariah-2026-11-11/authors/matthew-henry/ZEC/14.json",
+      "source_blob": "3ce60b79fe36ae14c6cfdb2033e641c0dc42f949",
+      "source_record_sha256": "1604ab7c2813e50a04eb4909de8ed4fb0bdd4df3ec7e0afc9490d90b9fa58626",
+      "projection_blob": "6207a46cafe90272f6024b8405ef50af7a8a6d1d",
+      "reference_blob": "ff9e6dd8a29325fc6add5b55fbc2f59c8a77fe2d",
+      "indexed_from": 8,
+      "indexed_to": 15,
+      "reader_sha256": "3c6502bd76a15317ec6d64cedf2cce938c4948c5e14af90a0de5d52298ee22c0",
+      "reader_length": 13386,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 70,
+        "end": 1586,
+        "detected_from": 8,
+        "verse": 15,
+        "letters": 113,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2566371681415929,
+        "drop": 0.7433628318584071,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "62f9a353a6c2b015b449bc59f48bbffa72dd5683bfb1fc2c30ac1d1bb58b5000"
+      },
+      "headings": [
+        "Blessings Promised to the Church; Judgments Threatened. ( b. c. 500.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 63,
+          "text": "Blessings Promised to the Church; Judgments Threatened. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ZEC.14.16-21:38:514596:17329",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-zechariah-2026-11-11/authors/matthew-henry/ZEC/14.json",
+      "source_blob": "3ce60b79fe36ae14c6cfdb2033e641c0dc42f949",
+      "source_record_sha256": "d712c5e27475778d3b436b97586d4022cf410cb43c4dc028c79c43435d4e809b",
+      "projection_blob": "6207a46cafe90272f6024b8405ef50af7a8a6d1d",
+      "reference_blob": "ff9e6dd8a29325fc6add5b55fbc2f59c8a77fe2d",
+      "indexed_from": 16,
+      "indexed_to": 21,
+      "reader_sha256": "c155a7a759806b5c5af5a5f87b3d5edd9bc57986dabbc40d10e9dc7dd3b5b3c5",
+      "reader_length": 14069,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 89,
+        "end": 1208,
+        "detected_from": 16,
+        "verse": 21,
+        "letters": 194,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22680412371134018,
+        "drop": 0.7731958762886598,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "061df8590aaa60738a2dacefb58bab18c09f2495b612c3e44a8ac13875f30fd9"
+      },
+      "headings": [
+        "Evangelical Predictions; Threatenings and Promises; Encouraging Prospects. ( b. c. 500.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 82,
+          "text": "Evangelical Predictions; Threatenings and Promises; Encouraging Prospects. ( b. c."
+        }
+      ]
+    }
+  ]
+}

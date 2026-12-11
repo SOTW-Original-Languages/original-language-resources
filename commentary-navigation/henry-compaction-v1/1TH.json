@@ -1,0 +1,694 @@
+{
+  "schema_version": "1.0.0",
+  "book": "1TH",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "reference_commit": "bba00aeebafa96b9c02d2c8ddeb92c231ddec8e4",
+  "algorithm": "v2.7",
+  "offsets": "UTF-16, end exclusive, trimmed projected reader text",
+  "rows": [
+    {
+      "id": "sword:mhc:1TH.1.1-1:13:247:6768",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-first-thessalonians-2026-11-14/authors/matthew-henry/1TH/1.json",
+      "source_blob": "e54d1c026271d55245c194b80c00a4f1d604de46",
+      "source_record_sha256": "8b3f2690a75b5bb2ace338ee46f26a94642cba34f4df717fbe91a6dd2134de15",
+      "projection_blob": "c03e581d404e08c43b5f0279811b98febd4bc614",
+      "reference_blob": "fe04e1d23ed6e1f2df663ea2e82e1dd03db09d10",
+      "indexed_from": 1,
+      "indexed_to": 1,
+      "reader_sha256": "31d076484304dad9e260e8da2ecbf9ff69c19e4b33ee317b927f8afddd9d916c",
+      "reader_length": 2937,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 53,
+        "end": 261,
+        "detected_from": 1,
+        "verse": 1,
+        "letters": 161,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19875776397515532,
+        "drop": 0.8012422360248447,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "6c52ce5c3439fac87ffa61d00090f78c3d4e6a4c8cef1bc8ab014d7354702e24"
+      },
+      "headings": [
+        "Inscription and Apostolical Salutation. ( a. d. 51.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 47,
+          "text": "Inscription and Apostolical Salutation. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1TH.1.2-5:13:7015:9571",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-first-thessalonians-2026-11-14/authors/matthew-henry/1TH/1.json",
+      "source_blob": "e54d1c026271d55245c194b80c00a4f1d604de46",
+      "source_record_sha256": "ffcb80a6ad5ee7264e5a1736181fed29f08dc9a359ec77309396542d13b4496a",
+      "projection_blob": "c03e581d404e08c43b5f0279811b98febd4bc614",
+      "reference_blob": "fe04e1d23ed6e1f2df663ea2e82e1dd03db09d10",
+      "indexed_from": 2,
+      "indexed_to": 5,
+      "reader_sha256": "342ef72c46309cdb429224c459325e7ca894fca2d949fa16ec103cbfcf015598",
+      "reader_length": 8466,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 496,
+        "detected_from": 2,
+        "verse": 5,
+        "letters": 133,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18045112781954886,
+        "drop": 0.8195488721804511,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "14053dea59eda8df3436609637771051ba0b60bf1ea8067c29739ed4af946951"
+      },
+      "headings": [
+        "Thanksgiving to God. ( a. d. 51.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "Thanksgiving to God. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1TH.1.6-10:13:16586:6488",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-first-thessalonians-2026-11-14/authors/matthew-henry/1TH/1.json",
+      "source_blob": "e54d1c026271d55245c194b80c00a4f1d604de46",
+      "source_record_sha256": "b107e72454ec496c52b64d3b3606776fedad692e2413dc21fb9a4a524051c876",
+      "projection_blob": "c03e581d404e08c43b5f0279811b98febd4bc614",
+      "reference_blob": "fe04e1d23ed6e1f2df663ea2e82e1dd03db09d10",
+      "indexed_from": 6,
+      "indexed_to": 10,
+      "reader_sha256": "89c2eca12c8da05007798112ac3786568cde949684b0efb1a5cb4f5312548ebc",
+      "reader_length": 5372,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 48,
+        "end": 430,
+        "detected_from": 6,
+        "verse": 8,
+        "letters": 144,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18055555555555558,
+        "drop": 0.8194444444444444,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ad4287d9edd559e028cbaff14c0fddaa746a8bf30b8556f0e002da7d06eb0abb"
+      },
+      "headings": [
+        "Evidence of the Apostle's Success. ( a. d. 51.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 42,
+          "text": "Evidence of the Apostle's Success. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1TH.2.1-6:13:23815:9419",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-first-thessalonians-2026-11-14/authors/matthew-henry/1TH/2.json",
+      "source_blob": "33c5d4fa25402120e4409f00e1abf1de48f228b4",
+      "source_record_sha256": "92e10c055c00630c1afd94b7211be542d41a5b3a7dbbd7aa27532d2f206f67fa",
+      "projection_blob": "c03e581d404e08c43b5f0279811b98febd4bc614",
+      "reference_blob": "9b9600d9c62d5b8fd3bf449a42e79aceae2984b2",
+      "indexed_from": 1,
+      "indexed_to": 6,
+      "reader_sha256": "c7682761b67ea685f2e442040e2bbb2f719567f5d2e1e7adfc023001b5ddba68",
+      "reader_length": 7710,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 38,
+        "end": 591,
+        "detected_from": 1,
+        "verse": 5,
+        "letters": 52,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.17307692307692313,
+        "drop": 0.8269230769230769,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "3003468d66ee67f1f89029aeaa855954092ec169996d01123173ac2ffc22a542"
+      },
+      "headings": [
+        "The Primitive Ministers. ( a. d. 51.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "The Primitive Ministers. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1TH.2.7-12:13:33234:8638",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-first-thessalonians-2026-11-14/authors/matthew-henry/1TH/2.json",
+      "source_blob": "33c5d4fa25402120e4409f00e1abf1de48f228b4",
+      "source_record_sha256": "8b65df15825107719c11fb9f83dba5812155b9f5002d14610e98c3f75704bda7",
+      "projection_blob": "c03e581d404e08c43b5f0279811b98febd4bc614",
+      "reference_blob": "9b9600d9c62d5b8fd3bf449a42e79aceae2984b2",
+      "indexed_from": 7,
+      "indexed_to": 12,
+      "reader_sha256": "86d35c1dfb925c11a3c228d62c852486cec6ece6706b45caeaae2102efb29d76",
+      "reader_length": 7355,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 38,
+        "end": 760,
+        "detected_from": 7,
+        "verse": 12,
+        "letters": 64,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.203125,
+        "drop": 0.796875,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f1fac19c5b61b8efdebe334c45d721e86838fa72c33f9410a07e397076588464"
+      },
+      "headings": [
+        "The Primitive Ministers. ( a. d. 51.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "The Primitive Ministers. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1TH.2.13-16:13:41872:9467",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-first-thessalonians-2026-11-14/authors/matthew-henry/1TH/2.json",
+      "source_blob": "33c5d4fa25402120e4409f00e1abf1de48f228b4",
+      "source_record_sha256": "7ebd4f3c808ee53da15b4729c5012fc2318e482a4c1139e3dae9c354512546ed",
+      "projection_blob": "c03e581d404e08c43b5f0279811b98febd4bc614",
+      "reference_blob": "9b9600d9c62d5b8fd3bf449a42e79aceae2984b2",
+      "indexed_from": 13,
+      "indexed_to": 16,
+      "reader_sha256": "a3a05dfac4e0f34043964811229e54cf50c63afe9e75959ed1095f591d9be6ea",
+      "reader_length": 7964,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 48,
+        "end": 365,
+        "detected_from": 13,
+        "verse": 14,
+        "letters": 53,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.18867924528301883,
+        "drop": 0.8113207547169812,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e8a5467a6b7723cd55c44c4096934bbc645fb90238ae26312bb5048a6b913395"
+      },
+      "headings": [
+        "Effects of the Christian Ministry. ( a. d. 51.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 42,
+          "text": "Effects of the Christian Ministry. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1TH.2.17-20:13:51339:3764",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-first-thessalonians-2026-11-14/authors/matthew-henry/1TH/2.json",
+      "source_blob": "33c5d4fa25402120e4409f00e1abf1de48f228b4",
+      "source_record_sha256": "e7129984308528976a94abe3bf841daee48c8ef40f6b8614591a3c70b640d40a",
+      "projection_blob": "c03e581d404e08c43b5f0279811b98febd4bc614",
+      "reference_blob": "9b9600d9c62d5b8fd3bf449a42e79aceae2984b2",
+      "indexed_from": 17,
+      "indexed_to": 20,
+      "reader_sha256": "83722a57c75eed3e21006ed58ba3d51f482befa6b17c86e08b214d89566e90fd",
+      "reader_length": 3009,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 48,
+        "end": 456,
+        "detected_from": 17,
+        "verse": 20,
+        "letters": 22,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.13636363636363635,
+        "drop": 0.8636363636363636,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2cee8b9a204c632c5f048054a88ac2df4be79fd0cf578515499eca219972f32b"
+      },
+      "headings": [
+        "Effects of the Christian Ministry. ( a. d. 51.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 42,
+          "text": "Effects of the Christian Ministry. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1TH.3.1-5:13:55861:8459",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-first-thessalonians-2026-11-14/authors/matthew-henry/1TH/3.json",
+      "source_blob": "8ffd949f66f90cb9a9e5cd330cf03efb175faa01",
+      "source_record_sha256": "f9febaa9672350ee1ec9f00fca8d2ca4995a94945b2457e546a754db976d9c1c",
+      "projection_blob": "c03e581d404e08c43b5f0279811b98febd4bc614",
+      "reference_blob": "9c06b414442eed409f1f1726e2f02852e523110e",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "d2adfde3805b748fed68876c8626670fef12dceb5455ccd7737b2e419058ece5",
+      "reader_length": 7068,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 37,
+        "end": 679,
+        "detected_from": 1,
+        "verse": 5,
+        "letters": 116,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18103448275862066,
+        "drop": 0.8189655172413793,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ed4a1583810be66fd3aadbe447d88a4f6c1776125d73c2e5cd0a18fd0a15b167"
+      },
+      "headings": [
+        "The Mission of Timothy. ( a. d. 51.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 31,
+          "text": "The Mission of Timothy. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1TH.3.6-10:13:64320:5766",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-first-thessalonians-2026-11-14/authors/matthew-henry/1TH/3.json",
+      "source_blob": "8ffd949f66f90cb9a9e5cd330cf03efb175faa01",
+      "source_record_sha256": "f1b71e4644220dc4894523cdf7bd4f777ade36bfb748aeaae6c2534da58a3559",
+      "projection_blob": "c03e581d404e08c43b5f0279811b98febd4bc614",
+      "reference_blob": "9c06b414442eed409f1f1726e2f02852e523110e",
+      "indexed_from": 6,
+      "indexed_to": 10,
+      "reader_sha256": "4c77e57a07f1912bcd32426a6706175342ba42a03d083235d77e0c03b4657ffd",
+      "reader_length": 4931,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 37,
+        "end": 626,
+        "detected_from": 6,
+        "verse": 10,
+        "letters": 95,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1473684210526316,
+        "drop": 0.8526315789473684,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a6284a8aab6e87d04097974fb4aafcedb3589b1b5df0a4c6a19410dad5c4fc98"
+      },
+      "headings": [
+        "The Mission of Timothy. ( a. d. 51.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 31,
+          "text": "The Mission of Timothy. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1TH.3.11-13:13:70086:5928",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-first-thessalonians-2026-11-14/authors/matthew-henry/1TH/3.json",
+      "source_blob": "8ffd949f66f90cb9a9e5cd330cf03efb175faa01",
+      "source_record_sha256": "45b34fc7c391a9ed6eddd83539fe8095d63e627cf1a01b5bccb7db7eecd561d8",
+      "projection_blob": "c03e581d404e08c43b5f0279811b98febd4bc614",
+      "reference_blob": "9c06b414442eed409f1f1726e2f02852e523110e",
+      "indexed_from": 11,
+      "indexed_to": 13,
+      "reader_sha256": "c56c38fba88aa9bbdffccf23aafa84e3f80605d0f98e010a603fe9d515c23218",
+      "reader_length": 5059,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 31,
+        "end": 394,
+        "detected_from": 11,
+        "verse": 13,
+        "letters": 121,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20661157024793386,
+        "drop": 0.7933884297520661,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "8733c04a02b26cce430b030fc8aa1ac5b40eb26cbdcb8967dba56438ee603fa5"
+      },
+      "headings": [
+        "Apostolic Prayer. ( a. d. 51.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 25,
+          "text": "Apostolic Prayer. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1TH.4.1-8:13:76754:12456",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-first-thessalonians-2026-11-14/authors/matthew-henry/1TH/4.json",
+      "source_blob": "aa277c2b970c58aaca985506c2fd2369d59b4e78",
+      "source_record_sha256": "2761a1460d4eea60e46873d3e6a4d6bcdefa8142c630058624cac75f2d5b59b1",
+      "projection_blob": "c03e581d404e08c43b5f0279811b98febd4bc614",
+      "reference_blob": "9a24f9f406bf0f5ed3eb05a0ae3b564f91cdbd90",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "0f87ff70be4195be65a4fb44aa76e21012dbfc832d74b04c2bc86e5274815ac4",
+      "reader_length": 10146,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 65,
+        "end": 907,
+        "detected_from": 1,
+        "verse": 8,
+        "letters": 80,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16249999999999998,
+        "drop": 0.8375,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "060b88b0f56baa6ae846a711abbe30b7df7b7344893acfdd5238f15c2ca6249b"
+      },
+      "headings": [
+        "Exhortations to Holiness; Caution against Impurity. ( a. d. 51.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 59,
+          "text": "Exhortations to Holiness; Caution against Impurity. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1TH.4.9-12:13:89210:6069",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-first-thessalonians-2026-11-14/authors/matthew-henry/1TH/4.json",
+      "source_blob": "aa277c2b970c58aaca985506c2fd2369d59b4e78",
+      "source_record_sha256": "6fd6c52ae13722966207e2b976b7ba29cbcf17ba7abf9a7e5bbe8d136d590906",
+      "projection_blob": "c03e581d404e08c43b5f0279811b98febd4bc614",
+      "reference_blob": "9a24f9f406bf0f5ed3eb05a0ae3b564f91cdbd90",
+      "indexed_from": 9,
+      "indexed_to": 12,
+      "reader_sha256": "6c4170af9e768df1c2a8f31ca335602b4e339f5f31759696a1e4e1886ce36156",
+      "reader_length": 5087,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 29,
+        "end": 504,
+        "detected_from": 9,
+        "verse": 12,
+        "letters": 74,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17567567567567566,
+        "drop": 0.8243243243243243,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "4bcd568694b2a35edb1a084dc760b3547db5bf493d7f0ce8dd107a722910a907"
+      },
+      "headings": [
+        "Brotherly Love. ( a. d. 51.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 23,
+          "text": "Brotherly Love. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1TH.4.13-18:13:95279:10582",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-first-thessalonians-2026-11-14/authors/matthew-henry/1TH/4.json",
+      "source_blob": "aa277c2b970c58aaca985506c2fd2369d59b4e78",
+      "source_record_sha256": "5d4935fb03a712cf40a8bbdbed85dff694bfcd13b203bb09b793b42b150ef812",
+      "projection_blob": "c03e581d404e08c43b5f0279811b98febd4bc614",
+      "reference_blob": "9a24f9f406bf0f5ed3eb05a0ae3b564f91cdbd90",
+      "indexed_from": 13,
+      "indexed_to": 18,
+      "reader_sha256": "36ebad810cfc63694a059f95861e58e8f2d6d1303f7f3594721be04c1b8814d3",
+      "reader_length": 8494,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 830,
+        "detected_from": 13,
+        "verse": 18,
+        "letters": 40,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.275,
+        "drop": 0.725,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "6f0f9f72d84c59448b6727e72522ac90aa6b1b219e23b450ce2664f0e593fdb1"
+      },
+      "headings": [
+        "State of Departed Saints. ( a. d. 51.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "State of Departed Saints. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1TH.5.1-5:13:107033:6457",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-first-thessalonians-2026-11-14/authors/matthew-henry/1TH/5.json",
+      "source_blob": "3eb20282783368642046d389b0b692b20b994c6b",
+      "source_record_sha256": "6d4847ebcc84d7905618873a74a094e1ac5e6fbbec8504abf091394d56674ee5",
+      "projection_blob": "c03e581d404e08c43b5f0279811b98febd4bc614",
+      "reference_blob": "bd610984af745f0199679a2cc207fa76cdc0fa92",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "1733aeb5659809f35b71ce6cee4c59c480cd9b48b34b10aaaa27e7248c652d7f",
+      "reader_length": 5097,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 35,
+        "end": 555,
+        "detected_from": 1,
+        "verse": 5,
+        "letters": 79,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15189873417721522,
+        "drop": 0.8481012658227848,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "076e25379bc7d1e3b133f7dc1adc1dae6fd1016965618dbe103f4a6554e598e3"
+      },
+      "headings": [
+        "The Coming of Christ. ( a. d. 51.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "The Coming of Christ. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1TH.5.6-10:13:113490:8510",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-first-thessalonians-2026-11-14/authors/matthew-henry/1TH/5.json",
+      "source_blob": "3eb20282783368642046d389b0b692b20b994c6b",
+      "source_record_sha256": "746f82ece6b7fd02ed6357cd1e98cf4d321b1f8c2422d876f5519607bbc1d100",
+      "projection_blob": "c03e581d404e08c43b5f0279811b98febd4bc614",
+      "reference_blob": "bd610984af745f0199679a2cc207fa76cdc0fa92",
+      "indexed_from": 6,
+      "indexed_to": 10,
+      "reader_sha256": "8b276d94a7c18145b02251beae769935f82d0c78b9e951b7ed9d578fdc7a629a",
+      "reader_length": 7476,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 307,
+        "detected_from": 6,
+        "verse": 8,
+        "letters": 73,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.23287671232876717,
+        "drop": 0.7671232876712328,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "298674e84ee7745f47b213055f042986dcdc83be1ab52785e1614f8d8df255c5"
+      },
+      "headings": [
+        "Watchfulness and Sobriety. ( a. d. 51.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "Watchfulness and Sobriety. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1TH.5.11-15:13:122000:10811",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-first-thessalonians-2026-11-14/authors/matthew-henry/1TH/5.json",
+      "source_blob": "3eb20282783368642046d389b0b692b20b994c6b",
+      "source_record_sha256": "24a3d4af574724b77860e73b546780390374532a3a5a38ee271961e78cded950",
+      "projection_blob": "c03e581d404e08c43b5f0279811b98febd4bc614",
+      "reference_blob": "bd610984af745f0199679a2cc207fa76cdc0fa92",
+      "indexed_from": 11,
+      "indexed_to": 15,
+      "reader_sha256": "8d012714f92fafbd9cbbe9118515978c099f5e70a40fe058e93fb632d5a5f431",
+      "reader_length": 9153,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 67,
+        "end": 625,
+        "detected_from": 11,
+        "verse": 15,
+        "letters": 96,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15625,
+        "drop": 0.84375,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "0c30254b9ec34c8049f674ba7f847da8f074a9a2ef76b7f46dab2ef46c3dcb84"
+      },
+      "headings": [
+        "Various Exhortations; Duty towards Fellow-Christians. ( a. d. 51.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 61,
+          "text": "Various Exhortations; Duty towards Fellow-Christians. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1TH.5.16-22:13:132811:7222",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-first-thessalonians-2026-11-14/authors/matthew-henry/1TH/5.json",
+      "source_blob": "3eb20282783368642046d389b0b692b20b994c6b",
+      "source_record_sha256": "9110e3ca26755d7936ff8aea75d8a5e25b8bec18cd8e5216689b64f9c6bc8dbd",
+      "projection_blob": "c03e581d404e08c43b5f0279811b98febd4bc614",
+      "reference_blob": "bd610984af745f0199679a2cc207fa76cdc0fa92",
+      "indexed_from": 16,
+      "indexed_to": 22,
+      "reader_sha256": "f856bedf5e3ef728da52715b7b881fa9be2235e80dbacdff38f790521e20204f",
+      "reader_length": 6080,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 41,
+        "end": 323,
+        "detected_from": 16,
+        "verse": 22,
+        "letters": 30,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.06666666666666665,
+        "drop": 0.9333333333333333,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "0fc6123341ba5cda23258422e78d705fca4fcbe020a48526d1ba67ebe8371764"
+      },
+      "headings": [
+        "Various Short Exhortations. ( a. d. 51.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "Various Short Exhortations. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1TH.5.23-28:13:140033:6378",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-first-thessalonians-2026-11-14/authors/matthew-henry/1TH/5.json",
+      "source_blob": "3eb20282783368642046d389b0b692b20b994c6b",
+      "source_record_sha256": "a2fdc99f1fcadb4bf1e3ba44d9281a8675eb792b1322e740f884e7355157dbe2",
+      "projection_blob": "c03e581d404e08c43b5f0279811b98febd4bc614",
+      "reference_blob": "bd610984af745f0199679a2cc207fa76cdc0fa92",
+      "indexed_from": 23,
+      "indexed_to": 28,
+      "reader_sha256": "1f856f4e09804739c6af338d6eedc843459b32a77da3c456b7e139021a980e2b",
+      "reader_length": 4914,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 50,
+        "end": 331,
+        "detected_from": 23,
+        "verse": 26,
+        "letters": 24,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.08333333333333337,
+        "drop": 0.9166666666666666,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ff80534124cbeefdb7780e6cfacaec55f2cc60064e08e6bb66be42db8317fc89"
+      },
+      "headings": [
+        "Paul's Prayer for the Thessalonians. ( a. d. 51.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 44,
+          "text": "Paul's Prayer for the Thessalonians. ( a. d."
+        }
+      ]
+    }
+  ]
+}

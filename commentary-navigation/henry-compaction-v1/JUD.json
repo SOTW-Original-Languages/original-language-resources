@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0.0",
+  "book": "JUD",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "reference_commit": "bba00aeebafa96b9c02d2c8ddeb92c231ddec8e4",
+  "algorithm": "v2.7",
+  "offsets": "UTF-16, end exclusive, trimmed projected reader text",
+  "rows": [
+    {
+      "id": "sword:mhc:JUD.1.1-2:26:390:16398",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-jude-2026-11-15/authors/matthew-henry/JUD/1.json",
+      "source_blob": "ee86c80e29fa3fa4f509e76891d325b9f6da3ac9",
+      "source_record_sha256": "ac9aecfb80fb416f584b7b585bd8ba8e65f10dfd70b964d02ad72f71c9f5e7a4",
+      "projection_blob": "1dc25dd6370a718209f4cf53485b6c3677f81870",
+      "reference_blob": "4165c8ac89aa18e0797d4382536a118a42451f4c",
+      "indexed_from": 1,
+      "indexed_to": 2,
+      "reader_sha256": "4f4020f212370679ae9e06a4036aa39c5e82d47e19af6598079e0ca36a98db4d",
+      "reader_length": 9674,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 238,
+        "detected_from": 1,
+        "verse": 2,
+        "letters": 39,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17948717948717952,
+        "drop": 0.8205128205128205,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "dd72c9d09470ae73aabf97c65b88a3a1849d2dfa02aaad8ec1c9c510d17ff475"
+      },
+      "headings": [
+        "Apostolic Benediction. ( a. d. 66.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "Apostolic Benediction. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JUD.1.3-7:26:16788:20519",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-jude-2026-11-15/authors/matthew-henry/JUD/1.json",
+      "source_blob": "ee86c80e29fa3fa4f509e76891d325b9f6da3ac9",
+      "source_record_sha256": "6298b7010ee8751e79068538f8ed7beb713b82c204e2ba8c910c34a23c63e182",
+      "projection_blob": "1dc25dd6370a718209f4cf53485b6c3677f81870",
+      "reference_blob": "4165c8ac89aa18e0797d4382536a118a42451f4c",
+      "indexed_from": 3,
+      "indexed_to": 7,
+      "reader_sha256": "384ce287f6c6d469b9f41d344c61fe765ecce136e0119a2b6c516e652f83f92d",
+      "reader_length": 17872,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 58,
+        "end": 1072,
+        "detected_from": 3,
+        "verse": 7,
+        "letters": 170,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17647058823529416,
+        "drop": 0.8235294117647058,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "3163c4425d5bace0aa005ad8ab5b59806f582d593b39018909b801e4a37295af"
+      },
+      "headings": [
+        "The Common Salvation; Monuments of Judgment. ( a. d. 66.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 52,
+          "text": "The Common Salvation; Monuments of Judgment. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JUD.1.8-15:26:37307:21844",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-jude-2026-11-15/authors/matthew-henry/JUD/1.json",
+      "source_blob": "ee86c80e29fa3fa4f509e76891d325b9f6da3ac9",
+      "source_record_sha256": "fe1d136a00f5b1bb0000c6cfc37c6e47e28fb02fc0c048f4fe8e258cd01c9580",
+      "projection_blob": "1dc25dd6370a718209f4cf53485b6c3677f81870",
+      "reference_blob": "4165c8ac89aa18e0797d4382536a118a42451f4c",
+      "indexed_from": 8,
+      "indexed_to": 15,
+      "reader_sha256": "5fd2f9878c322bcde7ea4891949578d99e8cdb06fe5922bb1fcca626abe6d378",
+      "reader_length": 18768,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 38,
+        "end": 1120,
+        "detected_from": 8,
+        "verse": 14,
+        "letters": 99,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18181818181818177,
+        "drop": 0.8181818181818182,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "26a923f4e07aafdabbe6657c138006a254e98907eef5783031799ee4fb01371b"
+      },
+      "headings": [
+        "Contumacious Professors. ( a. d. 66.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "Contumacious Professors. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:JUD.1.16-25:26:59151:16017",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-jude-2026-11-15/authors/matthew-henry/JUD/1.json",
+      "source_blob": "ee86c80e29fa3fa4f509e76891d325b9f6da3ac9",
+      "source_record_sha256": "37ea016496c2bdde1c2f3d12042674b7e03b58cf7e0520286564e1b0923a0b2a",
+      "projection_blob": "1dc25dd6370a718209f4cf53485b6c3677f81870",
+      "reference_blob": "4165c8ac89aa18e0797d4382536a118a42451f4c",
+      "indexed_from": 16,
+      "indexed_to": 25,
+      "reader_sha256": "4bfceffe86e01361c62d67305d5ade613752f4ea59647cfb33537f5a9913919b",
+      "reader_length": 12545,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 54,
+        "end": 1341,
+        "detected_from": 15,
+        "verse": 25,
+        "letters": 77,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18181818181818177,
+        "drop": 0.8181818181818182,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "75f8e947cedc0ab5cbd046f49dd94e64aaa90ccb0a54dda0c47160925f885c19"
+      },
+      "headings": [
+        "Exhortation to the Faithful; Conclusion. ( a. d. 66.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 48,
+          "text": "Exhortation to the Faithful; Conclusion. ( a. d."
+        }
+      ]
+    }
+  ]
+}

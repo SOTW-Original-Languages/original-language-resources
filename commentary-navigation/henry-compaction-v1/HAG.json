@@ -1,0 +1,184 @@
+{
+  "schema_version": "1.0.0",
+  "book": "HAG",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "reference_commit": "bba00aeebafa96b9c02d2c8ddeb92c231ddec8e4",
+  "algorithm": "v2.7",
+  "offsets": "UTF-16, end exclusive, trimmed projected reader text",
+  "rows": [
+    {
+      "id": "sword:mhc:HAG.1.1-11:37:228:28156",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-haggai-2026-11-11/authors/matthew-henry/HAG/1.json",
+      "source_blob": "aa21c21c90db60b191e58d28981ccb90d08608fc",
+      "source_record_sha256": "8d4fd696c3eb86585f3ab241d07be30904f129b34a89da1346305a22032b8e7c",
+      "projection_blob": "90f0c88e4a53a997a4a4b2a60b323f0fe0036b39",
+      "reference_blob": "710c8e8e0f8ee7a3baee379b52984dfb02bfed5f",
+      "indexed_from": 1,
+      "indexed_to": 11,
+      "reader_sha256": "1dd3c70a73a8e02496b2a2313d7bad70e7eec15ddd72d3a33e7e652a1a126990",
+      "reader_length": 20165,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1566,
+        "detected_from": 1,
+        "verse": 11,
+        "letters": 185,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21081081081081077,
+        "drop": 0.7891891891891892,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7f7c4200462d8b27b1300dda9828f412aa293c8a69a64de41016168189475378"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:HAG.1.12-15:37:28384:8517",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-haggai-2026-11-11/authors/matthew-henry/HAG/1.json",
+      "source_blob": "aa21c21c90db60b191e58d28981ccb90d08608fc",
+      "source_record_sha256": "6c08ce162398232c41dedb69e368c8745fee73fdabfb10f9fbfd90d10ecb3698",
+      "projection_blob": "90f0c88e4a53a997a4a4b2a60b323f0fe0036b39",
+      "reference_blob": "710c8e8e0f8ee7a3baee379b52984dfb02bfed5f",
+      "indexed_from": 12,
+      "indexed_to": 15,
+      "reader_sha256": "da7233546070daa7dbdccfbecfacdd28a2b25d0b6220a4084d4aaefd46d1abff",
+      "reader_length": 6960,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 38,
+        "end": 811,
+        "detected_from": 12,
+        "verse": 15,
+        "letters": 69,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14492753623188404,
+        "drop": 0.855072463768116,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b051f8f01b6cef1cdcf4ef6c159f4429551b029714eb38068572056961f576f7"
+      },
+      "headings": [
+        "The People's Obedience. ( b. c. 520.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 31,
+          "text": "The People's Obedience. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HAG.2.1-9:37:38122:18838",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-haggai-2026-11-11/authors/matthew-henry/HAG/2.json",
+      "source_blob": "a8325266a628561494dce37c83e608a4a1584636",
+      "source_record_sha256": "c6a6d32229cb5c935f03aec4dc1d9e001eed82170ef573aa98fd5f1d5ca7ea3e",
+      "projection_blob": "90f0c88e4a53a997a4a4b2a60b323f0fe0036b39",
+      "reference_blob": "c7c69597122086fd1ebfbf2f30fe752e18aac288",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "cf27250bdbc69c0ded811acad98f995df084ca385ea2a029e90506a88a80b275",
+      "reader_length": 14674,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1286,
+        "detected_from": 1,
+        "verse": 9,
+        "letters": 120,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.23333333333333328,
+        "drop": 0.7666666666666667,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e5faed89d1f931f21778c3c06402ef8816fdd04a1860e41140792a44e261cd10"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:HAG.2.10-19:37:56960:15936",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-haggai-2026-11-11/authors/matthew-henry/HAG/2.json",
+      "source_blob": "a8325266a628561494dce37c83e608a4a1584636",
+      "source_record_sha256": "658d564f5da4c3f1ed9eb31c44720add7719e62f127a48fac601c466ebed5347",
+      "projection_blob": "90f0c88e4a53a997a4a4b2a60b323f0fe0036b39",
+      "reference_blob": "c7c69597122086fd1ebfbf2f30fe752e18aac288",
+      "indexed_from": 10,
+      "indexed_to": 19,
+      "reader_sha256": "9fddab36f1b860af59006faa65c7d0abffa03639ab4f135c229a950105c59d44",
+      "reader_length": 12964,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 83,
+        "end": 1007,
+        "detected_from": 10,
+        "verse": 16,
+        "letters": 32,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.15625,
+        "drop": 0.84375,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "0aa174087d4319a8f9489de6257817977dbe6d82d8f7fdf67237c1039a99808d"
+      },
+      "headings": [
+        "Evil More Communicable than Good; Encouragement to Build the Temple. ( b. c. 520.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 76,
+          "text": "Evil More Communicable than Good; Encouragement to Build the Temple. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HAG.2.20-23:37:72896:8146",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-haggai-2026-11-11/authors/matthew-henry/HAG/2.json",
+      "source_blob": "a8325266a628561494dce37c83e608a4a1584636",
+      "source_record_sha256": "a1d884078dc7091d3a1c5d00a1c461c0109c55fcf1675935f8c7aad7e9a89d4d",
+      "projection_blob": "90f0c88e4a53a997a4a4b2a60b323f0fe0036b39",
+      "reference_blob": "c7c69597122086fd1ebfbf2f30fe752e18aac288",
+      "indexed_from": 20,
+      "indexed_to": 23,
+      "reader_sha256": "e243e87288a511a6ebb98071f12573215a6cf1f50d2302de95f9d045b439ae88",
+      "reader_length": 6247,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 61,
+        "end": 723,
+        "detected_from": 20,
+        "verse": 23,
+        "letters": 151,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1920529801324503,
+        "drop": 0.8079470198675497,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f0d7ed9532be17bca08bbc2bfe0da5a0b1555c70256b0b647bd2af48a5fefaae"
+      },
+      "headings": [
+        "Encouraging Promises; A Promise to Zerubbabel. ( b. c. 520.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 54,
+          "text": "Encouraging Promises; A Promise to Zerubbabel. ( b. c."
+        }
+      ]
+    }
+  ]
+}

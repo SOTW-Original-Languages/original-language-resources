@@ -1,0 +1,648 @@
+{
+  "schema_version": "1.0.0",
+  "book": "MIC",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "reference_commit": "bba00aeebafa96b9c02d2c8ddeb92c231ddec8e4",
+  "algorithm": "v2.7",
+  "offsets": "UTF-16, end exclusive, trimmed projected reader text",
+  "rows": [
+    {
+      "id": "sword:mhc:MIC.1.1-7:33:227:21559",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-micah-2026-11-11/authors/matthew-henry/MIC/1.json",
+      "source_blob": "07322838f8d191f0d761f7b864e5e0cffe3db387",
+      "source_record_sha256": "972ea4579e8a8c2d2bb0b499e214b86b4d5d6ca9c0d0a0897613795f7c5e8bd9",
+      "projection_blob": "0b354ffd8a09f6deaa428b536174c6a245fa370e",
+      "reference_blob": "1ecd6768ca728d7b8c08cf29ee0a6172361db00e",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "d7eae2a92d0f510fe6eda82e98a30ca05ccae8d87fabb0802d8ff70d1da45760",
+      "reader_length": 13871,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 823,
+        "detected_from": 1,
+        "verse": 6,
+        "letters": 28,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.2857142857142857,
+        "drop": 0.7142857142857143,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "1e58638c87290441ca044b1ede1ee46b03ff2d7283e3ef4a65e9a643dc4a945a"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:MIC.1.8-16:33:21786:12278",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-micah-2026-11-11/authors/matthew-henry/MIC/1.json",
+      "source_blob": "07322838f8d191f0d761f7b864e5e0cffe3db387",
+      "source_record_sha256": "2e3b9e158ccc10f290d26f94254671fe3822c1904ab7781772c4773311576447",
+      "projection_blob": "0b354ffd8a09f6deaa428b536174c6a245fa370e",
+      "reference_blob": "1ecd6768ca728d7b8c08cf29ee0a6172361db00e",
+      "indexed_from": 8,
+      "indexed_to": 16,
+      "reader_sha256": "d3a3c7afae3f2ba976516e1a57877efb955ab0690a933f9811f7a566453f1d01",
+      "reader_length": 9820,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 35,
+        "end": 1223,
+        "detected_from": 8,
+        "verse": 16,
+        "letters": 108,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17592592592592593,
+        "drop": 0.8240740740740741,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "d4c20f1cc596988d665c24d8a20279bdc0eb4c3885731784e145e5fbfe4af737"
+      },
+      "headings": [
+        "Judgments Predicted. ( b. c. 743.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "Judgments Predicted. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MIC.2.1-5:33:35266:11474",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-micah-2026-11-11/authors/matthew-henry/MIC/2.json",
+      "source_blob": "a6af85276710dd6105034defae87ce4c564cbf4e",
+      "source_record_sha256": "4729e4038d42a5ca84105671747cf9e1001f353f67a324de266c45785050eb75",
+      "projection_blob": "0b354ffd8a09f6deaa428b536174c6a245fa370e",
+      "reference_blob": "de677b71e2ae8f3d6187aac485a13faadf4fd9ca",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "a95ebb33173993fcf6a645528e5da422e8d454af6f194e74e0851df4600afbe0",
+      "reader_length": 9674,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 38,
+        "end": 857,
+        "detected_from": 1,
+        "verse": 5,
+        "letters": 75,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21333333333333337,
+        "drop": 0.7866666666666666,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "1b35179347362cd792688be7e8378157a796c4b186a350ac35b3792f95c227b7"
+      },
+      "headings": [
+        "The Sins of the People. ( b. c. 740.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 31,
+          "text": "The Sins of the People. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MIC.2.6-11:33:46740:17984",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-micah-2026-11-11/authors/matthew-henry/MIC/2.json",
+      "source_blob": "a6af85276710dd6105034defae87ce4c564cbf4e",
+      "source_record_sha256": "4f926700354d738a2ce9337763422fcc3b5036acde85412f8e2d27e0ee40f5fa",
+      "projection_blob": "0b354ffd8a09f6deaa428b536174c6a245fa370e",
+      "reference_blob": "de677b71e2ae8f3d6187aac485a13faadf4fd9ca",
+      "indexed_from": 6,
+      "indexed_to": 11,
+      "reader_sha256": "721ded94c33c3bb2d31043dec6966dacb11a03d8129691e111b1349ed621cf9b",
+      "reader_length": 14676,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 91,
+        "end": 929,
+        "detected_from": 6,
+        "verse": 11,
+        "letters": 125,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16000000000000003,
+        "drop": 0.84,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "12b4eddcae673213dbe02784cf8208421d0b12ec3b0e13e370a5b0934a1d0ac6"
+      },
+      "headings": [
+        "Expostulation with the House of Jacob; The Sin and Punishment of Oppression. ( b. c. 740.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 84,
+          "text": "Expostulation with the House of Jacob; The Sin and Punishment of Oppression. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MIC.2.12-13:33:64724:5630",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-micah-2026-11-11/authors/matthew-henry/MIC/2.json",
+      "source_blob": "a6af85276710dd6105034defae87ce4c564cbf4e",
+      "source_record_sha256": "ab79ccf5470cc6a3ff08c5c419f3a544fa6ce318ae5250900b65de72d0385b27",
+      "projection_blob": "0b354ffd8a09f6deaa428b536174c6a245fa370e",
+      "reference_blob": "de677b71e2ae8f3d6187aac485a13faadf4fd9ca",
+      "indexed_from": 12,
+      "indexed_to": 13,
+      "reader_sha256": "b159a020da932e012d6e854fd69631a50eee748f983059a6f29f5c580f25c56f",
+      "reader_length": 4442,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 33,
+        "end": 469,
+        "detected_from": 12,
+        "verse": 13,
+        "letters": 144,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2152777777777778,
+        "drop": 0.7847222222222222,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ef82ef904fb3ce3416cb063dd7dd89a4372eb48103561a8abc1aae6ec331388b"
+      },
+      "headings": [
+        "Promises of Mercy. ( b. c. 740.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 26,
+          "text": "Promises of Mercy. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MIC.3.1-7:33:71767:12561",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-micah-2026-11-11/authors/matthew-henry/MIC/3.json",
+      "source_blob": "1826f5028c004f358c92626c2c4897f2dbd114a4",
+      "source_record_sha256": "89ed53f26d2903e0251e3cca5a54a6b2f824b53d1f4c64f3fb4e24a41a13151e",
+      "projection_blob": "0b354ffd8a09f6deaa428b536174c6a245fa370e",
+      "reference_blob": "4e311d1bd10eea6c0d83380688f85f9e165c8205",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "a2f723855900618495b7adeb77b7088c0e455cf6a06c9f1a8b8cfb03a9cbf848",
+      "reader_length": 10205,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 54,
+        "end": 1176,
+        "detected_from": 1,
+        "verse": 7,
+        "letters": 102,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.196078431372549,
+        "drop": 0.803921568627451,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "60b7ed1cbf43c5db512b0a2218d11967f38486a13884f96ff3d49c9fd3b4f47e"
+      },
+      "headings": [
+        "The Crimes of the Princes and Prophets. ( b. c. 726.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 47,
+          "text": "The Crimes of the Princes and Prophets. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MIC.3.8-12:33:84328:14940",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-micah-2026-11-11/authors/matthew-henry/MIC/3.json",
+      "source_blob": "1826f5028c004f358c92626c2c4897f2dbd114a4",
+      "source_record_sha256": "c8a1d07d0d995f22dfc7e16a3557bbded1f751ccae437e1d40692e79f469d85b",
+      "projection_blob": "0b354ffd8a09f6deaa428b536174c6a245fa370e",
+      "reference_blob": "4e311d1bd10eea6c0d83380688f85f9e165c8205",
+      "indexed_from": 8,
+      "indexed_to": 12,
+      "reader_sha256": "6bfa93ca83858f3ab31be0b018bf94bb24977a05ce69c22b0171dc653c9be731",
+      "reader_length": 12383,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 54,
+        "end": 786,
+        "detected_from": 8,
+        "verse": 12,
+        "letters": 123,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1869918699186992,
+        "drop": 0.8130081300813008,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "1b83b5b49b154541f991dc4d864076968342dc89f5b2c4c970303aa60042c00c"
+      },
+      "headings": [
+        "The Crimes of the Princes and Prophets. ( b. c. 726.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 47,
+          "text": "The Crimes of the Princes and Prophets. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MIC.4.1-7:33:100840:20133",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-micah-2026-11-11/authors/matthew-henry/MIC/4.json",
+      "source_blob": "e3232bcbe415c7bdb63b90f8bfe80f2e76039c96",
+      "source_record_sha256": "b721501eebcc7e4a55485b0229030445b4b808035cc3bb0df9aae5a6a8f24008",
+      "projection_blob": "0b354ffd8a09f6deaa428b536174c6a245fa370e",
+      "reference_blob": "bd6771cb1be8dfd2c6d3adec83f11de727000230",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "88a34ba7bc6e7efdfbc04e988799721ef46ce4fba079224d75d1bd2321d5dfb8",
+      "reader_length": 15422,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 54,
+        "end": 1383,
+        "detected_from": 1,
+        "verse": 7,
+        "letters": 133,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18045112781954886,
+        "drop": 0.8195488721804511,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "1b608c87fe580d9cdf0a64c711ff1d2d1bf2c06bccd3debc749d6510effc4c74"
+      },
+      "headings": [
+        "The Prosperity of the Church Predicted. ( b. c. 726.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 47,
+          "text": "The Prosperity of the Church Predicted. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MIC.4.8-13:33:120973:16538",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-micah-2026-11-11/authors/matthew-henry/MIC/4.json",
+      "source_blob": "e3232bcbe415c7bdb63b90f8bfe80f2e76039c96",
+      "source_record_sha256": "b1ebb93d2f2833502efd30dc7c5049caf5ff7675dc2bc92e7c19971a3074e9a1",
+      "projection_blob": "0b354ffd8a09f6deaa428b536174c6a245fa370e",
+      "reference_blob": "bd6771cb1be8dfd2c6d3adec83f11de727000230",
+      "indexed_from": 8,
+      "indexed_to": 13,
+      "reader_sha256": "264ef9d839b4316853f1ac206e70dea1362997d0dbdd3d6b64a8f1a8dabc3246",
+      "reader_length": 12860,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 37,
+        "end": 1158,
+        "detected_from": 8,
+        "verse": 13,
+        "letters": 194,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2319587628865979,
+        "drop": 0.7680412371134021,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "48efe6abac8007cbaeebb9b2ba0df9bfb7a72af1455241694b011a2f521b0afa"
+      },
+      "headings": [
+        "Judgments and Mercies. ( b. c. 726.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "Judgments and Mercies. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MIC.5.1-6:33:138430:19934",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-micah-2026-11-11/authors/matthew-henry/MIC/5.json",
+      "source_blob": "90de24e09f883515f7c5a0e8e5baeffed9ea6a35",
+      "source_record_sha256": "c8ba3a97fe60cd86bec8110e022ca95109f441ceb7041e07a3eca16719ad358f",
+      "projection_blob": "0b354ffd8a09f6deaa428b536174c6a245fa370e",
+      "reference_blob": "fad8025949ea48cf6e7deed35e6d92a6682f313a",
+      "indexed_from": 1,
+      "indexed_to": 6,
+      "reader_sha256": "9946408a92647585435ab6c0fe1578b4b9aced7e6a33e617de46df168539f672",
+      "reader_length": 15341,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 104,
+        "end": 1241,
+        "detected_from": 1,
+        "verse": 6,
+        "letters": 175,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19999999999999996,
+        "drop": 0.8,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "eea63bf817c69f365115fb9bcb3c069f036b2d69c9d91e2e37162b553ef9ec1e"
+      },
+      "headings": [
+        "The Abasement and Distress of Zion; Birth of the Messiah Predicted; The Glory of Messiah. ( b. c. 720.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 97,
+          "text": "The Abasement and Distress of Zion; Birth of the Messiah Predicted; The Glory of Messiah. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MIC.5.7-15:33:158364:12427",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-micah-2026-11-11/authors/matthew-henry/MIC/5.json",
+      "source_blob": "90de24e09f883515f7c5a0e8e5baeffed9ea6a35",
+      "source_record_sha256": "13166b2bc31d0c71e676fc82047cd85c212d36570195bebf87f96f33f8d62ff1",
+      "projection_blob": "0b354ffd8a09f6deaa428b536174c6a245fa370e",
+      "reference_blob": "fad8025949ea48cf6e7deed35e6d92a6682f313a",
+      "indexed_from": 7,
+      "indexed_to": 15,
+      "reader_sha256": "93253e510630921ad524421acf4be1051be2696d1eaa396bf6634683f9487a51",
+      "reader_length": 9311,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 67,
+        "end": 1259,
+        "detected_from": 7,
+        "verse": 15,
+        "letters": 74,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16216216216216217,
+        "drop": 0.8378378378378378,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c03af839ce1fd1db9e0fd4f38d0d9be39918845deb0b8e0cc00bab7344ee4c12"
+      },
+      "headings": [
+        "The Increase of the Church; Encouraging Predictions. ( b. c. 720.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 60,
+          "text": "The Increase of the Church; Encouraging Predictions. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MIC.6.1-5:33:171952:12438",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-micah-2026-11-11/authors/matthew-henry/MIC/6.json",
+      "source_blob": "bc7ac7d3933c97dc5771bc7cf2f70b33622acb2c",
+      "source_record_sha256": "c79ae447b10aada5ef5dd655a2090dcee4db36300b189a0e375cdd726f0f478f",
+      "projection_blob": "0b354ffd8a09f6deaa428b536174c6a245fa370e",
+      "reference_blob": "db9a67e3033c8cbf1c6ccc789f3b4717a8651a83",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "979a16737ebe8150cd6340ac0b4987a2815faa926e24060dd79fdef726e789b2",
+      "reader_length": 10525,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 52,
+        "end": 755,
+        "detected_from": 1,
+        "verse": 5,
+        "letters": 143,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19580419580419584,
+        "drop": 0.8041958041958042,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "8a45940627dd0a88935e61e3cfb6f89d2e6cbfd51004b687d19b244262916e03"
+      },
+      "headings": [
+        "God's Expostulations with His People. ( b. c. 710.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 45,
+          "text": "God's Expostulations with His People. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MIC.6.6-8:33:184390:13528",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-micah-2026-11-11/authors/matthew-henry/MIC/6.json",
+      "source_blob": "bc7ac7d3933c97dc5771bc7cf2f70b33622acb2c",
+      "source_record_sha256": "2750c95b3da7ae5a1e36d9227bc01fbcd5dce47f7480f3283f3abe63391281da",
+      "projection_blob": "0b354ffd8a09f6deaa428b536174c6a245fa370e",
+      "reference_blob": "db9a67e3033c8cbf1c6ccc789f3b4717a8651a83",
+      "indexed_from": 6,
+      "indexed_to": 8,
+      "reader_sha256": "5d069b26b2d44c6022001fcd20f996ab6c100c2e6a216e42059a4ce561d2712e",
+      "reader_length": 11311,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 52,
+        "end": 541,
+        "detected_from": 6,
+        "verse": 8,
+        "letters": 113,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16814159292035402,
+        "drop": 0.831858407079646,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "47f7c0c0287428cee2222450b58d72b8dac5b8da45a1d5477dd89df9134af737"
+      },
+      "headings": [
+        "Anxiety Respecting the Divine Favour. ( b. c. 710.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 45,
+          "text": "Anxiety Respecting the Divine Favour. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MIC.6.9-16:33:197918:15577",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-micah-2026-11-11/authors/matthew-henry/MIC/6.json",
+      "source_blob": "bc7ac7d3933c97dc5771bc7cf2f70b33622acb2c",
+      "source_record_sha256": "1d7121ab451fb58299ecbd28a3f50a32d7b77f7227238880eb4d5627cae0c1e1",
+      "projection_blob": "0b354ffd8a09f6deaa428b536174c6a245fa370e",
+      "reference_blob": "db9a67e3033c8cbf1c6ccc789f3b4717a8651a83",
+      "indexed_from": 9,
+      "indexed_to": 16,
+      "reader_sha256": "30f2a1f19e205a973f1486741bed2e1fcefbeb40ed486e50775fba81078b2a56",
+      "reader_length": 12306,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 44,
+        "end": 1157,
+        "detected_from": 9,
+        "verse": 16,
+        "letters": 136,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.23529411764705888,
+        "drop": 0.7647058823529411,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "5368506eec9477f0c48859b8df9973bda8254c0470b5b7f35f248a4f58c13958"
+      },
+      "headings": [
+        "Accusations and Threatenings. ( b. c. 710.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 37,
+          "text": "Accusations and Threatenings. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MIC.7.1-6:33:215186:13364",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-micah-2026-11-11/authors/matthew-henry/MIC/7.json",
+      "source_blob": "b62d9009fd2447d3007040a5a25ce7b87c373e05",
+      "source_record_sha256": "868774d24c71624cb0dc220e600ac487d548cfeb64b85178448cfb6ec1be6eef",
+      "projection_blob": "0b354ffd8a09f6deaa428b536174c6a245fa370e",
+      "reference_blob": "610c74ac1d04665625338607a6c6500e7cbdafdd",
+      "indexed_from": 1,
+      "indexed_to": 6,
+      "reader_sha256": "c19e0c455f4a5f046df579c7b020d411dedf7f251c5e83070d6160ea34bf341b",
+      "reader_length": 11091,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 38,
+        "end": 1011,
+        "detected_from": 1,
+        "verse": 6,
+        "letters": 136,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21323529411764708,
+        "drop": 0.7867647058823529,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "6817712a7175ca2eeae4bf534874cbdeb036f3c1afa3ad284d42018f41bd4be4"
+      },
+      "headings": [
+        "The Sins of the People. ( b. c. 700.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 31,
+          "text": "The Sins of the People. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MIC.7.7-13:33:228550:12091",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-micah-2026-11-11/authors/matthew-henry/MIC/7.json",
+      "source_blob": "b62d9009fd2447d3007040a5a25ce7b87c373e05",
+      "source_record_sha256": "b8ff1785a02f3b004002ddeb50bf7433a2813591439d1e3fa4d92ecf67359e42",
+      "projection_blob": "0b354ffd8a09f6deaa428b536174c6a245fa370e",
+      "reference_blob": "610c74ac1d04665625338607a6c6500e7cbdafdd",
+      "indexed_from": 7,
+      "indexed_to": 13,
+      "reader_sha256": "33619a0f944fc435c958b6d5303891a776d008b8bbb3067f73b01bb1978d220e",
+      "reader_length": 9482,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 62,
+        "end": 1091,
+        "detected_from": 7,
+        "verse": 13,
+        "letters": 90,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.25555555555555554,
+        "drop": 0.7444444444444445,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "57004a2de8924b05bf3acc24bb140f248ec64ba7066f6f236dc9c025c432a576"
+      },
+      "headings": [
+        "Seeking Comfort in God; The Sins of the People. ( b. c. 700.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 55,
+          "text": "Seeking Comfort in God; The Sins of the People. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:MIC.7.14-20:33:240641:16527",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-micah-2026-11-11/authors/matthew-henry/MIC/7.json",
+      "source_blob": "b62d9009fd2447d3007040a5a25ce7b87c373e05",
+      "source_record_sha256": "49b8f02c3a16f533b37c1628482010374f3130d53561f4c39ebda9b54e339202",
+      "projection_blob": "0b354ffd8a09f6deaa428b536174c6a245fa370e",
+      "reference_blob": "610c74ac1d04665625338607a6c6500e7cbdafdd",
+      "indexed_from": 14,
+      "indexed_to": 20,
+      "reader_sha256": "81b931cbff599d4c0e1f974d14206d32999a644a300ea032d3c347504a90be62",
+      "reader_length": 13298,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 59,
+        "end": 1122,
+        "detected_from": 14,
+        "verse": 20,
+        "letters": 98,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.173469387755102,
+        "drop": 0.826530612244898,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "787f780feb28b31e8bcb41e12bb67dd84dfff231daf0f8a3cd3a804209834323"
+      },
+      "headings": [
+        "Encouraging Prospects; Encouraging Promises. ( b. c. 700.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 52,
+          "text": "Encouraging Prospects; Encouraging Promises. ( b. c."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,534 @@
+{
+  "schema_version": "1.0.0",
+  "book": "LAM",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "reference_commit": "bba00aeebafa96b9c02d2c8ddeb92c231ddec8e4",
+  "algorithm": "v2.7",
+  "offsets": "UTF-16, end exclusive, trimmed projected reader text",
+  "rows": [
+    {
+      "id": "sword:mhc:LAM.1.1-11:25:234:32152",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-lamentations-2026-11-10/authors/matthew-henry/LAM/1.json",
+      "source_blob": "9054bb2b69436259b7b0123e48fc40de90d0f3df",
+      "source_record_sha256": "d220556b6dbe4471746ae2d8fa5bae0a776bd4c867620662185868a8def3f795",
+      "projection_blob": "a1ae80809885234f7a1c511994c9f3fa5f6a91f4",
+      "reference_blob": "3916771b80292932208b5ef55436a492fb226222",
+      "indexed_from": 1,
+      "indexed_to": 11,
+      "reader_sha256": "4881d23e0bd1dc65cd12fa7bd73929b77c2b21c6d94b449611307154ca4758d7",
+      "reader_length": 18565,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 2098,
+        "detected_from": 1,
+        "verse": 11,
+        "letters": 119,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16806722689075626,
+        "drop": 0.8319327731092437,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ca4776668ffef82dd1e599b219c98401526268477c4b8614bc2e90cb82cf5713"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:LAM.1.12-22:25:32386:20489",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-lamentations-2026-11-10/authors/matthew-henry/LAM/1.json",
+      "source_blob": "9054bb2b69436259b7b0123e48fc40de90d0f3df",
+      "source_record_sha256": "33ddc8150c656f43f41b6c9c365961eff5e8af11fc8a8dec7805ed0475552a53",
+      "projection_blob": "a1ae80809885234f7a1c511994c9f3fa5f6a91f4",
+      "reference_blob": "3916771b80292932208b5ef55436a492fb226222",
+      "indexed_from": 12,
+      "indexed_to": 22,
+      "reader_sha256": "c820c2845ad74849107af3fdb825222b27c955ab6d643888335d6cd3171da2e1",
+      "reader_length": 15472,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 69,
+        "end": 2181,
+        "detected_from": 12,
+        "verse": 22,
+        "letters": 124,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20967741935483875,
+        "drop": 0.7903225806451613,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "724e171116c6ed683004bfde968f4c3cd9447cc676228bc3c3e8bed98f97c048"
+      },
+      "headings": [
+        "God Acknowledged in Affliction; Jerusalem's Complaint. ( b. c. 588.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 62,
+          "text": "God Acknowledged in Affliction; Jerusalem's Complaint. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LAM.2.1-9:25:53745:23058",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-lamentations-2026-11-10/authors/matthew-henry/LAM/2.json",
+      "source_blob": "2e226b6688b5ed4532655366297a24a3c4d2f86f",
+      "source_record_sha256": "f1d0a26e3f76fff8c1c773f0f6761385620648ee569b2b5206d2ff3fe85f408f",
+      "projection_blob": "a1ae80809885234f7a1c511994c9f3fa5f6a91f4",
+      "reference_blob": "a2a2b5a460e89686ea872e4b6d62b88ace298f17",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "841fb9b823866f5936d34a16ec0752ff655ae90a2dd539774cc70201f27f736a",
+      "reader_length": 17822,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 65,
+        "end": 2032,
+        "detected_from": 1,
+        "verse": 9,
+        "letters": 150,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21333333333333337,
+        "drop": 0.7866666666666666,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b6207a2601dd3e0ec482743eaf9214a146f0b7a9d8dff55e7044a5b60c80426f"
+      },
+      "headings": [
+        "Cause, Extent, and Greatness of Zion's Calamities. ( b. c. 588.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 58,
+          "text": "Cause, Extent, and Greatness of Zion's Calamities. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LAM.2.10-22:25:76803:25459",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-lamentations-2026-11-10/authors/matthew-henry/LAM/2.json",
+      "source_blob": "2e226b6688b5ed4532655366297a24a3c4d2f86f",
+      "source_record_sha256": "8a10ee9f2be16bbac47bb205a5c8c1bcc1391f8edf88ebd8fe19574dc578fd4a",
+      "projection_blob": "a1ae80809885234f7a1c511994c9f3fa5f6a91f4",
+      "reference_blob": "a2a2b5a460e89686ea872e4b6d62b88ace298f17",
+      "indexed_from": 10,
+      "indexed_to": 22,
+      "reader_sha256": "150f8f8a84332de17280bd5f23e3312fe5efc7b5bfa71e8994bc2b98dee68b0e",
+      "reader_length": 20371,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 35,
+        "end": 2750,
+        "detected_from": 10,
+        "verse": 22,
+        "letters": 153,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1895424836601307,
+        "drop": 0.8104575163398693,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "6883195575588b768606d7479b2b763853ee4ac3be5b4d2fdfc0579405007380"
+      },
+      "headings": [
+        "Complicated Sorrows. ( b. c. 588.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "Complicated Sorrows. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LAM.3.1-20:25:104208:13682",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-lamentations-2026-11-10/authors/matthew-henry/LAM/3.json",
+      "source_blob": "a9fd27a498a939d7065afc4e7afd75751bcfcf22",
+      "source_record_sha256": "88ac65a8a000b01ae2ee767d61fb37ff2292d72b58826174d34304472e7eea6a",
+      "projection_blob": "a1ae80809885234f7a1c511994c9f3fa5f6a91f4",
+      "reference_blob": "cf5624f009328c7661c2e10bf96ac93c7b55f2ef",
+      "indexed_from": 1,
+      "indexed_to": 20,
+      "reader_sha256": "0a3d2c26b466731a6e671d914ba14d7e64938d861e9c9d67fde93ef7533a7e5e",
+      "reader_length": 9970,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 49,
+        "end": 1460,
+        "detected_from": 1,
+        "verse": 20,
+        "letters": 48,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14583333333333337,
+        "drop": 0.8541666666666666,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "42b38d01beaef953600468645c6216e251f384506352f75bb1c49c2df64f8bf7"
+      },
+      "headings": [
+        "The Prophet's Personal Affliction. ( b. c. 588.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 42,
+          "text": "The Prophet's Personal Affliction. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LAM.3.21-36:25:117890:21540",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-lamentations-2026-11-10/authors/matthew-henry/LAM/3.json",
+      "source_blob": "a9fd27a498a939d7065afc4e7afd75751bcfcf22",
+      "source_record_sha256": "060782231b58da89fb960e764f47a7b20d90fb1ace1d67d90250539acb0d53c0",
+      "projection_blob": "a1ae80809885234f7a1c511994c9f3fa5f6a91f4",
+      "reference_blob": "cf5624f009328c7661c2e10bf96ac93c7b55f2ef",
+      "indexed_from": 21,
+      "indexed_to": 36,
+      "reader_sha256": "5d9b5b88bf1eb13f459c874c6f6fa68c4e05933d33f2853ba8a179277b50d700",
+      "reader_length": 16863,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 96,
+        "end": 1222,
+        "detected_from": 21,
+        "verse": 36,
+        "letters": 42,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.11904761904761907,
+        "drop": 0.8809523809523809,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "4cd7cb084a269902cc4aec283ca25da3230b658c1577c4ed605a018bf51444f0"
+      },
+      "headings": [
+        "Words of Comfort to Israel; The Benefit of Afflictions; Comfort to the Afflicted. ( b. c. 588.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 89,
+          "text": "Words of Comfort to Israel; The Benefit of Afflictions; Comfort to the Afflicted. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LAM.3.37-41:25:139430:12417",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-lamentations-2026-11-10/authors/matthew-henry/LAM/3.json",
+      "source_blob": "a9fd27a498a939d7065afc4e7afd75751bcfcf22",
+      "source_record_sha256": "f1153a7f12dae7d570a5db6959fb9eac3a7dd43bb3889c5f68343cf00fee47db",
+      "projection_blob": "a1ae80809885234f7a1c511994c9f3fa5f6a91f4",
+      "reference_blob": "cf5624f009328c7661c2e10bf96ac93c7b55f2ef",
+      "indexed_from": 37,
+      "indexed_to": 41,
+      "reader_sha256": "2b7ca4930358030c998133673486e9fa6c6b8321c6b5ab7f9cc6685053fd4294",
+      "reader_length": 10052,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 43,
+        "end": 401,
+        "detected_from": 37,
+        "verse": 41,
+        "letters": 50,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14,
+        "drop": 0.86,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "123710e2a1acd1e4e591def9f729c069313acc77472d0cc5eec23ed87d9f1750"
+      },
+      "headings": [
+        "The Duties of the Afflicted. ( b. c. 588.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 36,
+          "text": "The Duties of the Afflicted. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LAM.3.42-54:25:151847:14090",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-lamentations-2026-11-10/authors/matthew-henry/LAM/3.json",
+      "source_blob": "a9fd27a498a939d7065afc4e7afd75751bcfcf22",
+      "source_record_sha256": "2ddf36770f90123c13fadd5b83f77ef26c18eef6db09803386ac7fea9796264e",
+      "projection_blob": "a1ae80809885234f7a1c511994c9f3fa5f6a91f4",
+      "reference_blob": "cf5624f009328c7661c2e10bf96ac93c7b55f2ef",
+      "indexed_from": 42,
+      "indexed_to": 54,
+      "reader_sha256": "83573e82f9efb0d438249af5bb2e7e4772da5a6bde0ed8cee891bd67a8f32118",
+      "reader_length": 10612,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 959,
+        "detected_from": 42,
+        "verse": 54,
+        "letters": 42,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.11904761904761907,
+        "drop": 0.8809523809523809,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ae26aa4a517eb224094390627874e606bb9b13638f8a3a52104479d0000000bd"
+      },
+      "headings": [
+        "Complaining to God. ( b. c. 588.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "Complaining to God. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LAM.3.55-66:25:165937:12983",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-lamentations-2026-11-10/authors/matthew-henry/LAM/3.json",
+      "source_blob": "a9fd27a498a939d7065afc4e7afd75751bcfcf22",
+      "source_record_sha256": "899860a958abe935dd9998ec88ab6e4af7d60e7fe6d9d323b56b87c891cdcd5e",
+      "projection_blob": "a1ae80809885234f7a1c511994c9f3fa5f6a91f4",
+      "reference_blob": "cf5624f009328c7661c2e10bf96ac93c7b55f2ef",
+      "indexed_from": 55,
+      "indexed_to": 66,
+      "reader_sha256": "82a5b755e832f43b69afda85b6cc6382fb18fda3d7bfce6f5bc6ccc0157acefc",
+      "reader_length": 10002,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 61,
+        "end": 730,
+        "detected_from": 55,
+        "verse": 63,
+        "letters": 51,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.17647058823529416,
+        "drop": 0.8235294117647058,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "15973fa133c1cfb1e8dac55d128978f6ca81dd6e4f05118ec5584c9da190d788"
+      },
+      "headings": [
+        "God's Goodness Acknowledged; An Appeal to God. ( b. c. 588.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 54,
+          "text": "God's Goodness Acknowledged; An Appeal to God. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LAM.4.1-12:25:180254:18222",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-lamentations-2026-11-10/authors/matthew-henry/LAM/4.json",
+      "source_blob": "6853e8c393decb0fe552e5b399c5a4bdeb64a368",
+      "source_record_sha256": "349925640cd25e200242a7d66b0dfc32fdc6f0b5673799ba586f031f06f3a4b5",
+      "projection_blob": "a1ae80809885234f7a1c511994c9f3fa5f6a91f4",
+      "reference_blob": "6b224e75319a861b24d4c6ed392d69385b3aa5f5",
+      "indexed_from": 1,
+      "indexed_to": 12,
+      "reader_sha256": "4cb60341b9483b96cd03879a08ef96ce0a774741e3a3f9f4612ce62d9df6c5fc",
+      "reader_length": 14242,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 105,
+        "end": 1895,
+        "detected_from": 1,
+        "verse": 12,
+        "letters": 135,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2518518518518519,
+        "drop": 0.7481481481481481,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e46f68dbd2033c7d56350132b2f5a8a73c7f30f068c28c5a7a600db61e1b274e"
+      },
+      "headings": [
+        "Desolate Condition of Jerusalem; Effects of Famine in Jerusalem; Destruction of Jerusalem. ( b. c. 588.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 98,
+          "text": "Desolate Condition of Jerusalem; Effects of Famine in Jerusalem; Destruction of Jerusalem. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LAM.4.13-20:25:198476:13567",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-lamentations-2026-11-10/authors/matthew-henry/LAM/4.json",
+      "source_blob": "6853e8c393decb0fe552e5b399c5a4bdeb64a368",
+      "source_record_sha256": "2021affe2992e087511d1ec4058715c01191089c5c904fee51be35cfe3fe50a4",
+      "projection_blob": "a1ae80809885234f7a1c511994c9f3fa5f6a91f4",
+      "reference_blob": "6b224e75319a861b24d4c6ed392d69385b3aa5f5",
+      "indexed_from": 13,
+      "indexed_to": 20,
+      "reader_sha256": "240671a9ef14c5f15d18296fb35a8c4fff711035def5a6eea07f769f6c770f68",
+      "reader_length": 10900,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 44,
+        "end": 1165,
+        "detected_from": 13,
+        "verse": 20,
+        "letters": 113,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17699115044247793,
+        "drop": 0.8230088495575221,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2006b0e8c50d93d927ff4f2ec56778d7f6a24823ca62605af7d3621aa842cad6"
+      },
+      "headings": [
+        "Cause of Jerusalem's Sorrows. ( b. c. 588.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 37,
+          "text": "Cause of Jerusalem's Sorrows. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LAM.4.21-22:25:212043:5159",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-lamentations-2026-11-10/authors/matthew-henry/LAM/4.json",
+      "source_blob": "6853e8c393decb0fe552e5b399c5a4bdeb64a368",
+      "source_record_sha256": "817f32b4a8b8aa8514298997208e593b53b4268bd0cb7fbe382f5bea66ffa8a3",
+      "projection_blob": "a1ae80809885234f7a1c511994c9f3fa5f6a91f4",
+      "reference_blob": "6b224e75319a861b24d4c6ed392d69385b3aa5f5",
+      "indexed_from": 21,
+      "indexed_to": 22,
+      "reader_sha256": "3668c0a21bd44f5a717ba4e938ec6a7b2a4508de2c58a0aabe0d6b73c9c74f29",
+      "reader_length": 4113,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 32,
+        "end": 402,
+        "detected_from": 21,
+        "verse": 22,
+        "letters": 155,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18709677419354842,
+        "drop": 0.8129032258064516,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "5e881c3896141430f3fc6f018ca18fbba5ba3b855e28ab303f26a434f4d064cf"
+      },
+      "headings": [
+        "Comfort for Zion. ( b. c. 588.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 25,
+          "text": "Comfort for Zion. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LAM.5.1-16:25:218222:20441",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-lamentations-2026-11-10/authors/matthew-henry/LAM/5.json",
+      "source_blob": "97361091639e07f69582eeb1310eefd56deb93c5",
+      "source_record_sha256": "e8644f9cdf8ba7351d756fcca0e133359ac7457835efa5c7fb02f4ed20c0c6d0",
+      "projection_blob": "a1ae80809885234f7a1c511994c9f3fa5f6a91f4",
+      "reference_blob": "7613351cd4c1eabfc74c1e45d71da8d23a93ea8d",
+      "indexed_from": 1,
+      "indexed_to": 16,
+      "reader_sha256": "2c5952461b677c62a4283e65eccbdeecb1d508eb852f0a78ee0a25b7e53a59c6",
+      "reader_length": 15728,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 53,
+        "end": 1092,
+        "detected_from": 1,
+        "verse": 14,
+        "letters": 55,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.21818181818181814,
+        "drop": 0.7818181818181819,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "91f549a86bade75a6f3484d9daa8204df89046c06ccde843f284ce3080da2cec"
+      },
+      "headings": [
+        "An Appeal to God; Complicated Sorrows. ( b. c. 588.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 46,
+          "text": "An Appeal to God; Complicated Sorrows. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:LAM.5.17-22:25:238663:9483",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-lamentations-2026-11-10/authors/matthew-henry/LAM/5.json",
+      "source_blob": "97361091639e07f69582eeb1310eefd56deb93c5",
+      "source_record_sha256": "39d485dc2998f272b25b9d5137a2a3fdd4bad6410984bb6df817ba49448de7d9",
+      "projection_blob": "a1ae80809885234f7a1c511994c9f3fa5f6a91f4",
+      "reference_blob": "7613351cd4c1eabfc74c1e45d71da8d23a93ea8d",
+      "indexed_from": 17,
+      "indexed_to": 22,
+      "reader_sha256": "ce32074adb99f384f4fe7439c2e08bb4eaa77dc11f031bdc3e313a113b766928",
+      "reader_length": 7099,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 67,
+        "end": 520,
+        "detected_from": 17,
+        "verse": 22,
+        "letters": 53,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16981132075471694,
+        "drop": 0.8301886792452831,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "726fa054f1e1a5bc2d47b66c69db94f4a7a44c81bf9184f27ce63d1acc0ac201"
+      },
+      "headings": [
+        "Unchangeableness of God; Prayer for Mercy and Grace. ( b. c. 588.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 60,
+          "text": "Unchangeableness of God; Prayer for Mercy and Grace. ( b. c."
+        }
+      ]
+    }
+  ]
+}

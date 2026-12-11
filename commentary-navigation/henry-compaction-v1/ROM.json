@@ -1,0 +1,1655 @@
+{
+  "schema_version": "1.0.0",
+  "book": "ROM",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "reference_commit": "bba00aeebafa96b9c02d2c8ddeb92c231ddec8e4",
+  "algorithm": "v2.7",
+  "offsets": "UTF-16, end exclusive, trimmed projected reader text",
+  "rows": [
+    {
+      "id": "sword:mhc:ROM.1.1-7:6:225:19263",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-romans-2026-11-12/authors/matthew-henry/ROM/1.json",
+      "source_blob": "1aa90a3d6cb64ae066e8588084d05b09b72b264f",
+      "source_record_sha256": "e383a197ea844771dd3eeb4569f4f6f31c4e898320197027bc4eb2d60d94447d",
+      "projection_blob": "0b21b422723bc15b697a7bab6288df3c22a42978",
+      "reference_blob": "b98297d77f15cde57465bdcd886a84ff22dbe36a",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "8b39de00f7088a763741362c9f0865c7fc214bca8f5868aaecfb12b8e45f8bac",
+      "reader_length": 8638,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 686,
+        "detected_from": 1,
+        "verse": 7,
+        "letters": 100,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15000000000000002,
+        "drop": 0.85,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "bc5edfef3e35e3c94202dd4ad267e69d44c3dbc52dccf57be1a1793608fd570e"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:ROM.1.8-15:6:19488:14125",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-romans-2026-11-12/authors/matthew-henry/ROM/1.json",
+      "source_blob": "1aa90a3d6cb64ae066e8588084d05b09b72b264f",
+      "source_record_sha256": "ab0f8913504c32de4b85fd0a39620e3cfaa9316c5fe4bb95dc62822f59372333",
+      "projection_blob": "0b21b422723bc15b697a7bab6288df3c22a42978",
+      "reference_blob": "b98297d77f15cde57465bdcd886a84ff22dbe36a",
+      "indexed_from": 8,
+      "indexed_to": 15,
+      "reader_sha256": "4af799b4f1a62c264f9deecda35db71aa505d66c879530e0ff585c9f3b68ad6d",
+      "reader_length": 11557,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 50,
+        "end": 1007,
+        "detected_from": 8,
+        "verse": 15,
+        "letters": 63,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15873015873015872,
+        "drop": 0.8412698412698413,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "916248710673fe16e4e1c3f2c729968335dd71801d8cd09bb9aa73942987dde3"
+      },
+      "headings": [
+        "Paul's Love to the Roman Christians. ( a. d. 58.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 44,
+          "text": "Paul's Love to the Roman Christians. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ROM.1.16-18:6:33613:10867",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-romans-2026-11-12/authors/matthew-henry/ROM/1.json",
+      "source_blob": "1aa90a3d6cb64ae066e8588084d05b09b72b264f",
+      "source_record_sha256": "682985ca8e93ae03173d1e7dea701f74c2cab6c87342f01b62b32381f4fc1d14",
+      "projection_blob": "0b21b422723bc15b697a7bab6288df3c22a42978",
+      "reference_blob": "b98297d77f15cde57465bdcd886a84ff22dbe36a",
+      "indexed_from": 16,
+      "indexed_to": 18,
+      "reader_sha256": "e7346ce9af296e4196479c1ec80271fa75a6962be12e868221c5e977c23a031a",
+      "reader_length": 8681,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 48,
+        "end": 468,
+        "detected_from": 16,
+        "verse": 18,
+        "letters": 112,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1696428571428571,
+        "drop": 0.8303571428571429,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "32bb165ac58e6b93b2d8f713ae7f04e1ac798959eae6990d3503d91f9833cb41"
+      },
+      "headings": [
+        "Paul's Discourse on Justification. ( a. d. 58.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 42,
+          "text": "Paul's Discourse on Justification. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ROM.1.19-32:6:44480:31344",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-romans-2026-11-12/authors/matthew-henry/ROM/1.json",
+      "source_blob": "1aa90a3d6cb64ae066e8588084d05b09b72b264f",
+      "source_record_sha256": "1d1a24316cbcf92dea3ed2479b7b285be2c9d7000252ffbab7ab75abd53ab223",
+      "projection_blob": "0b21b422723bc15b697a7bab6288df3c22a42978",
+      "reference_blob": "b98297d77f15cde57465bdcd886a84ff22dbe36a",
+      "indexed_from": 19,
+      "indexed_to": 32,
+      "reader_sha256": "0268d495eef1c3a8f77c67f4d752ecac4b3f82d314f3c5df21931c89015499e9",
+      "reader_length": 24983,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 140,
+        "end": 2028,
+        "detected_from": 20,
+        "verse": 32,
+        "letters": 118,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.211864406779661,
+        "drop": 0.788135593220339,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "4aa70f80e392d22a1ba12d41ec9081d82dcb044ee1e729de4b2c5745fb377e29"
+      },
+      "headings": [
+        "The Excellency of the Gospel. ( a. d. 58.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 37,
+          "text": "The Excellency of the Gospel. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ROM.2.1-16:6:76810:27456",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-romans-2026-11-12/authors/matthew-henry/ROM/2.json",
+      "source_blob": "2cbc8ab2439f1617176ce2be21b0797a3550b6f2",
+      "source_record_sha256": "535fe08e0960f0779397086e5f109af0613cd35e3c9b8fba3daeccd290315a33",
+      "projection_blob": "0b21b422723bc15b697a7bab6288df3c22a42978",
+      "reference_blob": "cd0ca50bb06bd4b335e7f8f193e7f657bb39f02f",
+      "indexed_from": 1,
+      "indexed_to": 16,
+      "reader_sha256": "4648dca086cb46590ecdcf185907ff93f8ab88b100a5f58b50a83d63616aa14a",
+      "reader_length": 21455,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1651,
+        "detected_from": 1,
+        "verse": 14,
+        "letters": 113,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20353982300884954,
+        "drop": 0.7964601769911505,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b5c487ebbc1249568f4d8624ebe2ac5bdb9192e19cbb0c73977557be35a3eb33"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:ROM.2.17-29:6:104266:21707",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-romans-2026-11-12/authors/matthew-henry/ROM/2.json",
+      "source_blob": "2cbc8ab2439f1617176ce2be21b0797a3550b6f2",
+      "source_record_sha256": "442228f09949eb549f4ccbd986dca7f72eb882ac4208faab626e62df25835ce2",
+      "projection_blob": "0b21b422723bc15b697a7bab6288df3c22a42978",
+      "reference_blob": "cd0ca50bb06bd4b335e7f8f193e7f657bb39f02f",
+      "indexed_from": 17,
+      "indexed_to": 29,
+      "reader_sha256": "0ab2ca784efd64c6b071a500f8eb90499ff914ae4cbb1c0b7dfd406a67f85ebc",
+      "reader_length": 16685,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 69,
+        "end": 1606,
+        "detected_from": 17,
+        "verse": 29,
+        "letters": 117,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19658119658119655,
+        "drop": 0.8034188034188035,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f6f4be242cdadd355f8d09ea8dac662379cb46e6e5ca462f229a90d1975a3cc1"
+      },
+      "headings": [
+        "The Pretensions of the Jews; The Depravity of the Jews. ( a. d. 58.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 63,
+          "text": "The Pretensions of the Jews; The Depravity of the Jews. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ROM.3.1-18:6:126922:27979",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-romans-2026-11-12/authors/matthew-henry/ROM/3.json",
+      "source_blob": "307b00b6250157922e006f0557592a79463a04d2",
+      "source_record_sha256": "e0af65e59ac06bfdc2e50ced119fa474cd6a0d4a25b155ff80e11d7c9f9ffa76",
+      "projection_blob": "0b21b422723bc15b697a7bab6288df3c22a42978",
+      "reference_blob": "499b7b4c34fb94cffb78412944ae1c8fceb0ea5a",
+      "indexed_from": 1,
+      "indexed_to": 18,
+      "reader_sha256": "ae2ed9238788b6e109319e7974022677c48565e2167ddce67cbaed03fe5d4787",
+      "reader_length": 21855,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1611,
+        "detected_from": 1,
+        "verse": 18,
+        "letters": 33,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18181818181818177,
+        "drop": 0.8181818181818182,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "09cc69a167ab3179c53391c37bf3b5f913386f77cf1be71116beba04897fd751"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:ROM.3.19-31:6:154901:24953",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-romans-2026-11-12/authors/matthew-henry/ROM/3.json",
+      "source_blob": "307b00b6250157922e006f0557592a79463a04d2",
+      "source_record_sha256": "e0499fab90139db08970e272c5bcd1a45af70c3529e1380d8acd86cb371bc63f",
+      "projection_blob": "0b21b422723bc15b697a7bab6288df3c22a42978",
+      "reference_blob": "499b7b4c34fb94cffb78412944ae1c8fceb0ea5a",
+      "indexed_from": 19,
+      "indexed_to": 31,
+      "reader_sha256": "efd6b2aae4bbb43c2684516d4807cb111800d7be189f6ff469c98c6dfa800a1c",
+      "reader_length": 20131,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 60,
+        "end": 1530,
+        "detected_from": 19,
+        "verse": 31,
+        "letters": 63,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2063492063492064,
+        "drop": 0.7936507936507936,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e9cce8570a4f100d593aa312bce629cb42e7831c927086ae29efe98fe3c6e050"
+      },
+      "headings": [
+        "Justification by Faith; Christ a Propitiation. ( a. d. 58.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 54,
+          "text": "Justification by Faith; Christ a Propitiation. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ROM.4.1-8:6:182805:10057",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-romans-2026-11-12/authors/matthew-henry/ROM/4.json",
+      "source_blob": "e1bff8a0c2dc6fbffcc6769d24ac8dcf495295e0",
+      "source_record_sha256": "9d95eeb162fc5b0c0e77affe7ab22b035afbacb90e9e69d7b5f94966943f8df1",
+      "projection_blob": "0b21b422723bc15b697a7bab6288df3c22a42978",
+      "reference_blob": "9fc44c55c97c601a267b1db92d45888dde4a8ea4",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "3c6089314ba74b48980864443ae186f976546b43ee8e1345eec73e938cc35444",
+      "reader_length": 7886,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 732,
+        "detected_from": 1,
+        "verse": 8,
+        "letters": 44,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18181818181818177,
+        "drop": 0.8181818181818182,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "0b6f3ee4a6abb5d421c6677baef4c86b3b5caf98aa7d02ba3559bfd6517e26c2"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:ROM.4.9-22:6:192862:15185",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-romans-2026-11-12/authors/matthew-henry/ROM/4.json",
+      "source_blob": "e1bff8a0c2dc6fbffcc6769d24ac8dcf495295e0",
+      "source_record_sha256": "51ed69a1e9422d05b31889c62ea0fe9ac63ce3543ef648c6b534d1869e4d89ba",
+      "projection_blob": "0b21b422723bc15b697a7bab6288df3c22a42978",
+      "reference_blob": "9fc44c55c97c601a267b1db92d45888dde4a8ea4",
+      "indexed_from": 9,
+      "indexed_to": 22,
+      "reader_sha256": "7333336a9015e2f18c91d9f4da880e181caeb253cb09fb1b4bde8083d610bfaf",
+      "reader_length": 12128,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 1329,
+        "detected_from": 9,
+        "verse": 16,
+        "letters": 169,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18343195266272194,
+        "drop": 0.8165680473372781,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "8e34db311d0a6ef87cb706073151919678b79eb103140807647fb0369f886309"
+      },
+      "headings": [
+        "The Case of Abraham. ( a. d. 58.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "The Case of Abraham. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ROM.4.23-25:6:219428:5439",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-romans-2026-11-12/authors/matthew-henry/ROM/4.json",
+      "source_blob": "e1bff8a0c2dc6fbffcc6769d24ac8dcf495295e0",
+      "source_record_sha256": "b95f585359cd248bd3582d9195103d3dc54c4e7e5e6f0c68633836e4337ec942",
+      "projection_blob": "0b21b422723bc15b697a7bab6288df3c22a42978",
+      "reference_blob": "9fc44c55c97c601a267b1db92d45888dde4a8ea4",
+      "indexed_from": 23,
+      "indexed_to": 25,
+      "reader_sha256": "29951af540812ec2e0dc11a5f7dc12d923d9653357d4afda21df2952d3f9bd6c",
+      "reader_length": 4519,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 305,
+        "detected_from": 23,
+        "verse": 25,
+        "letters": 65,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1384615384615384,
+        "drop": 0.8615384615384616,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "df3fc2c801bb3b8ea09ec0be52b7a74c5ad322469acd0a35114525383f3bc180"
+      },
+      "headings": [
+        "The Case of Abraham. ( a. d. 58.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "The Case of Abraham. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ROM.5.1-5:6:225522:12216",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-romans-2026-11-12/authors/matthew-henry/ROM/5.json",
+      "source_blob": "55bf0d3044b3ac5656e53639e44220a72ea6f45f",
+      "source_record_sha256": "e8e95a21d16d6dec5463f521aa753e5f1deb5558c5e232a59c65d06793d7ad70",
+      "projection_blob": "0b21b422723bc15b697a7bab6288df3c22a42978",
+      "reference_blob": "bdc7cdbf654e90425016022f3f30da5830aa6d85",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "618e61d48b9dffa59301c14604647ffad470f4cb77ae60098298049fb024533b",
+      "reader_length": 9721,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 478,
+        "detected_from": 1,
+        "verse": 5,
+        "letters": 97,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15463917525773196,
+        "drop": 0.845360824742268,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2688c7c19e5e370ef3e9a506370361e09557d06f976cd449f8b0ff3f587c9e5b"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:ROM.5.6-21:6:237738:34077",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-romans-2026-11-12/authors/matthew-henry/ROM/5.json",
+      "source_blob": "55bf0d3044b3ac5656e53639e44220a72ea6f45f",
+      "source_record_sha256": "c82eda15c78b7a1645d90a284a056098557d56602a2435eb9dd1aba2c13cb571",
+      "projection_blob": "0b21b422723bc15b697a7bab6288df3c22a42978",
+      "reference_blob": "bdc7cdbf654e90425016022f3f30da5830aa6d85",
+      "indexed_from": 6,
+      "indexed_to": 21,
+      "reader_sha256": "d7518b45f75840b87ddada90145e96afa178a59a10fc5659f675b77c7ca6f597",
+      "reader_length": 27046,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 68,
+        "end": 2197,
+        "detected_from": 6,
+        "verse": 21,
+        "letters": 105,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.23809523809523814,
+        "drop": 0.7619047619047619,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "12d2595381134858ddce532b5da341731e65483c04984ca1ec4b9fffe070551b"
+      },
+      "headings": [
+        "The First and the Second Adam; The Influence of Grace. ( a. d. 58.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 62,
+          "text": "The First and the Second Adam; The Influence of Grace. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ROM.6.1-23:6:272767:39376",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-romans-2026-11-12/authors/matthew-henry/ROM/6.json",
+      "source_blob": "472f8d46d6b1e3792d313bb632a84ca4ae49fc1a",
+      "source_record_sha256": "16a29d2fb3917ae0c3688540be8a0f895844215b1399c04bba68bfc3e69fe32b",
+      "projection_blob": "0b21b422723bc15b697a7bab6288df3c22a42978",
+      "reference_blob": "d56def2134663b08b2772d103cc39dbd9d843e1b",
+      "indexed_from": 1,
+      "indexed_to": 23,
+      "status": "NOT_ELIGIBLE",
+      "range": null
+    },
+    {
+      "id": "sword:mhc:ROM.7.1-6:6:312841:13373",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-romans-2026-11-12/authors/matthew-henry/ROM/7.json",
+      "source_blob": "43565c4d249f255da22e3deaaa8116d65f6b80fd",
+      "source_record_sha256": "0ff09ad6bc78a476ecdbbe20856a7bff764efa9b7f670b7592903f83fef8c374",
+      "projection_blob": "0b21b422723bc15b697a7bab6288df3c22a42978",
+      "reference_blob": "9926fb87433f30e6492cb0061ce80136cee586e7",
+      "indexed_from": 1,
+      "indexed_to": 6,
+      "reader_sha256": "c33750d87fcf724bf3b4db7cc8927ad2b0d627a33209b0b15d24a02d4c4e182a",
+      "reader_length": 10902,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 158,
+        "detected_from": 1,
+        "verse": 2,
+        "letters": 21,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.04761904761904767,
+        "drop": 0.9523809523809523,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "650b45194062d581b20e9b33d401c7f52eba2eb5b273287cb63a45d8bd717ca2"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:ROM.7.7-25:6:326214:12221",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-romans-2026-11-12/authors/matthew-henry/ROM/7.json",
+      "source_blob": "43565c4d249f255da22e3deaaa8116d65f6b80fd",
+      "source_record_sha256": "8530166e6324b0bb64574692d75fb15b1fb4e057aee40d3aa3f1d5c2b5f00eb7",
+      "projection_blob": "0b21b422723bc15b697a7bab6288df3c22a42978",
+      "reference_blob": "9926fb87433f30e6492cb0061ce80136cee586e7",
+      "indexed_from": 7,
+      "indexed_to": 25,
+      "reader_sha256": "8c5f40e96e47745a94c40d1a800b765726cd970f8eae84f616e4fcaf2c2a0215",
+      "reader_length": 10441,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 59,
+        "end": 881,
+        "detected_from": 7,
+        "verse": 13,
+        "letters": 154,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18831168831168832,
+        "drop": 0.8116883116883117,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "8e30280d4e398dcacfdf0b281695bff2cb061f21ab30a9400a63e190254ca4ba"
+      },
+      "headings": [
+        "Excellency of the Law; Usefulness of the Law. ( a. d. 58.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 53,
+          "text": "Excellency of the Law; Usefulness of the Law. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ROM.8.1-9:6:360606:18262",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-romans-2026-11-12/authors/matthew-henry/ROM/8.json",
+      "source_blob": "17ea40bb9684c5701efd52db4b1200b529b260a3",
+      "source_record_sha256": "7e2454c048c35942665581695842c3e8ffa18e32a57430b6d8e63265cf604294",
+      "projection_blob": "0b21b422723bc15b697a7bab6288df3c22a42978",
+      "reference_blob": "066bcadef7956d25157b0bebce9d59326ffd6781",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "e5ab840dfacde032aa4b41b7a74b762600a0cd614105afb3927726461ec981c3",
+      "reader_length": 15334,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1058,
+        "detected_from": 1,
+        "verse": 9,
+        "letters": 117,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20512820512820518,
+        "drop": 0.7948717948717948,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a2669c59a9de9b40de19a6df6a8b2d3037e9695b0a5f5fe94c9300ec9462ea50"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:ROM.8.10-16:6:378868:14312",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-romans-2026-11-12/authors/matthew-henry/ROM/8.json",
+      "source_blob": "17ea40bb9684c5701efd52db4b1200b529b260a3",
+      "source_record_sha256": "e50c0d1f305c30049ccce64efe7dcce85de93287addcc1a850682febcb331981",
+      "projection_blob": "0b21b422723bc15b697a7bab6288df3c22a42978",
+      "reference_blob": "066bcadef7956d25157b0bebce9d59326ffd6781",
+      "indexed_from": 10,
+      "indexed_to": 16,
+      "reader_sha256": "50156c7399ecde243ab472ea1d38b809154459fdfacecbff5fc7560e65d45a12",
+      "reader_length": 11267,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 850,
+        "detected_from": 10,
+        "verse": 16,
+        "letters": 67,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22388059701492535,
+        "drop": 0.7761194029850746,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "3f1ec852678c920f7d95bcf0624e04bc45bdcf7e7c5df419da05e72e6edb0ed8"
+      },
+      "headings": [
+        "The Believer's Privileges. ( a. d. 58.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "The Believer's Privileges. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ROM.8.17-25:6:393180:21335",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-romans-2026-11-12/authors/matthew-henry/ROM/8.json",
+      "source_blob": "17ea40bb9684c5701efd52db4b1200b529b260a3",
+      "source_record_sha256": "2218bd3a029505ffabde0fd0e8446bff051c0da4a94b006931c571009d71cfc2",
+      "projection_blob": "0b21b422723bc15b697a7bab6288df3c22a42978",
+      "reference_blob": "066bcadef7956d25157b0bebce9d59326ffd6781",
+      "indexed_from": 17,
+      "indexed_to": 25,
+      "reader_sha256": "bc94e4d5a54d9247634d184bd3ac7fbe7aaa21ec1913478de4b600f61574c02c",
+      "reader_length": 17651,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 1143,
+        "detected_from": 17,
+        "verse": 25,
+        "letters": 55,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1636363636363637,
+        "drop": 0.8363636363636363,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "8b86e4e690731f009d12c19110f96221efc7c19a190de0e6e7171544d01c73d5"
+      },
+      "headings": [
+        "The Believer's Privileges. ( a. d. 58.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "The Believer's Privileges. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ROM.8.26-28:6:414515:10397",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-romans-2026-11-12/authors/matthew-henry/ROM/8.json",
+      "source_blob": "17ea40bb9684c5701efd52db4b1200b529b260a3",
+      "source_record_sha256": "95ebe29c2b6a1e3bf7bede772d1dad3c868e30a850368e66fa852dc815839848",
+      "projection_blob": "0b21b422723bc15b697a7bab6288df3c22a42978",
+      "reference_blob": "066bcadef7956d25157b0bebce9d59326ffd6781",
+      "indexed_from": 26,
+      "indexed_to": 28,
+      "reader_sha256": "19e4a9f3e3bbe2e86f5a7406d94a3b3aa765b856693fb179de9588618a2b93b2",
+      "reader_length": 8439,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 516,
+        "detected_from": 26,
+        "verse": 28,
+        "letters": 100,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18999999999999995,
+        "drop": 0.81,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "729bdc2bcfc68422544daddfec3189d74f43d8735ea390d896a272a32d9fde88"
+      },
+      "headings": [
+        "The Believer's Privileges. ( a. d. 58.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "The Believer's Privileges. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ROM.8.29-30:6:424912:9728",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-romans-2026-11-12/authors/matthew-henry/ROM/8.json",
+      "source_blob": "17ea40bb9684c5701efd52db4b1200b529b260a3",
+      "source_record_sha256": "904c95804e2a0c38128165334cbc9d4b0d218ca74126e706b6de9fbe64c9f11e",
+      "projection_blob": "0b21b422723bc15b697a7bab6288df3c22a42978",
+      "reference_blob": "066bcadef7956d25157b0bebce9d59326ffd6781",
+      "indexed_from": 29,
+      "indexed_to": 30,
+      "reader_sha256": "0f8a2dbb2b1495b8892f4ec201194302aba709a4d6ca4a4c10dc57760c47163a",
+      "reader_length": 8372,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 336,
+        "detected_from": 29,
+        "verse": 30,
+        "letters": 116,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1724137931034483,
+        "drop": 0.8275862068965517,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "8692ef0c1d2426797e632403e3c79e32896b47ad55c273acb2fbd534359d6881"
+      },
+      "headings": [
+        "The Believer's Privileges. ( a. d. 58.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "The Believer's Privileges. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ROM.8.31-39:6:434640:21758",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-romans-2026-11-12/authors/matthew-henry/ROM/8.json",
+      "source_blob": "17ea40bb9684c5701efd52db4b1200b529b260a3",
+      "source_record_sha256": "c148984c519685ff19e0fd315851f51fb1f4a5402f2976e50341572693fd5714",
+      "projection_blob": "0b21b422723bc15b697a7bab6288df3c22a42978",
+      "reference_blob": "066bcadef7956d25157b0bebce9d59326ffd6781",
+      "indexed_from": 31,
+      "indexed_to": 39,
+      "reader_sha256": "b4622a230212a5a9a1c985985590a28bbe233cf60610a3718124635b5b8f7d9d",
+      "reader_length": 18327,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 37,
+        "end": 1102,
+        "detected_from": 31,
+        "verse": 39,
+        "letters": 102,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1568627450980392,
+        "drop": 0.8431372549019608,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "cb79713d771fb576f04310b76ae728561d920d1d77dbedbce3683fa0782d28f0"
+      },
+      "headings": [
+        "The Believer's Triumph. ( a. d. 58.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 31,
+          "text": "The Believer's Triumph. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ROM.9.1-5:6:458016:11817",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-romans-2026-11-12/authors/matthew-henry/ROM/9.json",
+      "source_blob": "4ee8e66e491236457a3825cf131cd92a1271d0de",
+      "source_record_sha256": "ce70c7d6a97746845550380ea9aa49229444efdaf8cda160d1b7cf60996b4934",
+      "projection_blob": "0b21b422723bc15b697a7bab6288df3c22a42978",
+      "reference_blob": "7cbe7fbde1986c44186b9455f1331e93a8b5a634",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "77300c123b405046245ba2319f1ed3bd89d77385bef258421ec0f68df774c841",
+      "reader_length": 9671,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 546,
+        "detected_from": 1,
+        "verse": 5,
+        "letters": 90,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2222222222222222,
+        "drop": 0.7777777777777778,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c404e8e5d614a710decbdef81032790835414c9bc9d6a59b9e38b45a245c11b7"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:ROM.9.6-13:6:469833:15499",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-romans-2026-11-12/authors/matthew-henry/ROM/9.json",
+      "source_blob": "4ee8e66e491236457a3825cf131cd92a1271d0de",
+      "source_record_sha256": "1e0b5c7f8a10171e5b30fdc904350207427bcff82403b8d11bbf849078d18b97",
+      "projection_blob": "0b21b422723bc15b697a7bab6288df3c22a42978",
+      "reference_blob": "7cbe7fbde1986c44186b9455f1331e93a8b5a634",
+      "indexed_from": 6,
+      "indexed_to": 13,
+      "reader_sha256": "e9724bf2c75ce1ff050495112a947f80d92d673b9d2680421184fefe2fa2a54f",
+      "reader_length": 13214,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 37,
+        "end": 882,
+        "detected_from": 6,
+        "verse": 13,
+        "letters": 45,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15555555555555556,
+        "drop": 0.8444444444444444,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "8640ae281042cce5b5657fade38e0a9ef697d293b37a8608e704b6b374e6bd14"
+      },
+      "headings": [
+        "The Divine Sovereignty. ( a. d. 58.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 31,
+          "text": "The Divine Sovereignty. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ROM.9.14-24:6:485332:20135",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-romans-2026-11-12/authors/matthew-henry/ROM/9.json",
+      "source_blob": "4ee8e66e491236457a3825cf131cd92a1271d0de",
+      "source_record_sha256": "f1920c7f86e21e8d8064718a3c5f36cbf011a36a363a0911d648b109d061e35e",
+      "projection_blob": "0b21b422723bc15b697a7bab6288df3c22a42978",
+      "reference_blob": "7cbe7fbde1986c44186b9455f1331e93a8b5a634",
+      "indexed_from": 14,
+      "indexed_to": 24,
+      "reader_sha256": "018fe4eef1af6cc86ec89c4b6bec3b4fdfe312fcbc0387b60720ebec343e994b",
+      "reader_length": 16397,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 37,
+        "end": 323,
+        "detected_from": 14,
+        "verse": 16,
+        "letters": 60,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.16666666666666663,
+        "drop": 0.8333333333333334,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "3372b88ce8c627650ccae613cb4db688ef9765d0b97d819ea8e9c9f438c5054d"
+      },
+      "headings": [
+        "The Divine Sovereignty. ( a. d. 58.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 31,
+          "text": "The Divine Sovereignty. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ROM.9.25-29:6:505467:8874",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-romans-2026-11-12/authors/matthew-henry/ROM/9.json",
+      "source_blob": "4ee8e66e491236457a3825cf131cd92a1271d0de",
+      "source_record_sha256": "b7e04823ac831e915e751249b68706980c0b39f25900a629e539fa9afeb62e56",
+      "projection_blob": "0b21b422723bc15b697a7bab6288df3c22a42978",
+      "reference_blob": "7cbe7fbde1986c44186b9455f1331e93a8b5a634",
+      "indexed_from": 25,
+      "indexed_to": 29,
+      "reader_sha256": "9975a4933b7009cabe13752634f939880dfe331dcc643a76fc9f590a4c370eb5",
+      "reader_length": 7254,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 41,
+        "end": 716,
+        "detected_from": 25,
+        "verse": 29,
+        "letters": 101,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.13861386138613863,
+        "drop": 0.8613861386138614,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "404bcfe7e30c2ffe825396e641da84e59c2d88608f6beb3902d90e3ec093a5db"
+      },
+      "headings": [
+        "Conversion of the Gentiles. ( a. d. 58.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "Conversion of the Gentiles. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ROM.9.30-33:6:514341:5396",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-romans-2026-11-12/authors/matthew-henry/ROM/9.json",
+      "source_blob": "4ee8e66e491236457a3825cf131cd92a1271d0de",
+      "source_record_sha256": "f39ab8fe5b695233fdcf2aeaae0cdd9ec6e0fea63aa87b80a0b6df125d964a37",
+      "projection_blob": "0b21b422723bc15b697a7bab6288df3c22a42978",
+      "reference_blob": "7cbe7fbde1986c44186b9455f1331e93a8b5a634",
+      "indexed_from": 30,
+      "indexed_to": 33,
+      "reader_sha256": "b96d51ed3782ad207b2d2a887a11badfdc06a7b30f9daaa03aec5ff50d86b87b",
+      "reader_length": 4468,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 66,
+        "end": 601,
+        "detected_from": 30,
+        "verse": 33,
+        "letters": 103,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19417475728155342,
+        "drop": 0.8058252427184466,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "6a61821d352845292ad123621aa516500b25e4f1c1388ae3c4faa91eccb5272d"
+      },
+      "headings": [
+        "Reception of the Gentiles and Rejection of the Jews. ( a. d. 58.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 60,
+          "text": "Reception of the Gentiles and Rejection of the Jews. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ROM.10.1-11:6:521383:22447",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-romans-2026-11-12/authors/matthew-henry/ROM/10.json",
+      "source_blob": "6fd4be3f17e0c0eb096882adaccf2c544ad8ce8b",
+      "source_record_sha256": "9dc50c650cda4832ae22a9729d1258613df9cdd1787ef2e67f8b6710508bbb09",
+      "projection_blob": "0b21b422723bc15b697a7bab6288df3c22a42978",
+      "reference_blob": "acfc511867ba85725b678c2da5a3122b0efb0de1",
+      "indexed_from": 1,
+      "indexed_to": 11,
+      "reader_sha256": "854aa41d437250bdbe29657175b1f53ba4921dd2614596bc3eb76bbf3fd498ab",
+      "reader_length": 17977,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1263,
+        "detected_from": 1,
+        "verse": 11,
+        "letters": 60,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18333333333333335,
+        "drop": 0.8166666666666667,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "8cde626761f68289937c59c235ce49f297327ee2bbcf5515809de7aab8f92348"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:ROM.10.12-21:6:543830:20975",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-romans-2026-11-12/authors/matthew-henry/ROM/10.json",
+      "source_blob": "6fd4be3f17e0c0eb096882adaccf2c544ad8ce8b",
+      "source_record_sha256": "2dbf33f0d7aa25b9cd7011f6ba2feffe9fdda1b37e003cd5960244c1dae87cfc",
+      "projection_blob": "0b21b422723bc15b697a7bab6288df3c22a42978",
+      "reference_blob": "acfc511867ba85725b678c2da5a3122b0efb0de1",
+      "indexed_from": 12,
+      "indexed_to": 21,
+      "reader_sha256": "21a24ddf783eb43923564ef4a1b6f3e66985a92cbf7e70d82cac97ba213fe23e",
+      "reader_length": 16514,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 73,
+        "end": 1314,
+        "detected_from": 12,
+        "verse": 21,
+        "letters": 89,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2247191011235955,
+        "drop": 0.7752808988764045,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "807092c07d189fd8f31bcf3bd51d8bbe464c31a519fea778d820fcd43ffd8371"
+      },
+      "headings": [
+        "Importance of Preaching the Gospel; Perverseness of Israel. ( a. d. 58.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 67,
+          "text": "Importance of Preaching the Gospel; Perverseness of Israel. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ROM.11.1-32:6:565732:57028",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-romans-2026-11-12/authors/matthew-henry/ROM/11.json",
+      "source_blob": "225672b5b7632a41c409c31cd1eb0c989401af31",
+      "source_record_sha256": "118d6db6592fb1de53d25866c4208663ddd84fbd2d9c1487a5eb192d5a4c2703",
+      "projection_blob": "0b21b422723bc15b697a7bab6288df3c22a42978",
+      "reference_blob": "a64140e9e27ebff5aae4a3b0ba955b62e2767fb8",
+      "indexed_from": 1,
+      "indexed_to": 32,
+      "reader_sha256": "155c2f9db73e5c5575fae3b8b2f9a6c7e0cf2ba40c6debc9943e7b90d7d2f20a",
+      "reader_length": 46167,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 4010,
+        "detected_from": 1,
+        "verse": 32,
+        "letters": 63,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2063492063492064,
+        "drop": 0.7936507936507936,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "aface70b84a7d25e169c06bc1e2383781ae93627a0b5dc49b44cf9df2f7bcb52"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:ROM.11.33-36:6:622760:12664",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-romans-2026-11-12/authors/matthew-henry/ROM/11.json",
+      "source_blob": "225672b5b7632a41c409c31cd1eb0c989401af31",
+      "source_record_sha256": "36f54f1d1075be695865f9666bbcf606e49ef4f261f5c98b71ae5e6a9b21b5b3",
+      "projection_blob": "0b21b422723bc15b697a7bab6288df3c22a42978",
+      "reference_blob": "a64140e9e27ebff5aae4a3b0ba955b62e2767fb8",
+      "indexed_from": 33,
+      "indexed_to": 36,
+      "reader_sha256": "4c6b340d9790414cab126292e4fbe593631c659a6a4fa910f408fdad0143ca41",
+      "reader_length": 10044,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 37,
+        "end": 422,
+        "detected_from": 33,
+        "verse": 36,
+        "letters": 65,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15384615384615385,
+        "drop": 0.8461538461538461,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7c0d25ba31e99f6e8b75b7aa7ba794e76a74b09f287bb188da929649c647868c"
+      },
+      "headings": [
+        "The Divine Sovereignty. ( a. d. 58.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 31,
+          "text": "The Divine Sovereignty. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ROM.12.1-21:6:638160:78360",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-romans-2026-11-12/authors/matthew-henry/ROM/12.json",
+      "source_blob": "2a803b8307edf904d214264995d717b53e03b578",
+      "source_record_sha256": "f1d3f597d810a409e450efd6f550842e478441d0556474921cd5eeaf0587ed47",
+      "projection_blob": "0b21b422723bc15b697a7bab6288df3c22a42978",
+      "reference_blob": "a029933da0c0474e7c7444d388da786ea9d8234e",
+      "indexed_from": 1,
+      "indexed_to": 21,
+      "status": "NOT_ELIGIBLE",
+      "range": null
+    },
+    {
+      "id": "sword:mhc:ROM.13.1-6:6:717252:20146",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-romans-2026-11-12/authors/matthew-henry/ROM/13.json",
+      "source_blob": "d3cc7b6c55e16978ee395538c0bd8100b69622d7",
+      "source_record_sha256": "9759c9bd764f0000df80ba437b439069a2f873267f3c02b0d6cab6fc504e686d",
+      "projection_blob": "0b21b422723bc15b697a7bab6288df3c22a42978",
+      "reference_blob": "1051ed97aa245ff2fc4fa6a0bafcc6af9418edbb",
+      "indexed_from": 1,
+      "indexed_to": 6,
+      "reader_sha256": "28684a6d6a1755d0ffea81bef95c5685f1303045b2e1da29e338745373eb8358",
+      "reader_length": 17021,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 851,
+        "detected_from": 1,
+        "verse": 6,
+        "letters": 91,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20879120879120883,
+        "drop": 0.7912087912087912,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "87f69a0495462b596575dbf283c90ecaccad428c35bc1c3ffc978ab2e264096d"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:ROM.13.7-10:6:737398:8883",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-romans-2026-11-12/authors/matthew-henry/ROM/13.json",
+      "source_blob": "d3cc7b6c55e16978ee395538c0bd8100b69622d7",
+      "source_record_sha256": "69f6d39b34c1eeea248da5ca5eee3b32891ea91f87e6bf5c19e703e71e27521a",
+      "projection_blob": "0b21b422723bc15b697a7bab6288df3c22a42978",
+      "reference_blob": "1051ed97aa245ff2fc4fa6a0bafcc6af9418edbb",
+      "indexed_from": 7,
+      "indexed_to": 10,
+      "reader_sha256": "23e63da5ad832069fc29fc82e1c53800acbe0846ec2b76a79ef83ab24ee04bbf",
+      "reader_length": 7236,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 630,
+        "detected_from": 7,
+        "verse": 10,
+        "letters": 66,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16666666666666663,
+        "drop": 0.8333333333333334,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "fb62c7d1ad0725ab7f372d85f736e6277d525a97699c2cb1b287e53eb46d7176"
+      },
+      "headings": [
+        "Justice and Charity. ( a. d. 58.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "Justice and Charity. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ROM.13.11-14:6:746281:12765",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-romans-2026-11-12/authors/matthew-henry/ROM/13.json",
+      "source_blob": "d3cc7b6c55e16978ee395538c0bd8100b69622d7",
+      "source_record_sha256": "663ff0d21503d138150fc2781e988436fd23bc51911c46edc80a507fc468904d",
+      "projection_blob": "0b21b422723bc15b697a7bab6288df3c22a42978",
+      "reference_blob": "1051ed97aa245ff2fc4fa6a0bafcc6af9418edbb",
+      "indexed_from": 11,
+      "indexed_to": 14,
+      "reader_sha256": "bd3f37824d8cef81e892fec9d2a6628ce7f23678925be67cf1f1d80a86bab4f4",
+      "reader_length": 10190,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 38,
+        "end": 546,
+        "detected_from": 11,
+        "verse": 14,
+        "letters": 81,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2222222222222222,
+        "drop": 0.7777777777777778,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "04c20889a8641503651c0bcf2d8ae76919a5e53bed464807273689b64208d274"
+      },
+      "headings": [
+        "The Christian Directory. ( a. d. 58.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "The Christian Directory. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ROM.14.1-23:6:760672:64403",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-romans-2026-11-12/authors/matthew-henry/ROM/14.json",
+      "source_blob": "8b1f558baef4ef9aba790c7eeca2a5643aeed0c6",
+      "source_record_sha256": "bd31a8690c2147e4032eefe8aabbf7e6369093aaf901c5166085075f367b45b2",
+      "projection_blob": "0b21b422723bc15b697a7bab6288df3c22a42978",
+      "reference_blob": "b3b8b3f726377702788a5ba9ac2880f5538f1b7f",
+      "indexed_from": 1,
+      "indexed_to": 23,
+      "status": "NOT_ELIGIBLE",
+      "range": null
+    },
+    {
+      "id": "sword:mhc:ROM.15.1-4:6:826177:12630",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-romans-2026-11-12/authors/matthew-henry/ROM/15.json",
+      "source_blob": "d7145e9bbd35c8499d4ced43a38e56675755aeec",
+      "source_record_sha256": "ca4cc8610e78c91a1531c12374d126203834ef92e69fcb19241a2aa4bd3bce32",
+      "projection_blob": "0b21b422723bc15b697a7bab6288df3c22a42978",
+      "reference_blob": "0c4caa8d2570270f72cc24ed8891343f1af66fe1",
+      "indexed_from": 1,
+      "indexed_to": 4,
+      "reader_sha256": "26e1b80c3485978865cd90c236ff0d16ba6e3fbfb6c5468ee85e7b8379dd7cb2",
+      "reader_length": 10745,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 437,
+        "detected_from": 1,
+        "verse": 4,
+        "letters": 123,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2195121951219512,
+        "drop": 0.7804878048780488,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "6b272283be909c34e33cc9b714adaed5bfaea18b843f0a1e33917bab304db5e3"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:ROM.15.5-6:6:838807:6718",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-romans-2026-11-12/authors/matthew-henry/ROM/15.json",
+      "source_blob": "d7145e9bbd35c8499d4ced43a38e56675755aeec",
+      "source_record_sha256": "4e415910daee62d5b52d52e1e640e03e7bdf374afd992055981bf81ee2d3f60c",
+      "projection_blob": "0b21b422723bc15b697a7bab6288df3c22a42978",
+      "reference_blob": "0c4caa8d2570270f72cc24ed8891343f1af66fe1",
+      "indexed_from": 5,
+      "indexed_to": 6,
+      "reader_sha256": "4fa11c901454efb36b5af492c126a89b25aa799bb1fa8bcbcb926a89a76566df",
+      "reader_length": 5674,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 30,
+        "end": 242,
+        "detected_from": 5,
+        "verse": 6,
+        "letters": 74,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21621621621621623,
+        "drop": 0.7837837837837838,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "5a371ede931497d4791be7bb4788cb5fcca847890b9527b0e557c3352b454394"
+      },
+      "headings": [
+        "Christian Unity. ( a. d. 58.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 24,
+          "text": "Christian Unity. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ROM.15.7-12:6:845525:15989",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-romans-2026-11-12/authors/matthew-henry/ROM/15.json",
+      "source_blob": "d7145e9bbd35c8499d4ced43a38e56675755aeec",
+      "source_record_sha256": "6726a16bac35166326e0878b2cf9cb7458a3e3eff30d9e5cb237d80e5e8ec3c2",
+      "projection_blob": "0b21b422723bc15b697a7bab6288df3c22a42978",
+      "reference_blob": "0c4caa8d2570270f72cc24ed8891343f1af66fe1",
+      "indexed_from": 7,
+      "indexed_to": 12,
+      "reader_sha256": "770232f142936ed2edb3bb06630093adc157d1460f53690203a23bb0dd468d42",
+      "reader_length": 13333,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 30,
+        "end": 687,
+        "detected_from": 7,
+        "verse": 12,
+        "letters": 109,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22018348623853212,
+        "drop": 0.7798165137614679,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "8f9a4d8698bacdd558880f41d1be5ccdcbd7eb13716f29c4546e5fb0d796e74a"
+      },
+      "headings": [
+        "Christian Unity. ( a. d. 58.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 24,
+          "text": "Christian Unity. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ROM.15.13-13:6:861514:4924",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-romans-2026-11-12/authors/matthew-henry/ROM/15.json",
+      "source_blob": "d7145e9bbd35c8499d4ced43a38e56675755aeec",
+      "source_record_sha256": "4d7952cf08a6cf0fb499638b6cbc7ca095ffc7cf84af4ee9ccbc9014abf990d0",
+      "projection_blob": "0b21b422723bc15b697a7bab6288df3c22a42978",
+      "reference_blob": "0c4caa8d2570270f72cc24ed8891343f1af66fe1",
+      "indexed_from": 13,
+      "indexed_to": 13,
+      "reader_sha256": "c4da0901083a44035e78c888037807824960f9b16d93199bcf39d76754337ea8",
+      "reader_length": 3867,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 30,
+        "end": 163,
+        "detected_from": 13,
+        "verse": 13,
+        "letters": 101,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15841584158415845,
+        "drop": 0.8415841584158416,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2df153ed2bc1e99f6229d6e90b41c2538f59bc83286b6601f60f594a3b1bdf16"
+      },
+      "headings": [
+        "The God of Hope. ( a. d. 58.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 24,
+          "text": "The God of Hope. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ROM.15.14-16:6:866438:9835",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-romans-2026-11-12/authors/matthew-henry/ROM/15.json",
+      "source_blob": "d7145e9bbd35c8499d4ced43a38e56675755aeec",
+      "source_record_sha256": "85ef348045408c4accf4374723c61c4972cee37a93ee5bd032d754f55852f22b",
+      "projection_blob": "0b21b422723bc15b697a7bab6288df3c22a42978",
+      "reference_blob": "0c4caa8d2570270f72cc24ed8891343f1af66fe1",
+      "indexed_from": 14,
+      "indexed_to": 16,
+      "reader_sha256": "b216b528b05b263f81f8245bc66f6ab13fe920e1e45b78e4f63d4295c92dfc75",
+      "reader_length": 8032,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 41,
+        "end": 537,
+        "detected_from": 14,
+        "verse": 16,
+        "letters": 151,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1854304635761589,
+        "drop": 0.8145695364238411,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "3985e8949dbcafe5218ac7da954ba77cbfdf11e5fd963311801cada9111288f3"
+      },
+      "headings": [
+        "Paul Commends the Brethren. ( a. d. 58.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "Paul Commends the Brethren. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ROM.15.17-21:6:876273:12349",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-romans-2026-11-12/authors/matthew-henry/ROM/15.json",
+      "source_blob": "d7145e9bbd35c8499d4ced43a38e56675755aeec",
+      "source_record_sha256": "5ad0e9a6b4069a20b5c16e2daab900336689d29bdf501c6e3e691fcd66df2252",
+      "projection_blob": "0b21b422723bc15b697a7bab6288df3c22a42978",
+      "reference_blob": "0c4caa8d2570270f72cc24ed8891343f1af66fe1",
+      "indexed_from": 17,
+      "indexed_to": 21,
+      "reader_sha256": "5d6653877e7116cc3411cec3f6d00dbd282b358aa52c207ae85cb25a22c2d64c",
+      "reader_length": 10218,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 692,
+        "detected_from": 17,
+        "verse": 21,
+        "letters": 88,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17045454545454541,
+        "drop": 0.8295454545454546,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "bc252d2e6f2cfa57260c7aceb144ba7033048a98555d31f6b06431549a20b213"
+      },
+      "headings": [
+        "The Apostle's Labours. ( a. d. 58.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "The Apostle's Labours. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ROM.15.22-29:6:888622:23795",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-romans-2026-11-12/authors/matthew-henry/ROM/15.json",
+      "source_blob": "d7145e9bbd35c8499d4ced43a38e56675755aeec",
+      "source_record_sha256": "87c1ccee16ce782463454b906e618572709134212da9669fc0b36872d9cef78b",
+      "projection_blob": "0b21b422723bc15b697a7bab6288df3c22a42978",
+      "reference_blob": "0c4caa8d2570270f72cc24ed8891343f1af66fe1",
+      "indexed_from": 22,
+      "indexed_to": 29,
+      "reader_sha256": "6b28409a2e19f06773171dcdb4f8a05f50ed5149922ffc735d8d6352213d7b38",
+      "reader_length": 20811,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 104,
+        "end": 1081,
+        "detected_from": 22,
+        "verse": 29,
+        "letters": 84,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1785714285714286,
+        "drop": 0.8214285714285714,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a85401de41fe6f6c5692cbc392d3d8e938c46922b9a1c5e635602cc1d40ac676"
+      },
+      "headings": [
+        "The Apostle's Labours; Paul's Desire to See the Romans; Contributions for the Poor Saints. ( a. d. 58.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 98,
+          "text": "The Apostle's Labours; Paul's Desire to See the Romans; Contributions for the Poor Saints. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ROM.15.30-33:6:912417:7503",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-romans-2026-11-12/authors/matthew-henry/ROM/15.json",
+      "source_blob": "d7145e9bbd35c8499d4ced43a38e56675755aeec",
+      "source_record_sha256": "ca2bed3be94c84a950d2b470d6a927c757ee13b0379141c340e0deddced60e8b",
+      "projection_blob": "0b21b422723bc15b697a7bab6288df3c22a42978",
+      "reference_blob": "0c4caa8d2570270f72cc24ed8891343f1af66fe1",
+      "indexed_from": 30,
+      "indexed_to": 33,
+      "reader_sha256": "4f8d717a2252fd85be6f6cb1d12bcc174719158f3a3dad5b4540955c24abc2dc",
+      "reader_length": 6227,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 53,
+        "end": 273,
+        "detected_from": 30,
+        "verse": 31,
+        "letters": 45,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.11111111111111116,
+        "drop": 0.8888888888888888,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "8e3255b7a0aa2e07bf73f650cacc1f940655bee66397e086b26926806f77ef8b"
+      },
+      "headings": [
+        "Paul's Desire for the Church's Prayers. ( a. d. 58.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 47,
+          "text": "Paul's Desire for the Church's Prayers. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ROM.16.1-16:6:921794:20894",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-romans-2026-11-12/authors/matthew-henry/ROM/16.json",
+      "source_blob": "53f9d57921eb2a74e7611f311c7f8b36d28746d4",
+      "source_record_sha256": "53d1fcbaa451b6d6101a6d4f78be3de2a8682d31fb41a312611684e873926200",
+      "projection_blob": "0b21b422723bc15b697a7bab6288df3c22a42978",
+      "reference_blob": "4684cf280676dee4c33a89cacda697c0dfe7c032",
+      "indexed_from": 1,
+      "indexed_to": 16,
+      "reader_sha256": "c496456308138f714999e47013dd74cf795f8a109546b4fe44353141a8e7e828",
+      "reader_length": 17013,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 533,
+        "detected_from": 1,
+        "verse": 5,
+        "letters": 59,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.1694915254237288,
+        "drop": 0.8305084745762712,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c73a3da5651663343ac3b24ee591a344cb0012422745f68a18f18669c2669473"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:ROM.16.17-20:6:942688:16173",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-romans-2026-11-12/authors/matthew-henry/ROM/16.json",
+      "source_blob": "53f9d57921eb2a74e7611f311c7f8b36d28746d4",
+      "source_record_sha256": "23358ba27bf5cf37e3e978525d8088955123e1c84866cb438af4334c97ba968e",
+      "projection_blob": "0b21b422723bc15b697a7bab6288df3c22a42978",
+      "reference_blob": "4684cf280676dee4c33a89cacda697c0dfe7c032",
+      "indexed_from": 17,
+      "indexed_to": 20,
+      "reader_sha256": "23eb9d5d392bfd0134604a0d32a799f77590e75ac6f7d4aed9c27e187b33a555",
+      "reader_length": 13972,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 618,
+        "detected_from": 17,
+        "verse": 20,
+        "letters": 93,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16129032258064513,
+        "drop": 0.8387096774193549,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "6a029def563998d13911cbaf2fee13b1ce8aa42b1e2998d4f44919fa0dba9d1a"
+      },
+      "headings": [
+        "Apostolic Salutations. ( a. d. 58.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "Apostolic Salutations. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ROM.16.21-24:6:958861:4866",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-romans-2026-11-12/authors/matthew-henry/ROM/16.json",
+      "source_blob": "53f9d57921eb2a74e7611f311c7f8b36d28746d4",
+      "source_record_sha256": "9f1db0c8d5d4664418441b15f241ed85c37f8cb1857ac21c1aad75fdfb5a7390",
+      "projection_blob": "0b21b422723bc15b697a7bab6288df3c22a42978",
+      "reference_blob": "4684cf280676dee4c33a89cacda697c0dfe7c032",
+      "indexed_from": 21,
+      "indexed_to": 24,
+      "reader_sha256": "e9a40f902ce2868f9ea133d7d862e7388ac822f7adf4c77a6e2350d4faa5612b",
+      "reader_length": 3742,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 380,
+        "detected_from": 21,
+        "verse": 24,
+        "letters": 44,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18181818181818177,
+        "drop": 0.8181818181818182,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "dadc33296efbff184a7f2fd23c80db8a66a31b0b4c0dcf514c243a19dfbd4db8"
+      },
+      "headings": [
+        "Apostolic Salutations. ( a. d. 58.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "Apostolic Salutations. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:ROM.16.25-27:6:963727:12883",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-romans-2026-11-12/authors/matthew-henry/ROM/16.json",
+      "source_blob": "53f9d57921eb2a74e7611f311c7f8b36d28746d4",
+      "source_record_sha256": "97fe22610fd816aecb489c61bc45545c4b466981d79c661a7248afffd47440fb",
+      "projection_blob": "0b21b422723bc15b697a7bab6288df3c22a42978",
+      "reference_blob": "4684cf280676dee4c33a89cacda697c0dfe7c032",
+      "indexed_from": 25,
+      "indexed_to": 27,
+      "reader_sha256": "c3349be4c7c62cea5c3093d06f87760a0e9d62145a78f5cbf228d2b6df7ebd5f",
+      "reader_length": 10777,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 64,
+        "end": 500,
+        "detected_from": 25,
+        "verse": 27,
+        "letters": 49,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16326530612244894,
+        "drop": 0.8367346938775511,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "9b56b2912ede17b0235337d8357d68bf637466dcd6405dd3b5b4f7b2c4456738"
+      },
+      "headings": [
+        "Description of the Gospel; The Apostle's Doxology. ( a. d. 58.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 58,
+          "text": "Description of the Gospel; The Apostle's Doxology. ( a. d."
+        }
+      ]
+    }
+  ]
+}

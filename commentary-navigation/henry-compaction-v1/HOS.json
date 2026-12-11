@@ -1,0 +1,1256 @@
+{
+  "schema_version": "1.0.0",
+  "book": "HOS",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "reference_commit": "bba00aeebafa96b9c02d2c8ddeb92c231ddec8e4",
+  "algorithm": "v2.7",
+  "offsets": "UTF-16, end exclusive, trimmed projected reader text",
+  "rows": [
+    {
+      "id": "sword:mhc:HOS.1.1-1:28:227:12752",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-hosea-2026-11-11/authors/matthew-henry/HOS/1.json",
+      "source_blob": "054db37c64f7d7dfb8db7015310ed1db36c2a275",
+      "source_record_sha256": "d73dd630ea93fcf68c1f93ca807ebe5641b47f4e27377ba615cc2168561f2084",
+      "projection_blob": "647b2c7f94bf8a0caa1e4048b951d8f25dfe90af",
+      "reference_blob": "2e9a9b14577b7cba7d82db91e3998190ebaf4123",
+      "indexed_from": 1,
+      "indexed_to": 1,
+      "reader_sha256": "fb0dbbf63b48d9066800a45a3dc8dd577aa8ce44f27e69dce7818ae4a81457c8",
+      "reader_length": 5305,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 191,
+        "detected_from": 1,
+        "verse": 1,
+        "letters": 143,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19580419580419584,
+        "drop": 0.8041958041958042,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b4167bc5dadd3e22289a2d7594ff86faab10ec27f73d096991ec363d7de44bec"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:HOS.1.2-7:28:12979:22551",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-hosea-2026-11-11/authors/matthew-henry/HOS/1.json",
+      "source_blob": "054db37c64f7d7dfb8db7015310ed1db36c2a275",
+      "source_record_sha256": "f3c656109aee4118da116cdbed64d28ad115e6beb2a348e48bf7e50696e9ee0c",
+      "projection_blob": "647b2c7f94bf8a0caa1e4048b951d8f25dfe90af",
+      "reference_blob": "2e9a9b14577b7cba7d82db91e3998190ebaf4123",
+      "indexed_from": 2,
+      "indexed_to": 7,
+      "reader_sha256": "4f7375472f1250bd37b60a220a4bde5b204b20f687f9a6a064ec367ee98c3000",
+      "reader_length": 18295,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 97,
+        "end": 1070,
+        "detected_from": 2,
+        "verse": 7,
+        "letters": 133,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19548872180451127,
+        "drop": 0.8045112781954887,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "1ddcb9efc928ed79ce78e76a649aac947b51e34d187dd3168c125a32e248e1ca"
+      },
+      "headings": [
+        "The Prophet's Marriage; Threatenings against Israel; Intimation of Mercy to Judah. ( b. c. 768.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 90,
+          "text": "The Prophet's Marriage; Threatenings against Israel; Intimation of Mercy to Judah. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HOS.1.8-11:28:35530:19186",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-hosea-2026-11-11/authors/matthew-henry/HOS/1.json",
+      "source_blob": "054db37c64f7d7dfb8db7015310ed1db36c2a275",
+      "source_record_sha256": "3414466612f6de705af28b468079d2196a659d8902f1a5f2ebd57dcb3281509c",
+      "projection_blob": "647b2c7f94bf8a0caa1e4048b951d8f25dfe90af",
+      "reference_blob": "2e9a9b14577b7cba7d82db91e3998190ebaf4123",
+      "indexed_from": 8,
+      "indexed_to": 11,
+      "reader_sha256": "24690734796775b682091affd6c9e8526ccb66b88a399cbd4bf75bfecb457ce3",
+      "reader_length": 15125,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 64,
+        "end": 704,
+        "detected_from": 8,
+        "verse": 11,
+        "letters": 154,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22077922077922074,
+        "drop": 0.7792207792207793,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "bc8e341b3ec69dfed37d3aa205e347ed31c23f38cb9b1d65a65e1df0643d27e1"
+      },
+      "headings": [
+        "Temporary Rejection of Israel; Promises of Mercy. ( b. c. 768.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 57,
+          "text": "Temporary Rejection of Israel; Promises of Mercy. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HOS.2.1-5:28:56211:17528",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-hosea-2026-11-11/authors/matthew-henry/HOS/2.json",
+      "source_blob": "c3ce5760d4a0b6d7c5185c044f66c03e01ce4b4a",
+      "source_record_sha256": "a77a63f5229e526abe5d5e4e4ff3365d52e40923dd8d667b95ca39bd048ccdac",
+      "projection_blob": "647b2c7f94bf8a0caa1e4048b951d8f25dfe90af",
+      "reference_blob": "7ab6b30b409611e782473d0ac578c85fe49a48c9",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "de0507780a65459e242468000dfe4dfdc205e73741733abd2864a9a63c70d109",
+      "reader_length": 13836,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 743,
+        "detected_from": 1,
+        "verse": 5,
+        "letters": 160,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18125000000000002,
+        "drop": 0.81875,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "11a49f2cd422e980f4b8e8699d05e765a293c48af56b5f5ac23addcb5ea0831d"
+      },
+      "headings": [
+        "The Sinfulness of Israel. ( b. c. 764.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "The Sinfulness of Israel. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HOS.2.6-13:28:73739:23627",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-hosea-2026-11-11/authors/matthew-henry/HOS/2.json",
+      "source_blob": "c3ce5760d4a0b6d7c5185c044f66c03e01ce4b4a",
+      "source_record_sha256": "7ce534f71c04437a7fc86ef7803109134d320b93093f1e947e6557df001cf13c",
+      "projection_blob": "647b2c7f94bf8a0caa1e4048b951d8f25dfe90af",
+      "reference_blob": "7ab6b30b409611e782473d0ac578c85fe49a48c9",
+      "indexed_from": 6,
+      "indexed_to": 13,
+      "reader_sha256": "13a51ec537137576042a5e63601c451749dd0d8c9a2ed2cdd22543e930e0076a",
+      "reader_length": 18988,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 1315,
+        "detected_from": 6,
+        "verse": 13,
+        "letters": 157,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21019108280254772,
+        "drop": 0.7898089171974523,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "3df7843a2c2ddd599fe715c79d971c223b1964c2b31a4930445a94b8fc17c420"
+      },
+      "headings": [
+        "Threatenings of Judgment. ( b. c. 764.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "Threatenings of Judgment. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HOS.2.14-23:28:97366:36026",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-hosea-2026-11-11/authors/matthew-henry/HOS/2.json",
+      "source_blob": "c3ce5760d4a0b6d7c5185c044f66c03e01ce4b4a",
+      "source_record_sha256": "1de30512af89146b91858d2ccb0d53113e4a1c6bdfcf64467f6032f6c9c5297f",
+      "projection_blob": "647b2c7f94bf8a0caa1e4048b951d8f25dfe90af",
+      "reference_blob": "7ab6b30b409611e782473d0ac578c85fe49a48c9",
+      "indexed_from": 14,
+      "indexed_to": 23,
+      "reader_sha256": "256ad1d57d2ef8e575fe7fcb43b84abbd0f92d5c68053207a8f4a104a281b646",
+      "reader_length": 28898,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 33,
+        "end": 1510,
+        "detected_from": 14,
+        "verse": 23,
+        "letters": 156,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15384615384615385,
+        "drop": 0.8461538461538461,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b2acf2ee5c5dce16471367260e5eb8e099bca6f221d44998f1a90b915dd2bb71"
+      },
+      "headings": [
+        "Promises of Mercy. ( b. c. 764.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 26,
+          "text": "Promises of Mercy. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HOS.3.1-5:28:134365:22652",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-hosea-2026-11-11/authors/matthew-henry/HOS/3.json",
+      "source_blob": "2f446166395bea29dfa1c7ba1e505706b8abd4f1",
+      "source_record_sha256": "78cc1709cd58315b6c230fdd25e7c507326db5048a6245d3f01d752b5907d66a",
+      "projection_blob": "647b2c7f94bf8a0caa1e4048b951d8f25dfe90af",
+      "reference_blob": "2d8dd761eda20b0b443c4143ca45adf6a2fe13b9",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "eb652a3bebab80acb3a3cfee759b16bab97b1356bfbfd95815586254d3a67729",
+      "reader_length": 17846,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 89,
+        "end": 360,
+        "detected_from": 1,
+        "verse": 2,
+        "letters": 47,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.14893617021276595,
+        "drop": 0.851063829787234,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "814e7b979e9087989072dfa4a05cc68ed9057c23dc997da72a3d4b05173c19b5"
+      },
+      "headings": [
+        "Idolatry of Israel; The Prophet's Remonstrances; Promises to the Penitent. ( b. c. 760.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 82,
+          "text": "Idolatry of Israel; The Prophet's Remonstrances; Promises to the Penitent. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HOS.4.1-5:28:159610:14604",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-hosea-2026-11-11/authors/matthew-henry/HOS/4.json",
+      "source_blob": "72f504b06881019f126a301f0fdff448492abf6f",
+      "source_record_sha256": "83494221a7b4e797bcb627499d921360afddf34802f548815cabb50b97df1d4c",
+      "projection_blob": "647b2c7f94bf8a0caa1e4048b951d8f25dfe90af",
+      "reference_blob": "c698ddefeaddd55a605bd85b4e8669306df89879",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "34403a94b2d0065b886e073ed2cca19a6eebb0eff4fdc00bcc1f9cd64030b22a",
+      "reader_length": 11411,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 778,
+        "detected_from": 1,
+        "verse": 5,
+        "letters": 98,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20408163265306123,
+        "drop": 0.7959183673469388,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "422e4e3c3d128f239b6cc2f065d6a6fd6843b374dc932da7d3f1b5b993f1563f"
+      },
+      "headings": [
+        "The Sinfulness of Israel. ( b. c. 758.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "The Sinfulness of Israel. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HOS.4.6-11:28:174214:13930",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-hosea-2026-11-11/authors/matthew-henry/HOS/4.json",
+      "source_blob": "72f504b06881019f126a301f0fdff448492abf6f",
+      "source_record_sha256": "448d42ebdc39ed5457802201867bbf9e5c7958f1d347126588b524b88f010751",
+      "projection_blob": "647b2c7f94bf8a0caa1e4048b951d8f25dfe90af",
+      "reference_blob": "c698ddefeaddd55a605bd85b4e8669306df89879",
+      "indexed_from": 6,
+      "indexed_to": 11,
+      "reader_sha256": "5abaadd8be39f7849e945b7571d3c11ffc1a74e6fad5032b7e4cf8434a75b064",
+      "reader_length": 10889,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 92,
+        "end": 822,
+        "detected_from": 6,
+        "verse": 11,
+        "letters": 41,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1707317073170732,
+        "drop": 0.8292682926829268,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "08a9cda132346d5438fd740fb97931618d9d6e70c5d2662e0f66a2b28000699b"
+      },
+      "headings": [
+        "Grounds of God's Controversy with Israel; The Sins of the Priests and People. ( b. c. 758.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 85,
+          "text": "Grounds of God's Controversy with Israel; The Sins of the Priests and People. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HOS.4.12-19:28:188144:19156",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-hosea-2026-11-11/authors/matthew-henry/HOS/4.json",
+      "source_blob": "72f504b06881019f126a301f0fdff448492abf6f",
+      "source_record_sha256": "9c1b037010a80425f490854a7394b4f32e95cc8415d1337c046a0dde29630606",
+      "projection_blob": "647b2c7f94bf8a0caa1e4048b951d8f25dfe90af",
+      "reference_blob": "c698ddefeaddd55a605bd85b4e8669306df89879",
+      "indexed_from": 12,
+      "indexed_to": 19,
+      "reader_sha256": "cca445d3a5c314ac3f01c5b850fb7305e0e4354e61a880e5c8c946f5aaec24ac",
+      "reader_length": 14615,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 72,
+        "end": 1248,
+        "detected_from": 12,
+        "verse": 19,
+        "letters": 76,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1578947368421053,
+        "drop": 0.8421052631578947,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "16b83ea919b8ae69be41b8355d3a7d2db4a5248e3fe27e0db7d62c6e8867028b"
+      },
+      "headings": [
+        "The Sins of the Priests and the People; Warning to Judah. ( b. c. 758.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 65,
+          "text": "The Sins of the Priests and the People; Warning to Judah. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HOS.5.1-7:28:209333:17145",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-hosea-2026-11-11/authors/matthew-henry/HOS/5.json",
+      "source_blob": "cb3531bcfee3e73c470c154778ff85c4e93893d6",
+      "source_record_sha256": "12bb06a18e6c00e429110b89dbfb686fe26460540c26ef95cd9e187c9d1424da",
+      "projection_blob": "647b2c7f94bf8a0caa1e4048b951d8f25dfe90af",
+      "reference_blob": "5eca45aa7eb0414cfce5d3243aee6f42c54e1837",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "811b445c17445da2981bf9a68d42b45a2031f77a6ab657ad85afaa4234672c27",
+      "reader_length": 13462,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 69,
+        "end": 1049,
+        "detected_from": 1,
+        "verse": 7,
+        "letters": 115,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20869565217391306,
+        "drop": 0.7913043478260869,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "8db72b0f0fec335a0eb4fa4e197824ad02ba4dd83f993d4543ca03fa2bf5cd86"
+      },
+      "headings": [
+        "Charge against Israel and Judah; Judgments Threatened. ( b. c. 758.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 62,
+          "text": "Charge against Israel and Judah; Judgments Threatened. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HOS.5.8-15:28:226478:18601",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-hosea-2026-11-11/authors/matthew-henry/HOS/5.json",
+      "source_blob": "cb3531bcfee3e73c470c154778ff85c4e93893d6",
+      "source_record_sha256": "faca6e57953c04f6e90c679c55dd2ff9b7e1a5a08e53d55846abcc4cdbe71a88",
+      "projection_blob": "647b2c7f94bf8a0caa1e4048b951d8f25dfe90af",
+      "reference_blob": "5eca45aa7eb0414cfce5d3243aee6f42c54e1837",
+      "indexed_from": 8,
+      "indexed_to": 15,
+      "reader_sha256": "4c5527d99a1e24cb856ece23845dbb8155b41766e1ac3556f1d4838bf0bc644b",
+      "reader_length": 14907,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 1047,
+        "detected_from": 8,
+        "verse": 15,
+        "letters": 105,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1523809523809524,
+        "drop": 0.8476190476190476,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "0a183436f9a58fff25959d5afc46b140755b3cdea41704443f51d4ab943f24a8"
+      },
+      "headings": [
+        "Threatenings of Judgment. ( b. c. 758.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "Threatenings of Judgment. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HOS.6.1-3:28:246436:13078",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-hosea-2026-11-11/authors/matthew-henry/HOS/6.json",
+      "source_blob": "d1be2874c0cac56c5b3d020161f80b9e14cb4732",
+      "source_record_sha256": "3fff0220dd855432ad267ab11389f8e34c6d5bb0ee42422b44aafcdb6562fb3c",
+      "projection_blob": "647b2c7f94bf8a0caa1e4048b951d8f25dfe90af",
+      "reference_blob": "79725d99fd7e6046dcb9821366a5ecc0e301b1b1",
+      "indexed_from": 1,
+      "indexed_to": 3,
+      "reader_sha256": "334a93cab003b99d3cc92f2049eb0e88a7503c358f24a858955cc393bad45aa1",
+      "reader_length": 10121,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 49,
+        "end": 462,
+        "detected_from": 1,
+        "verse": 3,
+        "letters": 140,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.25,
+        "drop": 0.75,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "bee155254e17a857525f62e81048c76fa6ddd87d65061343440dcec198dff8b0"
+      },
+      "headings": [
+        "Penitential Resolutions; Promises. ( b. c. 758.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 42,
+          "text": "Penitential Resolutions; Promises. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HOS.6.4-11:28:259514:23642",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-hosea-2026-11-11/authors/matthew-henry/HOS/6.json",
+      "source_blob": "d1be2874c0cac56c5b3d020161f80b9e14cb4732",
+      "source_record_sha256": "128bc4816241df608f29aa184fa7b66418738d5a74ac3073d8e71a65e0177241",
+      "projection_blob": "647b2c7f94bf8a0caa1e4048b951d8f25dfe90af",
+      "reference_blob": "79725d99fd7e6046dcb9821366a5ecc0e301b1b1",
+      "indexed_from": 4,
+      "indexed_to": 11,
+      "reader_sha256": "500226985e7cb4f1849d3d1c02a734f0eac790b06b643d9defaa567afbf9828f",
+      "reader_length": 18981,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 69,
+        "end": 759,
+        "detected_from": 4,
+        "verse": 9,
+        "letters": 96,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15625,
+        "drop": 0.84375,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7e7f33e4bf10c07ce9a3bbb456642537d0b393b6401311a0a96559b8b425e25d"
+      },
+      "headings": [
+        "Promises and Expostulations; The Crimes of the People. ( b. c. 758.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 62,
+          "text": "Promises and Expostulations; The Crimes of the People. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HOS.7.1-7:28:284623:20130",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-hosea-2026-11-11/authors/matthew-henry/HOS/7.json",
+      "source_blob": "d617f25559fd420fc1e019237e8eed2524271617",
+      "source_record_sha256": "8892289d9bc07ee2d96210db8bcc1f3c8af818dbd59e82d3a1b463eb06ce847a",
+      "projection_blob": "647b2c7f94bf8a0caa1e4048b951d8f25dfe90af",
+      "reference_blob": "b8e873ca4d866da892b8c5624518225276d3272b",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "ec93c9cda961a3073fc43f4dbd1aeeb002b3bcb790a973a476858e161de5354f",
+      "reader_length": 15932,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 73,
+        "end": 1062,
+        "detected_from": 1,
+        "verse": 7,
+        "letters": 106,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2264150943396226,
+        "drop": 0.7735849056603774,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ec86dbe374492c809a52bf37951a5d9eb794e1095fb0c444bc73cec94d942db8"
+      },
+      "headings": [
+        "Charge Drawn up against Israel; The Crimes of the Princes. ( b. c. 750.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 66,
+          "text": "Charge Drawn up against Israel; The Crimes of the Princes. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HOS.7.8-16:28:304753:24508",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-hosea-2026-11-11/authors/matthew-henry/HOS/7.json",
+      "source_blob": "d617f25559fd420fc1e019237e8eed2524271617",
+      "source_record_sha256": "7ec5676804cb2a074149298498e7e7b470f02bdd39cae8971906fb5a32f51d58",
+      "projection_blob": "647b2c7f94bf8a0caa1e4048b951d8f25dfe90af",
+      "reference_blob": "b8e873ca4d866da892b8c5624518225276d3272b",
+      "indexed_from": 8,
+      "indexed_to": 16,
+      "reader_sha256": "66e2d1ec7ff637182702d7878535ff473d7ec4f335ebc227371be31685cd6bb6",
+      "reader_length": 19108,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 116,
+        "end": 1324,
+        "detected_from": 8,
+        "verse": 16,
+        "letters": 147,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16326530612244894,
+        "drop": 0.8367346938775511,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "d2c23ef9e7fa977dbb4d6a608e246b38092244d68aaf17c3ad555a57bdf50bbb"
+      },
+      "headings": [
+        "The Crimes of the People; Infatuation of Ephraim; Ephraim's Obstinate Rebellion; Ephraim's Hypocrisy. ( b. c. 750.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 109,
+          "text": "The Crimes of the People; Infatuation of Ephraim; Ephraim's Obstinate Rebellion; Ephraim's Hypocrisy. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HOS.8.1-7:28:331555:22899",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-hosea-2026-11-11/authors/matthew-henry/HOS/8.json",
+      "source_blob": "4348e76d97b72bcc0986170a25fdb49b9cda4b19",
+      "source_record_sha256": "b08be082af2cb1fc9a1ea50158cd4f51f52ac48741ccd1796f9bc4615ac98fed",
+      "projection_blob": "647b2c7f94bf8a0caa1e4048b951d8f25dfe90af",
+      "reference_blob": "728428823c5db9a0f789709a48c60617b4417da1",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "d307c04569b5b2e2439a49417541da29a11a3b1c06eedcc8c4099e7cbc616986",
+      "reader_length": 18270,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 103,
+        "end": 984,
+        "detected_from": 1,
+        "verse": 7,
+        "letters": 126,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19841269841269837,
+        "drop": 0.8015873015873016,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "bead2dcd6ca1f7f97014b564db3d955a3ea5f9e4e722ff439ff0d7b606cf6256"
+      },
+      "headings": [
+        "Sin and Punishment of Israel; Crimes Charged against Israel; Sottish Idolatry of Israel. ( b. c. 745.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 96,
+          "text": "Sin and Punishment of Israel; Crimes Charged against Israel; Sottish Idolatry of Israel. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HOS.8.8-14:28:354454:17235",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-hosea-2026-11-11/authors/matthew-henry/HOS/8.json",
+      "source_blob": "4348e76d97b72bcc0986170a25fdb49b9cda4b19",
+      "source_record_sha256": "614e9b0cd222963d147ca264966c30fb9340363059026807ac3e1671fe8e2812",
+      "projection_blob": "647b2c7f94bf8a0caa1e4048b951d8f25dfe90af",
+      "reference_blob": "728428823c5db9a0f789709a48c60617b4417da1",
+      "indexed_from": 8,
+      "indexed_to": 14,
+      "reader_sha256": "955e9e8baf96147d93aeee7c7f06680bb7ad79b88e4439fec9281bd3bc5256ff",
+      "reader_length": 13455,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 60,
+        "end": 948,
+        "detected_from": 8,
+        "verse": 14,
+        "letters": 145,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19999999999999996,
+        "drop": 0.8,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "6ba37d682c2e734eeb244467ef59061f675d2e47b756550711471c73eff24f4f"
+      },
+      "headings": [
+        "The Sins of Israel; The Crimes of the People. ( b. c. 745.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 53,
+          "text": "The Sins of Israel; The Crimes of the People. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HOS.9.1-6:28:372664:17272",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-hosea-2026-11-11/authors/matthew-henry/HOS/9.json",
+      "source_blob": "3b0f4341e588541d272e11e13677b5d632e7a4bd",
+      "source_record_sha256": "dc2c6d469c51e02063a25d109701d9db4cb591da7e6d8e97fd751a3529e917a0",
+      "projection_blob": "647b2c7f94bf8a0caa1e4048b951d8f25dfe90af",
+      "reference_blob": "25292786d81cf6a82fdfab8b901ba1076c635773",
+      "indexed_from": 1,
+      "indexed_to": 6,
+      "reader_sha256": "6e9d1c87298531fc3ef5bd6aa8635f3326e46f469be3f6d4c2b25948b24bd610",
+      "reader_length": 14110,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 948,
+        "detected_from": 1,
+        "verse": 6,
+        "letters": 163,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19631901840490795,
+        "drop": 0.803680981595092,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ea40e07ba7f493775abebb21fccdbcb598fdde212ec7b26de072ba6fc8abb213"
+      },
+      "headings": [
+        "Threatenings of Judgment. ( b. c. 740.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "Threatenings of Judgment. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HOS.9.7-10:28:389936:12244",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-hosea-2026-11-11/authors/matthew-henry/HOS/9.json",
+      "source_blob": "3b0f4341e588541d272e11e13677b5d632e7a4bd",
+      "source_record_sha256": "731e046560aaa0fa2743e566c76e57e6748ca34767f4ebd86ddd36cc74f59bfe",
+      "projection_blob": "647b2c7f94bf8a0caa1e4048b951d8f25dfe90af",
+      "reference_blob": "25292786d81cf6a82fdfab8b901ba1076c635773",
+      "indexed_from": 7,
+      "indexed_to": 10,
+      "reader_sha256": "66424e9987f20f2d87ae101acae43f451bf4fa181e9ea22abedb918a0f7766d2",
+      "reader_length": 9543,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 752,
+        "detected_from": 7,
+        "verse": 10,
+        "letters": 192,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22916666666666663,
+        "drop": 0.7708333333333334,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "411ccc1b02bf1b6905071cfa4887ec984f3242a732ef02d21e7a424199a0222f"
+      },
+      "headings": [
+        "Threatenings of Judgment. ( b. c. 740.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "Threatenings of Judgment. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HOS.9.11-17:28:402180:15033",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-hosea-2026-11-11/authors/matthew-henry/HOS/9.json",
+      "source_blob": "3b0f4341e588541d272e11e13677b5d632e7a4bd",
+      "source_record_sha256": "9b5b3caa2ef2687d4fbf06aa567d943305a0068109bddf2c650d104e74e77d59",
+      "projection_blob": "647b2c7f94bf8a0caa1e4048b951d8f25dfe90af",
+      "reference_blob": "25292786d81cf6a82fdfab8b901ba1076c635773",
+      "indexed_from": 11,
+      "indexed_to": 17,
+      "reader_sha256": "72d761d274017bf92b4b2a6b24aa8c0f9ea661c65799b90e885f669613421632",
+      "reader_length": 11798,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 983,
+        "detected_from": 11,
+        "verse": 17,
+        "letters": 90,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19999999999999996,
+        "drop": 0.8,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "57083df229435f7466b0fcf4efe0227bb1ec4787b7f237851c7af19cfc8fe35e"
+      },
+      "headings": [
+        "Threatenings of Judgment. ( b. c. 740.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "Threatenings of Judgment. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HOS.10.1-8:28:418279:17102",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-hosea-2026-11-11/authors/matthew-henry/HOS/10.json",
+      "source_blob": "c082640e9b55928805166866627edf09904e1a63",
+      "source_record_sha256": "8471947acdd70e5b8689ea9fd524c2db851c226772d6ab743875951f79bfa7f2",
+      "projection_blob": "647b2c7f94bf8a0caa1e4048b951d8f25dfe90af",
+      "reference_blob": "5a9537d85bb9ec51763ff1644bd3fada0550024e",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "c87a127f3d81ab9fa6d0953ea079504321132ee2718b977222546eee6d16d997",
+      "reader_length": 14037,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 62,
+        "end": 1264,
+        "detected_from": 1,
+        "verse": 8,
+        "letters": 155,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21935483870967742,
+        "drop": 0.7806451612903226,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c2f281f3d0718e6cf45a37cbe751b9b2ecc6dd18d942449759ddd8265cbed7c9"
+      },
+      "headings": [
+        "Degeneracy of Israel; Threatenings of Judgment. ( b. c. 730.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 55,
+          "text": "Degeneracy of Israel; Threatenings of Judgment. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HOS.10.9-15:28:435381:18037",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-hosea-2026-11-11/authors/matthew-henry/HOS/10.json",
+      "source_blob": "c082640e9b55928805166866627edf09904e1a63",
+      "source_record_sha256": "6fd87a2b710f09ed2f1bc100649979218b815441de2b87e36c9e3dd1e51079c5",
+      "projection_blob": "647b2c7f94bf8a0caa1e4048b951d8f25dfe90af",
+      "reference_blob": "5a9537d85bb9ec51763ff1644bd3fada0550024e",
+      "indexed_from": 9,
+      "indexed_to": 15,
+      "reader_sha256": "2f580aed9a76acd4cad7f22a2357f5d317539e4d5ccbe00e4dbbea68fb1ae96a",
+      "reader_length": 14162,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 340,
+        "detected_from": 9,
+        "verse": 10,
+        "letters": 119,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17647058823529416,
+        "drop": 0.8235294117647058,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "9463dc3313ff132c66938e18892a57ee049d1add9323c1da8d922459161f128a"
+      },
+      "headings": [
+        "Threatenings of Judgment. ( b. c. 730.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "Threatenings of Judgment. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HOS.11.1-7:28:454561:17097",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-hosea-2026-11-11/authors/matthew-henry/HOS/11.json",
+      "source_blob": "a774f56cda6f461f1a11616d88784e78ce73044f",
+      "source_record_sha256": "2a5097371fc6cbec931cbfc2bfdc5816afdd2d5cc903b9bb1de9cccddfa5973f",
+      "projection_blob": "647b2c7f94bf8a0caa1e4048b951d8f25dfe90af",
+      "reference_blob": "0c67d09c57ff25c30db13dd7141f727030a7d70c",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "c55b309f878b69887637ccc1d296925f70de6e63ce95558ad450d220c73d4ad6",
+      "reader_length": 13941,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 98,
+        "end": 886,
+        "detected_from": 1,
+        "verse": 7,
+        "letters": 92,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14130434782608692,
+        "drop": 0.8586956521739131,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a8b71a7a66f01b4982b3d07969f6c0750846713ad0f51fb243d8a1956b096e2f"
+      },
+      "headings": [
+        "God's Goodness to Israel; The Ingratitude of Israel; God's Displeasure with Israel. ( b. c. 730.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 91,
+          "text": "God's Goodness to Israel; The Ingratitude of Israel; God's Displeasure with Israel. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HOS.11.8-12:28:471658:19109",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-hosea-2026-11-11/authors/matthew-henry/HOS/11.json",
+      "source_blob": "a774f56cda6f461f1a11616d88784e78ce73044f",
+      "source_record_sha256": "e55ea156d2275e2c313360a082e4e9b02d996b442c5157e711346c1b1c59af52",
+      "projection_blob": "647b2c7f94bf8a0caa1e4048b951d8f25dfe90af",
+      "reference_blob": "0c67d09c57ff25c30db13dd7141f727030a7d70c",
+      "indexed_from": 8,
+      "indexed_to": 12,
+      "reader_sha256": "98cdd2f9f6eba0bc220376e205aa7b3dd2f4730621e81035f8917bd65aa24c5f",
+      "reader_length": 15057,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 38,
+        "end": 844,
+        "detected_from": 8,
+        "verse": 12,
+        "letters": 111,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16216216216216217,
+        "drop": 0.8378378378378378,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2c8dd9cc6a6e69df283b88ce38a148e0593d17f34e85a151d8dd0404f1315548"
+      },
+      "headings": [
+        "The Divine Forbearance. ( b. c. 730.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 31,
+          "text": "The Divine Forbearance. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HOS.12.1-6:28:492204:15028",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-hosea-2026-11-11/authors/matthew-henry/HOS/12.json",
+      "source_blob": "76ad8c53ce54b79d477057a3d36efb46c8d73375",
+      "source_record_sha256": "48064745c54433a66c83d29bc704650c5af70b60802097c849eee9c8ca1cf4da",
+      "projection_blob": "647b2c7f94bf8a0caa1e4048b951d8f25dfe90af",
+      "reference_blob": "2c141a9d3ae918b30b8d6498a1a9c495501ff63a",
+      "indexed_from": 1,
+      "indexed_to": 6,
+      "reader_sha256": "88c3efb00b83d0cf7be97af02b07c63033b6c3b41a932678bf32e96c67d52c68",
+      "reader_length": 11875,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 74,
+        "end": 777,
+        "detected_from": 1,
+        "verse": 6,
+        "letters": 71,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16901408450704225,
+        "drop": 0.8309859154929577,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "8ef2d5c527e0ce138fe95a40996172b2c5dd8ae1db4bb26881fb647fd3b96a6d"
+      },
+      "headings": [
+        "The Crimes of Israel and Judah; Expostulations with Israel. ( b. c. 723.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 67,
+          "text": "The Crimes of Israel and Judah; Expostulations with Israel. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HOS.12.7-14:28:507232:23665",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-hosea-2026-11-11/authors/matthew-henry/HOS/12.json",
+      "source_blob": "76ad8c53ce54b79d477057a3d36efb46c8d73375",
+      "source_record_sha256": "a91fe4373699dffbb0840374f107b08646179cdd2d88257262755502f0394b4d",
+      "projection_blob": "647b2c7f94bf8a0caa1e4048b951d8f25dfe90af",
+      "reference_blob": "2c141a9d3ae918b30b8d6498a1a9c495501ff63a",
+      "indexed_from": 7,
+      "indexed_to": 14,
+      "reader_sha256": "d59ee4195023f2d4c5e3f3565cfa0aa1f8ac261ecc1e56c7cde8cf49afb0925b",
+      "reader_length": 19186,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 79,
+        "end": 1055,
+        "detected_from": 7,
+        "verse": 14,
+        "letters": 112,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2053571428571429,
+        "drop": 0.7946428571428571,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "74f79ba13e12dc2770ba51702fab52f0a844c4d862453fe0ff4306f8019cc836"
+      },
+      "headings": [
+        "Reproof for Sin; Judgment Threatened; Memorials of Divine Mercy. ( b. c. 723.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 72,
+          "text": "Reproof for Sin; Judgment Threatened; Memorials of Divine Mercy. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HOS.13.1-4:28:532422:10312",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-hosea-2026-11-11/authors/matthew-henry/HOS/13.json",
+      "source_blob": "923b9da8dbb2aeacfd4c213e1532665f99ebb95d",
+      "source_record_sha256": "8a37585784dc51fd13862495dfafc11ce37b3482840cf00f2a9150e514845ff8",
+      "projection_blob": "647b2c7f94bf8a0caa1e4048b951d8f25dfe90af",
+      "reference_blob": "0a1113604fe10748fc3b6e268b28569bf3281c7f",
+      "indexed_from": 1,
+      "indexed_to": 4,
+      "reader_sha256": "628525978c0c43491bfa1c6117a17a2d33e1d2df3a6c5bea363bdc664ba22223",
+      "reader_length": 8030,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 41,
+        "end": 684,
+        "detected_from": 1,
+        "verse": 4,
+        "letters": 90,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19999999999999996,
+        "drop": 0.8,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "84376e602b448ec79b6f117015aff2b617e970f9143974e6a53ce0572382dd21"
+      },
+      "headings": [
+        "Reproofs and Threatenings. ( b. c. 722.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "Reproofs and Threatenings. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HOS.13.5-8:28:542734:8255",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-hosea-2026-11-11/authors/matthew-henry/HOS/13.json",
+      "source_blob": "923b9da8dbb2aeacfd4c213e1532665f99ebb95d",
+      "source_record_sha256": "e7bba76dd533534cdd019d34b66ef17f6a8da9949afcfaac71d7b94e2b2e6e1d",
+      "projection_blob": "647b2c7f94bf8a0caa1e4048b951d8f25dfe90af",
+      "reference_blob": "0a1113604fe10748fc3b6e268b28569bf3281c7f",
+      "indexed_from": 5,
+      "indexed_to": 8,
+      "reader_sha256": "36298b3a8e1269fb686ee9138777d3749aa18ebce971d98ebe64d946725b17b2",
+      "reader_length": 6473,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 37,
+        "end": 497,
+        "detected_from": 5,
+        "verse": 8,
+        "letters": 132,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20454545454545459,
+        "drop": 0.7954545454545454,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ec18a40493c849daa2fa8d437285cac3ac534a2e3d30c8eee8a192159686017b"
+      },
+      "headings": [
+        "Ingratitude of Israel. ( b. c. 722.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "Ingratitude of Israel. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HOS.13.9-16:28:550989:19769",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-hosea-2026-11-11/authors/matthew-henry/HOS/13.json",
+      "source_blob": "923b9da8dbb2aeacfd4c213e1532665f99ebb95d",
+      "source_record_sha256": "945f360033be49861c70ed8413d8c32aeda03975866cc29915b22bf56f847bb1",
+      "projection_blob": "647b2c7f94bf8a0caa1e4048b951d8f25dfe90af",
+      "reference_blob": "0a1113604fe10748fc3b6e268b28569bf3281c7f",
+      "indexed_from": 9,
+      "indexed_to": 16,
+      "reader_sha256": "6cf18f9e4592f1163b08287f4415707d7000d8d0eb7f4d1b8c314e68481a93e4",
+      "reader_length": 15905,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 54,
+        "end": 1171,
+        "detected_from": 9,
+        "verse": 16,
+        "letters": 150,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20666666666666667,
+        "drop": 0.7933333333333333,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ecc7ec5cdc644aafb9b07b66b5e462c9a87ce1b1ff256869810f19eadfadbf9d"
+      },
+      "headings": [
+        "The Folly of Israel; Promises of Mercy. ( b. c. 722.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 47,
+          "text": "The Folly of Israel; Promises of Mercy. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HOS.14.1-3:28:572029:13648",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-hosea-2026-11-11/authors/matthew-henry/HOS/14.json",
+      "source_blob": "675bc28d92b1090fb9d79ca5a3a484b60ec096a9",
+      "source_record_sha256": "73d65af61b010f888660b713fbc4c63ab0e65824c039e46f38aa308bcaefb9e8",
+      "projection_blob": "647b2c7f94bf8a0caa1e4048b951d8f25dfe90af",
+      "reference_blob": "357fba46c2cdd5e4d9ea8d1ee4983164c431ca3a",
+      "indexed_from": 1,
+      "indexed_to": 3,
+      "reader_sha256": "316e77b816e4c2ff875799ca96dc27ffb2c2ea8747778a93d1e94b1ca10b3bae",
+      "reader_length": 10954,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 442,
+        "detected_from": 1,
+        "verse": 3,
+        "letters": 131,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16030534351145043,
+        "drop": 0.8396946564885496,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "d0d1961384374b24d4a99922785c492c660eb2a828ea65baf4ad3e42ce965b85"
+      },
+      "headings": [
+        "Penitents Encouraged. ( b. c. 720.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "Penitents Encouraged. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HOS.14.4-7:28:585677:14087",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-hosea-2026-11-11/authors/matthew-henry/HOS/14.json",
+      "source_blob": "675bc28d92b1090fb9d79ca5a3a484b60ec096a9",
+      "source_record_sha256": "f445321e3f3e826a02fcebc53152b037e4d68374a54212df06d16761d0946984",
+      "projection_blob": "647b2c7f94bf8a0caa1e4048b951d8f25dfe90af",
+      "reference_blob": "357fba46c2cdd5e4d9ea8d1ee4983164c431ca3a",
+      "indexed_from": 4,
+      "indexed_to": 7,
+      "reader_sha256": "5b58c1c846d53b60f5ae58f661c3c388648f8a888cbbf90be86d9d915ac63da1",
+      "reader_length": 10029,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 57,
+        "end": 505,
+        "detected_from": 4,
+        "verse": 7,
+        "letters": 118,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.23728813559322037,
+        "drop": 0.7627118644067796,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "9cde39c9e17422c44a7be3e9974fd1787304199c64e09dc239fd8180b64c2f7c"
+      },
+      "headings": [
+        "Assurance of Mercy; Repentance of Ephraim. ( b. c. 720.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 50,
+          "text": "Assurance of Mercy; Repentance of Ephraim. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HOS.14.8-9:28:599764:10915",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-hosea-2026-11-11/authors/matthew-henry/HOS/14.json",
+      "source_blob": "675bc28d92b1090fb9d79ca5a3a484b60ec096a9",
+      "source_record_sha256": "c27447f952e0b332f3dba77d5a31c3ed9b9d9bb3c019ec38bfc07509dac6c472",
+      "projection_blob": "647b2c7f94bf8a0caa1e4048b951d8f25dfe90af",
+      "reference_blob": "357fba46c2cdd5e4d9ea8d1ee4983164c431ca3a",
+      "indexed_from": 8,
+      "indexed_to": 9,
+      "reader_sha256": "3a6a1b05b6c876abf6e3dd4355c00fe3d5697f1bfbcc482054caaaba81b8d16f",
+      "reader_length": 8451,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 35,
+        "end": 383,
+        "detected_from": 8,
+        "verse": 9,
+        "letters": 152,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1842105263157895,
+        "drop": 0.8157894736842105,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c0084380b812d002055161bc1cf779303bffa77fc910a7640087a35300b0e77e"
+      },
+      "headings": [
+        "Assurances of Mercy. ( b. c. 720.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "Assurances of Mercy. ( b. c."
+        }
+      ]
+    }
+  ]
+}

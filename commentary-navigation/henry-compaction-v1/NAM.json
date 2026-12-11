@@ -1,0 +1,268 @@
+{
+  "schema_version": "1.0.0",
+  "book": "NAM",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "reference_commit": "bba00aeebafa96b9c02d2c8ddeb92c231ddec8e4",
+  "algorithm": "v2.7",
+  "offsets": "UTF-16, end exclusive, trimmed projected reader text",
+  "rows": [
+    {
+      "id": "sword:mhc:NAM.1.1-1:34:227:5584",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-nahum-2026-11-11/authors/matthew-henry/NAM/1.json",
+      "source_blob": "22aba17b02157f7a2f4e633e02838f7fc37997e8",
+      "source_record_sha256": "168f5d1e844fc6a6ae23ec4552f6a558fe55a5d6c7d966115b4b52b957e3dab7",
+      "projection_blob": "406e1feacd311defde5c98cf042a257f425bf640",
+      "reference_blob": "456ccb342b0e73c7aba7d608e86859cb5c225c16",
+      "indexed_from": 1,
+      "indexed_to": 1,
+      "reader_sha256": "d2253cb066994146ab2cb89b12273effec168346e1510df99c8e0d0fedae8757",
+      "reader_length": 2053,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 71,
+        "detected_from": 1,
+        "verse": 1,
+        "letters": 55,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1636363636363637,
+        "drop": 0.8363636363636363,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e37e0878f3306a0032c257460aa4cc72cc7ad85775cdd353bcc0fd8189b1e4d7"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:NAM.1.2-8:34:5811:13680",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-nahum-2026-11-11/authors/matthew-henry/NAM/1.json",
+      "source_blob": "22aba17b02157f7a2f4e633e02838f7fc37997e8",
+      "source_record_sha256": "c9a9bae0db158e11a4b6cd8c1ed957a9693ebf810d4213ccf217a8546d379ae1",
+      "projection_blob": "406e1feacd311defde5c98cf042a257f425bf640",
+      "reference_blob": "456ccb342b0e73c7aba7d608e86859cb5c225c16",
+      "indexed_from": 2,
+      "indexed_to": 8,
+      "reader_sha256": "9d09f41a08823969517748e5e6a054ed2482f598d6da81f079616337b393a526",
+      "reader_length": 10980,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 63,
+        "end": 1070,
+        "detected_from": 2,
+        "verse": 8,
+        "letters": 94,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2021276595744681,
+        "drop": 0.7978723404255319,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "27eae7e67066f0e502b2fa9ddaeca716eb8985c22c36309cdfc1aaa4f3950ae3"
+      },
+      "headings": [
+        "The Judgment of Nineveh; The Awful Power of God. ( b. c. 710.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 56,
+          "text": "The Judgment of Nineveh; The Awful Power of God. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:NAM.1.9-15:34:19491:15754",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-nahum-2026-11-11/authors/matthew-henry/NAM/1.json",
+      "source_blob": "22aba17b02157f7a2f4e633e02838f7fc37997e8",
+      "source_record_sha256": "6419268fedb8bf40a13b0a8cdf09c03097af6d1adc7378d0c86de846123179b7",
+      "projection_blob": "406e1feacd311defde5c98cf042a257f425bf640",
+      "reference_blob": "456ccb342b0e73c7aba7d608e86859cb5c225c16",
+      "indexed_from": 9,
+      "indexed_to": 15,
+      "reader_sha256": "2236505c879bb91c33df30b6374c38bf9044d8dae2dba54a18f39500b0bc40b2",
+      "reader_length": 12747,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 74,
+        "end": 1119,
+        "detected_from": 9,
+        "verse": 15,
+        "letters": 170,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17647058823529416,
+        "drop": 0.8235294117647058,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "78496bae57c466e0a4cda3cd05127e5806566036c20f2becb43f458f4ebca8fc"
+      },
+      "headings": [
+        "Destruction of the Assyrian Army; Overthrow of Sennacherib. ( b. c. 710.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 67,
+          "text": "Destruction of the Assyrian Army; Overthrow of Sennacherib. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:NAM.2.1-10:34:36512:14576",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-nahum-2026-11-11/authors/matthew-henry/NAM/2.json",
+      "source_blob": "caa6b273fc227f38dcd7ae642d26b3a8dd9375d6",
+      "source_record_sha256": "c90e52e4b77666d02575cda3b816572d969d6cbd96029b090fa0b3bae5a99c10",
+      "projection_blob": "406e1feacd311defde5c98cf042a257f425bf640",
+      "reference_blob": "faf91b91f365dbd807cee20a7f8812145d2a8339",
+      "indexed_from": 1,
+      "indexed_to": 10,
+      "reader_sha256": "f622c26dd7532ca16f8de9cb7ade2479b1d1eaf69d4d825f2f1b2a8f22ff5a1d",
+      "reader_length": 11568,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 1499,
+        "detected_from": 1,
+        "verse": 10,
+        "letters": 125,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20799999999999996,
+        "drop": 0.792,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "d3549cf64f50435d03dac226675fac78ef9e9f8ad5ed0bb3e3f9a97a84449c9d"
+      },
+      "headings": [
+        "The Judgment of Nineveh. ( b. c. 710.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "The Judgment of Nineveh. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:NAM.2.11-13:34:51088:5964",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-nahum-2026-11-11/authors/matthew-henry/NAM/2.json",
+      "source_blob": "caa6b273fc227f38dcd7ae642d26b3a8dd9375d6",
+      "source_record_sha256": "25c892c06aba54581349d24f68d5f303495b5d5b0155a6be6e0b7073792e9f2e",
+      "projection_blob": "406e1feacd311defde5c98cf042a257f425bf640",
+      "reference_blob": "faf91b91f365dbd807cee20a7f8812145d2a8339",
+      "indexed_from": 11,
+      "indexed_to": 13,
+      "reader_sha256": "3a57bad8cb1c3b88c6542331ccf847d9ce98e3fbdbb482c7c3bcfd09cc7348dd",
+      "reader_length": 4829,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 597,
+        "detected_from": 11,
+        "verse": 13,
+        "letters": 184,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2065217391304348,
+        "drop": 0.7934782608695652,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c5c62f1dec579cb00a189351300190af749914a28c154e1d34f939093110525d"
+      },
+      "headings": [
+        "The Judgment of Nineveh. ( b. c. 710.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "The Judgment of Nineveh. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:NAM.3.1-7:34:58106:9160",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-nahum-2026-11-11/authors/matthew-henry/NAM/3.json",
+      "source_blob": "bfb24cdd6c044bcfdb3b5932fb9d1b2c5c9e5f3d",
+      "source_record_sha256": "c599373b93b3dafe0cd54e8b8a12aed82ce01a057f86139fada65d5e567a2367",
+      "projection_blob": "406e1feacd311defde5c98cf042a257f425bf640",
+      "reference_blob": "be6c4b8464c8a2843e24613986b31d2bb9080fc2",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "782a071d55aa1c37a304dfca237904d353ffe5533875b3449bb73c02623c8e28",
+      "reader_length": 7481,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 1100,
+        "detected_from": 1,
+        "verse": 7,
+        "letters": 137,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2043795620437956,
+        "drop": 0.7956204379562044,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ce9a4d042a95c991b10369ce482844cf1613bb2685e671d93f8991b09eef8629"
+      },
+      "headings": [
+        "The Judgment of Nineveh. ( b. c. 710.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "The Judgment of Nineveh. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:NAM.3.8-19:34:67266:18410",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-nahum-2026-11-11/authors/matthew-henry/NAM/3.json",
+      "source_blob": "bfb24cdd6c044bcfdb3b5932fb9d1b2c5c9e5f3d",
+      "source_record_sha256": "f3d66b8da74238a959842f2b25210208a09b467523c83f70f499a0cd8ca0ee97",
+      "projection_blob": "406e1feacd311defde5c98cf042a257f425bf640",
+      "reference_blob": "be6c4b8464c8a2843e24613986b31d2bb9080fc2",
+      "indexed_from": 8,
+      "indexed_to": 19,
+      "reader_sha256": "3ddcc52aed9c5ec9812cf56957b857e60074c0e2081bd728321f79b039362cdc",
+      "reader_length": 14693,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 999,
+        "detected_from": 8,
+        "verse": 14,
+        "letters": 67,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.17910447761194026,
+        "drop": 0.8208955223880597,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "62ff4e6d9d2b99843000588fb5c8a4a2835ae41493c8f653e83228bfc8f63ab2"
+      },
+      "headings": [
+        "The Judgment of Nineveh. ( b. c. 710.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "The Judgment of Nineveh. ( b. c."
+        }
+      ]
+    }
+  ]
+}

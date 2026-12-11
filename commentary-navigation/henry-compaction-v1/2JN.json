@@ -1,0 +1,200 @@
+{
+  "schema_version": "1.0.0",
+  "book": "2JN",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "reference_commit": "bba00aeebafa96b9c02d2c8ddeb92c231ddec8e4",
+  "algorithm": "v2.7",
+  "offsets": "UTF-16, end exclusive, trimmed projected reader text",
+  "rows": [
+    {
+      "id": "sword:mhc:2JN.1.1-4:24:2680:9356",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-second-john-2026-11-15/authors/matthew-henry/2JN/1.json",
+      "source_blob": "1d1881a58aa0c0259f1b3af26a1111737927948c",
+      "source_record_sha256": "a56f74cec8fa4eac5241f0990f0e965b9c0c4ddf5bd3b3908b7fa515fb18ac4f",
+      "projection_blob": "342c8bd7c55f94b9d8bb25ebe91b04a77b6bf733",
+      "reference_blob": "b63e4db13775d01661857ce287f6d85c1d6eabcf",
+      "indexed_from": 1,
+      "indexed_to": 4,
+      "reader_sha256": "e157e271a9061bae231fdd9fc1df7145a7619fd4970d95a5639ad1f8ce71672f",
+      "reader_length": 7868,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 25,
+        "end": 491,
+        "detected_from": 1,
+        "verse": 4,
+        "letters": 94,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.13829787234042556,
+        "drop": 0.8617021276595744,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b21d369574a9803060b71cf267bfd3464b37afd4cf71f770e7ddd46296b6a79b"
+      },
+      "headings": [
+        "Salutation. ( a. d. 90.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 19,
+          "text": "Salutation. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2JN.1.5-6:24:12036:4759",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-second-john-2026-11-15/authors/matthew-henry/2JN/1.json",
+      "source_blob": "1d1881a58aa0c0259f1b3af26a1111737927948c",
+      "source_record_sha256": "a0b3b1488ef2e992a52eb586bb0f62422e7e9ea819530bb3b30f003e2f7201d4",
+      "projection_blob": "342c8bd7c55f94b9d8bb25ebe91b04a77b6bf733",
+      "reference_blob": "b63e4db13775d01661857ce287f6d85c1d6eabcf",
+      "indexed_from": 5,
+      "indexed_to": 6,
+      "reader_sha256": "d2ac507d0b5cc3cdc69d9b2d0f9a619d681fc4fdbc82ef74869d48006caf70ad",
+      "reader_length": 3717,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 29,
+        "end": 326,
+        "detected_from": 5,
+        "verse": 6,
+        "letters": 112,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1964285714285714,
+        "drop": 0.8035714285714286,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "fa9042d28304fe3b939d5df7473fd196ae06cf9484ac5a90b41bfda24fbe9e30"
+      },
+      "headings": [
+        "Christian Love. ( a. d. 90.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 23,
+          "text": "Christian Love. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2JN.1.7-9:24:16795:7083",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-second-john-2026-11-15/authors/matthew-henry/2JN/1.json",
+      "source_blob": "1d1881a58aa0c0259f1b3af26a1111737927948c",
+      "source_record_sha256": "410bc58fc262e8e5fa4f380772d80ecf576f36e0d3635e540c3da18391d35488",
+      "projection_blob": "342c8bd7c55f94b9d8bb25ebe91b04a77b6bf733",
+      "reference_blob": "b63e4db13775d01661857ce287f6d85c1d6eabcf",
+      "indexed_from": 7,
+      "indexed_to": 9,
+      "reader_sha256": "e9ffc27f93741821a8f8c1c6afeec131bfed8861e0ecf0813b46b5764c588c16",
+      "reader_length": 5941,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 450,
+        "detected_from": 7,
+        "verse": 9,
+        "letters": 128,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1953125,
+        "drop": 0.8046875,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "11e6c39c7ec99159ca1912575d54f1544bd848898ce5cf196cee2efccf43a71c"
+      },
+      "headings": [
+        "Deceivers Condemned. ( a. d. 90.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "Deceivers Condemned. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2JN.1.10-11:24:23878:2767",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-second-john-2026-11-15/authors/matthew-henry/2JN/1.json",
+      "source_blob": "1d1881a58aa0c0259f1b3af26a1111737927948c",
+      "source_record_sha256": "33b3b7ed91a17fb30eb31e6073545738ae90af26bb6e60ae5027f34e455c6651",
+      "projection_blob": "342c8bd7c55f94b9d8bb25ebe91b04a77b6bf733",
+      "reference_blob": "b63e4db13775d01661857ce287f6d85c1d6eabcf",
+      "indexed_from": 10,
+      "indexed_to": 11,
+      "reader_sha256": "1a2347c0ea29ca4c8adf895f4028529d1c23956a5464a4a5d6e8a5e6072058d7",
+      "reader_length": 2357,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 226,
+        "detected_from": 10,
+        "verse": 11,
+        "letters": 51,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.13725490196078427,
+        "drop": 0.8627450980392157,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7bbc540a44dbf98f97482d699b8b8e9d68b3dbbf812efb5687b41bd564cd1eca"
+      },
+      "headings": [
+        "Caution against Seducers. ( a. d. 90.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "Caution against Seducers. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2JN.1.12-13:24:26645:2281",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-second-john-2026-11-15/authors/matthew-henry/2JN/1.json",
+      "source_blob": "1d1881a58aa0c0259f1b3af26a1111737927948c",
+      "source_record_sha256": "d9f008bf2e3c42b1d2a41e93046479ba8258a13984390610f25c2a5e062bd4a1",
+      "projection_blob": "342c8bd7c55f94b9d8bb25ebe91b04a77b6bf733",
+      "reference_blob": "b63e4db13775d01661857ce287f6d85c1d6eabcf",
+      "indexed_from": 12,
+      "indexed_to": 13,
+      "reader_sha256": "84f83fc965e16e1f28e47b41b72e97ce6797c3940e0a8be1d0d7d56cd6721aca",
+      "reader_length": 1771,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 252,
+        "detected_from": 12,
+        "verse": 13,
+        "letters": 40,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.30000000000000004,
+        "drop": 0.7,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "020cbbbd19b70e19394d48ded22bb928c4eaf6b0be2dfd76ab41e99cf0fd20c1"
+      },
+      "headings": [
+        "Conclusion and Salutation. ( a. d. 90.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "Conclusion and Salutation. ( a. d."
+        }
+      ]
+    }
+  ]
+}

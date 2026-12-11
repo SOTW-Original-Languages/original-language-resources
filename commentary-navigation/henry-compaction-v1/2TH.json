@@ -1,0 +1,352 @@
+{
+  "schema_version": "1.0.0",
+  "book": "2TH",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "reference_commit": "bba00aeebafa96b9c02d2c8ddeb92c231ddec8e4",
+  "algorithm": "v2.7",
+  "offsets": "UTF-16, end exclusive, trimmed projected reader text",
+  "rows": [
+    {
+      "id": "sword:mhc:2TH.1.1-4:14:248:7865",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-second-thessalonians-2026-11-14/authors/matthew-henry/2TH/1.json",
+      "source_blob": "9ef2f24c2786d6d95206299d335f8943185f44da",
+      "source_record_sha256": "8c00fbf4af0f1c2dfbe4fae0d7512cc7d785ff2fe5d9fe4d68e2028cb2721afc",
+      "projection_blob": "c4a7605d689611dce621ff50d29faa8caef68076",
+      "reference_blob": "0c5af2cba43de040038327c6e285395c2290d7fc",
+      "indexed_from": 1,
+      "indexed_to": 4,
+      "reader_sha256": "0feb8de6b6ad52fcd8e3a49ceb6112e9e565f8dcc1cfc2d409b9e43a3b2fe931",
+      "reader_length": 5203,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 27,
+        "end": 549,
+        "detected_from": 1,
+        "verse": 4,
+        "letters": 116,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2068965517241379,
+        "drop": 0.7931034482758621,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "27bdd963d6551923ec7724797b6fd7f4050f61a3628202f12058c5b84ae5b141"
+      },
+      "headings": [
+        "Introduction. ( a. d. 52.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 21,
+          "text": "Introduction. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2TH.1.5-10:14:8113:12116",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-second-thessalonians-2026-11-14/authors/matthew-henry/2TH/1.json",
+      "source_blob": "9ef2f24c2786d6d95206299d335f8943185f44da",
+      "source_record_sha256": "e3acc0f1be8be91c67492166d6dcb4055eaecc18817aeb3e329b90e428295be7",
+      "projection_blob": "c4a7605d689611dce621ff50d29faa8caef68076",
+      "reference_blob": "0c5af2cba43de040038327c6e285395c2290d7fc",
+      "indexed_from": 5,
+      "indexed_to": 10,
+      "reader_sha256": "784f92ab772cb6bf75370453811b1524fc3782b3576e47ef5e3dceadedc0bfe6",
+      "reader_length": 10139,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 44,
+        "end": 786,
+        "detected_from": 5,
+        "verse": 10,
+        "letters": 120,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17500000000000004,
+        "drop": 0.825,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7efa663334a258cbc57ffac54223cc59bfabe25421e9cc12376de5e67e2ad17a"
+      },
+      "headings": [
+        "Prospect of Persecuted Saints. ( a. d. 52.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 38,
+          "text": "Prospect of Persecuted Saints. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2TH.1.11-12:14:20229:5033",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-second-thessalonians-2026-11-14/authors/matthew-henry/2TH/1.json",
+      "source_blob": "9ef2f24c2786d6d95206299d335f8943185f44da",
+      "source_record_sha256": "88b1df67a2a22e2b75adada30e96aeef6038d95bb276f91bea4a5f79432b7fe6",
+      "projection_blob": "c4a7605d689611dce621ff50d29faa8caef68076",
+      "reference_blob": "0c5af2cba43de040038327c6e285395c2290d7fc",
+      "indexed_from": 11,
+      "indexed_to": 12,
+      "reader_sha256": "ce56fbf5e106ccc36aefa33dcc6dc0b799506d3e19536bd407816fce84f56a61",
+      "reader_length": 4231,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 33,
+        "end": 354,
+        "detected_from": 11,
+        "verse": 12,
+        "letters": 108,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2222222222222222,
+        "drop": 0.7777777777777778,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "bdaf22e5b25c46f6bef346066b1d3620f52edefa3938734944fda3abcc7a6ee2"
+      },
+      "headings": [
+        "The Apostle Prayer. ( a. d. 52.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "The Apostle Prayer. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2TH.2.1-12:14:26375:8158",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-second-thessalonians-2026-11-14/authors/matthew-henry/2TH/2.json",
+      "source_blob": "8fa2ef6c71019187c61978ea98f164725a579250",
+      "source_record_sha256": "827dd63cb3e097580b5f794e6cc652fd382efc5eca5296efe2a862ab002f0fa8",
+      "projection_blob": "c4a7605d689611dce621ff50d29faa8caef68076",
+      "reference_blob": "d41ccb039a6779cc0ead0a02e3251d3d4aac03bc",
+      "indexed_from": 1,
+      "indexed_to": 12,
+      "reader_sha256": "aba8356990efc87da97fa4deb0b6bc85a3bc24553313ec6621003d141165585e",
+      "reader_length": 7295,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 43,
+        "end": 343,
+        "detected_from": 1,
+        "verse": 3,
+        "letters": 28,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.1428571428571429,
+        "drop": 0.8571428571428571,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "566dfd2fd5f4ccda8ceb8b9bd65beba3001521b312bd6d09a3528d416a5bde61"
+      },
+      "headings": [
+        "Cautions against False Alarm. ( a. d. 52.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 37,
+          "text": "Cautions against False Alarm. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2TH.2.13-15:14:47984:6268",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-second-thessalonians-2026-11-14/authors/matthew-henry/2TH/2.json",
+      "source_blob": "8fa2ef6c71019187c61978ea98f164725a579250",
+      "source_record_sha256": "8c1905a978e8db1529c260b2d00b14f5744fe615e8c667177b388588c2454aee",
+      "projection_blob": "c4a7605d689611dce621ff50d29faa8caef68076",
+      "reference_blob": "d41ccb039a6779cc0ead0a02e3251d3d4aac03bc",
+      "indexed_from": 13,
+      "indexed_to": 15,
+      "reader_sha256": "692dd64add32cb61c94d8894fd08f93ec711c248a4fd121fe0a932ddfcc2f2c3",
+      "reader_length": 5220,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 32,
+        "end": 458,
+        "detected_from": 13,
+        "verse": 15,
+        "letters": 92,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.26086956521739135,
+        "drop": 0.7391304347826086,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a6373bf712ab6a0980b6b0214ed9548f9e68ed3bdffe44d9f5f847a20a5564aa"
+      },
+      "headings": [
+        "Apostasy Foretold. ( a. d. 52.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 26,
+          "text": "Apostasy Foretold. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2TH.2.16-17:14:54252:4038",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-second-thessalonians-2026-11-14/authors/matthew-henry/2TH/2.json",
+      "source_blob": "8fa2ef6c71019187c61978ea98f164725a579250",
+      "source_record_sha256": "d5b85bf64591edc958361030e1b6c0a4e9f28bf7877cccfb1a150d8224d90800",
+      "projection_blob": "c4a7605d689611dce621ff50d29faa8caef68076",
+      "reference_blob": "d41ccb039a6779cc0ead0a02e3251d3d4aac03bc",
+      "indexed_from": 16,
+      "indexed_to": 17,
+      "reader_sha256": "557f13db9dc3273cf5fab89c496a3a4bb5247be26d446ab13b3ca9b6527d5181",
+      "reader_length": 3344,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 31,
+        "end": 256,
+        "detected_from": 16,
+        "verse": 17,
+        "letters": 53,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16981132075471694,
+        "drop": 0.8301886792452831,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "3ba3396bedf2db217979a841029d5910aafad9f7c2d0842320228dd1d61fb6aa"
+      },
+      "headings": [
+        "Apostolic Prayer. ( a. d. 52.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 25,
+          "text": "Apostolic Prayer. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2TH.3.1-5:14:59058:10242",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-second-thessalonians-2026-11-14/authors/matthew-henry/2TH/3.json",
+      "source_blob": "05c0b44f7fcb6d48b68486e2306de37c91fef5a9",
+      "source_record_sha256": "ee0441032ac2b6a919fee2791dd9124db2a5df35921f2cc2496bcb273a57c007",
+      "projection_blob": "c4a7605d689611dce621ff50d29faa8caef68076",
+      "reference_blob": "3083c27da38cb14fcf4119da546e389f50f7bf33",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "0f1d3bce87dd13f6e0a09903c5da8c3d631436403496057f5b80380f55efaa13",
+      "reader_length": 8837,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 42,
+        "end": 543,
+        "detected_from": 1,
+        "verse": 5,
+        "letters": 75,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2666666666666667,
+        "drop": 0.7333333333333333,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "6590499dc0248b04bdb78cbe38f4a055d160a48782883510edbb860ea56127c6"
+      },
+      "headings": [
+        "The Apostle's Pious Request. ( a. d. 52.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 36,
+          "text": "The Apostle's Pious Request. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2TH.3.6-15:14:69300:13788",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-second-thessalonians-2026-11-14/authors/matthew-henry/2TH/3.json",
+      "source_blob": "05c0b44f7fcb6d48b68486e2306de37c91fef5a9",
+      "source_record_sha256": "409ea8f9d46b47a4f5808145702bea04eeccea6f2adb147a06d690d22df7c0c7",
+      "projection_blob": "c4a7605d689611dce621ff50d29faa8caef68076",
+      "reference_blob": "3083c27da38cb14fcf4119da546e389f50f7bf33",
+      "indexed_from": 6,
+      "indexed_to": 15,
+      "reader_sha256": "703bd549129962a170204b9fb722c9291de9b6062ce14822876c5593cf9683b7",
+      "reader_length": 11468,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 41,
+        "end": 1155,
+        "detected_from": 6,
+        "verse": 15,
+        "letters": 47,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17021276595744683,
+        "drop": 0.8297872340425532,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c2c44451a5d65cffa24b66edae08dc9c9aba3b17eb1152905bc0b29809467879"
+      },
+      "headings": [
+        "Cautions to the Disorderly. ( a. d. 52.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "Cautions to the Disorderly. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2TH.3.16-18:14:83088:3989",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-second-thessalonians-2026-11-14/authors/matthew-henry/2TH/3.json",
+      "source_blob": "05c0b44f7fcb6d48b68486e2306de37c91fef5a9",
+      "source_record_sha256": "73f2227898c4d2a612f85bc2b2c040835f8f3ea04577c6b5f6865142df9722ea",
+      "projection_blob": "c4a7605d689611dce621ff50d29faa8caef68076",
+      "reference_blob": "3083c27da38cb14fcf4119da546e389f50f7bf33",
+      "indexed_from": 16,
+      "indexed_to": 18,
+      "reader_sha256": "e311db679605f0eb99013c43bd776f3bb6c43e764738be07d8ffe32ce2ad9e8a",
+      "reader_length": 3207,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 286,
+        "detected_from": 16,
+        "verse": 18,
+        "letters": 44,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15909090909090906,
+        "drop": 0.8409090909090909,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e4e9d8c012b20af688d9f00636b58bee123a0352cd295ee9fdbbf34eb6f04660"
+      },
+      "headings": [
+        "Apostolic Benediction. ( a. d. 52.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "Apostolic Benediction. ( a. d."
+        }
+      ]
+    }
+  ]
+}

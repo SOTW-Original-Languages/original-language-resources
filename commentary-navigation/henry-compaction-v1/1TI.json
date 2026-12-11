@@ -1,0 +1,656 @@
+{
+  "schema_version": "1.0.0",
+  "book": "1TI",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "reference_commit": "bba00aeebafa96b9c02d2c8ddeb92c231ddec8e4",
+  "algorithm": "v2.7",
+  "offsets": "UTF-16, end exclusive, trimmed projected reader text",
+  "rows": [
+    {
+      "id": "sword:mhc:1TI.1.1-4:15:235:9492",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-first-timothy-2026-11-14/authors/matthew-henry/1TI/1.json",
+      "source_blob": "68a73073ee59d32c7a8bdc1508be064e1d7d4398",
+      "source_record_sha256": "d3e43c0ac29e87c3d87cb1b2d11f24c4bfcb4c5bb680d503e7b09154bc326041",
+      "projection_blob": "7bfa8989a2d5053ce956fd1f3816422bca37a69f",
+      "reference_blob": "ba5813ba7e83ac27dc3c7ed717aef981b5215ab3",
+      "indexed_from": 1,
+      "indexed_to": 4,
+      "reader_sha256": "e4c0e97ec5e3133b92b01528a5692edfe6315c60779e1f15a0252bcd2ac26f2e",
+      "reader_length": 5813,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 56,
+        "end": 560,
+        "detected_from": 1,
+        "verse": 4,
+        "letters": 107,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15887850467289721,
+        "drop": 0.8411214953271028,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a7036af04b348694eceb12c66e471a92fb4a74279f6c4cacaf6de566ef379c19"
+      },
+      "headings": [
+        "The Inscription and Apostolic Benediction. ( a. d. 64.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 50,
+          "text": "The Inscription and Apostolic Benediction. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1TI.1.5-11:15:9727:9358",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-first-timothy-2026-11-14/authors/matthew-henry/1TI/1.json",
+      "source_blob": "68a73073ee59d32c7a8bdc1508be064e1d7d4398",
+      "source_record_sha256": "c4867d2be994e673cf42572e1b98d35c2e3f0cdce82a88a8c42ad4423ccb4d59",
+      "projection_blob": "7bfa8989a2d5053ce956fd1f3816422bca37a69f",
+      "reference_blob": "ba5813ba7e83ac27dc3c7ed717aef981b5215ab3",
+      "indexed_from": 5,
+      "indexed_to": 11,
+      "reader_sha256": "f47c68950520c688536eaafc1b15109b74a24884c41de1e8702ccec1e94d099e",
+      "reader_length": 7917,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 45,
+        "end": 889,
+        "detected_from": 5,
+        "verse": 11,
+        "letters": 69,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.13043478260869568,
+        "drop": 0.8695652173913043,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "8b77bc23566ee50c439b64eaf52c05e7216499ac1ca9361b62aaebc90cc0d40a"
+      },
+      "headings": [
+        "Timothy Reminded of His Charge. ( a. d. 64.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 39,
+          "text": "Timothy Reminded of His Charge. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1TI.1.12-17:15:19085:12399",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-first-timothy-2026-11-14/authors/matthew-henry/1TI/1.json",
+      "source_blob": "68a73073ee59d32c7a8bdc1508be064e1d7d4398",
+      "source_record_sha256": "a0ecc9af80869f9e90236e31f21ee3f0d5aaa3d09ae0d5281478d14a44227a99",
+      "projection_blob": "7bfa8989a2d5053ce956fd1f3816422bca37a69f",
+      "reference_blob": "ba5813ba7e83ac27dc3c7ed717aef981b5215ab3",
+      "indexed_from": 12,
+      "indexed_to": 17,
+      "reader_sha256": "522dea1373e62330af2735e6e1d8cc9e8250229d54dc5e20389527a7832192c1",
+      "reader_length": 9792,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 597,
+        "detected_from": 12,
+        "verse": 16,
+        "letters": 62,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.17741935483870963,
+        "drop": 0.8225806451612904,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2528728b07eb44b50da514ae3aad615c672322eca3b6689d2835192be728e8dc"
+      },
+      "headings": [
+        "Perverters Reproved. ( a. d. 64.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "Perverters Reproved. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1TI.1.18-20:15:31484:4226",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-first-timothy-2026-11-14/authors/matthew-henry/1TI/1.json",
+      "source_blob": "68a73073ee59d32c7a8bdc1508be064e1d7d4398",
+      "source_record_sha256": "fa2886af4a0c399e79b4ea4465d4874d83d3d4dbc4c5fdfc18f6ba3883029958",
+      "projection_blob": "7bfa8989a2d5053ce956fd1f3816422bca37a69f",
+      "reference_blob": "ba5813ba7e83ac27dc3c7ed717aef981b5215ab3",
+      "indexed_from": 18,
+      "indexed_to": 20,
+      "reader_sha256": "ddc56e771eff4a95ee7b7ac01e6050f21f135ed875abe9df81cf3132fcb5511c",
+      "reader_length": 3553,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 294,
+        "detected_from": 18,
+        "verse": 19,
+        "letters": 84,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.13095238095238093,
+        "drop": 0.8690476190476191,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7bcefd1e0c297cb8fac53a59beafc13c6807fe503925ebdf7a7326307dc0a343"
+      },
+      "headings": [
+        "Paul's Charge to Timothy. ( a. d. 64.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "Paul's Charge to Timothy. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1TI.2.1-8:15:36344:13419",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-first-timothy-2026-11-14/authors/matthew-henry/1TI/2.json",
+      "source_blob": "9bdb60b982b952f5ab9bf52cd5f0f6e88f121977",
+      "source_record_sha256": "37fc0fc74a06ebca108e124cc31384dbc26fc9e385607fd5c0fe9789e29f379d",
+      "projection_blob": "7bfa8989a2d5053ce956fd1f3816422bca37a69f",
+      "reference_blob": "fa6a1326635ca93ee83e6562ac35b27240e3df24",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "431f2a23500c89b3ef71e3c16ef4e23bf913c55b2e7786b0f73b8c3d7374738c",
+      "reader_length": 11421,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 43,
+        "end": 829,
+        "detected_from": 1,
+        "verse": 8,
+        "letters": 76,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17105263157894735,
+        "drop": 0.8289473684210527,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "1993ad344e6d058ed98d90ec29ec2e99592c48e27cef249a82e216fe53f3ccc2"
+      },
+      "headings": [
+        "Universal Prayer Recommended. ( a. d. 64.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 37,
+          "text": "Universal Prayer Recommended. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1TI.2.9-15:15:49763:5890",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-first-timothy-2026-11-14/authors/matthew-henry/1TI/2.json",
+      "source_blob": "9bdb60b982b952f5ab9bf52cd5f0f6e88f121977",
+      "source_record_sha256": "9e6911feb953265c16e74a186fdd0490d26bbdf5d246bb8bf3960df774788e81",
+      "projection_blob": "7bfa8989a2d5053ce956fd1f3816422bca37a69f",
+      "reference_blob": "fa6a1326635ca93ee83e6562ac35b27240e3df24",
+      "indexed_from": 9,
+      "indexed_to": 15,
+      "reader_sha256": "8b56a12eb808ecb72851bef8c8de0026d5629953d5a7b26819b4622cdf9f57d0",
+      "reader_length": 4917,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 668,
+        "detected_from": 9,
+        "verse": 15,
+        "letters": 98,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.173469387755102,
+        "drop": 0.826530612244898,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "58611da65b102f7edf69da0a439dbbb8d8131a592363da1d63d80b09b18c0923"
+      },
+      "headings": [
+        "Paul's Charge to Females. ( a. d. 64.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "Paul's Charge to Females. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1TI.3.1-7:15:56502:10670",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-first-timothy-2026-11-14/authors/matthew-henry/1TI/3.json",
+      "source_blob": "0516ddd6c1140729b1994348f15f1d58b1f71713",
+      "source_record_sha256": "3e9be8ec4a925764870c2f37fd768c9f8cc432442d58bcdd424c96f3361d40f2",
+      "projection_blob": "7bfa8989a2d5053ce956fd1f3816422bca37a69f",
+      "reference_blob": "5a144f6c354635abb1295d057b4455d4191cb16d",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "f320a8ea92267735cca551d9f211475e25988a9a1e51d09b72ea785e9b4268ba",
+      "reader_length": 9325,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 44,
+        "end": 768,
+        "detected_from": 1,
+        "verse": 7,
+        "letters": 93,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17204301075268813,
+        "drop": 0.8279569892473119,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "39505e10a4a23a19a67603148be9fdb442729e9d108a0b5ca9b5547ec099317a"
+      },
+      "headings": [
+        "Duties of Bishops and Deacons. ( a. d. 64.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 38,
+          "text": "Duties of Bishops and Deacons. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1TI.3.8-13:15:67172:7163",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-first-timothy-2026-11-14/authors/matthew-henry/1TI/3.json",
+      "source_blob": "0516ddd6c1140729b1994348f15f1d58b1f71713",
+      "source_record_sha256": "15acdc801ac82c72445d20825c7385cb23381cbf53d46507a768c89f16f68e29",
+      "projection_blob": "7bfa8989a2d5053ce956fd1f3816422bca37a69f",
+      "reference_blob": "5a144f6c354635abb1295d057b4455d4191cb16d",
+      "indexed_from": 8,
+      "indexed_to": 13,
+      "reader_sha256": "f69807e4dd5b01c160794ecacd2a514039ece1cdb15a2c7d77218a8cb214f362",
+      "reader_length": 5887,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 642,
+        "detected_from": 8,
+        "verse": 13,
+        "letters": 118,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2542372881355932,
+        "drop": 0.7457627118644068,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e53033e0ce7971d0caa45d65b4c8ccf72a49cce9d820b273617b12a8c108529e"
+      },
+      "headings": [
+        "Qualifications of Deacons. ( a. d. 64.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "Qualifications of Deacons. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1TI.3.14-16:15:74335:10142",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-first-timothy-2026-11-14/authors/matthew-henry/1TI/3.json",
+      "source_blob": "0516ddd6c1140729b1994348f15f1d58b1f71713",
+      "source_record_sha256": "691a3b4e490c9109b0887dbc6bc3758dcebb32a28e46d6c3419e99a51c8f88da",
+      "projection_blob": "7bfa8989a2d5053ce956fd1f3816422bca37a69f",
+      "reference_blob": "5a144f6c354635abb1295d057b4455d4191cb16d",
+      "indexed_from": 14,
+      "indexed_to": 16,
+      "reader_sha256": "a16d746fabf2db607a2c6d5629ad5b11e66563501076192eb89a08a4896174bf",
+      "reader_length": 8341,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 497,
+        "detected_from": 14,
+        "verse": 16,
+        "letters": 167,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16167664670658688,
+        "drop": 0.8383233532934131,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "9510f417bc26aa4cac33ba578bac1ba48e2978869749a3204159519879677e7b"
+      },
+      "headings": [
+        "The Mystery of Godliness. ( a. d. 64.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "The Mystery of Godliness. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1TI.4.1-5:15:85049:9582",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-first-timothy-2026-11-14/authors/matthew-henry/1TI/4.json",
+      "source_blob": "0abda6c06a41e13d7b970b499b25913462a96ee3",
+      "source_record_sha256": "a3c2b9c11aca1284f0e269991a1683e4b8ffd2d59ac9bc88a70418a8eaa8fa5b",
+      "projection_blob": "7bfa8989a2d5053ce956fd1f3816422bca37a69f",
+      "reference_blob": "6b242fbfddae1682404ed3526f0b8ebc12b6f130",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "b1b486ecd4505387250ac4f703f9e809e0318532206d4b06e455511719f328eb",
+      "reader_length": 8104,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 51,
+        "end": 596,
+        "detected_from": 1,
+        "verse": 5,
+        "letters": 40,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.09999999999999998,
+        "drop": 0.9,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "56eba89abc1c32338b0844641417bc7506ec6cb95d2c7b2df8b542488dc7b3c7"
+      },
+      "headings": [
+        "Apostasy Foretold; Christian Liberty. ( a. d. 64.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 45,
+          "text": "Apostasy Foretold; Christian Liberty. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1TI.4.6-16:15:94631:16434",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-first-timothy-2026-11-14/authors/matthew-henry/1TI/4.json",
+      "source_blob": "0abda6c06a41e13d7b970b499b25913462a96ee3",
+      "source_record_sha256": "bc7d349018a0b73dfc0d47aa7aad70b4bb065a9293add1cce6e838bcd84c39e2",
+      "projection_blob": "7bfa8989a2d5053ce956fd1f3816422bca37a69f",
+      "reference_blob": "6b242fbfddae1682404ed3526f0b8ebc12b6f130",
+      "indexed_from": 6,
+      "indexed_to": 16,
+      "reader_sha256": "aa4b3eb335f40992dd27ff45533a365461c3125b25964cabe5f0f69f99a1df15",
+      "reader_length": 13755,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 74,
+        "end": 1338,
+        "detected_from": 6,
+        "verse": 16,
+        "letters": 108,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2222222222222222,
+        "drop": 0.7777777777777778,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "bd14f581a323748f4515399e9703762366497913bc34b12b92042781fd85b3fd"
+      },
+      "headings": [
+        "Exhortation to Godliness; Exhortation to Ministerial Duties. ( a. d. 64.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 68,
+          "text": "Exhortation to Godliness; Exhortation to Ministerial Duties. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1TI.5.1-2:15:111960:2160",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-first-timothy-2026-11-14/authors/matthew-henry/1TI/5.json",
+      "source_blob": "e74db1c5f5c38f59313c13017d41909ebbf97007",
+      "source_record_sha256": "2d1d3516741627026f4f41336ce7d3c45d2fff0f70ee3e1a5bcb20f90a3a1e4c",
+      "projection_blob": "7bfa8989a2d5053ce956fd1f3816422bca37a69f",
+      "reference_blob": "b9df512571c73c8bd6331e4fef5a95d8c9719f1f",
+      "indexed_from": 1,
+      "indexed_to": 2,
+      "reader_sha256": "982320958cbe5abfe645b73e4dd4cf5097bbe11b6c99e56bfd91cdf0459dbb8e",
+      "reader_length": 1648,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 45,
+        "end": 200,
+        "detected_from": 1,
+        "verse": 2,
+        "letters": 54,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18518518518518523,
+        "drop": 0.8148148148148148,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f1d3c2c9f055aeb4e51fc9cc5f03fe4175bb8359224b0ecf33ffe55f4195ec70"
+      },
+      "headings": [
+        "Directions Concerning Reproofs. ( a. d. 64.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 39,
+          "text": "Directions Concerning Reproofs. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1TI.5.3-16:15:114120:12740",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-first-timothy-2026-11-14/authors/matthew-henry/1TI/5.json",
+      "source_blob": "e74db1c5f5c38f59313c13017d41909ebbf97007",
+      "source_record_sha256": "187e09c403adf6dd85dcada45297bdc49819487f3f1077016122d696f5359ff8",
+      "projection_blob": "7bfa8989a2d5053ce956fd1f3816422bca37a69f",
+      "reference_blob": "b9df512571c73c8bd6331e4fef5a95d8c9719f1f",
+      "indexed_from": 3,
+      "indexed_to": 16,
+      "reader_sha256": "220aa4a55e676c81da302812783b48a084a881b05f3e7a30cc0616224003a5ac",
+      "reader_length": 10459,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 43,
+        "end": 151,
+        "detected_from": 3,
+        "verse": 4,
+        "letters": 53,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.15094339622641506,
+        "drop": 0.8490566037735849,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a90b9d37b669501b80057df507e67bdec9af7d6cec3e8cdcdacda2b6c263da49"
+      },
+      "headings": [
+        "Directions Concerning Widows. ( a. d. 64.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 37,
+          "text": "Directions Concerning Widows. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1TI.5.17-25:15:126860:12966",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-first-timothy-2026-11-14/authors/matthew-henry/1TI/5.json",
+      "source_blob": "e74db1c5f5c38f59313c13017d41909ebbf97007",
+      "source_record_sha256": "7f6725f4a49940d5359956d5808063fa7e5ec934a91f40b2544acd7f1477813c",
+      "projection_blob": "7bfa8989a2d5053ce956fd1f3816422bca37a69f",
+      "reference_blob": "b9df512571c73c8bd6331e4fef5a95d8c9719f1f",
+      "indexed_from": 17,
+      "indexed_to": 25,
+      "reader_sha256": "4c226f7168fc21bc3d74eda5e1215eb9e8418ae8851050d0f91db8cecd75e8fe",
+      "reader_length": 11141,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 73,
+        "end": 1043,
+        "detected_from": 17,
+        "verse": 25,
+        "letters": 85,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17647058823529416,
+        "drop": 0.8235294117647058,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "5235c678ba13d80044db213791b8add2874f84029decfca630fa83f7355e1003"
+      },
+      "headings": [
+        "Directions Concerning Elders; Concerning Church Discipline. ( a. d. 64.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 67,
+          "text": "Directions Concerning Elders; Concerning Church Discipline. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1TI.6.1-5:15:140688:9272",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-first-timothy-2026-11-14/authors/matthew-henry/1TI/6.json",
+      "source_blob": "e992e20622f0ffcdf5755772a02d8f16008a7279",
+      "source_record_sha256": "efd2e2be6e8d0b5858a169f207fa9f978f4cda40233c4fc46c3f54c7cfad193c",
+      "projection_blob": "7bfa8989a2d5053ce956fd1f3816422bca37a69f",
+      "reference_blob": "b1110e2ab4762272f2141e4d86e6ef358e8213bd",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "b8887042e82ebd2f30ba8016c0d211d26413624750ac630079e3f821dfcaf38c",
+      "reader_length": 7990,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 35,
+        "end": 834,
+        "detected_from": 1,
+        "verse": 5,
+        "letters": 110,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19090909090909092,
+        "drop": 0.8090909090909091,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e266d243506de919de0c96cebb362dcfa0bb0e98f1b7a34aa3963b700cd97db0"
+      },
+      "headings": [
+        "The Duty of Servants. ( a. d. 64.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "The Duty of Servants. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1TI.6.6-12:15:149960:13290",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-first-timothy-2026-11-14/authors/matthew-henry/1TI/6.json",
+      "source_blob": "e992e20622f0ffcdf5755772a02d8f16008a7279",
+      "source_record_sha256": "4424d373fe1f9fc1f129506495fc65a5ea4b9dd3ac69859b156f32a22f40fbf6",
+      "projection_blob": "7bfa8989a2d5053ce956fd1f3816422bca37a69f",
+      "reference_blob": "b1110e2ab4762272f2141e4d86e6ef358e8213bd",
+      "indexed_from": 6,
+      "indexed_to": 12,
+      "reader_sha256": "e2d6c9133e6d84db4acdfd29c97cde8a5b2ebb84172bac5652abdea8f64f91b7",
+      "reader_length": 11135,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 62,
+        "end": 842,
+        "detected_from": 6,
+        "verse": 12,
+        "letters": 120,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21666666666666667,
+        "drop": 0.7833333333333333,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "3da9c8459eaefc242702aab8b739c2c5d44ff9a4b737a16b689cc82b4a404314"
+      },
+      "headings": [
+        "Excellence of Contentment; Evil of Covetousness. ( a. d. 64.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 56,
+          "text": "Excellence of Contentment; Evil of Covetousness. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:1TI.6.13-21:15:163250:12994",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-first-timothy-2026-11-14/authors/matthew-henry/1TI/6.json",
+      "source_blob": "e992e20622f0ffcdf5755772a02d8f16008a7279",
+      "source_record_sha256": "7493eb018ab881302e1576f05a9a06dfefbdbc77bf6436a46580a755529189d2",
+      "projection_blob": "7bfa8989a2d5053ce956fd1f3816422bca37a69f",
+      "reference_blob": "b1110e2ab4762272f2141e4d86e6ef358e8213bd",
+      "indexed_from": 13,
+      "indexed_to": 21,
+      "reader_sha256": "e15d0177dc3c056128a58d6ad4e712c90d20f9ff5c5ad8617037211eda179cf2",
+      "reader_length": 10578,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 59,
+        "end": 348,
+        "detected_from": 13,
+        "verse": 15,
+        "letters": 22,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.2727272727272727,
+        "drop": 0.7272727272727273,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "0abddeb43c1561001a9a906e13d19de28815b2735fa7bddd5085a0c3754b7e91"
+      },
+      "headings": [
+        "The Apostle's Solemn Charge; Caution to Rich. ( a. d. 64.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 53,
+          "text": "The Apostle's Solemn Charge; Caution to Rich. ( a. d."
+        }
+      ]
+    }
+  ]
+}

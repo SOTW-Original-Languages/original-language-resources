@@ -1,0 +1,2100 @@
+{
+  "schema_version": "1.0.0",
+  "book": "REV",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "reference_commit": "bba00aeebafa96b9c02d2c8ddeb92c231ddec8e4",
+  "algorithm": "v2.7",
+  "offsets": "UTF-16, end exclusive, trimmed projected reader text",
+  "rows": [
+    {
+      "id": "sword:mhc:REV.1.1-2:27:229:8783",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/1.json",
+      "source_blob": "49553f929f9af47f397f90bb06ec00589bd0a494",
+      "source_record_sha256": "74a1b82404c8c458afc393b0ecfad46e1c49b842c4fcd70c5712b28134ffd16f",
+      "projection_blob": "80d877989df49e93f818621eb9a8f39a8a5700a2",
+      "reference_blob": "29a2321142f55f535face52fdfe36df8c2d66a57",
+      "indexed_from": 1,
+      "indexed_to": 2,
+      "reader_sha256": "1d2ee0f58389aac2e8ff6d01579a19dd782b59277109b3d4a161f1e4c0bbddaf",
+      "reader_length": 5499,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 101,
+        "detected_from": 1,
+        "verse": 1,
+        "letters": 47,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.23404255319148937,
+        "drop": 0.7659574468085106,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "70c58ef510598166e11dc43fa018e1a83401bad9f2fa256fca37871b2329ec74"
+      },
+      "headings": [
+        "The Substance of the Book. ( a. d. 95.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "The Substance of the Book. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:REV.1.3-8:27:9012:9541",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/1.json",
+      "source_blob": "49553f929f9af47f397f90bb06ec00589bd0a494",
+      "source_record_sha256": "e28efe77222829cc957eac222a3d5148a56a8107d7c1194652f2b73e01066c1b",
+      "projection_blob": "80d877989df49e93f818621eb9a8f39a8a5700a2",
+      "reference_blob": "29a2321142f55f535face52fdfe36df8c2d66a57",
+      "indexed_from": 3,
+      "indexed_to": 8,
+      "reader_sha256": "723070b4993279cea45585f4711b51e57d3cf42901c1a76698526a9d5943455a",
+      "reader_length": 8218,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 992,
+        "detected_from": 3,
+        "verse": 8,
+        "letters": 97,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1649484536082474,
+        "drop": 0.8350515463917526,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "035d93604d6d19ad9ce52d1f1d0b316d9bcec3e8fbba7b4fef61555fef0f61a1"
+      },
+      "headings": [
+        "Apostolic Benediction. ( a. d. 95.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "Apostolic Benediction. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:REV.1.9-20:27:18553:12523",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/1.json",
+      "source_blob": "49553f929f9af47f397f90bb06ec00589bd0a494",
+      "source_record_sha256": "86f2ca7ceb14724576693735a04e16548786a58d7537880d2d755c754450a0f1",
+      "projection_blob": "80d877989df49e93f818621eb9a8f39a8a5700a2",
+      "reference_blob": "29a2321142f55f535face52fdfe36df8c2d66a57",
+      "indexed_from": 9,
+      "indexed_to": 20,
+      "reader_sha256": "797634d8a061c9193712f4cffa174737bcabbc099ec8d05c0ba0cb2092f76263",
+      "reader_length": 10379,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 38,
+        "end": 1864,
+        "detected_from": 9,
+        "verse": 20,
+        "letters": 182,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21978021978021978,
+        "drop": 0.7802197802197802,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "4d6f001aa333b71b1ef8916ee089b1a9cf503b11fcbae5a519615d07d47cbafc"
+      },
+      "headings": [
+        "John's Vision of Christ. ( a. d. 95.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "John's Vision of Christ. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:REV.2.1-7:27:32251:13370",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/2.json",
+      "source_blob": "de4bbbb7cb9e78695ffed114bcc39e269d15ace2",
+      "source_record_sha256": "4f1ad9dcb205fb5c45ae802fd27a7e9aaf8321158fd2e61268e84d25b6a9c8cb",
+      "projection_blob": "80d877989df49e93f818621eb9a8f39a8a5700a2",
+      "reference_blob": "ef7d338f3d4463f1114a968956696edc151ddc8a",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "bdbc0c7b0a3ecae98c12637ba4a01b639240aea50c887030e6783df62cfd0d36",
+      "reader_length": 11407,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 1060,
+        "detected_from": 1,
+        "verse": 7,
+        "letters": 141,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21276595744680848,
+        "drop": 0.7872340425531915,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "6e6ce80a953ee027b1fddc7cb586ded5d69a678a262725bb874d873d340f0191"
+      },
+      "headings": [
+        "The Church in Ephesus. ( a. d. 95.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "The Church in Ephesus. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:REV.2.8-11:27:45621:10905",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/2.json",
+      "source_blob": "de4bbbb7cb9e78695ffed114bcc39e269d15ace2",
+      "source_record_sha256": "267d9a1a2fab04ab39a9b4af2e85d5d71738db312a35090424ae2e8c4f592aaa",
+      "projection_blob": "80d877989df49e93f818621eb9a8f39a8a5700a2",
+      "reference_blob": "ef7d338f3d4463f1114a968956696edc151ddc8a",
+      "indexed_from": 8,
+      "indexed_to": 11,
+      "reader_sha256": "9d977829b8b36431847712128af7a7d09896700df534cc13ee506498a06a27c2",
+      "reader_length": 9321,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 35,
+        "end": 705,
+        "detected_from": 8,
+        "verse": 11,
+        "letters": 104,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.25,
+        "drop": 0.75,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "709f2653f7129ad9e985130604d617cabcb7e176cc45fd6f8454d0f2e0a4f7eb"
+      },
+      "headings": [
+        "The Church in Smyrna. ( a. d. 95.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "The Church in Smyrna. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:REV.2.12-17:27:56526:11395",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/2.json",
+      "source_blob": "de4bbbb7cb9e78695ffed114bcc39e269d15ace2",
+      "source_record_sha256": "23725e29884c6941eed32a85cfcd92a849cbdcf5dd2d628ee70864b65a6aee2a",
+      "projection_blob": "80d877989df49e93f818621eb9a8f39a8a5700a2",
+      "reference_blob": "ef7d338f3d4463f1114a968956696edc151ddc8a",
+      "indexed_from": 12,
+      "indexed_to": 17,
+      "reader_sha256": "0904a3955e26999b89b7f10b16ef10843494ef72b08d6f74c0bdf1570a1d2c9f",
+      "reader_length": 9752,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 37,
+        "end": 1092,
+        "detected_from": 12,
+        "verse": 17,
+        "letters": 200,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18999999999999995,
+        "drop": 0.81,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c55794479383e80877cb36ecbaa3f07b9a7ea7120c501783e3624be6dc22b810"
+      },
+      "headings": [
+        "The Church in Pergamos. ( a. d. 95.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 31,
+          "text": "The Church in Pergamos. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:REV.2.18-29:27:67921:12660",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/2.json",
+      "source_blob": "de4bbbb7cb9e78695ffed114bcc39e269d15ace2",
+      "source_record_sha256": "0c7e9bc07fcfce37c306ca3f69b348974709de57fd7828b2ca253cea25aaa15a",
+      "projection_blob": "80d877989df49e93f818621eb9a8f39a8a5700a2",
+      "reference_blob": "ef7d338f3d4463f1114a968956696edc151ddc8a",
+      "indexed_from": 18,
+      "indexed_to": 29,
+      "reader_sha256": "34bb0b12f2202bbe3fd626feeec7c63f9b08b4d9fe09bf29d6911b800b641d24",
+      "reader_length": 10423,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 37,
+        "end": 1579,
+        "detected_from": 18,
+        "verse": 29,
+        "letters": 58,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2586206896551724,
+        "drop": 0.7413793103448276,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "5047c3520ae15ab1b74b16cc8fac5d3f508a9442133630b5bdbe57910ee864de"
+      },
+      "headings": [
+        "The Church in Thyatira. ( a. d. 95.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 31,
+          "text": "The Church in Thyatira. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:REV.3.1-6:27:81078:12707",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/3.json",
+      "source_blob": "9cd8981f73626398f47d736cb5f57359957acaf5",
+      "source_record_sha256": "762134f71e2c82beef8bd4aaad527913042b4188b1f1cf46eec510c0edcb44dd",
+      "projection_blob": "80d877989df49e93f818621eb9a8f39a8a5700a2",
+      "reference_blob": "1e38a35ddc17654c5cd18be33a675ab811a2131c",
+      "indexed_from": 1,
+      "indexed_to": 6,
+      "reader_sha256": "25b0ce746850472ef238237722fc9fffe740681e31c7e76854eae07ff59f8659",
+      "reader_length": 11134,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 35,
+        "end": 979,
+        "detected_from": 1,
+        "verse": 6,
+        "letters": 58,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.24137931034482762,
+        "drop": 0.7586206896551724,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "08d1737d9ed1c9f80990b43ebc546e8413ff1783121cbf59cf33f9271e18fcc0"
+      },
+      "headings": [
+        "The Church in Sardis. ( a. d. 95.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "The Church in Sardis. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:REV.3.7-13:27:93785:13456",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/3.json",
+      "source_blob": "9cd8981f73626398f47d736cb5f57359957acaf5",
+      "source_record_sha256": "1c58178cea526a053f823d3e7edde4229267a63bb4b0c990b278b39314fa8cb6",
+      "projection_blob": "80d877989df49e93f818621eb9a8f39a8a5700a2",
+      "reference_blob": "1e38a35ddc17654c5cd18be33a675ab811a2131c",
+      "indexed_from": 7,
+      "indexed_to": 13,
+      "reader_sha256": "456620677b5288e067d0087743d16e3f4d36231de8b460391d4df6465bc5b182",
+      "reader_length": 11296,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 41,
+        "end": 1259,
+        "detected_from": 7,
+        "verse": 13,
+        "letters": 58,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.27586206896551724,
+        "drop": 0.7241379310344828,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "6af813d396a27501dfec4867c4935e18b7daba803d7bbd8f7c817ccd383f39e6"
+      },
+      "headings": [
+        "The Church in Philadelphia. ( a. d. 95.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "The Church in Philadelphia. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:REV.3.14-22:27:107241:18227",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/3.json",
+      "source_blob": "9cd8981f73626398f47d736cb5f57359957acaf5",
+      "source_record_sha256": "60bae7f238b2d3a717ee1fed7197d0ce55c726d0a2f3286c0bb24dbd4a09ec0a",
+      "projection_blob": "80d877989df49e93f818621eb9a8f39a8a5700a2",
+      "reference_blob": "1e38a35ddc17654c5cd18be33a675ab811a2131c",
+      "indexed_from": 14,
+      "indexed_to": 22,
+      "reader_sha256": "1f33fa001ffbd26edec692375035b67782c21b12466088f1f5cc7f4c8bddb141",
+      "reader_length": 16002,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 37,
+        "end": 1240,
+        "detected_from": 14,
+        "verse": 22,
+        "letters": 58,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22413793103448276,
+        "drop": 0.7758620689655172,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "835f73d561a2f91d1115b67f1ba7ad5181033d4689043a3ea19350371b85be83"
+      },
+      "headings": [
+        "The Church in Laodicea. ( a. d. 95.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 31,
+          "text": "The Church in Laodicea. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:REV.4.1-11:27:126223:10463",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/4.json",
+      "source_blob": "569835c29ad2ca76efbac06185153caa8882eae5",
+      "source_record_sha256": "b2af33d5b7d92d7281ccc530645f3bc282c1272eb663e60d1efcfabe2c0fadb5",
+      "projection_blob": "80d877989df49e93f818621eb9a8f39a8a5700a2",
+      "reference_blob": "60f530d6638e103275b4d11be28620c889c0a736",
+      "indexed_from": 1,
+      "indexed_to": 11,
+      "reader_sha256": "215f1fa61745a37dd421351af888a33c92e9f7c15a4b740fcd3a7f29ac4136c0",
+      "reader_length": 8878,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 35,
+        "end": 217,
+        "detected_from": 1,
+        "verse": 1,
+        "letters": 137,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.23357664233576647,
+        "drop": 0.7664233576642335,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "822597f52b6007fc4d08597a505bee446dc9f9dc3f0392a8b39f6ee5009e3fd8"
+      },
+      "headings": [
+        "The Vision of Heaven. ( a. d. 95.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "The Vision of Heaven. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:REV.5.1-5:27:143646:6861",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/5.json",
+      "source_blob": "be9f658343afc11647e53556809b9a4f1658072a",
+      "source_record_sha256": "9051983fa6d60f4bbca788d9879a428d7a4544180d20246ce39dc2c43eef9afc",
+      "projection_blob": "80d877989df49e93f818621eb9a8f39a8a5700a2",
+      "reference_blob": "bfac350be4755482b0a6d82b3f2f11da016f393d",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "a1205d58fe060298bdb6e087e736508e469d18059543a6601003963a7ee9520a",
+      "reader_length": 5877,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 30,
+        "end": 678,
+        "detected_from": 1,
+        "verse": 5,
+        "letters": 134,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.26865671641791045,
+        "drop": 0.7313432835820896,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "984eda446360ed36e4871052de634b938d901af7211d75e821f28a3df318b493"
+      },
+      "headings": [
+        "The Sealed Book. ( a. d. 95.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 24,
+          "text": "The Sealed Book. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:REV.5.6-14:27:150507:11064",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/5.json",
+      "source_blob": "be9f658343afc11647e53556809b9a4f1658072a",
+      "source_record_sha256": "c980b7cfb559aafaefb180c72ebeed9695f1a95def9d875fb104f672a01f0445",
+      "projection_blob": "80d877989df49e93f818621eb9a8f39a8a5700a2",
+      "reference_blob": "bfac350be4755482b0a6d82b3f2f11da016f393d",
+      "indexed_from": 6,
+      "indexed_to": 14,
+      "reader_sha256": "279633b3e6a19db9ad91b50cb2c293d54bfa4c5b4a14d8fbc64f45333b0630b7",
+      "reader_length": 9276,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 30,
+        "end": 1620,
+        "detected_from": 6,
+        "verse": 14,
+        "letters": 97,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21649484536082475,
+        "drop": 0.7835051546391752,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c1ccf765a59cf5dd4c581d9839c12a28fc46335b3a268971e9bac2d171f9664c"
+      },
+      "headings": [
+        "The Sealed Book. ( a. d. 95.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 24,
+          "text": "The Sealed Book. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:REV.6.1-2:27:163946:3602",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/6.json",
+      "source_blob": "7e0160376a07d333794d604d2d921e3652473887",
+      "source_record_sha256": "f293f11f53689f270e77b5e12523374c307b181a8bd3993e9266e4c2084b54b6",
+      "projection_blob": "80d877989df49e93f818621eb9a8f39a8a5700a2",
+      "reference_blob": "26304154153e905fc6293e53a174eecef0ef808c",
+      "indexed_from": 1,
+      "indexed_to": 2,
+      "reader_sha256": "05edf874a616f5a1d2947b5e7f71084840697c2d60d4e0828c91204aeea68668",
+      "reader_length": 3175,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 331,
+        "detected_from": 1,
+        "verse": 2,
+        "letters": 111,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15315315315315314,
+        "drop": 0.8468468468468469,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "729549d1a56fc4a60114ca351f0a69921617f97574ee4e9a0de408698a18468b"
+      },
+      "headings": [
+        "The Opening of the Seals. ( a. d. 95.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "The Opening of the Seals. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:REV.6.3-8:27:167548:7900",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/6.json",
+      "source_blob": "7e0160376a07d333794d604d2d921e3652473887",
+      "source_record_sha256": "9c04d8396f41d17db9d13865ea9b96d0d4bc0372f136e642d55a7794f0164590",
+      "projection_blob": "80d877989df49e93f818621eb9a8f39a8a5700a2",
+      "reference_blob": "26304154153e905fc6293e53a174eecef0ef808c",
+      "indexed_from": 3,
+      "indexed_to": 8,
+      "reader_sha256": "6b9fb32d5937e7edd541b4225ade106092019ba44406751fc2ad5fb6bd04b758",
+      "reader_length": 6705,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 1046,
+        "detected_from": 3,
+        "verse": 8,
+        "letters": 198,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19696969696969702,
+        "drop": 0.803030303030303,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "3b4d1ec9736762ec9fa665ee01945b753960d8a9b68595d193dd2c45eb5c4726"
+      },
+      "headings": [
+        "The Opening of the Seals. ( a. d. 95.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "The Opening of the Seals. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:REV.6.9-17:27:175448:11409",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/6.json",
+      "source_blob": "7e0160376a07d333794d604d2d921e3652473887",
+      "source_record_sha256": "9182ebdb0d98b955d23966e52007c8de386e3bc0ecd817fb2acffc0603845b17",
+      "projection_blob": "80d877989df49e93f818621eb9a8f39a8a5700a2",
+      "reference_blob": "26304154153e905fc6293e53a174eecef0ef808c",
+      "indexed_from": 9,
+      "indexed_to": 17,
+      "reader_sha256": "b45e9234146b30fd10130c213593544a7181a0fc93b361ce6bac904630c2022e",
+      "reader_length": 9653,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 1444,
+        "detected_from": 9,
+        "verse": 17,
+        "letters": 54,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2222222222222222,
+        "drop": 0.7777777777777778,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "1a2cf3ee3a98a7ee1f0aa50cd14bfbf0bafd26ca18ab7d78934dc8515d9933ec"
+      },
+      "headings": [
+        "The Opening of the Seals. ( a. d. 95.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "The Opening of the Seals. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:REV.7.1-12:27:187925:10887",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/7.json",
+      "source_blob": "ac180b8fc330baf01249d354e332b32bb84441ef",
+      "source_record_sha256": "4f65eaf72c315f242ced1d73f2c76fd518ca466cf0cfffc3b71feaf2fec1f4aa",
+      "projection_blob": "80d877989df49e93f818621eb9a8f39a8a5700a2",
+      "reference_blob": "eeb3cd2f91400d4982ab2f88a3eb61e221fa17f6",
+      "indexed_from": 1,
+      "indexed_to": 12,
+      "reader_sha256": "318063c0082bd114a468adec54398386424c59d637ba77d0368cac3446a773df",
+      "reader_length": 9070,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 35,
+        "end": 625,
+        "detected_from": 1,
+        "verse": 4,
+        "letters": 58,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.15517241379310343,
+        "drop": 0.8448275862068966,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "476826fa563ee2b144fc9af683624eddd3f5e5fe8562b39153914f8349cbd4c0"
+      },
+      "headings": [
+        "The Vision of Heaven. ( a. d. 95.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "The Vision of Heaven. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:REV.7.13-17:27:198812:5901",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/7.json",
+      "source_blob": "ac180b8fc330baf01249d354e332b32bb84441ef",
+      "source_record_sha256": "0327eeb3023f99a80249da0f386b4769dd67bfe958d827f987da3966176a1b97",
+      "projection_blob": "80d877989df49e93f818621eb9a8f39a8a5700a2",
+      "reference_blob": "eeb3cd2f91400d4982ab2f88a3eb61e221fa17f6",
+      "indexed_from": 13,
+      "indexed_to": 17,
+      "reader_sha256": "bee661d6577a92d3ecece9bd426b4c7704300512fa1cb668b48cefb479e72596",
+      "reader_length": 4899,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 49,
+        "end": 787,
+        "detected_from": 13,
+        "verse": 17,
+        "letters": 134,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20149253731343286,
+        "drop": 0.7985074626865671,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b024b38178a2db9b0e68733e58e4601ac59cce391a14c0a7df1ab1c4fbbf7250"
+      },
+      "headings": [
+        "Honour and Happiness of the Saints. ( a. d. 95.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 43,
+          "text": "Honour and Happiness of the Saints. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:REV.8.1-6:27:205592:5359",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/8.json",
+      "source_blob": "906456ce2f04aa730bc346fae631963dfdb34cf3",
+      "source_record_sha256": "8da19dcc6804185f96da3c8b26a099335a0cc05e901316f166c303cebdaa9f16",
+      "projection_blob": "80d877989df49e93f818621eb9a8f39a8a5700a2",
+      "reference_blob": "08f7e0e88511b2eb6039672ef64db521418795f5",
+      "indexed_from": 1,
+      "indexed_to": 6,
+      "reader_sha256": "a3c03fc5966821182985dead312fe448be5906b1e50a131d3de27d5a9a5b8b36",
+      "reader_length": 4404,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 136,
+        "end": 828,
+        "detected_from": 2,
+        "verse": 6,
+        "letters": 66,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.25757575757575757,
+        "drop": 0.7424242424242424,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "85cecfc7c3606889fa0647a946815d37f8a647684252a939399721ae79635cde"
+      },
+      "headings": [
+        "The Seven Trumpets. ( a. d. 95.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "The Seven Trumpets. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:REV.8.7-13:27:210951:8388",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/8.json",
+      "source_blob": "906456ce2f04aa730bc346fae631963dfdb34cf3",
+      "source_record_sha256": "a844af4fdf589f0d6dcd8571bf4bf338094149b1da478d7748032c693eccad13",
+      "projection_blob": "80d877989df49e93f818621eb9a8f39a8a5700a2",
+      "reference_blob": "08f7e0e88511b2eb6039672ef64db521418795f5",
+      "indexed_from": 7,
+      "indexed_to": 13,
+      "reader_sha256": "0f2d70df60062125a8f59c723bf68475e5c0761586284e5b3db9bd136290ac14",
+      "reader_length": 7118,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 33,
+        "end": 1332,
+        "detected_from": 7,
+        "verse": 13,
+        "letters": 178,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2191011235955056,
+        "drop": 0.7808988764044944,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "95a5537eddb409fcff4cdfa47e798ed3e3c5d326be9528e76606081c3fbbf913"
+      },
+      "headings": [
+        "The Seven Trumpets. ( a. d. 95.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "The Seven Trumpets. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:REV.9.1-12:27:219841:7685",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/9.json",
+      "source_blob": "d62613bbd6e5613ad64115325b17de22fb0ab042",
+      "source_record_sha256": "a70ebb7b46a1fc098ffef07652c22e77b1150e740b944838401b2a548f5f6732",
+      "projection_blob": "80d877989df49e93f818621eb9a8f39a8a5700a2",
+      "reference_blob": "e6426e4201e9b979128a09ad0dcae922f09d574c",
+      "indexed_from": 1,
+      "indexed_to": 12,
+      "reader_sha256": "d60cebf155079c01387c4aa627db0c68d782682512b8ab46e81b91473496c7fa",
+      "reader_length": 6590,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 33,
+        "end": 1747,
+        "detected_from": 1,
+        "verse": 12,
+        "letters": 50,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19999999999999996,
+        "drop": 0.8,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2abbdaddadaacc568084458c7273cbb1272ea5888e580c0ef0fa7646000e1bae"
+      },
+      "headings": [
+        "The Seven Trumpets. ( a. d. 95.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "The Seven Trumpets. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:REV.9.13-21:27:227526:7138",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/9.json",
+      "source_blob": "d62613bbd6e5613ad64115325b17de22fb0ab042",
+      "source_record_sha256": "506206c5e3578d5bd0c22b79a2717a8f28d0607623eaddc5d1331438cea5e9a9",
+      "projection_blob": "80d877989df49e93f818621eb9a8f39a8a5700a2",
+      "reference_blob": "e6426e4201e9b979128a09ad0dcae922f09d574c",
+      "indexed_from": 13,
+      "indexed_to": 21,
+      "reader_sha256": "eec83d06996b91abfb2f2e83dc1b9be40880e6b91de514bd74940ed6580a86cf",
+      "reader_length": 6097,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 1421,
+        "detected_from": 13,
+        "verse": 21,
+        "letters": 89,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.202247191011236,
+        "drop": 0.797752808988764,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2b6e3758391cad7e9b207ef8ba0130779c9a67713e8a75391f55d5a0827f9398"
+      },
+      "headings": [
+        "The Seventh Trumpet. ( a. d. 95.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "The Seventh Trumpet. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:REV.10.1-7:27:235907:4909",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/10.json",
+      "source_blob": "3edf05cd4183f4ec898e75f247c56a8933dc63c8",
+      "source_record_sha256": "4e09d29246c3d5d9f1fdbcb02405527ad010af32f34e4a4a16636af25a0676b9",
+      "projection_blob": "80d877989df49e93f818621eb9a8f39a8a5700a2",
+      "reference_blob": "d37c381907e4191b2d17aec75ad3c5e6998f78c1",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "beb405df3e09f0196e9a6f7eab40c859f39bbd15f4fe93ae3f20b6d32d344441",
+      "reader_length": 3618,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 33,
+        "end": 1149,
+        "detected_from": 1,
+        "verse": 7,
+        "letters": 133,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21804511278195493,
+        "drop": 0.7819548872180451,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "5fdf40e67a6a05af31cde4201913cdf8812c7547b950b0c892dac958a8bea091"
+      },
+      "headings": [
+        "The Seven Thunders. ( a. d. 95.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "The Seven Thunders. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:REV.10.8-11:27:240816:4285",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/10.json",
+      "source_blob": "3edf05cd4183f4ec898e75f247c56a8933dc63c8",
+      "source_record_sha256": "eb866855e94d6d3526be03701c7da722befcc7a8627cb4cb48318e0bbbe97f5c",
+      "projection_blob": "80d877989df49e93f818621eb9a8f39a8a5700a2",
+      "reference_blob": "d37c381907e4191b2d17aec75ad3c5e6998f78c1",
+      "indexed_from": 8,
+      "indexed_to": 11,
+      "reader_sha256": "ea230c3b4518e77e53e801676ff2fa71f27442831adc7333c5b70e309cffc770",
+      "reader_length": 3540,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 30,
+        "end": 684,
+        "detected_from": 8,
+        "verse": 11,
+        "letters": 81,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14814814814814814,
+        "drop": 0.8518518518518519,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e6847c1a3dc91b76501bae9e08d8ff5d569b6d9f206e61c05b3a43aa1b9b198e"
+      },
+      "headings": [
+        "The Little Book. ( a. d. 95.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 24,
+          "text": "The Little Book. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:REV.11.1-2:27:245712:4301",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/11.json",
+      "source_blob": "15c3a1c25e8ae82f82402c154c253aec975d1264",
+      "source_record_sha256": "6f8b61a53b342935888ac2b4954dd02f42cd2954b718a75fa3b2579770d57b31",
+      "projection_blob": "80d877989df49e93f818621eb9a8f39a8a5700a2",
+      "reference_blob": "ca6e5898388c60b3beecd71c4a9d43ace0570ef2",
+      "indexed_from": 1,
+      "indexed_to": 2,
+      "reader_sha256": "89ea2ab5bdc69e3b3bd344b15adb19658ba723750844b41e08a6ec546d91136a",
+      "reader_length": 3625,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 42,
+        "end": 380,
+        "detected_from": 1,
+        "verse": 2,
+        "letters": 138,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18840579710144922,
+        "drop": 0.8115942028985508,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "6415074fb6a22be58af2b0e789a7c1bee99a1b63453aa3f520fd402b92d3c0fc"
+      },
+      "headings": [
+        "The Measuring of the Temple. ( a. d. 95.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 36,
+          "text": "The Measuring of the Temple. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:REV.11.3-13:27:250013:12025",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/11.json",
+      "source_blob": "15c3a1c25e8ae82f82402c154c253aec975d1264",
+      "source_record_sha256": "7c7f1a059defacba3a7a59f9ceb20b88b079ba7260e4cc1900ad2b121b53c8da",
+      "projection_blob": "80d877989df49e93f818621eb9a8f39a8a5700a2",
+      "reference_blob": "ca6e5898388c60b3beecd71c4a9d43ace0570ef2",
+      "indexed_from": 3,
+      "indexed_to": 13,
+      "reader_sha256": "82ff0e4e9cb7d804115cedb883cca732ea694cc532bf6aaf6d5d8d35f8b9a464",
+      "reader_length": 10261,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 32,
+        "end": 1051,
+        "detected_from": 3,
+        "verse": 9,
+        "letters": 85,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.21176470588235297,
+        "drop": 0.788235294117647,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "1dee94269711f1f065f14d83346f1781ad5398987535bb401a2e8bc1fcdc0730"
+      },
+      "headings": [
+        "The Two Witnesses. ( a. d. 95.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 26,
+          "text": "The Two Witnesses. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:REV.11.14-19:27:262038:5856",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/11.json",
+      "source_blob": "15c3a1c25e8ae82f82402c154c253aec975d1264",
+      "source_record_sha256": "3a32176af8a545371f04ec21b1c5a980808969af05a0d7b1bfd96a6ff1f8976b",
+      "projection_blob": "80d877989df49e93f818621eb9a8f39a8a5700a2",
+      "reference_blob": "ca6e5898388c60b3beecd71c4a9d43ace0570ef2",
+      "indexed_from": 14,
+      "indexed_to": 19,
+      "reader_sha256": "4dd274822a89d47a9ab376ec843e0acdb70d9038643d1a63863bcfae434e062d",
+      "reader_length": 4991,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 1068,
+        "detected_from": 14,
+        "verse": 19,
+        "letters": 152,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19736842105263153,
+        "drop": 0.8026315789473685,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "4cedd7687b3ec2e1e57a4bf154c8267ecc0a0a44eaf5ea514966db3ddddc4203"
+      },
+      "headings": [
+        "The Seventh Trumpet. ( a. d. 95.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "The Seventh Trumpet. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:REV.12.1-11:27:269008:11030",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/12.json",
+      "source_blob": "515e3a1dfbd0daa1fa107d27cf10058773a7d1e7",
+      "source_record_sha256": "f67666ad35bd6030cb3769300589912d4632176cb1355010184b6d163ee8ca2f",
+      "projection_blob": "80d877989df49e93f818621eb9a8f39a8a5700a2",
+      "reference_blob": "72b7929ff0fd144153dbcc81c5e158dcb713af38",
+      "indexed_from": 1,
+      "indexed_to": 11,
+      "reader_sha256": "8b46a437f475695c6eb7aa8715cad34a5dc57b008ef424fa44edf39de58d15d5",
+      "reader_length": 8787,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 1672,
+        "detected_from": 1,
+        "verse": 11,
+        "letters": 102,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16666666666666663,
+        "drop": 0.8333333333333334,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "455f5089bba41e1b2da5795ef00bc9cfa0df81e40d2258d2dfd2d83d7bcf8d2a"
+      },
+      "headings": [
+        "The Woman and the Dragon. ( a. d. 95.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "The Woman and the Dragon. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:REV.12.12-17:27:280038:5384",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/12.json",
+      "source_blob": "515e3a1dfbd0daa1fa107d27cf10058773a7d1e7",
+      "source_record_sha256": "14871092343def92de6cb987328a058d42a26a083d15d9b3081802daaea0a717",
+      "projection_blob": "80d877989df49e93f818621eb9a8f39a8a5700a2",
+      "reference_blob": "72b7929ff0fd144153dbcc81c5e158dcb713af38",
+      "indexed_from": 12,
+      "indexed_to": 17,
+      "reader_sha256": "e37df28758b400f449c2c0aedc91711f9f68b6331f0db832c9c68a11ac8edf7f",
+      "reader_length": 4502,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 1021,
+        "detected_from": 12,
+        "verse": 17,
+        "letters": 132,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1742424242424242,
+        "drop": 0.8257575757575758,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2f1c9561c085aebeec6439e258245544542bee93e36d561b7e082f40313df00c"
+      },
+      "headings": [
+        "The Woman and the Dragon. ( a. d. 95.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "The Woman and the Dragon. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:REV.13.1-10:27:286265:7835",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/13.json",
+      "source_blob": "d79132c056b8ffe63838f07bbf5169a4f633de05",
+      "source_record_sha256": "23dc655c6a358eb2d5c4110c280779cfcf38c9affbfa68d335dd0f72ef0d3f7e",
+      "projection_blob": "80d877989df49e93f818621eb9a8f39a8a5700a2",
+      "reference_blob": "7552b03ce9cebfacd556444ac784a0158d7e4fd0",
+      "indexed_from": 1,
+      "indexed_to": 10,
+      "reader_sha256": "06ee64dbb87ef79e6c9f107ca164e1d783d631de12e1dc0c56142b8b8cb982b7",
+      "reader_length": 6744,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 30,
+        "end": 1501,
+        "detected_from": 1,
+        "verse": 10,
+        "letters": 134,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19402985074626866,
+        "drop": 0.8059701492537313,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "257242f1beea3b3504581a6cdeb9fff6169115a9156c81988386c431ce0ab154"
+      },
+      "headings": [
+        "The First Beast. ( a. d. 95.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 24,
+          "text": "The First Beast. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:REV.13.11-18:27:294100:6946",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/13.json",
+      "source_blob": "d79132c056b8ffe63838f07bbf5169a4f633de05",
+      "source_record_sha256": "cc369cdacfca1124c3da7473b5e4357f6c47ce82e8a5f00614b86006eb4661fc",
+      "projection_blob": "80d877989df49e93f818621eb9a8f39a8a5700a2",
+      "reference_blob": "7552b03ce9cebfacd556444ac784a0158d7e4fd0",
+      "indexed_from": 11,
+      "indexed_to": 18,
+      "reader_sha256": "1f2d6289199485434718f72bd1854c969d10abaa8e0f9b9109917ef0c2cb9ad1",
+      "reader_length": 5871,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 31,
+        "end": 1306,
+        "detected_from": 11,
+        "verse": 18,
+        "letters": 125,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21599999999999997,
+        "drop": 0.784,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "293be3df9d703f2d6ae047d997426638fa2ba6b304be6de7685f49fca528329d"
+      },
+      "headings": [
+        "The Second Beast. ( a. d. 95.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 25,
+          "text": "The Second Beast. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:REV.14.1-5:27:301839:4904",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/14.json",
+      "source_blob": "7fc3fa9709e35072d09222e410ebea57993f95b5",
+      "source_record_sha256": "2358a7f6f9827074d0aae869e71cc90812c3ceb14e63f7e9080dadf23486eb9d",
+      "projection_blob": "80d877989df49e93f818621eb9a8f39a8a5700a2",
+      "reference_blob": "87344dd51ac69be2f34adb1fbce3586f1a7f1387",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "4d0184347ce2fade2777205448495d0fa5e326745c67a415e96f53df316a3d1f",
+      "reader_length": 4045,
+      "status": "FUZZY_REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 199,
+        "detected_from": 1,
+        "verse": 1,
+        "letters": 121,
+        "full_verse": true,
+        "score": 0.9917355371900827,
+        "after": 0.2479338842975206,
+        "drop": 0.7438016528925621,
+        "prefix": 0.9834710743801653,
+        "reconstruction_ok": true,
+        "slice_sha256": "f2299bdd6b33b6f1a99700f45e878706176834edcbef3ee451db6723abe22a72"
+      },
+      "headings": [
+        "The Lamb and His Attendants. ( a. d. 95.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 36,
+          "text": "The Lamb and His Attendants. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:REV.14.6-12:27:306743:6069",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/14.json",
+      "source_blob": "7fc3fa9709e35072d09222e410ebea57993f95b5",
+      "source_record_sha256": "0b29ddd10efff288180d54c82f6f9ba08bcdd7a046a8bf17c8ef5a2fb660c253",
+      "projection_blob": "80d877989df49e93f818621eb9a8f39a8a5700a2",
+      "reference_blob": "87344dd51ac69be2f34adb1fbce3586f1a7f1387",
+      "indexed_from": 6,
+      "indexed_to": 12,
+      "reader_sha256": "86643757e8aa9f6426955f3aa6a96e6229a8afaa7a814339ce7b203d46deaba8",
+      "reader_length": 5054,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 31,
+        "end": 1278,
+        "detected_from": 6,
+        "verse": 12,
+        "letters": 85,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.23529411764705888,
+        "drop": 0.7647058823529411,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "28a25fb3554355e90478badf60aa909fe2fb01afae7ef5dd4db34f68e816970c"
+      },
+      "headings": [
+        "The Three Angels. ( a. d. 95.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 25,
+          "text": "The Three Angels. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:REV.14.13-20:27:312812:8540",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/14.json",
+      "source_blob": "7fc3fa9709e35072d09222e410ebea57993f95b5",
+      "source_record_sha256": "06f6f1704aa2ef43f4ca4d2128a5041ab3af4fb31089a16357c9fa53578d719a",
+      "projection_blob": "80d877989df49e93f818621eb9a8f39a8a5700a2",
+      "reference_blob": "87344dd51ac69be2f34adb1fbce3586f1a7f1387",
+      "indexed_from": 13,
+      "indexed_to": 20,
+      "reader_sha256": "5f08c3817daa0e75591ce11590cd59c4a4ed5fe6191896f455cca099f12d0983",
+      "reader_length": 6763,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 42,
+        "end": 1381,
+        "detected_from": 13,
+        "verse": 20,
+        "letters": 133,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18045112781954886,
+        "drop": 0.8195488721804511,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "59a1170a082241b7f9dd2f6d858754a02a69267b99da0f5a5ace37042efe6037"
+      },
+      "headings": [
+        "The Harvest and the Vintage. ( a. d. 95.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 36,
+          "text": "The Harvest and the Vintage. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:REV.15.1-4:27:322735:3156",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/15.json",
+      "source_blob": "0ca7b682adf56ebc9174e5fd5c7f98ebc57fca9b",
+      "source_record_sha256": "acaf3a30a48da09c044abacf7ba706a06aef77ef9d7cdb41020f5faa803affc8",
+      "projection_blob": "80d877989df49e93f818621eb9a8f39a8a5700a2",
+      "reference_blob": "38a6347a6ab2af327636dd2e5403f028e3f8cec6",
+      "indexed_from": 1,
+      "indexed_to": 4,
+      "reader_sha256": "9c623376a590b3f16f374f332d753f4d3ad4b98c8dad41a57e3324e8c8c85415",
+      "reader_length": 2541,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 30,
+        "end": 770,
+        "detected_from": 1,
+        "verse": 4,
+        "letters": 131,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19083969465648853,
+        "drop": 0.8091603053435115,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "3458b653a87bb4f320b2f06cfd7bf304afa865a5bc837129c2b5381b3d13e84b"
+      },
+      "headings": [
+        "The Seven Vials. ( a. d. 95.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 24,
+          "text": "The Seven Vials. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:REV.15.5-8:27:325891:4987",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/15.json",
+      "source_blob": "0ca7b682adf56ebc9174e5fd5c7f98ebc57fca9b",
+      "source_record_sha256": "2de0efa330b1ab4082df8b1ac5446684db17b618e6bb516853d87d3281aedc78",
+      "projection_blob": "80d877989df49e93f818621eb9a8f39a8a5700a2",
+      "reference_blob": "38a6347a6ab2af327636dd2e5403f028e3f8cec6",
+      "indexed_from": 5,
+      "indexed_to": 8,
+      "reader_sha256": "b9417f7484b9c397bf0f57165ad56457cd6f8fcbb91669c563f567bfe64e3584",
+      "reader_length": 4259,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 30,
+        "end": 614,
+        "detected_from": 5,
+        "verse": 8,
+        "letters": 145,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19310344827586212,
+        "drop": 0.8068965517241379,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "bcb7695e2d4e683eada5ab513e1994c52a3af2234be138a6252257869aa6f9e5"
+      },
+      "headings": [
+        "The Seven Vials. ( a. d. 95.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 24,
+          "text": "The Seven Vials. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:REV.16.1-7:27:331890:7032",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/16.json",
+      "source_blob": "4eb1025cdcdbd53743cc0202a480f288de3c15e0",
+      "source_record_sha256": "27f373f64ad0180a302ec291f7df411604163f7cceacab06ba3de69034a9660f",
+      "projection_blob": "80d877989df49e93f818621eb9a8f39a8a5700a2",
+      "reference_blob": "a2d28976fea45ddf03128382466a2b0ce7f9f65e",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "cbac924ac5ca608b2f4a7379a28cee5c11be2ac8be038025cbd509f399075963",
+      "reader_length": 5728,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 30,
+        "end": 977,
+        "detected_from": 1,
+        "verse": 7,
+        "letters": 84,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2142857142857143,
+        "drop": 0.7857142857142857,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "6b0d49029a1ab1dbc06e2d14ef550efed4ef4aa7c4cc43e553e29f607fdbf28c"
+      },
+      "headings": [
+        "The Seven Vials. ( a. d. 95.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 24,
+          "text": "The Seven Vials. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:REV.16.8-11:27:338922:2621",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/16.json",
+      "source_blob": "4eb1025cdcdbd53743cc0202a480f288de3c15e0",
+      "source_record_sha256": "db7ee837daf523db83d7cb120304f60b26e22b59c2cc610edbcc500f4cf5ce06",
+      "projection_blob": "80d877989df49e93f818621eb9a8f39a8a5700a2",
+      "reference_blob": "a2d28976fea45ddf03128382466a2b0ce7f9f65e",
+      "indexed_from": 8,
+      "indexed_to": 11,
+      "reader_sha256": "5ace4a6ce7751652e0d045a7d546bf97c1d380d75ca8fb5d8061a694df9a9ec7",
+      "reader_length": 2280,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 30,
+        "end": 549,
+        "detected_from": 8,
+        "verse": 11,
+        "letters": 85,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.24705882352941178,
+        "drop": 0.7529411764705882,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e0cdcd4a39120fbf6671ff44ba332e56fcdbfb6d3ab05d966a68c0994a1d1528"
+      },
+      "headings": [
+        "The Seven Vials. ( a. d. 95.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 24,
+          "text": "The Seven Vials. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:REV.16.12-16:27:341543:5841",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/16.json",
+      "source_blob": "4eb1025cdcdbd53743cc0202a480f288de3c15e0",
+      "source_record_sha256": "bd5d7c6ce72d2e7e3d254f08b12c88e00aae1d453777e8257909578d7b479582",
+      "projection_blob": "80d877989df49e93f818621eb9a8f39a8a5700a2",
+      "reference_blob": "a2d28976fea45ddf03128382466a2b0ce7f9f65e",
+      "indexed_from": 12,
+      "indexed_to": 16,
+      "reader_sha256": "a96d4c3cdbcc44577f985d7113070c2d9260809909e3f0e6c351ac6028496c5b",
+      "reader_length": 4920,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 30,
+        "end": 761,
+        "detected_from": 12,
+        "verse": 16,
+        "letters": 68,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22058823529411764,
+        "drop": 0.7794117647058824,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ef91d39877c4ce8eedbcff4a073e64ac45430073a388fce2c4dd05f7893710d2"
+      },
+      "headings": [
+        "The Seven Vials. ( a. d. 95.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 24,
+          "text": "The Seven Vials. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:REV.16.17-21:27:347384:4422",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/16.json",
+      "source_blob": "4eb1025cdcdbd53743cc0202a480f288de3c15e0",
+      "source_record_sha256": "efbd0409756051861e8b6102dd01f58c67148be5b426d6dc460cf0dd8505ed11",
+      "projection_blob": "80d877989df49e93f818621eb9a8f39a8a5700a2",
+      "reference_blob": "a2d28976fea45ddf03128382466a2b0ce7f9f65e",
+      "indexed_from": 17,
+      "indexed_to": 21,
+      "reader_sha256": "e4c7bbc8e3982c23057e5d1e018fb9c4398eec5dd13acea76f85816ecc370b89",
+      "reader_length": 3732,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 30,
+        "end": 830,
+        "detected_from": 17,
+        "verse": 21,
+        "letters": 155,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2451612903225806,
+        "drop": 0.7548387096774194,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a6e0ebfb8a0cbeab5eb2f68055f8eff9934da6b813b88d165fa98d943b8cf278"
+      },
+      "headings": [
+        "The Seven Vials. ( a. d. 95.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 24,
+          "text": "The Seven Vials. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:REV.17.1-6:27:352663:3821",
+      "chapter": 17,
+      "source_path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/17.json",
+      "source_blob": "5eda111c4f9c7392df0a430f16b48d11535ba94d",
+      "source_record_sha256": "8072e85e4977c40d9648f3ab58ae2b0516b9afaa579bf458de580cc7f4fbb224",
+      "projection_blob": "80d877989df49e93f818621eb9a8f39a8a5700a2",
+      "reference_blob": "1f714d180ba1a49b89f213c449a8a627b2a3c084",
+      "indexed_from": 1,
+      "indexed_to": 6,
+      "reader_sha256": "4920d2d42896d17d16d836f554ebb65123f78fb9420317ab188da694d3dadbf2",
+      "reader_length": 3151,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 157,
+        "detected_from": 1,
+        "verse": 1,
+        "letters": 94,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.23404255319148937,
+        "drop": 0.7659574468085106,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "0fda1b1f8dbb2c2ea33ab35266002d25f80b1091aa4da76510dadcd47a4d4f3d"
+      },
+      "headings": [
+        "The Fall of Babylon. ( a. d. 95.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "The Fall of Babylon. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:REV.17.7-13:27:356484:3577",
+      "chapter": 17,
+      "source_path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/17.json",
+      "source_blob": "5eda111c4f9c7392df0a430f16b48d11535ba94d",
+      "source_record_sha256": "69461498a2c3bcc93494d1fb32b9dfceb97f1c01a61d648b952264f9e129c91f",
+      "projection_blob": "80d877989df49e93f818621eb9a8f39a8a5700a2",
+      "reference_blob": "1f714d180ba1a49b89f213c449a8a627b2a3c084",
+      "indexed_from": 7,
+      "indexed_to": 13,
+      "reader_sha256": "599963d4faaf7e4e3a76cb7977ba939bee2086be1b9759e6e1d65ab1f364368c",
+      "reader_length": 2939,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 1100,
+        "detected_from": 7,
+        "verse": 13,
+        "letters": 61,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.24590163934426235,
+        "drop": 0.7540983606557377,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2d81bd18482055fc06f83563ee9a5c0c250fc097c702870d6f0d102c7aedca6b"
+      },
+      "headings": [
+        "The Fall of Babylon. ( a. d. 95.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "The Fall of Babylon. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:REV.17.14-18:27:360061:3998",
+      "chapter": 17,
+      "source_path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/17.json",
+      "source_blob": "5eda111c4f9c7392df0a430f16b48d11535ba94d",
+      "source_record_sha256": "24cee8fc9fcf51349098a9eef0e61294b9bad385c7da6f4091258e5251f9c3eb",
+      "projection_blob": "80d877989df49e93f818621eb9a8f39a8a5700a2",
+      "reference_blob": "1f714d180ba1a49b89f213c449a8a627b2a3c084",
+      "indexed_from": 14,
+      "indexed_to": 18,
+      "reader_sha256": "c2cce695ed36696c00a4dc65424ecc931aea1a5fb450d78bc489f255c6cb2ffb",
+      "reader_length": 3113,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 772,
+        "detected_from": 14,
+        "verse": 18,
+        "letters": 76,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14473684210526316,
+        "drop": 0.8552631578947368,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "3e6454d453048ed7ddd8960bed62ab066b0c15e8bcf86bcdca7ffa5dde71f6ab"
+      },
+      "headings": [
+        "The Fall of Babylon. ( a. d. 95.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "The Fall of Babylon. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:REV.18.1-8:27:365017:5113",
+      "chapter": 18,
+      "source_path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/18.json",
+      "source_blob": "b7f8a4786a7e451d10026e73a04aac12379d602a",
+      "source_record_sha256": "5ebcfadf562c1db3ceb64ef0c6afc90c6ae2137ff44b56b64d5ac66d0ac35918",
+      "projection_blob": "80d877989df49e93f818621eb9a8f39a8a5700a2",
+      "reference_blob": "c8f3ff824414228a2efd197a4537f481e8951419",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "475341f720bd52f972bb0c23f50bb8b6745ab76f3f49bddb88c0c1be3e970590",
+      "reader_length": 4241,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 1334,
+        "detected_from": 1,
+        "verse": 8,
+        "letters": 129,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17829457364341084,
+        "drop": 0.8217054263565892,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "36e89585dc2b7441d33dec6a919b6eaa289e3011e2a06a9f05ad163c1637f236"
+      },
+      "headings": [
+        "The Fall of Babylon. ( a. d. 95.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "The Fall of Babylon. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:REV.18.9-24:27:370130:8319",
+      "chapter": 18,
+      "source_path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/18.json",
+      "source_blob": "b7f8a4786a7e451d10026e73a04aac12379d602a",
+      "source_record_sha256": "494f819265bd11bbc1d8cecf5c990363ae35cc0054ff656fe7b8f5e9d41d9be9",
+      "projection_blob": "80d877989df49e93f818621eb9a8f39a8a5700a2",
+      "reference_blob": "c8f3ff824414228a2efd197a4537f481e8951419",
+      "indexed_from": 9,
+      "indexed_to": 24,
+      "reader_sha256": "3283577110e5fa36398db4f4c54979692bf2d22272b19197b271e037f9df2ecd",
+      "reader_length": 6807,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 2797,
+        "detected_from": 9,
+        "verse": 24,
+        "letters": 78,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14102564102564108,
+        "drop": 0.8589743589743589,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "115c6c33c2e2e0e3e344b7fd107de9701cb4e7ac6f9b09caf0801e55557691d6"
+      },
+      "headings": [
+        "The Fall of Babylon. ( a. d. 95.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "The Fall of Babylon. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:REV.19.1-4:27:379123:2931",
+      "chapter": 19,
+      "source_path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/19.json",
+      "source_blob": "274f8901a8e1abe6a527f26fc318e99876a2461d",
+      "source_record_sha256": "9dd169fe70b6ba553260642dfa3e5b66f90b8166eed5d19ae7dae2666caef442",
+      "projection_blob": "80d877989df49e93f818621eb9a8f39a8a5700a2",
+      "reference_blob": "5a31f148d763a3de313cf4c68c80e0eb98bce1e5",
+      "indexed_from": 1,
+      "indexed_to": 4,
+      "reader_sha256": "6ca937d39c9c52be839cc3090fb84863fcb24168742bf3990ef7d94df23bc41d",
+      "reader_length": 2270,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 588,
+        "detected_from": 1,
+        "verse": 4,
+        "letters": 101,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16831683168316836,
+        "drop": 0.8316831683168316,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ccb6eb4113123d6508a1e6d5ccc95105853dc999899fc6d7815bcbe00b33e5b7"
+      },
+      "headings": [
+        "The Triumph of the Saints. ( a. d. 95.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "The Triumph of the Saints. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:REV.19.5-10:27:382054:5829",
+      "chapter": 19,
+      "source_path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/19.json",
+      "source_blob": "274f8901a8e1abe6a527f26fc318e99876a2461d",
+      "source_record_sha256": "5f06546f04a61d5ae952536c6ba074563d512659c14ed815f0d7d23a7685323f",
+      "projection_blob": "80d877989df49e93f818621eb9a8f39a8a5700a2",
+      "reference_blob": "5a31f148d763a3de313cf4c68c80e0eb98bce1e5",
+      "indexed_from": 5,
+      "indexed_to": 10,
+      "reader_sha256": "dfc6345457e509157ce1616c35bb842b0df1587a58b777a832bf3998bb0f4191",
+      "reader_length": 4731,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 1005,
+        "detected_from": 5,
+        "verse": 10,
+        "letters": 173,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17341040462427748,
+        "drop": 0.8265895953757225,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c765e0a5f18232e1f23fa121a04425ccfa629c564bfd9eb0015793e0e4c8a4e6"
+      },
+      "headings": [
+        "The Triumph of the Saints. ( a. d. 95.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "The Triumph of the Saints. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:REV.19.11-21:27:387883:7282",
+      "chapter": 19,
+      "source_path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/19.json",
+      "source_blob": "274f8901a8e1abe6a527f26fc318e99876a2461d",
+      "source_record_sha256": "e20a59dcf56ae70a097ae1e126ecc34a15d49c174b9a03390acd0d266ce0f5bd",
+      "projection_blob": "80d877989df49e93f818621eb9a8f39a8a5700a2",
+      "reference_blob": "5a31f148d763a3de313cf4c68c80e0eb98bce1e5",
+      "indexed_from": 11,
+      "indexed_to": 21,
+      "reader_sha256": "73a109c9221e01b59b425c8e751e6551eba4391cac7a03ae58fee7a1cbe1c7f5",
+      "reader_length": 5389,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 1847,
+        "detected_from": 11,
+        "verse": 21,
+        "letters": 128,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1875,
+        "drop": 0.8125,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "bd27c2a93c1bd40616953a343050ee04f804c37f0e60476fb1c9c874046539bf"
+      },
+      "headings": [
+        "The Triumph of the Saints. ( a. d. 95.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "The Triumph of the Saints. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:REV.20.1-10:27:396156:11146",
+      "chapter": 20,
+      "source_path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/20.json",
+      "source_blob": "c9f55d3da682d5dfae0d336cb3fc43cfc9c1dd4e",
+      "source_record_sha256": "e60119ac25af2226c2e87c81a52345bda67e05fbf347c1463c31ceba0e9693c6",
+      "projection_blob": "80d877989df49e93f818621eb9a8f39a8a5700a2",
+      "reference_blob": "6ab84e2445d200933e4544eb081546d2406ac0b9",
+      "indexed_from": 1,
+      "indexed_to": 10,
+      "reader_sha256": "bd53ed43b767bbf0c6624c73a080f6352539a4964591226f81e6cd0fe56fb1a7",
+      "reader_length": 9164,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 35,
+        "end": 1783,
+        "detected_from": 1,
+        "verse": 10,
+        "letters": 141,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1985815602836879,
+        "drop": 0.8014184397163121,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b51f8b94ee7de0f78daa86da588cc805b6848b87e5cf0dce5e106551beb5884b"
+      },
+      "headings": [
+        "The Binding of Satan. ( a. d. 95.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "The Binding of Satan. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:REV.20.11-15:27:407302:5608",
+      "chapter": 20,
+      "source_path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/20.json",
+      "source_blob": "c9f55d3da682d5dfae0d336cb3fc43cfc9c1dd4e",
+      "source_record_sha256": "e600d3acfb8c0471060ffa1c85a1a91e5e6066bd0bd0bd02a5258ddb23b2f407",
+      "projection_blob": "80d877989df49e93f818621eb9a8f39a8a5700a2",
+      "reference_blob": "6ab84e2445d200933e4544eb081546d2406ac0b9",
+      "indexed_from": 11,
+      "indexed_to": 15,
+      "reader_sha256": "d5e9b55d77baa9fa9676418e4ee0f8081e8a13eafd91aa9275afc116af0f373f",
+      "reader_length": 4668,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 37,
+        "end": 771,
+        "detected_from": 11,
+        "verse": 15,
+        "letters": 69,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14492753623188404,
+        "drop": 0.855072463768116,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "d83c66f76cd4bbea7022434944a51e296c85d320ec1ac4eeb2860067e5331a8b"
+      },
+      "headings": [
+        "The Universal Judgment. ( a. d. 95.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 31,
+          "text": "The Universal Judgment. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:REV.21.1-8:27:414096:10562",
+      "chapter": 21,
+      "source_path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/21.json",
+      "source_blob": "a8bf0f688d082e8583074fd1931db1185bc00182",
+      "source_record_sha256": "48780f8269828bb47419fd4571fa9c50335c8e69ae692d96450e2f44648c9b4a",
+      "projection_blob": "80d877989df49e93f818621eb9a8f39a8a5700a2",
+      "reference_blob": "d11dba84a5401d6de111c76485a7fa83554358b1",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "e0fcc2a5516ee901bfe0bc3bd215a5a851ac1fb5d760521125044f3bdd766186",
+      "reader_length": 8919,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 32,
+        "end": 1317,
+        "detected_from": 1,
+        "verse": 8,
+        "letters": 185,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17837837837837833,
+        "drop": 0.8216216216216217,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "74896cf12cbf0e71e8397c19105865b963b547851af6778f0b5f7ec98a2812d7"
+      },
+      "headings": [
+        "The New Jerusalem. ( a. d. 95.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 26,
+          "text": "The New Jerusalem. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:REV.21.9-27:27:424658:16714",
+      "chapter": 21,
+      "source_path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/21.json",
+      "source_blob": "a8bf0f688d082e8583074fd1931db1185bc00182",
+      "source_record_sha256": "ed3db45210cd65d4afdeb9294b8d4cc1c0fd7ed7927c240dcc2ceb55e35cf626",
+      "projection_blob": "80d877989df49e93f818621eb9a8f39a8a5700a2",
+      "reference_blob": "d11dba84a5401d6de111c76485a7fa83554358b1",
+      "indexed_from": 9,
+      "indexed_to": 27,
+      "reader_sha256": "feb614ea0da0c981d38ef801b36b6b97631a7ec14f3b31880d5244068af33daf",
+      "reader_length": 13753,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 32,
+        "end": 186,
+        "detected_from": 9,
+        "verse": 9,
+        "letters": 119,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.19327731092436973,
+        "drop": 0.8067226890756303,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "d5014929075d76cbea6cd48d48da6b5374bdf6df868b1ee86d0fadeb301329e7"
+      },
+      "headings": [
+        "The New Jerusalem. ( a. d. 95.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 26,
+          "text": "The New Jerusalem. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:REV.22.1-5:27:441883:4936",
+      "chapter": 22,
+      "source_path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/22.json",
+      "source_blob": "ed436e128b9fe7a8ce4494b83b8ff653a89f0640",
+      "source_record_sha256": "27ac5b5e78aa9de9a9db33db52f188dc21a0ead3c46b9096f6b9246c09d5c812",
+      "projection_blob": "80d877989df49e93f818621eb9a8f39a8a5700a2",
+      "reference_blob": "81c01d99ce42ea15c5e5e39cfa42ba6150575038",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "f0937873bcc9dcfcf84941a9ffa1c08115cacc05e88536e97576ed55682e3cca",
+      "reader_length": 3902,
+      "status": "FUZZY_REVIEW_ONLY",
+      "range": {
+        "start": 32,
+        "end": 152,
+        "detected_from": 1,
+        "verse": 1,
+        "letters": 91,
+        "full_verse": true,
+        "score": 0.989010989010989,
+        "after": 0.18681318681318682,
+        "drop": 0.8021978021978022,
+        "prefix": 0.989010989010989,
+        "reconstruction_ok": true,
+        "slice_sha256": "103bb4cd420b2f6793678eccf7671a71b08552c06ffb5ad9bc89d7967402d6d2"
+      },
+      "headings": [
+        "The New Jerusalem. ( a. d. 95.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 26,
+          "text": "The New Jerusalem. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:REV.22.6-19:27:446819:8325",
+      "chapter": 22,
+      "source_path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/22.json",
+      "source_blob": "ed436e128b9fe7a8ce4494b83b8ff653a89f0640",
+      "source_record_sha256": "1b18f71cdceb859a519ceae3775afb8b12e69488b490baf0dddbe09484047a5a",
+      "projection_blob": "80d877989df49e93f818621eb9a8f39a8a5700a2",
+      "reference_blob": "81c01d99ce42ea15c5e5e39cfa42ba6150575038",
+      "indexed_from": 6,
+      "indexed_to": 19,
+      "reader_sha256": "b60a4094a2cc4eaf5833ba3e3beffc42df2f1dd5eafe3d707e010324aec99f37",
+      "reader_length": 7084,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 32,
+        "end": 147,
+        "detected_from": 6,
+        "verse": 6,
+        "letters": 89,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.202247191011236,
+        "drop": 0.797752808988764,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ecd2e70578060429c5f81eb2c21194b4187916cb60823871fde61489311c6d26"
+      },
+      "headings": [
+        "The New Jerusalem. ( a. d. 95.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 26,
+          "text": "The New Jerusalem. ( a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:REV.22.20-21:27:455144:4343",
+      "chapter": 22,
+      "source_path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/matthew-henry/REV/22.json",
+      "source_blob": "ed436e128b9fe7a8ce4494b83b8ff653a89f0640",
+      "source_record_sha256": "74b732d50eb60675c11ae40986da9a4a2ec809ab5227833502fc566cc790059f",
+      "projection_blob": "80d877989df49e93f818621eb9a8f39a8a5700a2",
+      "reference_blob": "81c01d99ce42ea15c5e5e39cfa42ba6150575038",
+      "indexed_from": 20,
+      "indexed_to": 21,
+      "reader_sha256": "900542bf44231065dd1ba2e226bfac37f0ef0e0e19a85bcddaca7bd4f345fa44",
+      "reader_length": 3532,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 25,
+        "end": 184,
+        "detected_from": 20,
+        "verse": 21,
+        "letters": 44,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20454545454545459,
+        "drop": 0.7954545454545454,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b82a0ff0c8ae09734084a1696158b3aac399c3734f988a67cc8731b3d61bf66f"
+      },
+      "headings": [
+        "Conclusion. ( a. d. 95.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 19,
+          "text": "Conclusion. ( a. d."
+        }
+      ]
+    }
+  ]
+}

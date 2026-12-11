@@ -1,0 +1,996 @@
+{
+  "schema_version": "1.0.0",
+  "book": "SNG",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "reference_commit": "bba00aeebafa96b9c02d2c8ddeb92c231ddec8e4",
+  "algorithm": "v2.7",
+  "offsets": "UTF-16, end exclusive, trimmed projected reader text",
+  "rows": [
+    {
+      "id": "sword:mhc:SNG.1.1-1:22:241:13261",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-song-of-solomon-2026-11-08/authors/matthew-henry/SNG/1.json",
+      "source_blob": "516708614c8b613363cb1b65722235d0cdf00490",
+      "source_record_sha256": "f3d9499065d141e23787ece134e248f6a49763f00916d69da01ec26e618c6ecf",
+      "projection_blob": "1529ceeb79eba09341b92e9679c0a4547f76b144",
+      "reference_blob": "c9eec1c7b29d1d7cdca6614bee4c86deb7713eb0",
+      "indexed_from": 1,
+      "indexed_to": 1,
+      "reader_sha256": "4e0f72b4120b2adf7864ee396278f88ec69ff60f692558b9e6f9482f15fd9c87",
+      "reader_length": 3987,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 40,
+        "detected_from": 1,
+        "verse": 1,
+        "letters": 29,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1724137931034483,
+        "drop": 0.8275862068965517,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "055f3ada537a73f1b5b14c6f3fc062191ad9fd01dbd2bb22e183acb976bd7796"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:SNG.1.2-6:22:13502:26708",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-song-of-solomon-2026-11-08/authors/matthew-henry/SNG/1.json",
+      "source_blob": "516708614c8b613363cb1b65722235d0cdf00490",
+      "source_record_sha256": "cf88ae1c773424c414d8d0437dd5b0cdeeefb87162a43bb937b5c53139d63a3e",
+      "projection_blob": "1529ceeb79eba09341b92e9679c0a4547f76b144",
+      "reference_blob": "c9eec1c7b29d1d7cdca6614bee4c86deb7713eb0",
+      "indexed_from": 2,
+      "indexed_to": 6,
+      "reader_sha256": "839707b4c353a87418a31309f69d3e5ae5af02e421c15a9c415097da5b31f55c",
+      "reader_length": 19967,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 721,
+        "detected_from": 2,
+        "verse": 6,
+        "letters": 152,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21052631578947367,
+        "drop": 0.7894736842105263,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "1627a9b56ad6287af13fd053386713ea74ed0408af31ee26d23c45e829277fe8"
+      },
+      "headings": [
+        "The Love of the Church to Christ."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "The Love of the Church to Christ."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:SNG.1.7-11:22:40210:13343",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-song-of-solomon-2026-11-08/authors/matthew-henry/SNG/1.json",
+      "source_blob": "516708614c8b613363cb1b65722235d0cdf00490",
+      "source_record_sha256": "08cc53e28515c13c60eb56fff97dbe99ef58fb20b7a15b9295333106fac854cb",
+      "projection_blob": "1529ceeb79eba09341b92e9679c0a4547f76b144",
+      "reference_blob": "c9eec1c7b29d1d7cdca6614bee4c86deb7713eb0",
+      "indexed_from": 7,
+      "indexed_to": 11,
+      "reader_sha256": "bb8c433ecc8ebc35872c94c9e1d21461b69087f09c640e9780dabe45fd365c18",
+      "reader_length": 10233,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 575,
+        "detected_from": 7,
+        "verse": 11,
+        "letters": 44,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2272727272727273,
+        "drop": 0.7727272727272727,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "cd22c7fe0bbefe6e85cc07defa4f4d9fd48a47c01dfbaee0369521f9909189d6"
+      },
+      "headings": [
+        "The Love of the Church to Christ."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "The Love of the Church to Christ."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:SNG.1.12-17:22:53553:14634",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-song-of-solomon-2026-11-08/authors/matthew-henry/SNG/1.json",
+      "source_blob": "516708614c8b613363cb1b65722235d0cdf00490",
+      "source_record_sha256": "b8932c50bb59fd7a4081ea1474743e27bcd989e8e41ca5d1b80c0a1db2bb34dc",
+      "projection_blob": "1529ceeb79eba09341b92e9679c0a4547f76b144",
+      "reference_blob": "c9eec1c7b29d1d7cdca6614bee4c86deb7713eb0",
+      "indexed_from": 12,
+      "indexed_to": 17,
+      "reader_sha256": "436bd52df0f5fb524d87ac36160b6dfb9cbbcc438869b4d70fcd4ef73717cf51",
+      "reader_length": 10573,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 42,
+        "end": 514,
+        "detected_from": 12,
+        "verse": 17,
+        "letters": 44,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20454545454545459,
+        "drop": 0.7954545454545454,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ed10c98c64960ae577ab31e6b47e6ad1f833738996a470250f2e83c57af7397e"
+      },
+      "headings": [
+        "Conference between Christ and His Church."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 41,
+          "text": "Conference between Christ and His Church."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:SNG.2.1-2:22:69668:5045",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-song-of-solomon-2026-11-08/authors/matthew-henry/SNG/2.json",
+      "source_blob": "8a0d40ca68b98a9c321345b8607dd4b1871a8ee9",
+      "source_record_sha256": "b74dccdcc79513a6c5ffbc21fc8e0e98a7c57142f76b598657abbef4860d7340",
+      "projection_blob": "1529ceeb79eba09341b92e9679c0a4547f76b144",
+      "reference_blob": "27145b4eebe36e7e6c83077aeb586731c39869ac",
+      "indexed_from": 1,
+      "indexed_to": 2,
+      "reader_sha256": "19350c5f86b3313f6f17436c00e8bb2f6d7f4bd31f5a5ba18b2a059c00bcbed7",
+      "reader_length": 3543,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 27,
+        "end": 145,
+        "detected_from": 1,
+        "verse": 2,
+        "letters": 47,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17021276595744683,
+        "drop": 0.8297872340425532,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b988ab2015b00b9c3e128de1d9d7f0bbd4b8b7e9a61502f3dea72e7792cceb33"
+      },
+      "headings": [
+        "Christ the Rose of Sharon."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 26,
+          "text": "Christ the Rose of Sharon."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:SNG.2.3-7:22:74713:12931",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-song-of-solomon-2026-11-08/authors/matthew-henry/SNG/2.json",
+      "source_blob": "8a0d40ca68b98a9c321345b8607dd4b1871a8ee9",
+      "source_record_sha256": "57903d27fe50a7d95d8038fc56677493f579a2f9628238d8bec32a5b254f0de6",
+      "projection_blob": "1529ceeb79eba09341b92e9679c0a4547f76b144",
+      "reference_blob": "27145b4eebe36e7e6c83077aeb586731c39869ac",
+      "indexed_from": 3,
+      "indexed_to": 7,
+      "reader_sha256": "41000e055c1d22520760b6c2d93dc60c002c7c0f124697462b801499a18d9a4a",
+      "reader_length": 9781,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 560,
+        "detected_from": 3,
+        "verse": 7,
+        "letters": 106,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18867924528301883,
+        "drop": 0.8113207547169812,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c35b3d6a621af1a407f3af7a1be415315a9de59e5a4647dbcdc43f9659ba2b19"
+      },
+      "headings": [
+        "The Love of the Church to Christ."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "The Love of the Church to Christ."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:SNG.2.8-13:22:87644:16875",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-song-of-solomon-2026-11-08/authors/matthew-henry/SNG/2.json",
+      "source_blob": "8a0d40ca68b98a9c321345b8607dd4b1871a8ee9",
+      "source_record_sha256": "7e48c5e36dc249d8bdc4ede0bdcc1f8df1bb3afa3df2599182e9507e00b75c1d",
+      "projection_blob": "1529ceeb79eba09341b92e9679c0a4547f76b144",
+      "reference_blob": "27145b4eebe36e7e6c83077aeb586731c39869ac",
+      "indexed_from": 8,
+      "indexed_to": 13,
+      "reader_sha256": "6730d591e8e9994ee252abcf32e89e8520cb561952989b0184c8e01b0643d569",
+      "reader_length": 12627,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 38,
+        "end": 249,
+        "detected_from": 8,
+        "verse": 9,
+        "letters": 86,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.16279069767441856,
+        "drop": 0.8372093023255814,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "410481a3dc46b476dabf837fb017b8581d7b4adc5bed6d346eb4bed5801d6e1e"
+      },
+      "headings": [
+        "Mutual Love of Christ and the Church."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 37,
+          "text": "Mutual Love of Christ and the Church."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:SNG.2.14-17:22:104519:13412",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-song-of-solomon-2026-11-08/authors/matthew-henry/SNG/2.json",
+      "source_blob": "8a0d40ca68b98a9c321345b8607dd4b1871a8ee9",
+      "source_record_sha256": "b92f0fd5f7f1620f43f73e99455ac5a788d33e61074dbec381556c1e63a031d8",
+      "projection_blob": "1529ceeb79eba09341b92e9679c0a4547f76b144",
+      "reference_blob": "27145b4eebe36e7e6c83077aeb586731c39869ac",
+      "indexed_from": 14,
+      "indexed_to": 17,
+      "reader_sha256": "baee8731225adfd208eb7b771c0ae38856af8aa9667877a9ab37db9ac37c1af2",
+      "reader_length": 10172,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 525,
+        "detected_from": 14,
+        "verse": 17,
+        "letters": 103,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18446601941747576,
+        "drop": 0.8155339805825242,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "4cb550619def3ba0caaac845672c01a56a7d75e613594fb035de94fb986d9715"
+      },
+      "headings": [
+        "The Love of the Church to Christ."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "The Love of the Church to Christ."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:SNG.3.1-5:22:119104:14012",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-song-of-solomon-2026-11-08/authors/matthew-henry/SNG/3.json",
+      "source_blob": "7d3ee8eb4db555db45426bff4439471127fcab3a",
+      "source_record_sha256": "a4bc2bc5d515123a81f9122dbab8de088084c12b6da19b70ab5d44f836456754",
+      "projection_blob": "1529ceeb79eba09341b92e9679c0a4547f76b144",
+      "reference_blob": "e026c4d25a01668fb803072c7ad4023aa3cd7f31",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "b60a35a2d8a0ed68505f833759f2fe51bb63a3b4901396fc9876df8259fa9499",
+      "reader_length": 10811,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 732,
+        "detected_from": 1,
+        "verse": 5,
+        "letters": 106,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19811320754716977,
+        "drop": 0.8018867924528302,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "d96ed218592b550c56d6f38edc29909dd4fd43622e87955bb987d7dca721d02b"
+      },
+      "headings": [
+        "The Love of the Church to Christ."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "The Love of the Church to Christ."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:SNG.3.6-6:22:133116:4580",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-song-of-solomon-2026-11-08/authors/matthew-henry/SNG/3.json",
+      "source_blob": "7d3ee8eb4db555db45426bff4439471127fcab3a",
+      "source_record_sha256": "125e840a67f3003b0e50578f0dbac19419e0b794b47293146f721ab75c128f0c",
+      "projection_blob": "1529ceeb79eba09341b92e9679c0a4547f76b144",
+      "reference_blob": "e026c4d25a01668fb803072c7ad4023aa3cd7f31",
+      "indexed_from": 6,
+      "indexed_to": 6,
+      "reader_sha256": "c5f45ccec31631f6b750fc7131bcd7c5dec3a38dba9a9439243ceca746399ebb",
+      "reader_length": 3540,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 176,
+        "detected_from": 6,
+        "verse": 6,
+        "letters": 114,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1842105263157895,
+        "drop": 0.8157894736842105,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "30aaf8d2e3ebf8b08665a6e631b659a632ab11968a0a22f31c802405e7592bfa"
+      },
+      "headings": [
+        "The Love of the Church to Christ."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "The Love of the Church to Christ."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:SNG.3.7-11:22:137696:16411",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-song-of-solomon-2026-11-08/authors/matthew-henry/SNG/3.json",
+      "source_blob": "7d3ee8eb4db555db45426bff4439471127fcab3a",
+      "source_record_sha256": "a862ccc26431e9803d265586f74ffc9f36efa37d53e982797a610a718fe6793b",
+      "projection_blob": "1529ceeb79eba09341b92e9679c0a4547f76b144",
+      "reference_blob": "e026c4d25a01668fb803072c7ad4023aa3cd7f31",
+      "indexed_from": 7,
+      "indexed_to": 11,
+      "reader_sha256": "179661788aba187cb36736176b78ddf114410c550b8796431ad4b3e3d2f0c9ba",
+      "reader_length": 12077,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 667,
+        "detected_from": 7,
+        "verse": 11,
+        "letters": 141,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.25531914893617025,
+        "drop": 0.7446808510638298,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2b3fc71e6e88b53b97aa868c93b91d2f1747fee47974288e38bdabf1ffe0f394"
+      },
+      "headings": [
+        "The Love of the Church to Christ."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "The Love of the Church to Christ."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:SNG.4.1-7:22:155197:17315",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-song-of-solomon-2026-11-08/authors/matthew-henry/SNG/4.json",
+      "source_blob": "01b4bbebab6cff624eee98ffeb78bb0c3b92c4cd",
+      "source_record_sha256": "4dceb0843bab05993e80b744aa9df75051d34c0c1bfc45c89274d126ada67b8b",
+      "projection_blob": "1529ceeb79eba09341b92e9679c0a4547f76b144",
+      "reference_blob": "9f884695b75ddd9704a0f61f36fad58da66bbb27",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "df734a11e5b43062cc496f23d419d69bfe5ff56e58b7f145f76f6786fbe2a4ae",
+      "reader_length": 12602,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 26,
+        "end": 864,
+        "detected_from": 1,
+        "verse": 7,
+        "letters": 39,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17948717948717952,
+        "drop": 0.8205128205128205,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e1d1200948190a41c69d750c1dfe52986cec318b99156a7493f984834e0f9ce8"
+      },
+      "headings": [
+        "The Beauty of the Church."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 25,
+          "text": "The Beauty of the Church."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:SNG.4.8-14:22:172512:23292",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-song-of-solomon-2026-11-08/authors/matthew-henry/SNG/4.json",
+      "source_blob": "01b4bbebab6cff624eee98ffeb78bb0c3b92c4cd",
+      "source_record_sha256": "66f662f022c706c73289bcd2695578715c9733b0d3fa14988aec626103e588f6",
+      "projection_blob": "1529ceeb79eba09341b92e9679c0a4547f76b144",
+      "reference_blob": "9f884695b75ddd9704a0f61f36fad58da66bbb27",
+      "indexed_from": 8,
+      "indexed_to": 14,
+      "reader_sha256": "ffee272830651c19a985b256c9b98a33e4dd09778cfde5e6c1018e39b3430989",
+      "reader_length": 17169,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 932,
+        "detected_from": 8,
+        "verse": 14,
+        "letters": 97,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17525773195876293,
+        "drop": 0.8247422680412371,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ba7ff5d75a2e8830e337b29e49369d3f99f8122034c27195fde2bba1e77fd0dc"
+      },
+      "headings": [
+        "The Love of Christ to the Church."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "The Love of Christ to the Church."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:SNG.4.15-16:22:195804:6478",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-song-of-solomon-2026-11-08/authors/matthew-henry/SNG/4.json",
+      "source_blob": "01b4bbebab6cff624eee98ffeb78bb0c3b92c4cd",
+      "source_record_sha256": "8be50540009d35b6e5b6f66dacb0a9b5c323172c4408d4b8f6ef68d3d506f2df",
+      "projection_blob": "1529ceeb79eba09341b92e9679c0a4547f76b144",
+      "reference_blob": "9f884695b75ddd9704a0f61f36fad58da66bbb27",
+      "indexed_from": 15,
+      "indexed_to": 16,
+      "reader_sha256": "058d00808f53a816cf20015ab2ba2378cca344ef268ed802b15292591f2ce064",
+      "reader_length": 4932,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 281,
+        "detected_from": 15,
+        "verse": 16,
+        "letters": 129,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22480620155038755,
+        "drop": 0.7751937984496124,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "12505cbc836c8eb5024e174897db4a94d1be5769e62936e54636f35a62df0e65"
+      },
+      "headings": [
+        "The Love of the Church to Christ."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "The Love of the Church to Christ."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:SNG.5.1-1:22:203184:7499",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-song-of-solomon-2026-11-08/authors/matthew-henry/SNG/5.json",
+      "source_blob": "12255fdfee052eb36c4ad1eb81304128cbbe152e",
+      "source_record_sha256": "158a44470bc76922163e0f2a670cad6bb375437e7d10d48655210d31bd1a2d54",
+      "projection_blob": "1529ceeb79eba09341b92e9679c0a4547f76b144",
+      "reference_blob": "634d073283dda87025b89fa7ae49d7c62efb2ebe",
+      "indexed_from": 1,
+      "indexed_to": 1,
+      "reader_sha256": "e10196184eeac1064cdd4e4e3eea766b48796252c389d3ba3999794609ba4596",
+      "reader_length": 5744,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 256,
+        "detected_from": 1,
+        "verse": 1,
+        "letters": 166,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17469879518072284,
+        "drop": 0.8253012048192772,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f2afcf283122ced2009d7f343c4b6ae2dc9bb0b56d9465be833b74696c432fbe"
+      },
+      "headings": [
+        "The Love of Christ to the Church."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "The Love of Christ to the Church."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:SNG.5.2-8:22:210683:22581",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-song-of-solomon-2026-11-08/authors/matthew-henry/SNG/5.json",
+      "source_blob": "12255fdfee052eb36c4ad1eb81304128cbbe152e",
+      "source_record_sha256": "2234714c336803e1ddb94e3a0847370c88afdd980ef5b093f6ca07f30303b5e2",
+      "projection_blob": "1529ceeb79eba09341b92e9679c0a4547f76b144",
+      "reference_blob": "634d073283dda87025b89fa7ae49d7c62efb2ebe",
+      "indexed_from": 2,
+      "indexed_to": 8,
+      "reader_sha256": "1492bc7b35cf06b29ff8e4cf76c510154ff1f05c76960966fd0e1a7373ccdf3b",
+      "reader_length": 18743,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 55,
+        "end": 1022,
+        "detected_from": 2,
+        "verse": 8,
+        "letters": 78,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14102564102564108,
+        "drop": 0.8589743589743589,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "4bf93df20b3cca05438b91c031d4fb619c9f95a0817c0e7b3a015076ae24f754"
+      },
+      "headings": [
+        "The Love of Christ to the Church; Spiritual Desertion."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 54,
+          "text": "The Love of Christ to the Church; Spiritual Desertion."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:SNG.5.9-16:22:233264:20820",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-song-of-solomon-2026-11-08/authors/matthew-henry/SNG/5.json",
+      "source_blob": "12255fdfee052eb36c4ad1eb81304128cbbe152e",
+      "source_record_sha256": "bb3ed673c4855ff08f74e197e0f8f931fb9f87db818339982a4576ec74d18e88",
+      "projection_blob": "1529ceeb79eba09341b92e9679c0a4547f76b144",
+      "reference_blob": "634d073283dda87025b89fa7ae49d7c62efb2ebe",
+      "indexed_from": 9,
+      "indexed_to": 16,
+      "reader_sha256": "f235c2e58161f2a6295c1c9dce09c6a891cf760b77624092fd5b17f92424d984",
+      "reader_length": 16281,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 79,
+        "end": 940,
+        "detected_from": 9,
+        "verse": 16,
+        "letters": 95,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17894736842105263,
+        "drop": 0.8210526315789474,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ca0f85f9b7c2673d1f99100add0fa235c0f75bba9424af80ead64605a08cff0e"
+      },
+      "headings": [
+        "Enquiring after the Excellencies of Christ; The Church's Confidence in Christ."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 78,
+          "text": "Enquiring after the Excellencies of Christ; The Church's Confidence in Christ."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:SNG.6.1-3:22:255164:11209",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-song-of-solomon-2026-11-08/authors/matthew-henry/SNG/6.json",
+      "source_blob": "75fbfdc4c1af9774a604005146978b2249ed883d",
+      "source_record_sha256": "89337c2a91ad266865071e33b8b41f246e1f70dfe79d18a7579085553ae050da",
+      "projection_blob": "1529ceeb79eba09341b92e9679c0a4547f76b144",
+      "reference_blob": "af577c5eea0d11230e5203165f5b6c82faad0ddc",
+      "indexed_from": 1,
+      "indexed_to": 3,
+      "reader_sha256": "e64179c73a5e1f9e9d2a9fc04c507ae07e53851b1e587ab8cf7c63a980183613",
+      "reader_length": 9078,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 24,
+        "end": 337,
+        "detected_from": 1,
+        "verse": 3,
+        "letters": 54,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.12962962962962965,
+        "drop": 0.8703703703703703,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "69a2cea5d19b5bb592c653b4f1a0d38bfb95827a8268375a752b695c23e18fac"
+      },
+      "headings": [
+        "Enquiring after Christ."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 23,
+          "text": "Enquiring after Christ."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:SNG.6.4-10:22:266373:15161",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-song-of-solomon-2026-11-08/authors/matthew-henry/SNG/6.json",
+      "source_blob": "75fbfdc4c1af9774a604005146978b2249ed883d",
+      "source_record_sha256": "714c50fb3c1c5156fdb93e6d2594ade8a695b3e2397b932c6df54dcaf3647e67",
+      "projection_blob": "1529ceeb79eba09341b92e9679c0a4547f76b144",
+      "reference_blob": "af577c5eea0d11230e5203165f5b6c82faad0ddc",
+      "indexed_from": 4,
+      "indexed_to": 10,
+      "reader_sha256": "a03422f792cbfa93df3d4fb4606a268b5e4dfd05433e16c046db40f23190935c",
+      "reader_length": 11050,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 69,
+        "end": 907,
+        "detected_from": 4,
+        "verse": 10,
+        "letters": 92,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.13043478260869568,
+        "drop": 0.8695652173913043,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e9ae83311bb93666f9c1096877a91b6bb76796505cb7be7e21abb0ea269e96a2"
+      },
+      "headings": [
+        "The Church's Confidence in Christ; The Love of Christ to the Church."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 68,
+          "text": "The Church's Confidence in Christ; The Love of Christ to the Church."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:SNG.6.11-13:22:281534:8844",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-song-of-solomon-2026-11-08/authors/matthew-henry/SNG/6.json",
+      "source_blob": "75fbfdc4c1af9774a604005146978b2249ed883d",
+      "source_record_sha256": "4c98626e26da03d884eeb0ec3d6ebb93baa536a40c12cebfdd9744e7db0e7a0f",
+      "projection_blob": "1529ceeb79eba09341b92e9679c0a4547f76b144",
+      "reference_blob": "af577c5eea0d11230e5203165f5b6c82faad0ddc",
+      "indexed_from": 11,
+      "indexed_to": 13,
+      "reader_sha256": "590e8b9e4c2fa5a73733603bb441b87ffa5f5672d03b209ea76e47dc0e06531b",
+      "reader_length": 7072,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 395,
+        "detected_from": 11,
+        "verse": 13,
+        "letters": 111,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18918918918918914,
+        "drop": 0.8108108108108109,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "4f8c9d9cd543b8a660b2dd5faf55b796a42fa59cb49f9031dff0d4a8458bf6e4"
+      },
+      "headings": [
+        "The Love of Christ to the Church."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "The Love of Christ to the Church."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:SNG.7.1-9:22:291197:17870",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-song-of-solomon-2026-11-08/authors/matthew-henry/SNG/7.json",
+      "source_blob": "f269a8bba7a5eebad3097851abc8b664d5c88822",
+      "source_record_sha256": "bc96d67886e0a0b9342fdbd5295295c34c96650322e730befec667dcc26c5a75",
+      "projection_blob": "1529ceeb79eba09341b92e9679c0a4547f76b144",
+      "reference_blob": "3e845be6334ecff81cf0d70adcfb089e401120a8",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "1e9269be0b9fad542d9a94a17ff2aef8d9b737e44274b9f4a1cd4364db17141d",
+      "reader_length": 13017,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 67,
+        "end": 296,
+        "detected_from": 1,
+        "verse": 2,
+        "letters": 62,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.14516129032258063,
+        "drop": 0.8548387096774194,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "836e3bb1ed2693ae5a5c3306c4ec8adb381414b08ff6be423cee74a5d4ac28cb"
+      },
+      "headings": [
+        "The Beauty of the Church; The Complacency of Christ in His Church."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 66,
+          "text": "The Beauty of the Church; The Complacency of Christ in His Church."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:SNG.7.10-13:22:309067:12517",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-song-of-solomon-2026-11-08/authors/matthew-henry/SNG/7.json",
+      "source_blob": "f269a8bba7a5eebad3097851abc8b664d5c88822",
+      "source_record_sha256": "681d3fcb7d004c8bd57cb52255f4516ac04cc7f2e6b67f8a97683e40af0b0d2c",
+      "projection_blob": "1529ceeb79eba09341b92e9679c0a4547f76b144",
+      "reference_blob": "3e845be6334ecff81cf0d70adcfb089e401120a8",
+      "indexed_from": 10,
+      "indexed_to": 13,
+      "reader_sha256": "a5a9c5a58309bd55a3f60c5bfd289260132aa846e8b28b68ce16df629ec5884b",
+      "reader_length": 10150,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 66,
+        "end": 512,
+        "detected_from": 10,
+        "verse": 13,
+        "letters": 105,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19047619047619047,
+        "drop": 0.8095238095238095,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e0065bf62ad4ca80cfee83b0eb14632658a4b8f0680a55b581d9ac003862a324"
+      },
+      "headings": [
+        "Desiring Communion with Christ; The Love of the Church to Christ."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 65,
+          "text": "Desiring Communion with Christ; The Love of the Church to Christ."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:SNG.8.1-4:22:323314:8294",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-song-of-solomon-2026-11-08/authors/matthew-henry/SNG/8.json",
+      "source_blob": "a012000934028757861b81e6cab8d7a585968490",
+      "source_record_sha256": "e1cc0b3876360f7726d3ee7c63ebf994258b4bf2362de5df5bf3a300fb90b734",
+      "projection_blob": "1529ceeb79eba09341b92e9679c0a4547f76b144",
+      "reference_blob": "55ddccf524931229fe7bde0098527f5190a2dfc3",
+      "indexed_from": 1,
+      "indexed_to": 4,
+      "reader_sha256": "1e8853854ab6a739988cb9d394dba87541f462f6a996a528f68cd79d50017ccd",
+      "reader_length": 6740,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 524,
+        "detected_from": 1,
+        "verse": 4,
+        "letters": 73,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17808219178082196,
+        "drop": 0.821917808219178,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ef17e3fa912c23334fd26ac4e5548fe6976d18fa535102fbd7181ff357056344"
+      },
+      "headings": [
+        "The Love of the Church to Christ."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "The Love of the Church to Christ."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:SNG.8.5-7:22:331608:13367",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-song-of-solomon-2026-11-08/authors/matthew-henry/SNG/8.json",
+      "source_blob": "a012000934028757861b81e6cab8d7a585968490",
+      "source_record_sha256": "4007e0d7fb1711e1bb65d6b3f190441771a8226cf73290c8e78caecefa6a19e2",
+      "projection_blob": "1529ceeb79eba09341b92e9679c0a4547f76b144",
+      "reference_blob": "55ddccf524931229fe7bde0098527f5190a2dfc3",
+      "indexed_from": 5,
+      "indexed_to": 7,
+      "reader_sha256": "c07843ca787e556081e9dad540513cfd5f9cba1475caa866c92b6d0ab5240f15",
+      "reader_length": 10396,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 69,
+        "end": 619,
+        "detected_from": 5,
+        "verse": 7,
+        "letters": 124,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14516129032258063,
+        "drop": 0.8548387096774194,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "940971fc5b152a5c602c4be0b63c5cc9e412b31b57bf4bd09ba1801bc037c65b"
+      },
+      "headings": [
+        "The Church's Dependence on Christ; The Love of the Church to Christ."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 68,
+          "text": "The Church's Dependence on Christ; The Love of the Church to Christ."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:SNG.8.8-12:22:344975:14062",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-song-of-solomon-2026-11-08/authors/matthew-henry/SNG/8.json",
+      "source_blob": "a012000934028757861b81e6cab8d7a585968490",
+      "source_record_sha256": "62123a20ed24d597d1d5f72497184e5ccfc4672551d004c51ccdc578b84ae705",
+      "projection_blob": "1529ceeb79eba09341b92e9679c0a4547f76b144",
+      "reference_blob": "55ddccf524931229fe7bde0098527f5190a2dfc3",
+      "indexed_from": 8,
+      "indexed_to": 12,
+      "reader_sha256": "9960384d3b9faa0419641aa3c925edbac4e637ed4507cbc5c24adb480e15fc51",
+      "reader_length": 11016,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 63,
+        "end": 695,
+        "detected_from": 8,
+        "verse": 12,
+        "letters": 101,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20792079207920788,
+        "drop": 0.7920792079207921,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7937b3b17797aab91773ba8eeed16fb8b2c3309b4d82ad81868488a75338017b"
+      },
+      "headings": [
+        "Concern for the Gentiles; Privileges and Duties of the Church."
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 62,
+          "text": "Concern for the Gentiles; Privileges and Duties of the Church."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:SNG.8.13-14:22:359037:7740",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-song-of-solomon-2026-11-08/authors/matthew-henry/SNG/8.json",
+      "source_blob": "a012000934028757861b81e6cab8d7a585968490",
+      "source_record_sha256": "0083cef451ca16543cfb48de02a32519ede173b2c9bdb9fc2dcfc0a6cb76ee73",
+      "projection_blob": "1529ceeb79eba09341b92e9679c0a4547f76b144",
+      "reference_blob": "55ddccf524931229fe7bde0098527f5190a2dfc3",
+      "indexed_from": 13,
+      "indexed_to": 14,
+      "reader_sha256": "2aa6d04fff20128fdf1c0a8b829f00ac8289e7ac551d33c0ad054471272ad273",
+      "reader_length": 6278,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 81,
+        "end": 276,
+        "detected_from": 13,
+        "verse": 14,
+        "letters": 75,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1466666666666666,
+        "drop": 0.8533333333333334,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "6e762c19b761292f86d08b4c400c26dff3b4585e89f84ea6dd0579e267baa5eb"
+      },
+      "headings": [
+        "Mutual Love of Christ and the Church; Expectation of the Glory to Be Revealed.",
+        "PREFACE"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 78,
+          "text": "Mutual Love of Christ and the Church; Expectation of the Glory to Be Revealed."
+        },
+        {
+          "start": 6271,
+          "end": 6278,
+          "text": "PREFACE"
+        }
+      ]
+    }
+  ]
+}

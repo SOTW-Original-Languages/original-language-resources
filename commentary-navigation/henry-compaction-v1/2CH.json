@@ -1,0 +1,3092 @@
+{
+  "schema_version": "1.0.0",
+  "book": "2CH",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "reference_commit": "bba00aeebafa96b9c02d2c8ddeb92c231ddec8e4",
+  "algorithm": "v2.7",
+  "offsets": "UTF-16, end exclusive, trimmed projected reader text",
+  "rows": [
+    {
+      "id": "sword:mhc:2CH.1.1-12:14:245:15607",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/1.json",
+      "source_blob": "31c9950ac264fa4022443ec296477af0cde7ebcf",
+      "source_record_sha256": "06c5d29205a2cacca590c7bdcb4517b04ac3e1aee13e5220297de6e2f77208c0",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "df778d08f34c2189e2c9790622ac001781463606",
+      "indexed_from": 1,
+      "indexed_to": 12,
+      "reader_sha256": "559efaf1a36e6f75d7f9f016aa465347fc18b311c5bc0a7efceaa85a6c8d3e2e",
+      "reader_length": 8359,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 2016,
+        "detected_from": 1,
+        "verse": 12,
+        "letters": 164,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21341463414634143,
+        "drop": 0.7865853658536586,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "315abcd81ea4c2f2b3bd315e343a8ef8797517bfa4bf0c8d6f9e6daf75c651da"
+      },
+      "headings": [
+        "Second Chronicles",
+        "God's Goodness to Solomon. ( b. c. 1015.)"
+      ],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2CH.1.13-17:14:15852:3705",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/1.json",
+      "source_blob": "31c9950ac264fa4022443ec296477af0cde7ebcf",
+      "source_record_sha256": "5519a9e6885066b18c5219c89d39a3e99f1bd976859a9b392cda9550ee479257",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "df778d08f34c2189e2c9790622ac001781463606",
+      "indexed_from": 13,
+      "indexed_to": 17,
+      "reader_sha256": "a912a7db68ab03c3294aecd1011ec87fe1fa8c6a23d19dd63bcff3c8b5441ba5",
+      "reader_length": 2796,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 463,
+        "detected_from": 13,
+        "verse": 15,
+        "letters": 81,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.13580246913580252,
+        "drop": 0.8641975308641975,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "11a0e98bb19011da2cc73486f98e89dbabde95cded9ce95fded42b15167b8a9c"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2CH.2.1-10:14:20569:8614",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/2.json",
+      "source_blob": "20c8c95ecce10bc5ef9208ef8db55dd1ff9c569f",
+      "source_record_sha256": "7ced0b4932daffdfe8e3f3ceaea48d4cbc4a26811bf4402c6a5abfe2d56d95e5",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "f4834545755502e0c90c0c4043a56a5207ce730c",
+      "indexed_from": 1,
+      "indexed_to": 10,
+      "reader_sha256": "63affa8af365844230463f9b6a63280b96175d365f212c16a4cc1f7f102089a4",
+      "reader_length": 6876,
+      "status": "FUZZY_REVIEW_ONLY",
+      "range": {
+        "start": 41,
+        "end": 1877,
+        "detected_from": 1,
+        "verse": 10,
+        "letters": 176,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20454545454545459,
+        "drop": 0.7954545454545454,
+        "prefix": 0.8983050847457628,
+        "reconstruction_ok": true,
+        "slice_sha256": "ea1855da07d2382dcf74206fc7542f2c1f626e013e21ab63511dabee3082b7ff"
+      },
+      "headings": [
+        "Preparations to Build the Temple. ( b. c. 1015.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 41,
+          "text": "Preparations to Build the Temple. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.2.11-18:14:29183:7381",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/2.json",
+      "source_blob": "20c8c95ecce10bc5ef9208ef8db55dd1ff9c569f",
+      "source_record_sha256": "d61fc857764f6168a005f258622ab085b0c7463c492c2ac534dce2565d29960a",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "f4834545755502e0c90c0c4043a56a5207ce730c",
+      "indexed_from": 11,
+      "indexed_to": 18,
+      "reader_sha256": "1080f0b5e486070b517a7a17bc0f0ce9aa75befac7054281f3894983fbee3cea",
+      "reader_length": 6065,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 46,
+        "end": 388,
+        "detected_from": 11,
+        "verse": 12,
+        "letters": 149,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.17449664429530198,
+        "drop": 0.825503355704698,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "296d81a9389ad9ff10d5730e9bc2aeb3d084d01480330b776f6c55a26e9c5fd9"
+      },
+      "headings": [
+        "Solomon's Treaty with Hiram. ( b. c. 1015.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 36,
+          "text": "Solomon's Treaty with Hiram. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.3.1-9:14:37512:7950",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/3.json",
+      "source_blob": "bed87529a7773c06128c85b1d2af011713d1f725",
+      "source_record_sha256": "238639fd5df8f059758edf3598406ec24868caa3929a7816f952df30493d24e1",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "e60129fe4e125dcf3f8a7646ac96628b104670a8",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "2ea184692eceb1659680bb4edeb0aa17cb9ef8503eef4e84e2ec54846b363ba9",
+      "reader_length": 5716,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 35,
+        "end": 684,
+        "detected_from": 1,
+        "verse": 4,
+        "letters": 113,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.17699115044247793,
+        "drop": 0.8230088495575221,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "90c027651f4a2ba78090ca46c7c53ef21974486f4b49ec6f1054b9e95d266844"
+      },
+      "headings": [
+        "The Temple Built. ( b. c. 1012.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 25,
+          "text": "The Temple Built. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.3.10-17:14:45462:5049",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/3.json",
+      "source_blob": "bed87529a7773c06128c85b1d2af011713d1f725",
+      "source_record_sha256": "18ed470c17e6f21e92c488be524c355a9108956e017eb29284ef229e76d2ef0f",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "e60129fe4e125dcf3f8a7646ac96628b104670a8",
+      "indexed_from": 10,
+      "indexed_to": 17,
+      "reader_sha256": "a1ec45f3409429bfba0cdbf84dd231ede2c5dd2282ef689fb294e9808e531068",
+      "reader_length": 3692,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 46,
+        "end": 918,
+        "detected_from": 10,
+        "verse": 15,
+        "letters": 113,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.23008849557522126,
+        "drop": 0.7699115044247787,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "94743aa1f7066d458783637dac0f275bf7f834877e540068741ebbe06245364d"
+      },
+      "headings": [
+        "The Furniture of the Temple. ( b. c. 1012.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 36,
+          "text": "The Furniture of the Temple. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.4.1-10:14:51691:9590",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/4.json",
+      "source_blob": "b55b4da76c42d5231ad5bf286524c8cbda93402f",
+      "source_record_sha256": "ae663f85459f862c7020946074045702802c1fd5f8badf7464f6ff801221ba26",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "1e72e28cc70b6c353ea2f20875775018726bebe4",
+      "indexed_from": 1,
+      "indexed_to": 10,
+      "reader_sha256": "91eed0d271504282f7d921f4ae2c173842d3ce11339311763067f8f22c9dd86c",
+      "reader_length": 7259,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 46,
+        "end": 809,
+        "detected_from": 1,
+        "verse": 5,
+        "letters": 23,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.17391304347826086,
+        "drop": 0.8260869565217391,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b47d790511bd3eeee9e7ac24e298646f5a9c23e5dd3d87e2413612ba0d876bf9"
+      },
+      "headings": [
+        "The Furniture of the Temple. ( b. c. 1012.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 36,
+          "text": "The Furniture of the Temple. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.4.11-22:14:61281:3716",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/4.json",
+      "source_blob": "b55b4da76c42d5231ad5bf286524c8cbda93402f",
+      "source_record_sha256": "6d7fb6934373fb77fcd8b6f2a935639edc507c17f1ff8dac4a0fd706165f5018",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "1e72e28cc70b6c353ea2f20875775018726bebe4",
+      "indexed_from": 11,
+      "indexed_to": 22,
+      "reader_sha256": "a98e293647ef68034af4bca45689159f2afb5ce6e1b59d6598e9d27da58d8159",
+      "reader_length": 2673,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1110,
+        "detected_from": 11,
+        "verse": 19,
+        "letters": 91,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.19780219780219777,
+        "drop": 0.8021978021978022,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "4465cf21954bd79a6055ee5832d33d09c99d5f00d5862f8ea41f4ccada92be18"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2CH.5.1-10:14:65698:7159",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/5.json",
+      "source_blob": "43644ece536f0b3bcef31618a21aed829474324a",
+      "source_record_sha256": "2fb9a06768bd50030ca88056b83c29b31065f1276345150c3ec8f9bd4a92e9e9",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "9e5fea1377926344660bfa94bf94f54c1386891b",
+      "indexed_from": 1,
+      "indexed_to": 10,
+      "reader_sha256": "31cb5c5092242b792650998d1318f4fdf11bfcc417552868786f1f0df2bb3575",
+      "reader_length": 5633,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 47,
+        "end": 1736,
+        "detected_from": 1,
+        "verse": 10,
+        "letters": 135,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20740740740740737,
+        "drop": 0.7925925925925926,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "317b9fa06b97a01f5b0beab554522b24c971d24aba0c12e5a906281f75e37c98"
+      },
+      "headings": [
+        "The Ark Placed in the Temple. ( b. c. 1004.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 37,
+          "text": "The Ark Placed in the Temple. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.5.11-14:14:72857:7385",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/5.json",
+      "source_blob": "43644ece536f0b3bcef31618a21aed829474324a",
+      "source_record_sha256": "5e77c3cef62b2bf6462045d9d36c16f34526ef752980c21d5d994fafb59d5819",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "9e5fea1377926344660bfa94bf94f54c1386891b",
+      "indexed_from": 11,
+      "indexed_to": 14,
+      "reader_sha256": "f1a145cd6371c141b92546fee70a84402126c115fa00e607a620f33875d91565",
+      "reader_length": 5512,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 47,
+        "end": 736,
+        "detected_from": 11,
+        "verse": 13,
+        "letters": 176,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.20454545454545459,
+        "drop": 0.7954545454545454,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "3811e80b14b44e94af67e23fb53ff11f2159cc30d03d41228f236a13385e953e"
+      },
+      "headings": [
+        "The Temple Filled with Glory. ( b. c. 1004.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 37,
+          "text": "The Temple Filled with Glory. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.6.1-11:14:81302:5318",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/6.json",
+      "source_blob": "5b6ba85373a2ca224096b1b743411e1cda9a672e",
+      "source_record_sha256": "1777cf408df249d7042e48b987df326e79e529868497c787026ae93720da1074",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "2779f56dda49790ed348dfbaaec73d27df3c9e41",
+      "indexed_from": 1,
+      "indexed_to": 11,
+      "reader_sha256": "8ef553bc713cc0029dbde9250f9a9ead2a6efce4c67e4cb3040944f1c41e341e",
+      "reader_length": 4047,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 42,
+        "end": 124,
+        "detected_from": 1,
+        "verse": 1,
+        "letters": 64,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1875,
+        "drop": 0.8125,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "14981de0ade054465be425cdb88f09c1f7d9f8e70bea637064fe36d2e22d3452"
+      },
+      "headings": [
+        "Solomon's Prayer to God. ( b. c. 1004.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "Solomon's Prayer to God. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.6.12-42:14:86620:18205",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/6.json",
+      "source_blob": "5b6ba85373a2ca224096b1b743411e1cda9a672e",
+      "source_record_sha256": "e45a21cd30311c5699169a70b4cca362b5146c6a2ad943451cb37c5bdecda8e1",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "2779f56dda49790ed348dfbaaec73d27df3c9e41",
+      "indexed_from": 12,
+      "indexed_to": 42,
+      "reader_sha256": "584ff0c9a13b1c30f561154b9c1f8db9f108bba4f8c2c41861450bc5beca3913",
+      "reader_length": 14533,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 532,
+        "detected_from": 12,
+        "verse": 14,
+        "letters": 90,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.21111111111111114,
+        "drop": 0.7888888888888889,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "de88dddf3799a8979fc3e6807ca35af5b26e5258e28ca07566da8a2511550bc9"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2CH.7.1-11:14:105811:10532",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/7.json",
+      "source_blob": "c90cd8a7f7c380687386703d4da240cfeebd4a79",
+      "source_record_sha256": "0dee4341043acac299b189348c7a1306f5e27dbe84521760fbf6af28e7707ff0",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "8ca17178e21cc189581c9aa555c2b48c9238acd2",
+      "indexed_from": 1,
+      "indexed_to": 11,
+      "reader_sha256": "bdf6c6d3e31da08ee3d7b6541ecabbd4b73430aab3a696521322fe7d8edcdc60",
+      "reader_length": 8111,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 51,
+        "end": 774,
+        "detected_from": 1,
+        "verse": 5,
+        "letters": 61,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.16393442622950816,
+        "drop": 0.8360655737704918,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "dd614f336164ea43ce5ee79c00aa552d0dbceaeb369b7233001329e980462e3e"
+      },
+      "headings": [
+        "God's Gracious Answer to Solomon. ( b. c. 1004.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 41,
+          "text": "God's Gracious Answer to Solomon. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.7.12-22:14:116343:6447",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/7.json",
+      "source_blob": "c90cd8a7f7c380687386703d4da240cfeebd4a79",
+      "source_record_sha256": "0cb86e32eee8409b688d7eac2d46f8771a25398a9ce7eb912e9957f0a0412098",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "8ca17178e21cc189581c9aa555c2b48c9238acd2",
+      "indexed_from": 12,
+      "indexed_to": 22,
+      "reader_sha256": "fdaeefbeff75ad456912e32eef7bd76def6cd1bb38399106b3c1bbc3ee29c946",
+      "reader_length": 4902,
+      "status": "FUZZY_REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 1943,
+        "detected_from": 12,
+        "verse": 22,
+        "letters": 195,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20512820512820518,
+        "drop": 0.7948717948717948,
+        "prefix": 0.9833333333333333,
+        "reconstruction_ok": true,
+        "slice_sha256": "9f1ded7d736e0e42cb9139af9c95dcc9578d34a14475fa02fe45cd8599665e11"
+      },
+      "headings": [
+        "God's Promises to Solomon. ( b. c. 1004.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "God's Promises to Solomon. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.8.1-11:14:123539:6294",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/8.json",
+      "source_blob": "6d39fcb71824a8c645f7187bf5414ad1dd360b8c",
+      "source_record_sha256": "1f84b456db68433f32344a7613aece5a81b470281c6d08f68984f8e89b361959",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "2fe986925e3fdb9c6dd31347e350ee247699d8f7",
+      "indexed_from": 1,
+      "indexed_to": 11,
+      "reader_sha256": "0cf384527e64fdf661b8d4b6320c520ff489c6cb830546ad0e9890cbb6dc7153",
+      "reader_length": 5044,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 37,
+        "end": 1638,
+        "detected_from": 1,
+        "verse": 11,
+        "letters": 202,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15841584158415845,
+        "drop": 0.8415841584158416,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "df5d122b1c6c08b15c34b269a18c9df1b7546d2d1b52b274f856804a8736bea2"
+      },
+      "headings": [
+        "Solomon's Buildings. ( b. c. 992.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "Solomon's Buildings. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.8.12-18:14:129833:5061",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/8.json",
+      "source_blob": "6d39fcb71824a8c645f7187bf5414ad1dd360b8c",
+      "source_record_sha256": "62bde83962c7dd14e5cc4a7ff13b5cc098f9970983d65f3fc69f918c04b52e5b",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "2fe986925e3fdb9c6dd31347e350ee247699d8f7",
+      "indexed_from": 12,
+      "indexed_to": 18,
+      "reader_sha256": "9a9ff68aefb64bd5ac911db57e2328d52ea67a8b1cb5f1a49acba4070637b539",
+      "reader_length": 3990,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 1385,
+        "detected_from": 12,
+        "verse": 18,
+        "letters": 192,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16666666666666663,
+        "drop": 0.8333333333333334,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "608f7238704b7caf73b8aa8a194f28e663e8a27730db79741b5f28edc2c9f54d"
+      },
+      "headings": [
+        "Solomon's Devotion. ( b. c. 992.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "Solomon's Devotion. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.9.1-12:14:136497:7299",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/9.json",
+      "source_blob": "8ca70ee3f3204480d6ee60ac794c50685ff875dd",
+      "source_record_sha256": "2b70b5842cfdbaf41d6386a205bcb8970a6a4f458b0e0f9220cd5e6958e32e08",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "f1d07325bf5fa397369009c32ed21a6f4d905dbb",
+      "indexed_from": 1,
+      "indexed_to": 12,
+      "reader_sha256": "293b18e7f1c6d61b003d976a9a6b5cf60f0c4f64a4e5c43fef3923878995b0c2",
+      "reader_length": 5988,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 50,
+        "end": 1471,
+        "detected_from": 1,
+        "verse": 8,
+        "letters": 185,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1837837837837838,
+        "drop": 0.8162162162162162,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "41112d622bb1c32e09b43c6a0fb38c000e582348fba3eea73b5b27cb74091285"
+      },
+      "headings": [
+        "The Queen of Sheba Visit Solomon. ( b. c. 992.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 41,
+          "text": "The Queen of Sheba Visit Solomon. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.9.13-31:14:143796:9998",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/9.json",
+      "source_blob": "8ca70ee3f3204480d6ee60ac794c50685ff875dd",
+      "source_record_sha256": "a475ada97e053ea11eeafbf71aa8c3d7ea1e2649ed8f467e6fc62a38f565cdbc",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "f1d07325bf5fa397369009c32ed21a6f4d905dbb",
+      "indexed_from": 13,
+      "indexed_to": 31,
+      "reader_sha256": "b82927819bbc9231f4bf143c4644950169a96f2d2c43179c27b33c0cae8cdcb5",
+      "reader_length": 7880,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 67,
+        "end": 2118,
+        "detected_from": 13,
+        "verse": 27,
+        "letters": 63,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.19047619047619047,
+        "drop": 0.8095238095238095,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c8b57bb19c5534fcc186d9dbfd719e9d4e8bc4c67241e6c2c2816d8049ee56ec"
+      },
+      "headings": [
+        "The Magnificence of Solomon; the Death of Solomon. ( b. c. 975.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 58,
+          "text": "The Magnificence of Solomon; the Death of Solomon. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.10.1-11:14:155012:6081",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/10.json",
+      "source_blob": "e7ed7518a088a6d8ff7bc6d2aa262531b191fd91",
+      "source_record_sha256": "3b550853405c2949a9cf1556926dd4e5b854992b3a78f3707e39562091cc81ef",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "c23e47436b13b7bdf104ac8324b93753e7e2110e",
+      "indexed_from": 1,
+      "indexed_to": 11,
+      "reader_sha256": "97cba1576d32c95c18596764ebde780239bb4bdf0c4a35de3b4ee2e19cbb46ff",
+      "reader_length": 5262,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 43,
+        "end": 1770,
+        "detected_from": 1,
+        "verse": 11,
+        "letters": 121,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15702479338842978,
+        "drop": 0.8429752066115702,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "d9d85117800791cdd2e869d14fde9ffdf237aed6c02d86e2308254aa7d7d3251"
+      },
+      "headings": [
+        "Rehoboam Succeeds Solomon. ( b. c. 975.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "Rehoboam Succeeds Solomon. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.10.12-19:14:161093:4585",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/10.json",
+      "source_blob": "e7ed7518a088a6d8ff7bc6d2aa262531b191fd91",
+      "source_record_sha256": "11c85d3422303dd5ab2b18d0481952d56c839603faed73edf3da3eb62d649fec",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "c23e47436b13b7bdf104ac8324b93753e7e2110e",
+      "indexed_from": 12,
+      "indexed_to": 19,
+      "reader_sha256": "a113cada4f6d70bd2aedced3557399eb5f85b27e52111bbdf6667e52ea09118b",
+      "reader_length": 3802,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 1315,
+        "detected_from": 12,
+        "verse": 19,
+        "letters": 50,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.12,
+        "drop": 0.88,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f1c62d971160149711b78721d01abcd0c8a0a91de43af3ee91eba7b5c669ccbc"
+      },
+      "headings": [
+        "Rehoboam's Folly. ( b. c. 975.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 25,
+          "text": "Rehoboam's Folly. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.11.1-12:14:166469:5093",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/11.json",
+      "source_blob": "f7b895eef693c68d41639dfa7e9ff32194edebe7",
+      "source_record_sha256": "b73a49e62e8cb7c867f46ee19c2725489548bba4225dec0b6e9873bb384f8eae",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "2aab26f98fc14ffadc0f19f693e8a3e0095b28f3",
+      "indexed_from": 1,
+      "indexed_to": 12,
+      "reader_sha256": "aa84762983e908562403d8e0c4c605c0549da16de0588bb21de757b49219120b",
+      "reader_length": 4181,
+      "status": "FUZZY_REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 279,
+        "detected_from": 1,
+        "verse": 1,
+        "letters": 187,
+        "full_verse": true,
+        "score": 0.9946524064171123,
+        "after": 0.20320855614973266,
+        "drop": 0.7914438502673796,
+        "prefix": 0.9893048128342246,
+        "reconstruction_ok": true,
+        "slice_sha256": "d521e5cc02d34a6b854d3aa44cf09c65199b690200911a31fe5ab01adf640699"
+      },
+      "headings": [
+        "Rehoboam Forbidden to Make War. ( b. c. 975.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 39,
+          "text": "Rehoboam Forbidden to Make War. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.11.13-23:14:171562:10981",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/11.json",
+      "source_blob": "f7b895eef693c68d41639dfa7e9ff32194edebe7",
+      "source_record_sha256": "b3b01a228fe199624bea9fba8de10169a72aa7c4899b6fb895120bd6603f90fb",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "2aab26f98fc14ffadc0f19f693e8a3e0095b28f3",
+      "indexed_from": 13,
+      "indexed_to": 23,
+      "reader_sha256": "78c126d69f74ce7c32d3329219d2385f18bef17b44f8bd1ef13993c4c48bbe25",
+      "reader_length": 8703,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 48,
+        "end": 1632,
+        "detected_from": 13,
+        "verse": 23,
+        "letters": 158,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16455696202531644,
+        "drop": 0.8354430379746836,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "74d79c1979930068e9bcef3484fb08788f1b390106c8ff8be056e7c5f8ecf910"
+      },
+      "headings": [
+        "The Priests Adhere to Rehoboam. ( b. c. 974.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 39,
+          "text": "The Priests Adhere to Rehoboam. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.12.1-12:14:183852:13029",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/12.json",
+      "source_blob": "aae43e801c7949a19b30fe78653d418410474e8d",
+      "source_record_sha256": "7529fd3ed2c8aec30904353d6f6b9a3c19176ee877df7ed7e58e343673ef35c5",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "316ed9121b51f3f717856ae14ad92f5de17fd848",
+      "indexed_from": 1,
+      "indexed_to": 12,
+      "reader_sha256": "537340fccc40db3e20fa7aabaeb810d59def4c5a2598a809c5a3b6e06a34ac77",
+      "reader_length": 10177,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 43,
+        "end": 2060,
+        "detected_from": 1,
+        "verse": 12,
+        "letters": 115,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18260869565217386,
+        "drop": 0.8173913043478261,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "acb5fe449f84b60d1f284087ca3ebb4f5626d48a4cd011692d094729f7e00a92"
+      },
+      "headings": [
+        "Abijah's Reign over Judah. ( b. c. 970.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "Abijah's Reign over Judah. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.12.13-16:14:196881:3439",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/12.json",
+      "source_blob": "aae43e801c7949a19b30fe78653d418410474e8d",
+      "source_record_sha256": "4eeb846392276ef1123cb2989ba00c2093a743d44fb70528bf83241745c29b69",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "316ed9121b51f3f717856ae14ad92f5de17fd848",
+      "indexed_from": 13,
+      "indexed_to": 16,
+      "reader_sha256": "44bbaf0d9e529bd83b940039de6fbb77a397d00b09b699a16818c909ea1d104b",
+      "reader_length": 2660,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 45,
+        "end": 763,
+        "detected_from": 13,
+        "verse": 16,
+        "letters": 90,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2222222222222222,
+        "drop": 0.7777777777777778,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "5cd61dd140c188346d57132db3bec291b069dda7f85c72569cf46603a889c7a0"
+      },
+      "headings": [
+        "Jeroboam Defeated by Abijah. ( b. c. 965.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 36,
+          "text": "Jeroboam Defeated by Abijah. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.13.1-12:14:201676:13996",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/13.json",
+      "source_blob": "0c1ed9e080265927cb154b9663d187e558ff2bf0",
+      "source_record_sha256": "d6052c96ef76ce702742d055b6cbfb4b9faa838da031e2da2b466876569c7b45",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "e7443d14df49561916ef0d7f3b7162d8b96230fd",
+      "indexed_from": 1,
+      "indexed_to": 12,
+      "reader_sha256": "fcc010cba8aacfdcb5ec4c9cbfe7d300fed1373841f720204dbc912533c43d1e",
+      "reader_length": 11246,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 43,
+        "end": 1881,
+        "detected_from": 1,
+        "verse": 11,
+        "letters": 82,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.20731707317073167,
+        "drop": 0.7926829268292683,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "589ebf588d2358f81f9ec311417101cdb321ba2847c10732f8d4054b5a24abc7"
+      },
+      "headings": [
+        "Abijah's Reign over Judah. ( b. c. 957.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "Abijah's Reign over Judah. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.13.13-22:14:215672:9058",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/13.json",
+      "source_blob": "0c1ed9e080265927cb154b9663d187e558ff2bf0",
+      "source_record_sha256": "76fd82d57d61714b199d0675bd8faf2a3d9fc3118308e30204506dd33cefa525",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "e7443d14df49561916ef0d7f3b7162d8b96230fd",
+      "indexed_from": 13,
+      "indexed_to": 22,
+      "reader_sha256": "217a2a8d2a421e6a88c5b30f38254ef23484fc2d126eccf6bf2339d3e7c92336",
+      "reader_length": 7030,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 45,
+        "end": 1352,
+        "detected_from": 13,
+        "verse": 22,
+        "letters": 86,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15116279069767447,
+        "drop": 0.8488372093023255,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "dc1b6261065e48b92e5a0a506a293ac9939319c2b57e84e70ecc86963d86db23"
+      },
+      "headings": [
+        "Jeroboam Defeated by Abijah. ( b. c. 957.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 36,
+          "text": "Jeroboam Defeated by Abijah. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.14.1-8:14:225399:9402",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/14.json",
+      "source_blob": "16921bffe9f2e8994e811fb7a4fcd36b965470bb",
+      "source_record_sha256": "6cbe0de2193272eb7b753b68d35bfd073e61055ffa8cd229bb286a4255080e00",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "d6f1996e7d9ebda8f1c038a12c4a5b7ac2c19f1f",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "d3ae05efe3284cb8c56fde42dc99183ba0f0e2b8e1e8e8c02e9cd30efbd53e1f",
+      "reader_length": 7279,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 35,
+        "end": 1249,
+        "detected_from": 1,
+        "verse": 8,
+        "letters": 175,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17714285714285716,
+        "drop": 0.8228571428571428,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "651fcd890bc4614441fa2da199c3814233d60c5d6b6d4e226f5f31865f418f66"
+      },
+      "headings": [
+        "Asa King of Judah. ( b. c. 955.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 26,
+          "text": "Asa King of Judah. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.14.9-15:14:234801:6172",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/14.json",
+      "source_blob": "16921bffe9f2e8994e811fb7a4fcd36b965470bb",
+      "source_record_sha256": "fe77069ea4dc41fcfd05131aedd9b1617f76bc277e51e5035983f954b4ff550a",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "d6f1996e7d9ebda8f1c038a12c4a5b7ac2c19f1f",
+      "indexed_from": 9,
+      "indexed_to": 15,
+      "reader_sha256": "dfa564870cc1546487f903f83aa9362bc73d848862cd1c81e372319722d306dc",
+      "reader_length": 4690,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 44,
+        "end": 1213,
+        "detected_from": 9,
+        "verse": 15,
+        "letters": 90,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15555555555555556,
+        "drop": 0.8444444444444444,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "086bd60b7c66a581386d4b27e3adac7bbc55f75b845545da6d5abe4d2bcf1d15"
+      },
+      "headings": [
+        "Asa Defeats the Ethiopians. ( b. c. 945.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "Asa Defeats the Ethiopians. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.15.1-7:14:242679:7546",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/15.json",
+      "source_blob": "f33d695da1505937e978df5fed836f874b3530e1",
+      "source_record_sha256": "6e3e980e7895cb6189dc2b860a85a3170a1a8d5164edaa0d779fe00a8e246b56",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "da51aae7ab21fcbfdbbf4b565c5d266335fc80aa",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "a562bc072c3957229d97da846453d5bd496aad956f8a157f5ceef871562e7c75",
+      "reader_length": 6013,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 38,
+        "end": 887,
+        "detected_from": 1,
+        "verse": 7,
+        "letters": 69,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.13043478260869568,
+        "drop": 0.8695652173913043,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "bcde1c3551437d416a3f4db3da1c196a1b2a48468210d8da14eb24eb32522584"
+      },
+      "headings": [
+        "God's Message to Asa. ( b. c. 945.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "God's Message to Asa. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.15.8-19:14:250225:13911",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/15.json",
+      "source_blob": "f33d695da1505937e978df5fed836f874b3530e1",
+      "source_record_sha256": "906fdad3adc0f4bf6569d124d644518bfaef799ce086f4564a87bd20d2e5d4fc",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "da51aae7ab21fcbfdbbf4b565c5d266335fc80aa",
+      "indexed_from": 8,
+      "indexed_to": 19,
+      "reader_sha256": "61dcef95ed9e6325a9d5988b7eb00d17ed4a09061c96f88774f264a23d5426fa",
+      "reader_length": 11164,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 41,
+        "end": 1902,
+        "detected_from": 8,
+        "verse": 19,
+        "letters": 62,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19354838709677424,
+        "drop": 0.8064516129032258,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "50f96a29ddb2d12c4a4a3b51d7f8fe7052a8856319e347e8a27fed28994d2112"
+      },
+      "headings": [
+        "Asa Reforms His Kingdom. ( b. c. 940.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "Asa Reforms His Kingdom. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.16.1-6:14:264936:4985",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/16.json",
+      "source_blob": "1a2e93395e1fdf329b6d53b0c24aac69f5c01f70",
+      "source_record_sha256": "ac237047585ffb1ed2fb0cfcafac4a7c2e7ff8de07bc99c1bc5a98a3b8a8df4b",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "12959a506ee6e55d0e88c13f25c4491dacb90804",
+      "indexed_from": 1,
+      "indexed_to": 6,
+      "reader_sha256": "3e2400aa2a48dc44946aa7ad98b44852fde4f226241bd435e37bdbb25e9f31df",
+      "reader_length": 4145,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 44,
+        "end": 1089,
+        "detected_from": 1,
+        "verse": 6,
+        "letters": 137,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16788321167883213,
+        "drop": 0.8321167883211679,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b5f8e7eee4892e7e6d0f7edd9366a75e21882e5386471612be29ad56962daae8"
+      },
+      "headings": [
+        "Asa's League with Benhadad. ( b. c. 929.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "Asa's League with Benhadad. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.16.7-14:14:269921:11615",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/16.json",
+      "source_blob": "1a2e93395e1fdf329b6d53b0c24aac69f5c01f70",
+      "source_record_sha256": "3dd98fe2548532dcf81ce5e197143793addbcf08ae11a8b7f6795bf00e64a1f1",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "12959a506ee6e55d0e88c13f25c4491dacb90804",
+      "indexed_from": 7,
+      "indexed_to": 14,
+      "reader_sha256": "8d2bd38a21088ed91c189b1c14c82de28f8ef5578e9ea886012dba85f8e285c4",
+      "reader_length": 9358,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 516,
+        "detected_from": 7,
+        "verse": 9,
+        "letters": 55,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.21818181818181814,
+        "drop": 0.7818181818181819,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2db6400be231d78ff3c690e50f74065c763e8432b2a9cbc772b3745a9dd8cb84"
+      },
+      "headings": [
+        "Asa's Death and Burial. ( b. c. 914.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 31,
+          "text": "Asa's Death and Burial. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.17.1-9:14:283093:13416",
+      "chapter": 17,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/17.json",
+      "source_blob": "17e484f17f5f0156c8d1801817c9c53609d69efd",
+      "source_record_sha256": "038c7504fe3a92b03b934b77ef461a1fdfa6221838ba8d24edb55c898ec51eed",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "e97030c76c7e03a070b00efb56da58edad1df655",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "774ae3dca20eeacf1e39efa7449860b11b7e46968a29c4c426aac1cbd2a51cff",
+      "reader_length": 10631,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 42,
+        "end": 1346,
+        "detected_from": 1,
+        "verse": 9,
+        "letters": 117,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1709401709401709,
+        "drop": 0.8290598290598291,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "d3b08b92e98ce92065d9980a13f254d302f53efe5deebcccd3bb23fe7841312d"
+      },
+      "headings": [
+        "Jehoshaphat Succeeds Asa. ( b. c. 914.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "Jehoshaphat Succeeds Asa. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.17.10-19:14:296509:7133",
+      "chapter": 17,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/17.json",
+      "source_blob": "17e484f17f5f0156c8d1801817c9c53609d69efd",
+      "source_record_sha256": "8af44d8999dff89ddd1da167ed6d8d0193f8fda13cb27ac0583f88a27f5f860d",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "e97030c76c7e03a070b00efb56da58edad1df655",
+      "indexed_from": 10,
+      "indexed_to": 19,
+      "reader_sha256": "a3ccfdeeadfa5c4751647a560b2ca5ce83511240ca4ba8285639e98cb45cf099",
+      "reader_length": 5452,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 42,
+        "end": 1194,
+        "detected_from": 10,
+        "verse": 18,
+        "letters": 33,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.1515151515151515,
+        "drop": 0.8484848484848485,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e157aa9384d196599ada785a40c8780a2a831ac511dd709874aedea455fd22ae"
+      },
+      "headings": [
+        "Jehoshaphat's Prosperity. ( b. c. 911.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "Jehoshaphat's Prosperity. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.18.1-3:14:304920:4229",
+      "chapter": 18,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/18.json",
+      "source_blob": "ed676b207f4232c30664354565374175cad91cfc",
+      "source_record_sha256": "558c58c8de599c776528570fd68dda966c6a8e13fe4b7de8be6ee73d8827cb7d",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "9c777a9703c7a690825f0451ef73300b1a754464",
+      "indexed_from": 1,
+      "indexed_to": 3,
+      "reader_sha256": "6760e6eaa867dde14be4166e1982e5b8d743396f42d253e8817ab9fcca0cee56",
+      "reader_length": 3232,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 50,
+        "end": 548,
+        "detected_from": 1,
+        "verse": 3,
+        "letters": 156,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1923076923076923,
+        "drop": 0.8076923076923077,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "25a4b2c3e2aefe6a7a1d61a811220eafc81b68c7b05eaf3ae6d85e2e66b90296"
+      },
+      "headings": [
+        "Jehoshaphat's Alliance with Ahab. ( b. c. 897.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 41,
+          "text": "Jehoshaphat's Alliance with Ahab. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.18.4-27:14:309149:9059",
+      "chapter": 18,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/18.json",
+      "source_blob": "ed676b207f4232c30664354565374175cad91cfc",
+      "source_record_sha256": "9e2886f0c00a1cba79dc91f1b0fe7c55400a34d26bd77d1f78295ddd449236c1",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "9c777a9703c7a690825f0451ef73300b1a754464",
+      "indexed_from": 4,
+      "indexed_to": 27,
+      "reader_sha256": "5dec2f701278f47b9a31df91c4b201e7d33b2235eaf872d718a56b6eef74a24b",
+      "reader_length": 7034,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 44,
+        "end": 3830,
+        "detected_from": 4,
+        "verse": 27,
+        "letters": 97,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1649484536082474,
+        "drop": 0.8350515463917526,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a8207a50bfae4f09842241c8a47e44e4a44b1e326772dd0a692967f488c3c4d5"
+      },
+      "headings": [
+        "The Prophets Are Consulted. ( b. c. 897.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "The Prophets Are Consulted. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.18.28-34:14:318208:3814",
+      "chapter": 18,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/18.json",
+      "source_blob": "ed676b207f4232c30664354565374175cad91cfc",
+      "source_record_sha256": "6adb1f9c87f2290e27bb1ae89685e2d858c364cbeb1bb1eda3843e131255e06b",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "9c777a9703c7a690825f0451ef73300b1a754464",
+      "indexed_from": 28,
+      "indexed_to": 34,
+      "reader_sha256": "8fcec5682f47f22e56883fa642df2ee1ab03f8fa93f367faf414e21ea1de0c04",
+      "reader_length": 3129,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 38,
+        "end": 1299,
+        "detected_from": 28,
+        "verse": 34,
+        "letters": 144,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1875,
+        "drop": 0.8125,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "751defff9a222687d471aac94875808dba6183bab84c31bf1af6193b80eab61b"
+      },
+      "headings": [
+        "Ahab Slain in Battle. ( b. c. 897.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "Ahab Slain in Battle. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.19.1-4:14:322939:7489",
+      "chapter": 19,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/19.json",
+      "source_blob": "79e0d588da5397fd2c23ca2605f6afe82179d5c3",
+      "source_record_sha256": "d48e14bb5042c592c0c63f6ef54737fc22a322a5383bae98d5acf015df9ec2aa",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "3c7cbbb0373ddb3122b407cca1e9443504429cf8",
+      "indexed_from": 1,
+      "indexed_to": 4,
+      "reader_sha256": "bc2d7540db65e24dd52c697261f6fa057ce48228a6f3ac6ed65447ddc088051a",
+      "reader_length": 6104,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 37,
+        "end": 650,
+        "detected_from": 1,
+        "verse": 4,
+        "letters": 136,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17647058823529416,
+        "drop": 0.8235294117647058,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2ebe0ad5b34042a7659d784bbdb42ecc3d373fb4d102a31331e38dc57177994e"
+      },
+      "headings": [
+        "Jehoshaphat's Piety. ( b. c. 897.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "Jehoshaphat's Piety. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.19.5-11:14:330428:10485",
+      "chapter": 19,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/19.json",
+      "source_blob": "79e0d588da5397fd2c23ca2605f6afe82179d5c3",
+      "source_record_sha256": "cb085bb47ec1cb0c20541bc03f1fab9a940f5340e1e23f551c6ba2774bd0777e",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "3c7cbbb0373ddb3122b407cca1e9443504429cf8",
+      "indexed_from": 5,
+      "indexed_to": 11,
+      "reader_sha256": "85cac2c63bb9abd9cb1e1b985d7e538d724a703c495766f1c6090983d1441bfc",
+      "reader_length": 8100,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1303,
+        "detected_from": 5,
+        "verse": 11,
+        "letters": 214,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19158878504672894,
+        "drop": 0.8084112149532711,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "5d3b5942b66a84651c46930008d9dd5fdf6d9cd9d9f4bc92710cbe4a61059a85"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2CH.20.1-13:14:342134:13407",
+      "chapter": 20,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/20.json",
+      "source_blob": "d193ece0110d0fca8ba0b8ac9065abe8dde1b16c",
+      "source_record_sha256": "f912ea32677eb8ce1d5d4600c1405268f252f710492a893b773641e6ef0b031e",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "bddfd73d741182479bfb0d49c9f705e93271506c",
+      "indexed_from": 1,
+      "indexed_to": 13,
+      "reader_sha256": "85288432c67951c5355d0fb7abf0604cdc6a0c220e2a3a8be8dfd294ec5628ec",
+      "reader_length": 10418,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 45,
+        "end": 2034,
+        "detected_from": 1,
+        "verse": 13,
+        "letters": 74,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20270270270270274,
+        "drop": 0.7972972972972973,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7a404a3c6b0e93346b160b52db18db315da529770a9f02b8c91b9541cfb7d913"
+      },
+      "headings": [
+        "Jehoshaphat's Prayer to God. ( b. c. 892.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 36,
+          "text": "Jehoshaphat's Prayer to God. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.20.14-19:14:355541:5335",
+      "chapter": 20,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/20.json",
+      "source_blob": "d193ece0110d0fca8ba0b8ac9065abe8dde1b16c",
+      "source_record_sha256": "8e3c19b59564e5d2540597597ee3e542c7e3d6fa46e9088ccd705196fe5fadfd",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "bddfd73d741182479bfb0d49c9f705e93271506c",
+      "indexed_from": 14,
+      "indexed_to": 19,
+      "reader_sha256": "e3a9c835b623d11623cdd04885d14c7ad65c86799a1a2248899faa1a03595f81",
+      "reader_length": 4026,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 42,
+        "end": 1181,
+        "detected_from": 14,
+        "verse": 19,
+        "letters": 123,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2032520325203252,
+        "drop": 0.7967479674796748,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "378ff213cd7b422533e29ffce29907d490be7ff278ae624ac6015d0571888993"
+      },
+      "headings": [
+        "God's Promise of Victory. ( b. c. 892.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "God's Promise of Victory. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.20.20-30:14:360876:11360",
+      "chapter": 20,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/20.json",
+      "source_blob": "d193ece0110d0fca8ba0b8ac9065abe8dde1b16c",
+      "source_record_sha256": "8beb6c2826a7617fc68986903ef8569e0a5eeaaf25e77ebe692436dc701e9c8d",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "bddfd73d741182479bfb0d49c9f705e93271506c",
+      "indexed_from": 20,
+      "indexed_to": 30,
+      "reader_sha256": "43b8be6e9baa94eac716baeb37518c61590fb9c8732f5e3da945fceade55648f",
+      "reader_length": 9190,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 41,
+        "end": 2136,
+        "detected_from": 20,
+        "verse": 30,
+        "letters": 61,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16393442622950816,
+        "drop": 0.8360655737704918,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "3e74e0a44b8866def0c1f9439e574d0a9a4ccaa1c5fb73d721c96c274e1ba694"
+      },
+      "headings": [
+        "Ammon or Moab Destroyed. ( b. c. 892.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "Ammon or Moab Destroyed. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.20.31-37:14:372236:5033",
+      "chapter": 20,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/20.json",
+      "source_blob": "d193ece0110d0fca8ba0b8ac9065abe8dde1b16c",
+      "source_record_sha256": "9408967b51c282b0f12df7ce703e17b870c0fa8426457a7d09224f80cb0071d4",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "bddfd73d741182479bfb0d49c9f705e93271506c",
+      "indexed_from": 31,
+      "indexed_to": 37,
+      "reader_sha256": "3a45c8a11c55f8a7faed6fa3c3a1be0dd557876a2dfb2c92ad8d8084c368ae67",
+      "reader_length": 4021,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 44,
+        "end": 1138,
+        "detected_from": 31,
+        "verse": 37,
+        "letters": 188,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22340425531914898,
+        "drop": 0.776595744680851,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "24d70638f80f0402303b7e8bf05dd981bc7d5e699c5dbd1d08ad99b99accf19d"
+      },
+      "headings": [
+        "Jehoshaphat's Navy Wrecked. ( b. c. 892.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "Jehoshaphat's Navy Wrecked. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.21.1-11:14:378906:8995",
+      "chapter": 21,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/21.json",
+      "source_blob": "a0413f14f71eaf82a8aad88a3d0916f03296eba4",
+      "source_record_sha256": "403ca7d327715f15dccea8a8ce2122aae8ee292da588295d48ddb5baa7c64357",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "15588091324a2207099a9e53178e8cc706648909",
+      "indexed_from": 1,
+      "indexed_to": 11,
+      "reader_sha256": "c72e4be330c2e16394a347f070af4ebb16f3e90cc3c9e2b21973632fcb7f01b9",
+      "reader_length": 7008,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 1791,
+        "detected_from": 1,
+        "verse": 11,
+        "letters": 122,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1885245901639344,
+        "drop": 0.8114754098360656,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e07b4ee4a7c28e1e648352aae77b97f36bd1fdf9a78b9fffb5fd78486207bfe3"
+      },
+      "headings": [
+        "Jehoram's Wicked Reign. ( b. c. 889.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 31,
+          "text": "Jehoram's Wicked Reign. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.21.12-20:14:387901:11408",
+      "chapter": 21,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/21.json",
+      "source_blob": "a0413f14f71eaf82a8aad88a3d0916f03296eba4",
+      "source_record_sha256": "15016c999934b1b0311283b4ddfc85b26cf2e4c4e56aec0c78430138b8018957",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "15588091324a2207099a9e53178e8cc706648909",
+      "indexed_from": 12,
+      "indexed_to": 20,
+      "reader_sha256": "866983f06d6839da6007a84ebdfe403c56a4963e6bfa672791db4719c72a12cc",
+      "reader_length": 9609,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 41,
+        "end": 1656,
+        "detected_from": 12,
+        "verse": 20,
+        "letters": 173,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16763005780346818,
+        "drop": 0.8323699421965318,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "956d824cc9153262e34e2d1289f36f80473f6d5100adeb9dbbcb242354b33f5d"
+      },
+      "headings": [
+        "Jehoram's Miserable End. ( b. c. 884.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "Jehoram's Miserable End. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.22.1-9:14:400077:9644",
+      "chapter": 22,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/22.json",
+      "source_blob": "0370664b351c693798e1a6f7a46359ddad8d0339",
+      "source_record_sha256": "531e0c598f9d0b124cf316762d3d212b791c0b9bc7e3440dcd44c870f4fb2b38",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "9d9b2d372e990527b1484cbbe43dfe6e096ffde6",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "933959c230b93a100632feb8ddbb66aee5300689a0f6035fbf3ca2b28055196c",
+      "reader_length": 7757,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 1804,
+        "detected_from": 1,
+        "verse": 9,
+        "letters": 227,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1806167400881057,
+        "drop": 0.8193832599118943,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "8cadd5beb304395e1c04a3f4ac366a945bd69b73eb89330e78458bbf265e2fb3"
+      },
+      "headings": [
+        "Ahaziah Slain by Jehu. ( b. c. 884.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "Ahaziah Slain by Jehu. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.22.10-12:14:409721:1826",
+      "chapter": 22,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/22.json",
+      "source_blob": "0370664b351c693798e1a6f7a46359ddad8d0339",
+      "source_record_sha256": "64f39fcfeac8ead4913733271eb896ec98a27ab0fb91754fbe69328eed6e0573",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "9d9b2d372e990527b1484cbbe43dfe6e096ffde6",
+      "indexed_from": 10,
+      "indexed_to": 12,
+      "reader_sha256": "c8aec317f77acd8fcb69408bc75ae9def847d29e1c1083dd3377f07118eea92b",
+      "reader_length": 1351,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 44,
+        "end": 619,
+        "detected_from": 10,
+        "verse": 12,
+        "letters": 71,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19718309859154926,
+        "drop": 0.8028169014084507,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "bd6011d948065a2839b29567e0c64ac19671d697cf3b1ad1d02b38010a3d3ea0"
+      },
+      "headings": [
+        "Athaliah Usurps the Throne. ( b. c. 884.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "Athaliah Usurps the Throne. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.23.1-11:14:412555:6218",
+      "chapter": 23,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/23.json",
+      "source_blob": "d5c8fc4a902a4f131e2253530a489353b3a592fe",
+      "source_record_sha256": "d2f77dc969273240e5d64d1f20e01eaf7e95e7b757ae1231cbd52157020631a5",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "02ca0911860c60b8805b1ac0e30c4efecf6d5864",
+      "indexed_from": 1,
+      "indexed_to": 11,
+      "reader_sha256": "d8be05f9f3464a96ce52b3b06c2c9379fae3d9fcb1761ee6614b37c96ffde88c",
+      "reader_length": 4921,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 47,
+        "end": 2203,
+        "detected_from": 1,
+        "verse": 11,
+        "letters": 139,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18705035971223016,
+        "drop": 0.8129496402877698,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "52bc096805e87b15c59d9e9d0aff2ef2f187b61d3862cc4849cb8ceb016b7e4c"
+      },
+      "headings": [
+        "Preparations to Restore Judah. ( b. c. 878.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 38,
+          "text": "Preparations to Restore Judah. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.23.12-21:14:418773:8167",
+      "chapter": 23,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/23.json",
+      "source_blob": "d5c8fc4a902a4f131e2253530a489353b3a592fe",
+      "source_record_sha256": "732057d6b374369469e1691bd068df42a10c70b71f439ed52b96c4c804f519d6",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "02ca0911860c60b8805b1ac0e30c4efecf6d5864",
+      "indexed_from": 12,
+      "indexed_to": 21,
+      "reader_sha256": "a0ac150256bdd3235d66b80791b07c9c4cbc216f86442d67e87a07b570f8b483",
+      "reader_length": 6099,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 50,
+        "end": 422,
+        "detected_from": 12,
+        "verse": 13,
+        "letters": 185,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.2432432432432432,
+        "drop": 0.7567567567567568,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "17509267fd482f0a19d9d7d01822357d7ba2de6540f5ad58556e101b7be986c5"
+      },
+      "headings": [
+        "Joash Crowned and Athaliah Slain. ( b. c. 878.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 41,
+          "text": "Joash Crowned and Athaliah Slain. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.24.1-14:14:428492:7324",
+      "chapter": 24,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/24.json",
+      "source_blob": "91b44fa693947b6dd4274fb0664ea2a2324fd44a",
+      "source_record_sha256": "6c0a82782a92f3880f4eff3bc7bddf9d5dec54a794aa216a7af8c9c80dbf90dc",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "d6fc83efe753ba6b75647407daf6a0b686e4eb3f",
+      "indexed_from": 1,
+      "indexed_to": 14,
+      "reader_sha256": "f89c70ca7b08f5efbb8a71aac33cd3926c1a306a01398c271b119acccce5572e",
+      "reader_length": 5964,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 37,
+        "end": 2613,
+        "detected_from": 1,
+        "verse": 14,
+        "letters": 267,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17228464419475653,
+        "drop": 0.8277153558052435,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "5b2fa9c7a2be504d611a62fd454528c916f743485bfbb681fd9895a3e88f5be8"
+      },
+      "headings": [
+        "The Temple Repaired. ( b. c. 855.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "The Temple Repaired. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.24.15-27:14:435816:19163",
+      "chapter": 24,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/24.json",
+      "source_blob": "91b44fa693947b6dd4274fb0664ea2a2324fd44a",
+      "source_record_sha256": "10ba02bc8e1f037af25d2d5ce5ff4a96be9c8f5eedcdb7e4e4b30d048f2f1971",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "d6fc83efe753ba6b75647407daf6a0b686e4eb3f",
+      "indexed_from": 15,
+      "indexed_to": 27,
+      "reader_sha256": "f576956bf97d1173943c85e43bbdc9a3fa22b24a5edbd11c1b8dd4a23d819278",
+      "reader_length": 15779,
+      "status": "FUZZY_REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 2438,
+        "detected_from": 15,
+        "verse": 27,
+        "letters": 170,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21764705882352942,
+        "drop": 0.7823529411764706,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "fa79b80882cfc24d8ef6eb259578da6f5d8449fbd0ee90b4d75e7249ec346383"
+      },
+      "headings": [
+        "Joash Slain by His Servants. ( b. c. 845.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 36,
+          "text": "Joash Slain by His Servants. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.25.1-13:14:456138:11508",
+      "chapter": 25,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/25.json",
+      "source_blob": "4193cd94840d366ffa34fbfdbfd0288cac584d75",
+      "source_record_sha256": "27ad0c29a3f3d11634556adbb2d6f575659ad8f239f2d8e86b78d1a37b97dde2",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "435cc102cf10ae2f4b0b14548de0676927e05dbf",
+      "indexed_from": 1,
+      "indexed_to": 13,
+      "reader_sha256": "2467ae316aecf645a36311ff81babbd7d5dfc5b6826093d5b5b4fc9254778fa6",
+      "reader_length": 9356,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 47,
+        "end": 1041,
+        "detected_from": 1,
+        "verse": 5,
+        "letters": 285,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18947368421052635,
+        "drop": 0.8105263157894737,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c1c31f32d0caf3c758d91b3289ada71235f688029c039939eac19ef20c161737"
+      },
+      "headings": [
+        "Amaziah's Reign and Victories. ( b. c. 838.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 38,
+          "text": "Amaziah's Reign and Victories. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.25.14-16:14:467646:5975",
+      "chapter": 25,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/25.json",
+      "source_blob": "4193cd94840d366ffa34fbfdbfd0288cac584d75",
+      "source_record_sha256": "9bd06a0debf97fbf75fc15ca732b9b3c638cdfc457eeeebe0051aea9ec2672d2",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "435cc102cf10ae2f4b0b14548de0676927e05dbf",
+      "indexed_from": 14,
+      "indexed_to": 16,
+      "reader_sha256": "50f27620ee4e95ccb551c506bee1974a09966423d563b4f7fd7d81c29626fe64",
+      "reader_length": 4800,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 806,
+        "detected_from": 14,
+        "verse": 16,
+        "letters": 236,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2076271186440678,
+        "drop": 0.7923728813559322,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "5ff1d5b71775ebc02c39e59f3610fe50318089ba2439ef71049652a73c2014f5"
+      },
+      "headings": [
+        "Amaziah's Idolatry. ( b. c. 826.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "Amaziah's Idolatry. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.25.17-28:14:473621:7063",
+      "chapter": 25,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/25.json",
+      "source_blob": "4193cd94840d366ffa34fbfdbfd0288cac584d75",
+      "source_record_sha256": "381f4517d6e5cd49304603ca340221448ab9ceef34f8ade4fbe41008db4be25d",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "435cc102cf10ae2f4b0b14548de0676927e05dbf",
+      "indexed_from": 17,
+      "indexed_to": 28,
+      "reader_sha256": "83cce49cc084fb3c33ad1dd472f8e94a12c992d4257fa861dd6a2209820bffda",
+      "reader_length": 5234,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 38,
+        "end": 2071,
+        "detected_from": 17,
+        "verse": 28,
+        "letters": 69,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14492753623188404,
+        "drop": 0.855072463768116,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "1824a3ad7f78174cd968d8030cc0ebdaad6a671efcf4255b1b21e85ff8f3f513"
+      },
+      "headings": [
+        "The Death of Amaziah. ( b. c. 825.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "The Death of Amaziah. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.26.1-15:14:481741:9155",
+      "chapter": 26,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/26.json",
+      "source_blob": "2e58bb8b2e00cf431cc6a694cff96bfcbcb6393f",
+      "source_record_sha256": "f1c44ac628f4e2067ccd99c7aa499cea224d509d2b734f9df16725985ff8adc3",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "91896d3a33207f6a66eaad47275fb93f1de72a38",
+      "indexed_from": 1,
+      "indexed_to": 15,
+      "reader_sha256": "6333b9c0c9de756a4d9f388727dce5f44ba942b9eb7a15f61b28eb10c881aab9",
+      "reader_length": 7080,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 37,
+        "end": 1475,
+        "detected_from": 1,
+        "verse": 10,
+        "letters": 170,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20588235294117652,
+        "drop": 0.7941176470588235,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e677e9d04396b973f80adb058b2a9c468c2233b50fb526606f2713fcec63c575"
+      },
+      "headings": [
+        "Uzziah's Prosperity. ( b. c. 800.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "Uzziah's Prosperity. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.26.16-23:14:490896:14239",
+      "chapter": 26,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/26.json",
+      "source_blob": "2e58bb8b2e00cf431cc6a694cff96bfcbcb6393f",
+      "source_record_sha256": "ba080c523fab73c830035b2d7ac68ea53f235e31e7506e9a0c95efa57d74de1b",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "91896d3a33207f6a66eaad47275fb93f1de72a38",
+      "indexed_from": 16,
+      "indexed_to": 23,
+      "reader_sha256": "ab1c8eb119774b92366009774f716ee06f07a6419b8bd39854ed88ffdb027319",
+      "reader_length": 11634,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 45,
+        "end": 1657,
+        "detected_from": 16,
+        "verse": 23,
+        "letters": 154,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17532467532467533,
+        "drop": 0.8246753246753247,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "bfae391c5d1f1f3838941f1f1ff25cd58b8b3081bdf7a49fd1ae8db3ddc39cdd"
+      },
+      "headings": [
+        "Uzziah's Sin and Punishment. ( b. c. 763.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 36,
+          "text": "Uzziah's Sin and Punishment. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.27.1-9:14:506252:7096",
+      "chapter": 27,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/27.json",
+      "source_blob": "4f2ff9511721fea047b32e2c6d8a286f59fb498d",
+      "source_record_sha256": "a79d16c3fb8fe03aa19e68795b2885dc1dea1e1dac1580953c5955ba545058bf",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "0144309e15f8716cbdd42665473a328b7a880768",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "bbb33b498dedc4596b65373c847ebaa9308f7c974e26a17b3e8c207eed4a232c",
+      "reader_length": 5540,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 37,
+        "end": 1329,
+        "detected_from": 1,
+        "verse": 9,
+        "letters": 90,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1777777777777778,
+        "drop": 0.8222222222222222,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "3e7cf230e122ce211c37d49ee5742825b5501f72c8a08f597614f78eb2e5b68f"
+      },
+      "headings": [
+        "The Reign of Jotham. ( b. c. 758.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "The Reign of Jotham. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.28.1-5:14:514456:4027",
+      "chapter": 28,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/28.json",
+      "source_blob": "03b1c7b899360a6a2b00d57c432a4d2da1eab958",
+      "source_record_sha256": "64a6c88b68c1588476141f2db8ce925d4d9d2344fbeee2d72e04541498d70761",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "111daffaf9eff6e295923d4ef580df4cbeed9552",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "422c44d2128f5989f53072d6ce1a1b10e2ed26364641210d06e5f82ee3e17abf",
+      "reader_length": 3292,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 896,
+        "detected_from": 1,
+        "verse": 5,
+        "letters": 222,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18018018018018023,
+        "drop": 0.8198198198198198,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "022265b16c02d6deb565a3c6546b556c4458de3daa2debcfd70e162ef79da58d"
+      },
+      "headings": [
+        "The Wickedness of Ahaz. ( b. c. 738.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 31,
+          "text": "The Wickedness of Ahaz. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.28.6-15:14:518483:11511",
+      "chapter": 28,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/28.json",
+      "source_blob": "03b1c7b899360a6a2b00d57c432a4d2da1eab958",
+      "source_record_sha256": "7950567343c6496afb8f53f1e40448d122c86021f2d587f6788c75fc69430caa",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "111daffaf9eff6e295923d4ef580df4cbeed9552",
+      "indexed_from": 6,
+      "indexed_to": 15,
+      "reader_sha256": "bb6c2df3c341226dd8753d6e88bebbd5783c5bede06a4f22bd20b40827ff0e93",
+      "reader_length": 9191,
+      "status": "FUZZY_REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 2140,
+        "detected_from": 6,
+        "verse": 15,
+        "letters": 288,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2152777777777778,
+        "drop": 0.7847222222222222,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f583f7676ad880358ce89f63766468299e14979e0b350b76ad52299a61a11ecb"
+      },
+      "headings": [
+        "The King of Israel Defeats Ahaz. ( b. c. 738.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 40,
+          "text": "The King of Israel Defeats Ahaz. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.28.16-27:14:529994:10062",
+      "chapter": 28,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/28.json",
+      "source_blob": "03b1c7b899360a6a2b00d57c432a4d2da1eab958",
+      "source_record_sha256": "45edfc5c96c37744207964f59a97d3ca51c2ae1c547952ec9900a22b8349de1c",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "111daffaf9eff6e295923d4ef580df4cbeed9552",
+      "indexed_from": 16,
+      "indexed_to": 27,
+      "reader_sha256": "db85085400c4cd8b9c0adcfc5ac8aee4357d6a12080a011cb3cdb77e36f78b38",
+      "reader_length": 7708,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 35,
+        "end": 1917,
+        "detected_from": 16,
+        "verse": 27,
+        "letters": 155,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1806451612903226,
+        "drop": 0.8193548387096774,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "46a6fc7627d489bd8cf65a0796e17d2f36284f494634c1c7e6124bf2822d5199"
+      },
+      "headings": [
+        "The Death of Ahaz. ( b. c. 738.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 26,
+          "text": "The Death of Ahaz. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.29.1-11:14:541260:10120",
+      "chapter": 29,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/29.json",
+      "source_blob": "1649a4e072444ba61988c78fc9b975e391ca8f97",
+      "source_record_sha256": "1d2b9ef6e9d410f3670044b3a160197c99c2d155a566f7a236f569d603d50199",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "dd13b08e9ab55133a0a38df67abea1f788111132",
+      "indexed_from": 1,
+      "indexed_to": 11,
+      "reader_sha256": "d95f6bde995f592e61b786b2c4c989e6923e6a3857f43b36d1301caccfc02659",
+      "reader_length": 7890,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 1659,
+        "detected_from": 1,
+        "verse": 11,
+        "letters": 116,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1724137931034483,
+        "drop": 0.8275862068965517,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "292ac3333aca75a2124d57f371516338f5b0a55eaa3e236205ab4ba2e96cb107"
+      },
+      "headings": [
+        "Hezekiah's Good Reign. ( b. c. 726.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "Hezekiah's Good Reign. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.29.12-19:14:551380:6721",
+      "chapter": 29,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/29.json",
+      "source_blob": "1649a4e072444ba61988c78fc9b975e391ca8f97",
+      "source_record_sha256": "1c1e9ab17a1407a83cd54325869213aef2b9870abe1e6ae906bf917b564b27b5",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "dd13b08e9ab55133a0a38df67abea1f788111132",
+      "indexed_from": 12,
+      "indexed_to": 19,
+      "reader_sha256": "fa1f46070177a68652332b3d4d527817057608b1f936be877862c224466d0a55",
+      "reader_length": 5410,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 37,
+        "end": 1391,
+        "detected_from": 12,
+        "verse": 18,
+        "letters": 128,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.1953125,
+        "drop": 0.8046875,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c876efc108c66c71c0f3b1c3dc5653950102f115473b6c70b320f2e6336ee8b4"
+      },
+      "headings": [
+        "The Temple Cleansed. ( b. c. 726.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "The Temple Cleansed. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.29.20-36:14:558101:14880",
+      "chapter": 29,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/29.json",
+      "source_blob": "1649a4e072444ba61988c78fc9b975e391ca8f97",
+      "source_record_sha256": "70beec3c9527710ee3a79ebbe4667d27205cc1db9e9c787b03b4c95536fdab9f",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "dd13b08e9ab55133a0a38df67abea1f788111132",
+      "indexed_from": 20,
+      "indexed_to": 36,
+      "reader_sha256": "4c5b472497b11fe2dea81599b5c9abcda447f3c7c680ca22d272118a2297fbff",
+      "reader_length": 11465,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 38,
+        "end": 2466,
+        "detected_from": 20,
+        "verse": 32,
+        "letters": 86,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.2093023255813954,
+        "drop": 0.7906976744186046,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7d8e49f3042b2f63fb8b7dd6c5ba8ddd34c8983b6fb6b25c7cf479c58804fd37"
+      },
+      "headings": [
+        "Hezekiah's Sacrifice. ( b. c. 726.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "Hezekiah's Sacrifice. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.30.1-12:14:573856:14756",
+      "chapter": 30,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/30.json",
+      "source_blob": "693de1954538418a3d563089885a616bb945d90e",
+      "source_record_sha256": "cfbc54630e1a422767d564b277e49a399aef8f7c92df400e652454bb990ade29",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "b17c439a79031f3c2d1fba816be18d0168361240",
+      "indexed_from": 1,
+      "indexed_to": 12,
+      "reader_sha256": "acf82dad86da78bca09aa5f7bd255ac57e67fcb63e55c1014fdf5cf79345afa3",
+      "reader_length": 12018,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 47,
+        "end": 2301,
+        "detected_from": 1,
+        "verse": 12,
+        "letters": 104,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.25,
+        "drop": 0.75,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c931f1393310c539a126598cd8410adc505c537ae46e82543f6879d773d542d8"
+      },
+      "headings": [
+        "Preparations for the Passover. ( b. c. 726.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 38,
+          "text": "Preparations for the Passover. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.30.13-20:14:588612:8980",
+      "chapter": 30,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/30.json",
+      "source_blob": "693de1954538418a3d563089885a616bb945d90e",
+      "source_record_sha256": "995a0b87f69a5ed76cbd18d28f07e515f1e2a9695b59a7d6c104e375dae5b0be",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "b17c439a79031f3c2d1fba816be18d0168361240",
+      "indexed_from": 13,
+      "indexed_to": 20,
+      "reader_sha256": "98aa407058a3eadb721b8e719f13891aeea2c5355224ef4117aa50f944b88244",
+      "reader_length": 6912,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 49,
+        "end": 1389,
+        "detected_from": 13,
+        "verse": 20,
+        "letters": 47,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17021276595744683,
+        "drop": 0.8297872340425532,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b11d07e22246ebe9f19117489d5b969a3743a7dbd3f26689ee6b7b18d044c911"
+      },
+      "headings": [
+        "The Celebration of the Passover. ( b. c. 726.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 40,
+          "text": "The Celebration of the Passover. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.30.21-27:14:597592:8491",
+      "chapter": 30,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/30.json",
+      "source_blob": "693de1954538418a3d563089885a616bb945d90e",
+      "source_record_sha256": "245c3bbaef3dfcb2586708247648f8c195b3a0520715106f4af119e9589c109a",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "b17c439a79031f3c2d1fba816be18d0168361240",
+      "indexed_from": 21,
+      "indexed_to": 27,
+      "reader_sha256": "67f6952cf430fe09d7d3e96caf47ba8f341970f5d7760961530bfab90b037a14",
+      "reader_length": 7059,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 47,
+        "end": 1378,
+        "detected_from": 21,
+        "verse": 27,
+        "letters": 125,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19999999999999996,
+        "drop": 0.8,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "9f36920c24f873d1b9a0e4c6426e2b7fca91d444d00c6ee556c6d7ca9578e507"
+      },
+      "headings": [
+        "The Feast of Unleavened Bread. ( b. c. 726.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 38,
+          "text": "The Feast of Unleavened Bread. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.31.1-10:14:607377:12569",
+      "chapter": 31,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/31.json",
+      "source_blob": "bfdcb5cf480caf219eefce1f5c03f53c12d3cc2e",
+      "source_record_sha256": "42e54512f9989df514209dbb6ed64ed0acc2d39ab4292aeb5a39357d710c42ef",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "03e252c849e435fa32fca22f8124da3bde7824d0",
+      "indexed_from": 1,
+      "indexed_to": 10,
+      "reader_sha256": "406d6c862e41e9815c4319080f27312749683fef4839fe31dbec197e2eefab95",
+      "reader_length": 10155,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 44,
+        "end": 2205,
+        "detected_from": 1,
+        "verse": 10,
+        "letters": 219,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2009132420091324,
+        "drop": 0.7990867579908676,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ece91d9c4a75484dd39a06c9ef615d532aa6f335eee0743def5048df7a65da40"
+      },
+      "headings": [
+        "Hezekiah Destroys Idolatry. ( b. c. 726.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "Hezekiah Destroys Idolatry. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.31.11-21:14:619946:8730",
+      "chapter": 31,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/31.json",
+      "source_blob": "bfdcb5cf480caf219eefce1f5c03f53c12d3cc2e",
+      "source_record_sha256": "427f1cd44d81d95ba03884cb266389dd8cb01f0cf8e6880487343b2dfb3d33a2",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "03e252c849e435fa32fca22f8124da3bde7824d0",
+      "indexed_from": 11,
+      "indexed_to": 21,
+      "reader_sha256": "937303797a8a6a8774cf960e263c2e3e2d38fbf0a80132b41572ac0a3e1f7963",
+      "reader_length": 6863,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 48,
+        "end": 2120,
+        "detected_from": 11,
+        "verse": 21,
+        "letters": 129,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21705426356589153,
+        "drop": 0.7829457364341085,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "6ae952d905e91272f401f9f8c9230da0259ed9bd6d805e4a1454158258d680b3"
+      },
+      "headings": [
+        "The Maintenance of the Priests. ( b. c. 720.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 39,
+          "text": "The Maintenance of the Priests. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.32.1-8:14:629748:9619",
+      "chapter": 32,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/32.json",
+      "source_blob": "dc1573d49e1b2ad7fc009040d3ddbf4683ff13fc",
+      "source_record_sha256": "b17c12415e9619992eb16c005dd2ec63bdfa94477c039b6ec141b7fbfa9e5297",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "6e50bcbcbacfa88128fab16d7249fecd40c02538",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "5406609c83435bb6835ba70aff793c7cff794aeab7f0887039127605175afbb5",
+      "reader_length": 7653,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 71,
+        "end": 1416,
+        "detected_from": 1,
+        "verse": 8,
+        "letters": 134,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19402985074626866,
+        "drop": 0.8059701492537313,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "3d60333ceefb42e15155e49ec71d928fab0e0c00cad9c3566b34112cc2e1f28d"
+      },
+      "headings": [
+        "Sennacherib's Invasion; Hezekiah's Patient Confidence. ( b. c. 713.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 62,
+          "text": "Sennacherib's Invasion; Hezekiah's Patient Confidence. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.32.9-23:14:639367:11379",
+      "chapter": 32,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/32.json",
+      "source_blob": "dc1573d49e1b2ad7fc009040d3ddbf4683ff13fc",
+      "source_record_sha256": "61d196cbc311be9f9666e901580b32ded71f573865f80dfed7ad3c9ac5fa2059",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "6e50bcbcbacfa88128fab16d7249fecd40c02538",
+      "indexed_from": 9,
+      "indexed_to": 23,
+      "reader_sha256": "1674c24b663cd18fbd39a3e9d7db898868320ca96a0ae171dd2d03ebb6df70a3",
+      "reader_length": 8935,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 50,
+        "end": 2821,
+        "detected_from": 9,
+        "verse": 23,
+        "letters": 130,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20769230769230773,
+        "drop": 0.7923076923076923,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "9f0f6807297a8fbb99d75a1f354acd19d86114bff309a3aa45fe40297b9f0b0f"
+      },
+      "headings": [
+        "The Destruction of the Assyrians. ( b. c. 713.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 41,
+          "text": "The Destruction of the Assyrians. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.32.24-33:14:650746:10743",
+      "chapter": 32,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/32.json",
+      "source_blob": "dc1573d49e1b2ad7fc009040d3ddbf4683ff13fc",
+      "source_record_sha256": "599c3abbea067e634f95035d1bd9e7127c295cfc3a8f6ecda2872ce0971f9dec",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "6e50bcbcbacfa88128fab16d7249fecd40c02538",
+      "indexed_from": 24,
+      "indexed_to": 33,
+      "reader_sha256": "5741d5c786d4505a457a3350520e0ec3b62e23870d839e285991ebab1d9eb5d7",
+      "reader_length": 8680,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 1794,
+        "detected_from": 24,
+        "verse": 33,
+        "letters": 185,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17297297297297298,
+        "drop": 0.827027027027027,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "6169d4d59e81255399c0d9b0c07b818823251377c76b55b7e16d7b58e769351a"
+      },
+      "headings": [
+        "The Death of Hezekiah. ( b. c. 698.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "The Death of Hezekiah. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.33.1-10:14:662499:5093",
+      "chapter": 33,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/33.json",
+      "source_blob": "8c6d756f3bb7d977728bfd5f56e32908e6a98d00",
+      "source_record_sha256": "67d1643e3f8774d2b614e0790f8d56fba42aee9580f148353d6fbb70f46b81de",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "41a4c9d1c15147bc961c2c5245410a023fd6ca3c",
+      "indexed_from": 1,
+      "indexed_to": 10,
+      "reader_sha256": "21ff33da815a4958390cf1266ac72ea0584a6df2780c2323dd46f71fa15be353",
+      "reader_length": 3903,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 1739,
+        "detected_from": 1,
+        "verse": 10,
+        "letters": 61,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16393442622950816,
+        "drop": 0.8360655737704918,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "75139cc6f32cb23efa81f663bdf0d1e0bf4447471511275b1954357bcc903508"
+      },
+      "headings": [
+        "The Reign of Manasseh. ( b. c. 662.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "The Reign of Manasseh. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.33.11-20:14:667592:14492",
+      "chapter": 33,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/33.json",
+      "source_blob": "8c6d756f3bb7d977728bfd5f56e32908e6a98d00",
+      "source_record_sha256": "9cb1cddeeca6d5c743f9a2a48c5cff789bd3da8de94cb7bdfa7d746dbe9190fc",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "41a4c9d1c15147bc961c2c5245410a023fd6ca3c",
+      "indexed_from": 11,
+      "indexed_to": 20,
+      "reader_sha256": "e97fb196ea388f732ab8c90c58af7096b4bdffb42927ab21707b881062576c0b",
+      "reader_length": 11624,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1800,
+        "detected_from": 11,
+        "verse": 20,
+        "letters": 88,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2272727272727273,
+        "drop": 0.7727272727272727,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "0a754dabbc69c488038f986cb59961ab75769c200ce9390bf63e780e566c178a"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2CH.33.21-25:14:682084:3735",
+      "chapter": 33,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/33.json",
+      "source_blob": "8c6d756f3bb7d977728bfd5f56e32908e6a98d00",
+      "source_record_sha256": "32dc9279f645e07db9b3b4cb8f3800bd5d8876d4277da99207f88860d88b34cb",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "41a4c9d1c15147bc961c2c5245410a023fd6ca3c",
+      "indexed_from": 21,
+      "indexed_to": 25,
+      "reader_sha256": "c7622b62f81501c7454660db541b49df7c113f4ed2100111cb6e3227c3d95cc1",
+      "reader_length": 2769,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 45,
+        "end": 676,
+        "detected_from": 21,
+        "verse": 25,
+        "letters": 114,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1578947368421053,
+        "drop": 0.8421052631578947,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "118546e26058d4268718dd1a532cd9325083ee905e5e96a1e0c014cd6bc088a7"
+      },
+      "headings": [
+        "The Reign and Death of Amon. ( b. c. 641.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 36,
+          "text": "The Reign and Death of Amon. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.34.1-7:14:687190:4509",
+      "chapter": 34,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/34.json",
+      "source_blob": "402322868d31e6cc94e0c1edb5fe6672e5c8c92f",
+      "source_record_sha256": "3a474649f28210045e298f1c33c25734b909dba7ea27f5f46601ab19a18c3d8b",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "c11c928596ace42b5f9bf34a208050e3c59d2c21",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "51cc7e5d453ab12119563fa97deaff087de63abf077694739a653889aaa9c835",
+      "reader_length": 3551,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 37,
+        "end": 1261,
+        "detected_from": 1,
+        "verse": 7,
+        "letters": 150,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18666666666666665,
+        "drop": 0.8133333333333334,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f5823b85f42b1eb704f8e2dc3f8b8ee6682912925399806a7d1c629509bdb341"
+      },
+      "headings": [
+        "The Reign of Josiah. ( b. c. 623.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "The Reign of Josiah. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.34.8-13:14:691699:4671",
+      "chapter": 34,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/34.json",
+      "source_blob": "402322868d31e6cc94e0c1edb5fe6672e5c8c92f",
+      "source_record_sha256": "2d660b646e034c2918a5c39a151db1d0045cc8d3a5853c0983b79e51620eef62",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "c11c928596ace42b5f9bf34a208050e3c59d2c21",
+      "indexed_from": 8,
+      "indexed_to": 13,
+      "reader_sha256": "783f7b79d94bba94b9d1ae7a1c96ef73ece516a03edf8ee380d4306c384365eb",
+      "reader_length": 3742,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1181,
+        "detected_from": 8,
+        "verse": 12,
+        "letters": 216,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.2314814814814815,
+        "drop": 0.7685185185185185,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "21f1dc78f47f1f38859224629c275e599858789fd643f0499e5a6f069969f2a0"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2CH.34.14-28:14:696370:7278",
+      "chapter": 34,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/34.json",
+      "source_blob": "402322868d31e6cc94e0c1edb5fe6672e5c8c92f",
+      "source_record_sha256": "b6b8917d67f0a5bf57786c5f5900b638b48d788550707d31525a25888184e3b2",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "c11c928596ace42b5f9bf34a208050e3c59d2c21",
+      "indexed_from": 14,
+      "indexed_to": 28,
+      "reader_sha256": "7064e20a2d76fb61822721cba8b3b2ff318ec36e73141314c4e61c12a487dae5",
+      "reader_length": 5618,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 2805,
+        "detected_from": 14,
+        "verse": 28,
+        "letters": 192,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20833333333333337,
+        "drop": 0.7916666666666666,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2ecb766150de1d1033cc88d4c2f83cbec7ab773d12f5353640d7cb0a395689f9"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2CH.34.29-33:14:703648:6446",
+      "chapter": 34,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/34.json",
+      "source_blob": "402322868d31e6cc94e0c1edb5fe6672e5c8c92f",
+      "source_record_sha256": "f40fe0c06ccfe9a3c4ed2d8aa17a1f024e6833bf324ae46747ddf2ff8871ee62",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "c11c928596ace42b5f9bf34a208050e3c59d2c21",
+      "indexed_from": 29,
+      "indexed_to": 33,
+      "reader_sha256": "eb7adaa224b0972a63ddbbf1c006833d7c89158212dd1eb703e389f5881b4a83",
+      "reader_length": 5062,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1118,
+        "detected_from": 29,
+        "verse": 33,
+        "letters": 223,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19730941704035876,
+        "drop": 0.8026905829596412,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "24b236f6a21fda84129cef5efe0a88c88ba7ec221eb812972ffee77e222edcf6"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2CH.35.1-19:14:710811:16023",
+      "chapter": 35,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/35.json",
+      "source_blob": "fbe27b935fd79d77708bb8107c6316f028e40535",
+      "source_record_sha256": "2112bf9b139a3cae4befaaf330bc8357883418806b7ed07494443b53bf64280d",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "10a87573c42082c151844e4871f5e117d0bd277f",
+      "indexed_from": 1,
+      "indexed_to": 19,
+      "reader_sha256": "a222c8dbb4eb432981d9656634a180be75882a875bf2a3eedce137ff32f3588c",
+      "reader_length": 12752,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 37,
+        "end": 3611,
+        "detected_from": 1,
+        "verse": 19,
+        "letters": 56,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2142857142857143,
+        "drop": 0.7857142857142857,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "cc8fdd026bab731ad3c931bb9da6ef452eff07c07e30a1ccbedb7fc5eb671f19"
+      },
+      "headings": [
+        "The Reign of Josiah. ( b. c. 623.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "The Reign of Josiah. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.35.20-27:14:726834:8557",
+      "chapter": 35,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/35.json",
+      "source_blob": "fbe27b935fd79d77708bb8107c6316f028e40535",
+      "source_record_sha256": "0041e2ad8e40fa6ff93325a4a02c53b2f55484839ed66683dc5ed54566d58b4a",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "10a87573c42082c151844e4871f5e117d0bd277f",
+      "indexed_from": 20,
+      "indexed_to": 27,
+      "reader_sha256": "f22d75219971a35719eb595690ce9803c5c39372981f0ddd3ee49bbd600e6be6",
+      "reader_length": 7113,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 37,
+        "end": 1512,
+        "detected_from": 20,
+        "verse": 27,
+        "letters": 78,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1923076923076923,
+        "drop": 0.8076923076923077,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "af7b61ac10548751112be072dee4802004a6bafb73e56bfcb1f6aa4e5161476a"
+      },
+      "headings": [
+        "The Death of Josiah. ( b. c. 610.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "The Death of Josiah. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.36.1-10:14:737140:6548",
+      "chapter": 36,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/36.json",
+      "source_blob": "ddee2485f8d5a01f3558ed8f319d5db1c3d38047",
+      "source_record_sha256": "029770ef4a6a5dfb8adf029a3a1285781640a5cdc176debc907db95314a1b8aa",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "e3c1a02bd9208776d3480ffc7595b09007d79843",
+      "indexed_from": 1,
+      "indexed_to": 10,
+      "reader_sha256": "442d911ab1fa900d6b26c49d28cf6b408442117158678e8493d1ada88d550261",
+      "reader_length": 5171,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 46,
+        "end": 349,
+        "detected_from": 1,
+        "verse": 3,
+        "letters": 60,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.15000000000000002,
+        "drop": 0.85,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "4db2e7281320c9df073efa298014821b993abe1e4b490ad522d876fee1f98c15"
+      },
+      "headings": [
+        "The Destruction of Jerusalem. ( b. c. 588.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 37,
+          "text": "The Destruction of Jerusalem. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:2CH.36.11-21:14:743688:15126",
+      "chapter": 36,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/36.json",
+      "source_blob": "ddee2485f8d5a01f3558ed8f319d5db1c3d38047",
+      "source_record_sha256": "ba1bebf26b7ceeb5edc5a84b1b27214afb49ff1732b289107fea88f6f72b3e6a",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "e3c1a02bd9208776d3480ffc7595b09007d79843",
+      "indexed_from": 11,
+      "indexed_to": 21,
+      "reader_sha256": "ce227792b9c4b1fa80f0909351984c25a80d407a1b94bf0c4a7d3fd57551c020",
+      "reader_length": 12345,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 1925,
+        "detected_from": 11,
+        "verse": 21,
+        "letters": 145,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19310344827586212,
+        "drop": 0.8068965517241379,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e90891c9adfd50d6b221f607819019e1fbe09ea7fa19624e650666e9cca75063"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2CH.36.22-23:14:758814:2396",
+      "chapter": 36,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/36.json",
+      "source_blob": "ddee2485f8d5a01f3558ed8f319d5db1c3d38047",
+      "source_record_sha256": "956334e782aaf4925d7022b35d5756778e7d4ece30bae67af3a866ac00444aea",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "e3c1a02bd9208776d3480ffc7595b09007d79843",
+      "indexed_from": 22,
+      "indexed_to": 23,
+      "reader_sha256": "5aec9b2ab5ed25fe00973e93a29825295b384a2c6e14646a1846cfed9e414376",
+      "reader_length": 1767,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 420,
+        "detected_from": 22,
+        "verse": 23,
+        "letters": 108,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.2314814814814815,
+        "drop": 0.7685185185185185,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "bbe86e81f2b4ed4a841fd6b69f4680032d704b28c34fd5dbe5e0c4a5b54fc7ef"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:2CH.36.24-24:15:0:183",
+      "chapter": 36,
+      "source_path": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/matthew-henry/2CH/36.json",
+      "source_blob": "ddee2485f8d5a01f3558ed8f319d5db1c3d38047",
+      "source_record_sha256": "57ebb22882dfba8b73d7bfd646c1c3eb480d1f8257ee5f4d48245206465d46e7",
+      "projection_blob": "8c2ca15af9f9cb99d36b178668829b701ca81cc7",
+      "reference_blob": "e3c1a02bd9208776d3480ffc7595b09007d79843",
+      "indexed_from": 24,
+      "indexed_to": 24,
+      "status": "DOM_FALLBACK_REQUIRED",
+      "range": null
+    }
+  ]
+}

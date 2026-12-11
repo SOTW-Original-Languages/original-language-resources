@@ -1,0 +1,5043 @@
+{
+  "schema_version": "1.0.0",
+  "book": "EZK",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "reference_commit": "bba00aeebafa96b9c02d2c8ddeb92c231ddec8e4",
+  "algorithm": "v2.7",
+  "offsets": "UTF-16, end exclusive, trimmed projected reader text",
+  "rows": [
+    {
+      "id": "sword:mhc:EZK.1.1-3:26:233:22683",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/1.json",
+      "source_blob": "8800d11dc20c62c3b4b4ea0b43a5b6884445dc60",
+      "source_record_sha256": "53cc645c85a61eb80dc78f9e6b79daaed4b397299a27ec98d093746585ecb1f6",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "2bd4c69d7a3f66c23110da94e6e3310a058a729a",
+      "indexed_from": 1,
+      "indexed_to": 3,
+      "reader_sha256": "bd1618772d73399c7691597be219b55802bb7b38b70ecaa16c9bf883febcadd9",
+      "reader_length": 11534,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 0,
+        "end": 469,
+        "detected_from": 1,
+        "verse": 3,
+        "letters": 134,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20895522388059706,
+        "drop": 0.7910447761194029,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "41d5d7582367694bf5b1ae5449d7d579145d9afbb14af38a1fe15fd115699a35"
+      },
+      "headings": [],
+      "heading_spans": []
+    },
+    {
+      "id": "sword:mhc:EZK.1.4-14:26:22916:33751",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/1.json",
+      "source_blob": "8800d11dc20c62c3b4b4ea0b43a5b6884445dc60",
+      "source_record_sha256": "a5b07f14c14c44144b834e0887579d22411988e22cc55174336402d8a293b32e",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "2bd4c69d7a3f66c23110da94e6e3310a058a729a",
+      "indexed_from": 4,
+      "indexed_to": 14,
+      "reader_sha256": "015f3ecbad84f8b592543cbf6f28f24b457c5f261f10bdf5ae2faa27034849a8",
+      "reader_length": 26549,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 51,
+        "end": 1671,
+        "detected_from": 4,
+        "verse": 14,
+        "letters": 69,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1594202898550725,
+        "drop": 0.8405797101449275,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "124d8e66443f9d7e0d523514ac5045475c100e1edf686e5188005090d4689fc0"
+      },
+      "headings": [
+        "Vision of the Four Living Creatures. ( b. c. 595.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 44,
+          "text": "Vision of the Four Living Creatures. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.1.15-25:26:56667:19277",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/1.json",
+      "source_blob": "8800d11dc20c62c3b4b4ea0b43a5b6884445dc60",
+      "source_record_sha256": "aaa10598c4e3fe29cf5e0b39da398ae37f65c8ea47ae2af315f071e2efcc29d8",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "2bd4c69d7a3f66c23110da94e6e3310a058a729a",
+      "indexed_from": 15,
+      "indexed_to": 25,
+      "reader_sha256": "8601133a694eff7b6de8d39e0aeae4030c17c13cf69296fbae155f638b16deef",
+      "reader_length": 14920,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 1097,
+        "detected_from": 15,
+        "verse": 21,
+        "letters": 144,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.29166666666666663,
+        "drop": 0.7083333333333334,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b8aaddc6a7bf07c6b971a4dd1330e833a5d2f0ec414782859d81f1bbfcaf10a8"
+      },
+      "headings": [
+        "The Vision of the Wheels. ( b. c. 595.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "The Vision of the Wheels. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.1.26-28:26:75944:10513",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/1.json",
+      "source_blob": "8800d11dc20c62c3b4b4ea0b43a5b6884445dc60",
+      "source_record_sha256": "c2134282270ba34a4b9fe900f22d69d1bc96476bafce7bc70a709d65151e3afb",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "2bd4c69d7a3f66c23110da94e6e3310a058a729a",
+      "indexed_from": 26,
+      "indexed_to": 28,
+      "reader_sha256": "558b880651c5f910e7b46b08786a2489e84371cc864a2b5e8e694f5b7168db7a",
+      "reader_length": 7946,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 47,
+        "end": 795,
+        "detected_from": 26,
+        "verse": 28,
+        "letters": 205,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.24878048780487805,
+        "drop": 0.751219512195122,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "bc289664023342192771db7e8fa952f0b41e58d7b565b57ab2fe3ac294c5a853"
+      },
+      "headings": [
+        "The Vision of the Divine Throne. ( b. c. 595.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 40,
+          "text": "The Vision of the Divine Throne. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.2.1-5:26:87687:15193",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/2.json",
+      "source_blob": "71e7339253fdce406b4d53f31a5ceded1a459c22",
+      "source_record_sha256": "9789961a211ff208b9915511cb9927c153ed49c3493f5ee505129888090a312a",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "4734bed5c66990564ddd751ba2d4de87a16326f8",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "0097b52042001a70e648cbb384cb5bf9622b03d5448480a96121a1aed185bd89",
+      "reader_length": 12057,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 51,
+        "end": 751,
+        "detected_from": 1,
+        "verse": 5,
+        "letters": 122,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1885245901639344,
+        "drop": 0.8114754098360656,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c48a608af72ea653e6e8e3ce1ba2845ecbe26ebd74340033d6b996bde24df69d"
+      },
+      "headings": [
+        "The Prophet Commissioned to Reprove. ( b. c. 595.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 44,
+          "text": "The Prophet Commissioned to Reprove. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.2.6-10:26:102880:12270",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/2.json",
+      "source_blob": "71e7339253fdce406b4d53f31a5ceded1a459c22",
+      "source_record_sha256": "58fd97ec74092e23b88766b46eec28c3b6a8fa6345cc6c6f742ea9f3de01b9f6",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "4734bed5c66990564ddd751ba2d4de87a16326f8",
+      "indexed_from": 6,
+      "indexed_to": 10,
+      "reader_sha256": "fa50a2125aec0bd5f23554ced408158f4bbc297ba33ed75a38849c35328cf69c",
+      "reader_length": 9937,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 78,
+        "end": 633,
+        "detected_from": 6,
+        "verse": 9,
+        "letters": 21,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.23809523809523814,
+        "drop": 0.7619047619047619,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "6dfb0c45d2b04d07ea0f4faac2e32158ee28c2e9162d5a7e76824891685c6d11"
+      },
+      "headings": [
+        "The Prophet Cautioned Not to Fear; Charge Given to the Prophet. ( b. c. 595.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 71,
+          "text": "The Prophet Cautioned Not to Fear; Charge Given to the Prophet. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.3.1-15:26:116246:26694",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/3.json",
+      "source_blob": "8f81b901b58fb1f163c8b705b3cd3d7c03f10f86",
+      "source_record_sha256": "e1008e87132c82b3d04d6fc6ca94287f24ca2d345d1efe7bbc1c6ff19738b384",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "6e159a660fa4dcb7618d19291de15b58c0be337e",
+      "indexed_from": 1,
+      "indexed_to": 15,
+      "reader_sha256": "99d7eb367e20a5d9b48f18bed044de2d2e12de1eede43005b852fe88f43a30a5",
+      "reader_length": 21075,
+      "status": "NO_OPENING_MATCH",
+      "range": null,
+      "headings": [
+        "The Prophet Ordered to Eat the Roll; Instructions Given to the Prophet; The Prophet's Instructions; Ezekiel's Reluctance to Be a Reprover. ( b. c. 595.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 146,
+          "text": "The Prophet Ordered to Eat the Roll; Instructions Given to the Prophet; The Prophet's Instructions; Ezekiel's Reluctance to Be a Reprover. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.3.16-21:26:142940:17371",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/3.json",
+      "source_blob": "8f81b901b58fb1f163c8b705b3cd3d7c03f10f86",
+      "source_record_sha256": "651cff18287bd2d749cb8f3589d32dc2323d50541ac9c923a57c02593ae92c49",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "6e159a660fa4dcb7618d19291de15b58c0be337e",
+      "indexed_from": 16,
+      "indexed_to": 21,
+      "reader_sha256": "85a1954ad66a0c44cf6b513ec5b92f50d8da49a94c5ed88d52b4e51822cd2057",
+      "reader_length": 13845,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 37,
+        "end": 1169,
+        "detected_from": 16,
+        "verse": 21,
+        "letters": 136,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20588235294117652,
+        "drop": 0.7941176470588235,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b7643ba140380f8e49fb9bd6cd8f047279da28c2a140a8d1e58a4b567ea864c0"
+      },
+      "headings": [
+        "The Watchman's Office. ( b. c. 595.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "The Watchman's Office. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.3.22-27:26:160311:11866",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/3.json",
+      "source_blob": "8f81b901b58fb1f163c8b705b3cd3d7c03f10f86",
+      "source_record_sha256": "38ba4ec67b29b8c97a0fe0a2f54a8744e47f7fb62a21e08f4b9fc51908a4ce37",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "6e159a660fa4dcb7618d19291de15b58c0be337e",
+      "indexed_from": 22,
+      "indexed_to": 27,
+      "reader_sha256": "ea5e07e8025ab0fe7a96750f948355919dde45043fc75bfeae9d3a9f2e9075a4",
+      "reader_length": 9281,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 48,
+        "end": 992,
+        "detected_from": 22,
+        "verse": 27,
+        "letters": 161,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19875776397515532,
+        "drop": 0.8012422360248447,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e79800f5a640f0b27d52a4ea12a5c443c349fa5a724f700d4743dd71a185f325"
+      },
+      "headings": [
+        "The People's Contumacy Predicted. ( b. c. 595.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 41,
+          "text": "The People's Contumacy Predicted. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.4.1-8:26:173839:14534",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/4.json",
+      "source_blob": "4670fe054588905598d9fc13af9e8d21219c1981",
+      "source_record_sha256": "fbe60e2e01a8b1e32351bdf3000464ab4b534a3b62a3f353e1ef5cbb0198a195",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "87fbd36db218596de3d4336970b29a30ad0804c6",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "96ff0e22fcbdc372ace0280cd75c6a3b0fd77aa46deb2f1ff5b967931c0d5cf7",
+      "reader_length": 12069,
+      "status": "FUZZY_REVIEW_ONLY",
+      "range": {
+        "start": 38,
+        "end": 1382,
+        "detected_from": 1,
+        "verse": 8,
+        "letters": 107,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16822429906542058,
+        "drop": 0.8317757009345794,
+        "prefix": 0.9767441860465116,
+        "reconstruction_ok": true,
+        "slice_sha256": "a85777497f79a3e69eb2f4fe9f6d0f2eb3f7c15914565f29ff335b9c63f7044b"
+      },
+      "headings": [
+        "The Representation of a Siege. ( b. c. 595.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 38,
+          "text": "The Representation of a Siege. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.4.9-17:26:188373:14723",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/4.json",
+      "source_blob": "4670fe054588905598d9fc13af9e8d21219c1981",
+      "source_record_sha256": "7d035cce8a3308cf0fab19f43c769b409bd83f7f2cfc34490c49f59eff3c84af",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "87fbd36db218596de3d4336970b29a30ad0804c6",
+      "indexed_from": 9,
+      "indexed_to": 17,
+      "reader_sha256": "10a1ea3f84a9b018e6e1155a3e8300a2a7b8deb78e03a20d2175a4ee3fbfc4d7",
+      "reader_length": 11705,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 46,
+        "end": 1453,
+        "detected_from": 9,
+        "verse": 17,
+        "letters": 85,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16470588235294115,
+        "drop": 0.8352941176470589,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "5b5570e152c0641e04332702d50bb3984a9aaf5cfb25bdb7d077a29f2fc9ec38"
+      },
+      "headings": [
+        "The Representation of a Famine. ( b. c. 595.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 39,
+          "text": "The Representation of a Famine. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.5.1-4:26:204368:6815",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/5.json",
+      "source_blob": "129f0a404c87c7ebb3e3aea52fa85d074e0bb5fb",
+      "source_record_sha256": "9fa18637986400382797a19d44880314e2e5d450ed20e792a125c1d167d87908",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "507e5dc0cc10583a04ec48e0d4129bc16fe9c480",
+      "indexed_from": 1,
+      "indexed_to": 4,
+      "reader_sha256": "5b0e9e73e01539a3a3fddc4967531b6009adc90d63bcc33acb03e1fe41d4f757",
+      "reader_length": 5439,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 54,
+        "end": 746,
+        "detected_from": 1,
+        "verse": 4,
+        "letters": 123,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.24390243902439024,
+        "drop": 0.7560975609756098,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "6052c6b0ba614527a9d97503324ddc801a2e90a6b82dde8215bf246a0fe91e1b"
+      },
+      "headings": [
+        "The Representation of Jerusalem's Ruin. ( b. c. 594.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 47,
+          "text": "The Representation of Jerusalem's Ruin. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.5.5-17:26:211183:27817",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/5.json",
+      "source_blob": "129f0a404c87c7ebb3e3aea52fa85d074e0bb5fb",
+      "source_record_sha256": "ca7a6fa58c9300363e0682ebcdedfb68dc6b9f559f350bc8701aade5e4eceb75",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "507e5dc0cc10583a04ec48e0d4129bc16fe9c480",
+      "indexed_from": 5,
+      "indexed_to": 17,
+      "reader_sha256": "da0118102e399a12e84cf1559e2a4d375830fe4534ed7fdd7e2c22e67856bdb2",
+      "reader_length": 21433,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 67,
+        "end": 2678,
+        "detected_from": 5,
+        "verse": 17,
+        "letters": 150,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16666666666666663,
+        "drop": 0.8333333333333334,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "13b2b3fdad33e430f53acf1848e5bdd11f5025b5d52c3fab35b5fccc32dd8f77"
+      },
+      "headings": [
+        "The Guilt of Jerusalem; The Punishment of Jerusalem. ( b. c. 594.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 60,
+          "text": "The Guilt of Jerusalem; The Punishment of Jerusalem. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.6.1-7:26:239745:9121",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/6.json",
+      "source_blob": "c32522ad3fff7e54d0c3cd9f62caaf9c75adc850",
+      "source_record_sha256": "9f33a5cfb1951e4d0efe6c8efdc91bcbee8d1ba865f1adddb0b7730c89e57a7a",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "6ce5b8a56999f2eb507a5c7717aef8fdad0ab4db",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "ee0f51808e9fa4abe06c4bc194c8315ed8285c95f0791c4010d62db42cbcd168",
+      "reader_length": 6695,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 43,
+        "end": 1031,
+        "detected_from": 1,
+        "verse": 7,
+        "letters": 63,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15873015873015872,
+        "drop": 0.8412698412698413,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "58f191e04c151dcfbacc67f2c6dbb42b9bd32f9202baf847c6f02c0cd6e5885d"
+      },
+      "headings": [
+        "The Destruction of Idolatry. ( b. c. 594.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 36,
+          "text": "The Destruction of Idolatry. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.6.8-10:26:248866:12576",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/6.json",
+      "source_blob": "c32522ad3fff7e54d0c3cd9f62caaf9c75adc850",
+      "source_record_sha256": "a3b618eb71ab961eb9ef721a31968aaab8be1b9cef1c9fd0475a655a6660927b",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "6ce5b8a56999f2eb507a5c7717aef8fdad0ab4db",
+      "indexed_from": 8,
+      "indexed_to": 10,
+      "reader_sha256": "987ba0a9ee823933c8415bcedb7cdf6bc7560e8c71c5e6d8570c47b03a744fb3",
+      "reader_length": 10022,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 68,
+        "end": 471,
+        "detected_from": 8,
+        "verse": 9,
+        "letters": 203,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.20197044334975367,
+        "drop": 0.7980295566502463,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "11629eab8cd113cc52a7f6a0a55e1b2f9d6f6e0823e98d1a979385bf1d2b887d"
+      },
+      "headings": [
+        "Mercy Promised to the Penitent; Effect of Repentance. ( b. c. 594.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 61,
+          "text": "Mercy Promised to the Penitent; Effect of Repentance. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.6.11-14:26:261442:6450",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/6.json",
+      "source_blob": "c32522ad3fff7e54d0c3cd9f62caaf9c75adc850",
+      "source_record_sha256": "72307c240d7714a6efb321e6eb42e728531393f2e8025df518bbfa440d2d8df2",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "6ce5b8a56999f2eb507a5c7717aef8fdad0ab4db",
+      "indexed_from": 11,
+      "indexed_to": 14,
+      "reader_sha256": "c884974ac18d1c7fe65074eeb963184e214cea05191280d9b9fcbb747bece80a",
+      "reader_length": 4887,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 41,
+        "end": 942,
+        "detected_from": 11,
+        "verse": 14,
+        "letters": 149,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21476510067114096,
+        "drop": 0.785234899328859,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "8b36523509c46986387ab4c4d565eee54e7d2807a0745858beefee8e8e790f56"
+      },
+      "headings": [
+        "The Prophet's Lamentation. ( b. c. 594.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "The Prophet's Lamentation. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.7.1-15:26:269167:24008",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/7.json",
+      "source_blob": "f61b2984d3b4e7a27c4405bfab57e4a677a5c264",
+      "source_record_sha256": "f67a4337a14401cdbc2fe0ce619423ee1693db7a8327decce948d0862aae96e9",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "ea3713fc3667520762d88c6fa7103f890ab7fcbb",
+      "indexed_from": 1,
+      "indexed_to": 15,
+      "reader_sha256": "8228619a9cd19bad72f15d493cd22d6ada44da7ce88ef08493d93f00624aefc8",
+      "reader_length": 17450,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 2250,
+        "detected_from": 1,
+        "verse": 15,
+        "letters": 142,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1901408450704225,
+        "drop": 0.8098591549295775,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "29d03cf75ac84a811b40744ab1892a70f5ea288ded06c6e9d44212fc2cb00072"
+      },
+      "headings": [
+        "The Desolation of Israel. ( b. c. 594.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "The Desolation of Israel. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.7.16-22:26:293175:14238",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/7.json",
+      "source_blob": "f61b2984d3b4e7a27c4405bfab57e4a677a5c264",
+      "source_record_sha256": "168f8fb6876cfc5830182606646800390da8c34b6adef146c77cedbb33d19e21",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "ea3713fc3667520762d88c6fa7103f890ab7fcbb",
+      "indexed_from": 16,
+      "indexed_to": 22,
+      "reader_sha256": "fe3a22546da0480b79bf006707ff9367d7ca4b15c6c38fd46949f0a6e1d21dbc",
+      "reader_length": 11593,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 1161,
+        "detected_from": 16,
+        "verse": 22,
+        "letters": 99,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18181818181818177,
+        "drop": 0.8181818181818182,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "3613d42df809b8de266a9dc9600a33303f6e74a85fc2609d78aee3a43d6cc443"
+      },
+      "headings": [
+        "The Desolation of Israel. ( b. c. 594.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "The Desolation of Israel. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.7.23-27:26:307413:8498",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/7.json",
+      "source_blob": "f61b2984d3b4e7a27c4405bfab57e4a677a5c264",
+      "source_record_sha256": "9791ffcc187a58a36d884400bbb45db816b6f368d63d64a1e98bf888f0da9ea8",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "ea3713fc3667520762d88c6fa7103f890ab7fcbb",
+      "indexed_from": 23,
+      "indexed_to": 27,
+      "reader_sha256": "5b6ec302e9fbc15cb57f9e1dd7224cc380dda30b4f71095f92ecd59a83d2ebf9",
+      "reader_length": 6925,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 832,
+        "detected_from": 23,
+        "verse": 27,
+        "letters": 201,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22388059701492535,
+        "drop": 0.7761194029850746,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "336deb11c91881e714db751efe7b6f32184a2f8f58e9e2585c9d40f88ce3aa94"
+      },
+      "headings": [
+        "The Desolation of Israel. ( b. c. 594.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "The Desolation of Israel. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.8.1-6:26:317311:14741",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/8.json",
+      "source_blob": "f1570bbf1defe7bfd0952eef609151e8385e2eab",
+      "source_record_sha256": "395cfdb9d8ab7fafeb16ef99362f02b335bfa58d7ada6a845f94d023e9bfd33b",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "3e454a2998eeb618bae6d184ff221962cd14317a",
+      "indexed_from": 1,
+      "indexed_to": 6,
+      "reader_sha256": "5538d3a5545d7f967dfa9886067e1b31477ebe216df7aaaa20b0e7ad8009c1ef",
+      "reader_length": 11501,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 46,
+        "end": 455,
+        "detected_from": 1,
+        "verse": 2,
+        "letters": 159,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20125786163522008,
+        "drop": 0.7987421383647799,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "1c5f85da43272bb9580f2f37d15b452cd73d6e2ae2ed37580bd23630f9cb65ee"
+      },
+      "headings": [
+        "The Vision of the Divine Glory. ( b. c. 593.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 39,
+          "text": "The Vision of the Divine Glory. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.8.7-12:26:332052:10037",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/8.json",
+      "source_blob": "f1570bbf1defe7bfd0952eef609151e8385e2eab",
+      "source_record_sha256": "dd33775a1e9063a02493f02192ebe3256c67a72bb1c16f6c1fddbfa9c745fcd1",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "3e454a2998eeb618bae6d184ff221962cd14317a",
+      "indexed_from": 7,
+      "indexed_to": 12,
+      "reader_sha256": "62b0a5ff4bdba50ee0e85ea0da7458516ee49105b459e6e577eae94c7ac34dc3",
+      "reader_length": 8350,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 71,
+        "end": 485,
+        "detected_from": 7,
+        "verse": 10,
+        "letters": 100,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.28,
+        "drop": 0.72,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "535e156a8f06d2d21c5163c59a3cb4f7628aeb3bc283099a5bd9af1bfacdc087"
+      },
+      "headings": [
+        "Secret Abominations Discovered; The Chambers of Imagery. ( b. c. 593.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 64,
+          "text": "Secret Abominations Discovered; The Chambers of Imagery. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.8.13-18:26:342089:10942",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/8.json",
+      "source_blob": "f1570bbf1defe7bfd0952eef609151e8385e2eab",
+      "source_record_sha256": "b3b3b4ff342b7ed84380b5ea95d76331a88bbf0bd696f05a38bdf721bc1dad90",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "3e454a2998eeb618bae6d184ff221962cd14317a",
+      "indexed_from": 13,
+      "indexed_to": 18,
+      "reader_sha256": "7e2d983067e4a0acb5b5dc7c12635658292d6e6548ad0208f49c5fd870c507d7",
+      "reader_length": 8706,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 1184,
+        "detected_from": 13,
+        "verse": 18,
+        "letters": 127,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21259842519685035,
+        "drop": 0.7874015748031497,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "217f05406aa08b75b879b7d1e2e4bdb6a18f57d30a650fab712e33fa4d971eb2"
+      },
+      "headings": [
+        "The Chambers of Imagery. ( b. c. 593.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "The Chambers of Imagery. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.9.1-4:26:354633:14606",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/9.json",
+      "source_blob": "af7fed74fb5b1ff1894988f4db9c12ca720d5318",
+      "source_record_sha256": "2efae9b6eab82251d7564c0fbd01658c0219a94ebc5f869027639eba415eb703",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "164bd7f9a084154581e3c5beb8f3414270bab5d6",
+      "indexed_from": 1,
+      "indexed_to": 4,
+      "reader_sha256": "6177ec0f2190b410a39dd329cb8ffb3d58636738665872adf3523b58edc4e2c3",
+      "reader_length": 12045,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 85,
+        "end": 953,
+        "detected_from": 1,
+        "verse": 4,
+        "letters": 174,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22413793103448276,
+        "drop": 0.7758620689655172,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "9c05c5062db83c5e7a7659ff1ad39359ecad4a38d6c59ec9cbd6db56e7581282"
+      },
+      "headings": [
+        "Preparations to Destroy Jerusalem; The Righteous Marked for Salvation. ( b. c. 593.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 78,
+          "text": "Preparations to Destroy Jerusalem; The Righteous Marked for Salvation. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.9.5-11:26:369239:16695",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/9.json",
+      "source_blob": "af7fed74fb5b1ff1894988f4db9c12ca720d5318",
+      "source_record_sha256": "6737777f568c26efca4f23aa31ec1ef50cbb7c219cd4596a86cc8dfbb8caee4a",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "164bd7f9a084154581e3c5beb8f3414270bab5d6",
+      "indexed_from": 5,
+      "indexed_to": 11,
+      "reader_sha256": "003fe82c476e8ece4ed8d5ede4217d8af59c6d4dee2f14db32a018919438e8e1",
+      "reader_length": 13066,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 71,
+        "end": 1275,
+        "detected_from": 5,
+        "verse": 11,
+        "letters": 111,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18018018018018023,
+        "drop": 0.8198198198198198,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f67031df65b1c1430a46459d34aa71e22a2961e4f12dd2dbb38386764c295d54"
+      },
+      "headings": [
+        "The Righteous Distinguished; The Prophet's Intercession. ( b. c. 593.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 64,
+          "text": "The Righteous Distinguished; The Prophet's Intercession. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.10.1-7:26:386950:12994",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/10.json",
+      "source_blob": "44318ada4928c20034f452b07e57f4105e44fee4",
+      "source_record_sha256": "38399ed9cc8c17b431e7977abf1a13e52c1dd3098258df2bf2d979b00585827f",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "dcc03c04eb0770966a21a1591039a61a03bbac82",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "11aef6ee8a851adc4cfc798af5f697aafdbe0f14e42b9b8b38d43a10a05d0535",
+      "reader_length": 9792,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 42,
+        "end": 1326,
+        "detected_from": 1,
+        "verse": 7,
+        "letters": 174,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1839080459770115,
+        "drop": 0.8160919540229885,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "266fad4d28cbb01cbc358867f8bd101358a43deca6db2125a5c1d233bcca0684"
+      },
+      "headings": [
+        "The Vision of the Cherubim. ( b. c. 593.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "The Vision of the Cherubim. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.10.8-22:26:399944:14852",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/10.json",
+      "source_blob": "44318ada4928c20034f452b07e57f4105e44fee4",
+      "source_record_sha256": "7a5e07832b51d586dd06ad158a3944ec28efd3bf1cc4048336ffacde894d07c2",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "dcc03c04eb0770966a21a1591039a61a03bbac82",
+      "indexed_from": 8,
+      "indexed_to": 22,
+      "reader_sha256": "6bbefc668ab219552d47d6ec81e4b94ee0bbe52465d7048e01d31b30ec8d2540",
+      "reader_length": 11364,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 46,
+        "end": 2234,
+        "detected_from": 8,
+        "verse": 22,
+        "letters": 128,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2265625,
+        "drop": 0.7734375,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "96fbaad3c6c6bd05c310e287e3d19ce5689623039da3a42eb897197b4685d7a3"
+      },
+      "headings": [
+        "The Vision of the Divine Glory. ( b. c. 593.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 39,
+          "text": "The Vision of the Divine Glory. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.11.1-13:26:416036:20794",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/11.json",
+      "source_blob": "0cb6ea85484f75d81b55b3110633c14657b763ff",
+      "source_record_sha256": "17c98b90dd597a02f1fbb049615ae4399884986dcb8b1b64b20778b466b026e8",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "a3d9bee71ed7ec9484a50476e387d3ca6a9575e9",
+      "indexed_from": 1,
+      "indexed_to": 13,
+      "reader_sha256": "16cae703b8ba062cae0ff0226af97212d3950a0708eac37622dc72748c2a0748",
+      "reader_length": 16924,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 96,
+        "end": 1990,
+        "detected_from": 1,
+        "verse": 13,
+        "letters": 162,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.191358024691358,
+        "drop": 0.808641975308642,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2c2669b0f78f5fde0aace02786969d5590490b2eb8ac2f1ee07528e7ddae0552"
+      },
+      "headings": [
+        "Message of Wrath to Jerusalem; Presumption of the Princes; Awakening Predictions. ( b. c. 593.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 89,
+          "text": "Message of Wrath to Jerusalem; Presumption of the Princes; Awakening Predictions. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.11.14-21:26:436830:16921",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/11.json",
+      "source_blob": "0cb6ea85484f75d81b55b3110633c14657b763ff",
+      "source_record_sha256": "68adb2ca0171ae501b7892d06cf45fe54adf3375518df2698956b5b09269a719",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "a3d9bee71ed7ec9484a50476e387d3ca6a9575e9",
+      "indexed_from": 14,
+      "indexed_to": 21,
+      "reader_sha256": "0b40b717c585b03ca5491ca1783107a4f2025d9be8f884c00f6310975b381c7d",
+      "reader_length": 13692,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 75,
+        "end": 1077,
+        "detected_from": 14,
+        "verse": 19,
+        "letters": 110,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.2272727272727273,
+        "drop": 0.7727272727272727,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "3647d831ee8f32a6628b40831d44bd051159bddc17b021071692a2ce804646dd"
+      },
+      "headings": [
+        "Judgments Predicted; Sufferings and Hopes of Pious Captives. ( b. c. 593.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 68,
+          "text": "Judgments Predicted; Sufferings and Hopes of Pious Captives. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.11.22-25:26:453751:6324",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/11.json",
+      "source_blob": "0cb6ea85484f75d81b55b3110633c14657b763ff",
+      "source_record_sha256": "4683003a2e65a88d78bb5515efe68a19ef5456993a674bd26a8786051759baf0",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "a3d9bee71ed7ec9484a50476e387d3ca6a9575e9",
+      "indexed_from": 22,
+      "indexed_to": 25,
+      "reader_sha256": "6ba5f7ecff40d6da2a51e4b6a3e8403273a0fad10e2aaa8be4762c1321ab0267",
+      "reader_length": 5035,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 47,
+        "end": 568,
+        "detected_from": 22,
+        "verse": 25,
+        "letters": 66,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21212121212121215,
+        "drop": 0.7878787878787878,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "d4363a25f8121d89bb0f57688b598ea9c97c4242fa5c2873c430aec21b448442"
+      },
+      "headings": [
+        "The Visions of the Divine Glory. ( b. c. 593.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 40,
+          "text": "The Visions of the Divine Glory. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.12.1-16:26:461391:21193",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/12.json",
+      "source_blob": "cada444d9f9bfd084cb6d3f5f66f9169bc9ab9ad",
+      "source_record_sha256": "d504c3241429953f571f6d6e4d7f253d735aa404835d89ba2cca281bd18059f3",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "65926ee1464ce6519e45fd0a6a5230a3bc7bb976",
+      "indexed_from": 1,
+      "indexed_to": 16,
+      "reader_sha256": "57b4dbf472268ad8be08d80d1ccb2b7d285d728c37139ebcbe51f7a16a24405b",
+      "reader_length": 17189,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 45,
+        "end": 2493,
+        "detected_from": 1,
+        "verse": 16,
+        "letters": 169,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20710059171597628,
+        "drop": 0.7928994082840237,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "cafab0acb914d6c7fa7697045ab3d4437bc30862543ec3d954f739fe4f7d4a26"
+      },
+      "headings": [
+        "Zedekiah's Captivity Foretold. ( b. c. 593.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 38,
+          "text": "Zedekiah's Captivity Foretold. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.12.17-20:26:482584:4707",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/12.json",
+      "source_blob": "cada444d9f9bfd084cb6d3f5f66f9169bc9ab9ad",
+      "source_record_sha256": "d332db410fddd7ded0201bda67b8a08b705cea4af24e4c5a7f38ec6d6a5f6d2c",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "65926ee1464ce6519e45fd0a6a5230a3bc7bb976",
+      "indexed_from": 17,
+      "indexed_to": 20,
+      "reader_sha256": "d9c445b5d15a0b6f35b466c3e1b9cb6e60fb06beb513382f733f3fa0d94fb4aa",
+      "reader_length": 3838,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 641,
+        "detected_from": 17,
+        "verse": 20,
+        "letters": 97,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19587628865979378,
+        "drop": 0.8041237113402062,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a39daf473443cfe1aebd7a1f3b7efc3e82973c0d29071a2e5d53a80d7d3f4fb6"
+      },
+      "headings": [
+        "Prediction of the Famine. ( b. c. 593.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "Prediction of the Famine. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.12.21-28:26:487291:14367",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/12.json",
+      "source_blob": "cada444d9f9bfd084cb6d3f5f66f9169bc9ab9ad",
+      "source_record_sha256": "4a51b481c76b9d39220e70ae27354d0634515dd72c717ee47fb5f07b312a1b5d",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "65926ee1464ce6519e45fd0a6a5230a3bc7bb976",
+      "indexed_from": 21,
+      "indexed_to": 28,
+      "reader_sha256": "44b36cacd442ae49d4c4de00461a8d5d985d4ee4c051f6cb599fb0d026a8267d",
+      "reader_length": 10899,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 75,
+        "end": 1167,
+        "detected_from": 21,
+        "verse": 28,
+        "letters": 132,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14393939393939392,
+        "drop": 0.8560606060606061,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "cbee9c45a596cc59b5ff58c3bc8f7734cb2bfa84d6582671e01a716a141f8bb2"
+      },
+      "headings": [
+        "Message from God to the People; Impious and Deceitful Hopes. ( b. c. 593.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 68,
+          "text": "Message from God to the People; Impious and Deceitful Hopes. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.13.1-9:26:503026:16026",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/13.json",
+      "source_blob": "6fae0718cb20549b226cbf7e85b9cdbafd6612df",
+      "source_record_sha256": "0bd28c21253768918f354a04e4f7d80394d80b54b43c55edcbdb3ee091450e42",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "1d8056ae7b206d56cd8ded82016b97e59470bc30",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "613d4ebf1002f4f5a252c5188fc48ecb6b30c1df59fcdb8e13acf5c349acc497",
+      "reader_length": 12789,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 43,
+        "end": 1301,
+        "detected_from": 1,
+        "verse": 9,
+        "letters": 226,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2079646017699115,
+        "drop": 0.7920353982300885,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "cdb3b94b3c50a8d33313881119c7c7b1e08a348a4018330bc0b86d3ffa8dbf32"
+      },
+      "headings": [
+        "The Guilt of False Prophets. ( b. c. 593.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 36,
+          "text": "The Guilt of False Prophets. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.13.10-16:26:519052:12601",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/13.json",
+      "source_blob": "6fae0718cb20549b226cbf7e85b9cdbafd6612df",
+      "source_record_sha256": "967a647caa6c70f5d097a7e000974ad85f8808a83b25b97fa4fbf74b88af950d",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "1d8056ae7b206d56cd8ded82016b97e59470bc30",
+      "indexed_from": 10,
+      "indexed_to": 16,
+      "reader_sha256": "117be16d2b6664c32dcc9fe1e55396cb479d2cfef1aa66a099cf5b9268ddc354",
+      "reader_length": 9612,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 76,
+        "end": 235,
+        "detected_from": 10,
+        "verse": 10,
+        "letters": 121,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.19834710743801653,
+        "drop": 0.8016528925619835,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "166f8917c891feb073437362931ea1ea65a61aea60c898d862eb31025e2c57ec"
+      },
+      "headings": [
+        "The Punishment of False Prophets; The Doom of False Prophets. ( b. c. 593.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 69,
+          "text": "The Punishment of False Prophets; The Doom of False Prophets. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.13.17-23:26:531653:13547",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/13.json",
+      "source_blob": "6fae0718cb20549b226cbf7e85b9cdbafd6612df",
+      "source_record_sha256": "9e27ca4fdab30b1833074bd7d7938e94fabcdae2f1dafc83492284673ccea0bf",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "1d8056ae7b206d56cd8ded82016b97e59470bc30",
+      "indexed_from": 17,
+      "indexed_to": 23,
+      "reader_sha256": "115d5c3bf7751f4bb11841cdf3ed38742709b3cc804527edbd0b32d79ee34369",
+      "reader_length": 11285,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 51,
+        "end": 1430,
+        "detected_from": 17,
+        "verse": 23,
+        "letters": 115,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15652173913043477,
+        "drop": 0.8434782608695652,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "9392996aa77b7f440e84c1fb9f30ab81ce7c849d84384bf104bf8ea07b03d5cc"
+      },
+      "headings": [
+        "The Guilt of the False Prophetesses. ( b. c. 593.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 44,
+          "text": "The Guilt of the False Prophetesses. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.14.1-11:26:546528:20773",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/14.json",
+      "source_blob": "8c444dac37e3ab6db5e6df11e2c12859bc3ce45f",
+      "source_record_sha256": "93b3274f66d82e46e16021a4c90ffadc844dd8219619da3a4185c6d31ba61b91",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "f1fe28316b67acd4c05c5556c129b38edd7fc466",
+      "indexed_from": 1,
+      "indexed_to": 11,
+      "reader_sha256": "b782c00a479eed5cabae23256facb8feefa264faf8079e1b39d95f7d144e06db",
+      "reader_length": 17231,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 81,
+        "end": 2008,
+        "detected_from": 1,
+        "verse": 11,
+        "letters": 149,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20134228187919467,
+        "drop": 0.7986577181208053,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "25a1db95a947f410b9d6fd770b4eecbc8af9d90a61890b1a6e6ea0b86c4ca702"
+      },
+      "headings": [
+        "The Elders of Israel Rebuked; The Prophet's Address to the Elders. ( b. c. 593.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 74,
+          "text": "The Elders of Israel Rebuked; The Prophet's Address to the Elders. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.14.12-23:26:567301:17817",
+      "chapter": 14,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/14.json",
+      "source_blob": "8c444dac37e3ab6db5e6df11e2c12859bc3ce45f",
+      "source_record_sha256": "2b3d3820c8c9d19e50b661fdf3843d874bbb5c79b2f856741ce204b887c48a9e",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "f1fe28316b67acd4c05c5556c129b38edd7fc466",
+      "indexed_from": 12,
+      "indexed_to": 23,
+      "reader_sha256": "450994b770a989ddba9de4e26646efe7e2730c3c1396d9ac4abb2d4ca5462ac7",
+      "reader_length": 14340,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 109,
+        "end": 2145,
+        "detected_from": 12,
+        "verse": 23,
+        "letters": 131,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1984732824427481,
+        "drop": 0.8015267175572519,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f552a886e159724ff21c3dae2d8490497b8e2bc1745006c0405bc737ae2d65c0"
+      },
+      "headings": [
+        "Destruction of the People Determined; The Variety of the Divine Judgment; A Remnant Preserved. ( b. c. 593.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 102,
+          "text": "Destruction of the People Determined; The Variety of the Divine Judgment; A Remnant Preserved. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.15.1-8:26:586149:13298",
+      "chapter": 15,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/15.json",
+      "source_blob": "2004bb14b7f8adaad1fb0b6afd351dd66558cca7",
+      "source_record_sha256": "2dd0aad7c6c212f4f6b6ca66f5156603a60bbf5d3855b14cedc8119249e3d134",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "259b5856a4498e921d36c1c73fc1fd41aa1b6996",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "ff228057a41ceb71d2e7a01e16aae523207c0e24fbd45712986cd3e64e5b25b2",
+      "reader_length": 9790,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 42,
+        "end": 1048,
+        "detected_from": 1,
+        "verse": 8,
+        "letters": 75,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.12,
+        "drop": 0.88,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b4375b82e544dc3d7a902ba1430bfb6dac3dfa4b308bc6d19b1bea2916c14b32"
+      },
+      "headings": [
+        "Jerusalem a Condemned Vine. ( b. c. 593.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "Jerusalem a Condemned Vine. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.16.1-5:26:601266:10102",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/16.json",
+      "source_blob": "ba5e3c46f0f07d2e871425070d3828d3b5efa916",
+      "source_record_sha256": "5a3b34bad5f8d1e462b4dc6544d1f35cd324d432a876ec5fce07c215a0ff27bd",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "9b8f97a8c6062b9403cab7216f32d8dd7ddec080",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "4ba0eb410314d7ff031fbca03faf16fcbfd1a657735f529cce14bc026743e5e2",
+      "reader_length": 7793,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 46,
+        "end": 300,
+        "detected_from": 1,
+        "verse": 3,
+        "letters": 113,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.19469026548672563,
+        "drop": 0.8053097345132744,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "79848b54d7236f88fcb915095078df0d5d01e16ab1d78b3a64f607159f424dd0"
+      },
+      "headings": [
+        "The Meanness of Judah's Origin. ( b. c. 593.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 39,
+          "text": "The Meanness of Judah's Origin. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.16.6-14:26:611368:11508",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/16.json",
+      "source_blob": "ba5e3c46f0f07d2e871425070d3828d3b5efa916",
+      "source_record_sha256": "b400d6b90def8280906966357671b17176018eb6c0387b3d830deb759c79f5ed",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "9b8f97a8c6062b9403cab7216f32d8dd7ddec080",
+      "indexed_from": 6,
+      "indexed_to": 14,
+      "reader_sha256": "7a2ee0999b138f507f7d5054bc31edcbeacebf1d58fc765c56da2d50dbe4178d",
+      "reader_length": 8871,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 744,
+        "detected_from": 6,
+        "verse": 9,
+        "letters": 28,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.1785714285714286,
+        "drop": 0.8214285714285714,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2fad10c5178070d5d22b7e55789c4c9336681182e93ccb037bd016c4379f35bf"
+      },
+      "headings": [
+        "God's Kindness to Israel. ( b. c. 593.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "God's Kindness to Israel. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.16.15-34:26:622876:24356",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/16.json",
+      "source_blob": "ba5e3c46f0f07d2e871425070d3828d3b5efa916",
+      "source_record_sha256": "9e992d6f476dd4bbc20c21bd586621d3a1457ee4c8ba1b47377786c935a103a6",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "9b8f97a8c6062b9403cab7216f32d8dd7ddec080",
+      "indexed_from": 15,
+      "indexed_to": 34,
+      "reader_sha256": "a9076884982f5987b85e7edc84c787266373d880a20f5e0333ad5b3a8351b5d2",
+      "reader_length": 20214,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 66,
+        "end": 1498,
+        "detected_from": 15,
+        "verse": 24,
+        "letters": 59,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.15254237288135597,
+        "drop": 0.847457627118644,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f21590423bab620a1a2b0ef7f59c7182b2cbdf7d26988378db307ad3969e8db4"
+      },
+      "headings": [
+        "Ingratitude of Israel; Shameful Idolatry of Israel. ( b. c. 593.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 59,
+          "text": "Ingratitude of Israel; Shameful Idolatry of Israel. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.16.35-43:26:647232:13601",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/16.json",
+      "source_blob": "ba5e3c46f0f07d2e871425070d3828d3b5efa916",
+      "source_record_sha256": "b7cb168058e7517bb6bc617421d7a6ae379b678de839838617c0a8da8efd1faf",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "9b8f97a8c6062b9403cab7216f32d8dd7ddec080",
+      "indexed_from": 35,
+      "indexed_to": 43,
+      "reader_sha256": "569dbcab56584d6c6b6c2154ab431df93e38b5d58d6779f53caaabab787dc014",
+      "reader_length": 10909,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 68,
+        "end": 1753,
+        "detected_from": 35,
+        "verse": 43,
+        "letters": 203,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20197044334975367,
+        "drop": 0.7980295566502463,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f78f060877fd2ae2fe3eb448e7400fa5728b20de5f03e2659671624fa0667279"
+      },
+      "headings": [
+        "Grievous Punishment of Israel; Punishment Threatened. ( b. c. 593.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 61,
+          "text": "Grievous Punishment of Israel; Punishment Threatened. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.16.44-59:26:660833:22480",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/16.json",
+      "source_blob": "ba5e3c46f0f07d2e871425070d3828d3b5efa916",
+      "source_record_sha256": "4d9a7f11b539e02b410001b4a9b1e8409bed0462806f40df0e8e83125596742f",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "9b8f97a8c6062b9403cab7216f32d8dd7ddec080",
+      "indexed_from": 44,
+      "indexed_to": 59,
+      "reader_sha256": "2b19e76dadd20de66d9f54bd53116e81ec3bfe37fd574e52ea596502d0412f7c",
+      "reader_length": 17525,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 68,
+        "end": 231,
+        "detected_from": 44,
+        "verse": 45,
+        "letters": 29,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.27586206896551724,
+        "drop": 0.7241379310344828,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "50bc1d65bdd1023da54c9a0e6649b6d2d110b2b125c0072f852db610fcec2207"
+      },
+      "headings": [
+        "The Wickedness of Jerusalem; Punishment of Jerusalem. ( b. c. 593.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 61,
+          "text": "The Wickedness of Jerusalem; Punishment of Jerusalem. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.16.60-63:26:683313:10768",
+      "chapter": 16,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/16.json",
+      "source_blob": "ba5e3c46f0f07d2e871425070d3828d3b5efa916",
+      "source_record_sha256": "ae0fac3d1458e255fa42130339053cbdc142b5d2d71b8523e288b539cff9c479",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "9b8f97a8c6062b9403cab7216f32d8dd7ddec080",
+      "indexed_from": 60,
+      "indexed_to": 63,
+      "reader_sha256": "7f7533bc8f4e46ea69e7ea166023e542aa7d037328c50871c5250e6d20c26daf",
+      "reader_length": 8231,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 50,
+        "end": 648,
+        "detected_from": 60,
+        "verse": 63,
+        "letters": 143,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1398601398601399,
+        "drop": 0.8601398601398601,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "80378a64ceab2d95fd4a384fd96a927edcfe04e864239d473d913185c921612e"
+      },
+      "headings": [
+        "Mercy in Reserve; Promise of Mercy. ( b. c. 593.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 43,
+          "text": "Mercy in Reserve; Promise of Mercy. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.17.1-21:26:695357:29446",
+      "chapter": 17,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/17.json",
+      "source_blob": "f260238a88ba008167ea173a19f11ff9deb62514",
+      "source_record_sha256": "800191ee36466f31efcc30bc88cade81bdd311227e323b325dd325d7478f330e",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "0f5583a53a4bef6f9e427cd606974f293549c530",
+      "indexed_from": 1,
+      "indexed_to": 21,
+      "reader_sha256": "923b88cd118d79a0ab383a509513ca8fd44ed0bea1d2d49fa2d409f7573aafdb",
+      "reader_length": 23020,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 92,
+        "end": 3471,
+        "detected_from": 1,
+        "verse": 21,
+        "letters": 137,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17518248175182483,
+        "drop": 0.8248175182481752,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b3d8a24d39304a247ff9938a6e74372ef430b974d130c5c2edbfc73b0187800d"
+      },
+      "headings": [
+        "The Parable of the Eagles; The Parable Explained; Ruin of Zedekiah Predicted. ( b. c. 593.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 85,
+          "text": "The Parable of the Eagles; The Parable Explained; Ruin of Zedekiah Predicted. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.17.22-24:26:724803:9403",
+      "chapter": 17,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/17.json",
+      "source_blob": "f260238a88ba008167ea173a19f11ff9deb62514",
+      "source_record_sha256": "fb3372b1144bea9ef56b67acb638cf52f69a1d18372852a8f51c7edc22cbc6f8",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "0f5583a53a4bef6f9e427cd606974f293549c530",
+      "indexed_from": 22,
+      "indexed_to": 24,
+      "reader_sha256": "7f26fe8bc7f4958833a48058bbb55daf1f0a682b5893f2f926b4674e03b1a47a",
+      "reader_length": 7281,
+      "status": "FUZZY_REVIEW_ONLY",
+      "range": {
+        "start": 26,
+        "end": 719,
+        "detected_from": 22,
+        "verse": 24,
+        "letters": 177,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18644067796610164,
+        "drop": 0.8135593220338984,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "0240b78f9d69dcaecba1943afd9829b98727c777720b6f1eeaa10a808a2ea567"
+      },
+      "headings": [
+        "Promises of Mercy. ( b. c. 593.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 26,
+          "text": "Promises of Mercy. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.18.1-9:26:737015:21205",
+      "chapter": 18,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/18.json",
+      "source_blob": "fe180887aca31b7b426e605ab75eef22c8bb008b",
+      "source_record_sha256": "d82157ccdfe513f0356806d9104a60bfc9e2b03f731dd8bb4c1a4b2a636f510a",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "f091969b269e447f2a3a9ceda2a7532149bef669",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "78bad22af716f19d9f9658b9819f1ce9a96cb8c74f3261f2cb5eae8ca14f49a6",
+      "reader_length": 17031,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 97,
+        "end": 1278,
+        "detected_from": 1,
+        "verse": 9,
+        "letters": 95,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1578947368421053,
+        "drop": 0.8421052631578947,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "759c3c231cd0898ab3c6b6fd692efadf5385d470f5ca727f7de09fe143ace76c"
+      },
+      "headings": [
+        "Proverb of the Sour Grapes; Reply to the Sour Grapes; Divine Judgments Vindicated. ( b. c. 593.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 90,
+          "text": "Proverb of the Sour Grapes; Reply to the Sour Grapes; Divine Judgments Vindicated. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.18.10-20:26:758220:13738",
+      "chapter": 18,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/18.json",
+      "source_blob": "fe180887aca31b7b426e605ab75eef22c8bb008b",
+      "source_record_sha256": "800c7d2249688ebc1dcf67735888b50bd61ed033d952c71b0e90d6655d87f089",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "f091969b269e447f2a3a9ceda2a7532149bef669",
+      "indexed_from": 10,
+      "indexed_to": 20,
+      "reader_sha256": "049d15fe060bf8b290883e9fed5f3ace88f5913e6a71c93debc43f434efd7eaa",
+      "reader_length": 11088,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 71,
+        "end": 1942,
+        "detected_from": 10,
+        "verse": 20,
+        "letters": 197,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21319796954314718,
+        "drop": 0.7868020304568528,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "d9451ed0f87eb37dd6d7637229602047a4bb0f0d573447222d91ac1e472d0402"
+      },
+      "headings": [
+        "The Ways of God Justified; God's Vindication of Himself. ( b. c. 593.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 64,
+          "text": "The Ways of God Justified; God's Vindication of Himself. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.18.21-29:26:771958:14979",
+      "chapter": 18,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/18.json",
+      "source_blob": "fe180887aca31b7b426e605ab75eef22c8bb008b",
+      "source_record_sha256": "70e3bebc6f592c9888292f572cf1d6f8046bc4f46f72261b4b91ed33b837ef3f",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "f091969b269e447f2a3a9ceda2a7532149bef669",
+      "indexed_from": 21,
+      "indexed_to": 29,
+      "reader_sha256": "85259311a60cb60ac6cb02b0f95054b79df0689dea5f691a99cca23684a45ddf",
+      "reader_length": 11558,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 43,
+        "end": 1545,
+        "detected_from": 21,
+        "verse": 29,
+        "letters": 101,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15841584158415845,
+        "drop": 0.8415841584158416,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a4ca3e5522b1fc497bcf955afa966221cf576bd093674f0bb900e0192de1d6b4"
+      },
+      "headings": [
+        "Encouragement to Repentance. ( b. c. 593.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 36,
+          "text": "Encouragement to Repentance. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.18.30-32:26:786937:4868",
+      "chapter": 18,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/18.json",
+      "source_blob": "fe180887aca31b7b426e605ab75eef22c8bb008b",
+      "source_record_sha256": "a9136f9ed120e9b0417a950eff20bdacdb47a08afb3525b37e8f4577506ab19d",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "f091969b269e447f2a3a9ceda2a7532149bef669",
+      "indexed_from": 30,
+      "indexed_to": 32,
+      "reader_sha256": "3efd8badc55c8919f8ca3b385f8943ecf79c01afdb2b6ce3597230259f070d7a",
+      "reader_length": 3780,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 516,
+        "detected_from": 30,
+        "verse": 32,
+        "letters": 89,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1573033707865169,
+        "drop": 0.8426966292134831,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "74f369c809a027cae0cb82740137890c125fd89c8bb25f137f986dd8411905c0"
+      },
+      "headings": [
+        "Warning against Apostasy. ( b. c. 593.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "Warning against Apostasy. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.19.1-9:26:793121:12555",
+      "chapter": 19,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/19.json",
+      "source_blob": "8a79f2161da37fc5312e8b597cbfc760255adf71",
+      "source_record_sha256": "d5ad6c12508ce756f03c6f8018971ac945aae1e57cbee803f5291f01b7233c92",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "1dfab723544667502819d0ad27c670344e36b5a2",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "207f2c20f7598e7fc63f5b1b857f4f1dd5490fe6960b0eae08efcc58d879b5c7",
+      "reader_length": 9487,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 76,
+        "end": 1181,
+        "detected_from": 1,
+        "verse": 9,
+        "letters": 136,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16176470588235292,
+        "drop": 0.8382352941176471,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "fc9ec114d08c5cd829482faffcf8c352e265d193acc3eb3fcb5ee2230b288546"
+      },
+      "headings": [
+        "The Fall of the Royal Family; Fall of Jehoahaz and Jehoiakim. ( b. c. 593.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 69,
+          "text": "The Fall of the Royal Family; Fall of Jehoahaz and Jehoiakim. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.19.10-14:26:805676:7816",
+      "chapter": 19,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/19.json",
+      "source_blob": "8a79f2161da37fc5312e8b597cbfc760255adf71",
+      "source_record_sha256": "d4723de8522669a03c466e5c0da306c8d1ff67f7633a2844075cbcbebba7ba29",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "1dfab723544667502819d0ad27c670344e36b5a2",
+      "indexed_from": 10,
+      "indexed_to": 14,
+      "reader_sha256": "65a11e349e77f7818f242c5f4f1585eedc7c58c5c65d4ab192723d39ee8f4b44",
+      "reader_length": 6167,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 44,
+        "end": 800,
+        "detected_from": 10,
+        "verse": 14,
+        "letters": 145,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19310344827586212,
+        "drop": 0.8068965517241379,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "24d4b50b9eddf22371068aa60a457398a5f3d0e23c91a5bdc5b934e7e5741090"
+      },
+      "headings": [
+        "The Fall of the Royal Family. ( b. c. 593.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 37,
+          "text": "The Fall of the Royal Family. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.20.1-4:26:814899:4944",
+      "chapter": 20,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/20.json",
+      "source_blob": "3fdce6dfc9af0c72c8e46ae5cf13354882f94acf",
+      "source_record_sha256": "617bf779c1e1ed5d4ec953f45cdcebb40370a51d76d30085743321e749b273b9",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "0f199be0391a09a27be3cd6753d14595f2d78b30",
+      "indexed_from": 1,
+      "indexed_to": 4,
+      "reader_sha256": "5d2dde282925b956adeee6607f41a7243572614d08b08ca54124bc6d153d22cd",
+      "reader_length": 3758,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 51,
+        "end": 577,
+        "detected_from": 1,
+        "verse": 4,
+        "letters": 86,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.13953488372093026,
+        "drop": 0.8604651162790697,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "89b7f9500c86f9744b4ae696feda0ee02b0d1d8865ac9cbde5d61aefc783b251"
+      },
+      "headings": [
+        "The Prophet Consulted by the Elders. ( b. c. 592.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 44,
+          "text": "The Prophet Consulted by the Elders. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.20.5-9:26:819843:9217",
+      "chapter": 20,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/20.json",
+      "source_blob": "3fdce6dfc9af0c72c8e46ae5cf13354882f94acf",
+      "source_record_sha256": "5d0dc308f9673929160e4a05cb909afdf474d433a6c39a75c48430e098c7f520",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "0f199be0391a09a27be3cd6753d14595f2d78b30",
+      "indexed_from": 5,
+      "indexed_to": 9,
+      "reader_sha256": "e33a7296da829a0bd355517dffa4b396a2d3514fbbf38bd1f8b23eb65f3adcc5",
+      "reader_length": 7127,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 51,
+        "end": 1157,
+        "detected_from": 5,
+        "verse": 9,
+        "letters": 157,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.197452229299363,
+        "drop": 0.802547770700637,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "821ab7050b3008447bcdea615e2d8ec5839c1480eeb46fd17060893ab761323d"
+      },
+      "headings": [
+        "God's Gracious Dealings with Israel. ( b. c. 592.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 44,
+          "text": "God's Gracious Dealings with Israel. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.20.10-26:26:829060:22577",
+      "chapter": 20,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/20.json",
+      "source_blob": "3fdce6dfc9af0c72c8e46ae5cf13354882f94acf",
+      "source_record_sha256": "ecc0ff72a7680c3b3db870a52025075384d63d972de9a64cefd65d5351b2dd30",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "0f199be0391a09a27be3cd6753d14595f2d78b30",
+      "indexed_from": 10,
+      "indexed_to": 26,
+      "reader_sha256": "ef6b8f101e7418839f5639677d5edee3632f58c78d071edd867f52d325009607",
+      "reader_length": 17599,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 49,
+        "end": 2699,
+        "detected_from": 10,
+        "verse": 26,
+        "letters": 153,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2222222222222222,
+        "drop": 0.7777777777777778,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "8b349e083c8f6ea146ca1b48448b0098d6a432d3fcb5880317a04057ee0154bd"
+      },
+      "headings": [
+        "The Privileges and Sins of Israel. ( b. c. 592.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 42,
+          "text": "The Privileges and Sins of Israel. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.20.27-32:26:851637:10310",
+      "chapter": 20,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/20.json",
+      "source_blob": "3fdce6dfc9af0c72c8e46ae5cf13354882f94acf",
+      "source_record_sha256": "2a60230072c2a2bcfe4ec582c457fce87d0892d05ed284e8c9915066f1e3581a",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "0f199be0391a09a27be3cd6753d14595f2d78b30",
+      "indexed_from": 27,
+      "indexed_to": 32,
+      "reader_sha256": "e92e910d2527fc37617357b410921c90f9f2813220857c6136c58e229d1eca65",
+      "reader_length": 8563,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 1293,
+        "detected_from": 27,
+        "verse": 32,
+        "letters": 120,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17500000000000004,
+        "drop": 0.825,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "1181fd6c313bfec45a96b4f1c63e6133c03746de9485b93c45f602eb5af2bbca"
+      },
+      "headings": [
+        "The Rebellions of Israel. ( b. c. 592.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "The Rebellions of Israel. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.20.33-44:26:861947:16474",
+      "chapter": 20,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/20.json",
+      "source_blob": "3fdce6dfc9af0c72c8e46ae5cf13354882f94acf",
+      "source_record_sha256": "72b52d2387e85577cea0a59cae22a79bf2ceb5a6977faac88fe70f55ef19470f",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "0f199be0391a09a27be3cd6753d14595f2d78b30",
+      "indexed_from": 33,
+      "indexed_to": 44,
+      "reader_sha256": "05e389f68d1ac9a96e39b3a37e3f1ecba08b5981d496dcbbe2633db9904fcb70",
+      "reader_length": 13067,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 1826,
+        "detected_from": 33,
+        "verse": 42,
+        "letters": 128,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21875,
+        "drop": 0.78125,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "0612d06ea5b0724e9b8211cdf2d2335d24650ca38a3a05b04a5fdf67a7b414c5"
+      },
+      "headings": [
+        "The Sins of Israel. ( b. c. 592.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "The Sins of Israel. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.20.45-49:26:878421:5890",
+      "chapter": 20,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/20.json",
+      "source_blob": "3fdce6dfc9af0c72c8e46ae5cf13354882f94acf",
+      "source_record_sha256": "16bf56073e2ad10e6dec866ec1c5b0e93ada17239c848e66669d72f4340da565",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "0f199be0391a09a27be3cd6753d14595f2d78b30",
+      "indexed_from": 45,
+      "indexed_to": 49,
+      "reader_sha256": "c3e65d96c6cc64c46a2663fa3b8ab8e54789fdec8b27e0b53e5cebf5b40c4ebc",
+      "reader_length": 4469,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 687,
+        "detected_from": 45,
+        "verse": 49,
+        "letters": 51,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17647058823529416,
+        "drop": 0.8235294117647058,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "4ef9181ab0d90cf14d0a3f75fe22d81cfbb21d2e4daa4173ab5dd12bff17ea97"
+      },
+      "headings": [
+        "Judgment and Mercy. ( b. c. 592.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "Judgment and Mercy. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.21.1-7:26:885555:10226",
+      "chapter": 21,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/21.json",
+      "source_blob": "50290c9fb76ce622af87cac81b66ac5554e8e7a0",
+      "source_record_sha256": "2969057d24327668c5d2df47f560b99adb0677ad8c13c75e8c0734b725ae6e06",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "5346bd05210ba6271ba17bd5bc02f02093c41d4f",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "a6d7a282b45fba8ff03c0318d78136798a3135ac3a32b5e09f90446cd2f1b1a6",
+      "reader_length": 8080,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 64,
+        "end": 1151,
+        "detected_from": 1,
+        "verse": 7,
+        "letters": 249,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18473895582329314,
+        "drop": 0.8152610441767069,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "332e3cbd1c2348c3a2f2cac43a1110827911db3ea1003feacff454692a054493"
+      },
+      "headings": [
+        "Threatenings against Israel; Judgments Predicted. ( b. c. 592.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 57,
+          "text": "Threatenings against Israel; Judgments Predicted. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.21.8-17:26:895781:18235",
+      "chapter": 21,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/21.json",
+      "source_blob": "50290c9fb76ce622af87cac81b66ac5554e8e7a0",
+      "source_record_sha256": "f5bbc44014d44808b9661c3b6979148ed92fd53a45e7414d5e23537c5413e103",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "5346bd05210ba6271ba17bd5bc02f02093c41d4f",
+      "indexed_from": 8,
+      "indexed_to": 17,
+      "reader_sha256": "605365e1aa55ea76c2ca844525ded7a79e8fd6f7432de56a3620241f7b6565b8",
+      "reader_length": 13443,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 35,
+        "end": 1425,
+        "detected_from": 8,
+        "verse": 17,
+        "letters": 74,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1351351351351351,
+        "drop": 0.8648648648648649,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c304301a27627b285dc58181fe671a62e1ff8305acd0098d1821dd777dc87427"
+      },
+      "headings": [
+        "Judgments Predicted. ( b. c. 592.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "Judgments Predicted. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.21.18-27:26:914016:15898",
+      "chapter": 21,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/21.json",
+      "source_blob": "50290c9fb76ce622af87cac81b66ac5554e8e7a0",
+      "source_record_sha256": "97650759f744d76c6a20ab2bef0d75838ccb91a785d6123ce2b6ab6d2496f37d",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "5346bd05210ba6271ba17bd5bc02f02093c41d4f",
+      "indexed_from": 18,
+      "indexed_to": 27,
+      "reader_sha256": "2ef2c6cc4ab2e69a8412e1aa8dc167825b39e05637b0cc47965209c64015237e",
+      "reader_length": 12912,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 35,
+        "end": 1635,
+        "detected_from": 18,
+        "verse": 27,
+        "letters": 91,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20879120879120883,
+        "drop": 0.7912087912087912,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "70005205046423a4008a57cf0ffb8c881c38a5c0e693e7df5ab9d14ca4eb203d"
+      },
+      "headings": [
+        "Judgments Predicted. ( b. c. 592.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "Judgments Predicted. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.21.28-32:26:929914:8032",
+      "chapter": 21,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/21.json",
+      "source_blob": "50290c9fb76ce622af87cac81b66ac5554e8e7a0",
+      "source_record_sha256": "dd7711c8c716d0017133c695998b37e54157ddbaab32eeec8b169bfa9be83b9c",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "5346bd05210ba6271ba17bd5bc02f02093c41d4f",
+      "indexed_from": 28,
+      "indexed_to": 32,
+      "reader_sha256": "dd5d761fdd1f2d6670a6c4d39e99f0cc2ccb6c8c4392c8c9c0126b6762410e08",
+      "reader_length": 6232,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 48,
+        "end": 942,
+        "detected_from": 28,
+        "verse": 32,
+        "letters": 111,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1711711711711712,
+        "drop": 0.8288288288288288,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "af6394c725a4946aed04357b743855af85544060c650007596217dc295c345b4"
+      },
+      "headings": [
+        "The Destruction of the Ammonites. ( b. c. 592.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 41,
+          "text": "The Destruction of the Ammonites. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.22.1-16:26:939026:21888",
+      "chapter": 22,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/22.json",
+      "source_blob": "3a0281f100cebd9a86b7654b63ca71d751641fac",
+      "source_record_sha256": "62dab917568d8404de216e0c1e1d29a00574b68856bfa483c2854cbdefd70029",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "1bfc0c2a0a5c7f3665d14a4e8807b71c50ff197e",
+      "indexed_from": 1,
+      "indexed_to": 16,
+      "reader_sha256": "b0f50e6c0a1ea8c204e8cc22954b122031257383913e435ff02a3c91356bc8ab",
+      "reader_length": 16480,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 37,
+        "end": 2265,
+        "detected_from": 1,
+        "verse": 16,
+        "letters": 93,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21505376344086025,
+        "drop": 0.7849462365591398,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b9e5e08ee6330b1f13a0cf29074e72fc8aef6be2877464e4dd70cfa16cd4d2b7"
+      },
+      "headings": [
+        "The Sins of Jerusalem. ( b. c. 591.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "The Sins of Jerusalem. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.22.17-22:26:960914:7674",
+      "chapter": 22,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/22.json",
+      "source_blob": "3a0281f100cebd9a86b7654b63ca71d751641fac",
+      "source_record_sha256": "67107fe116c54d6132396cb5683553ecf351e630ba0bb8b20e58a35d78f94365",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "1bfc0c2a0a5c7f3665d14a4e8807b71c50ff197e",
+      "indexed_from": 17,
+      "indexed_to": 22,
+      "reader_sha256": "2eae2d6bf81959a3ae5cb976899a0e462cd5d160512e2c87ba0a3c81ad11e5aa",
+      "reader_length": 5976,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 37,
+        "end": 901,
+        "detected_from": 17,
+        "verse": 22,
+        "letters": 124,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16129032258064513,
+        "drop": 0.8387096774193549,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "075d77231ba9d0a247e0981f94da7c6e379e5e4c9c5e68406a348e5425cfe7de"
+      },
+      "headings": [
+        "The Sins of Jerusalem. ( b. c. 591.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "The Sins of Jerusalem. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.22.23-31:26:968588:15507",
+      "chapter": 22,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/22.json",
+      "source_blob": "3a0281f100cebd9a86b7654b63ca71d751641fac",
+      "source_record_sha256": "6cb6e2930606fc80b469cd270e77614e259c32068ecb6fd66b3d373c93b66248",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "1bfc0c2a0a5c7f3665d14a4e8807b71c50ff197e",
+      "indexed_from": 23,
+      "indexed_to": 31,
+      "reader_sha256": "162e5e88fda6863073d4c843434e61ab8e7d4fcc46cd4c5217bbd3ed671bb7d1",
+      "reader_length": 12612,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 51,
+        "end": 100,
+        "detected_from": 17,
+        "verse": 17,
+        "letters": 35,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1428571428571429,
+        "drop": 0.8571428571428571,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "08d8c34bac7db190e3e57c2fe7fdd29bd99b0f80456136a9ad56a6b499438a43"
+      },
+      "headings": [
+        "Charge against Prophets and Priests. ( b. c. 591.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 44,
+          "text": "Charge against Prophets and Priests. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.23.1-10:26:985752:12941",
+      "chapter": 23,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/23.json",
+      "source_blob": "9cf03322db588cf5543a3ba9777bfa43dd9e1c9a",
+      "source_record_sha256": "4914fbd1008eed828d116fb81141745fe6f450ec3d3eb6b7b9f28d0636309b22",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "586ec9bb64f8857f1b0257f1903901e8610c3d78",
+      "indexed_from": 1,
+      "indexed_to": 10,
+      "reader_sha256": "c5305169b46e3a593c5f36c9ced2e25b02d32dbf8f576865d3843c3f2e39599c",
+      "reader_length": 10295,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 49,
+        "end": 1388,
+        "detected_from": 1,
+        "verse": 10,
+        "letters": 140,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17142857142857137,
+        "drop": 0.8285714285714286,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "86d4654781a7f54f0f34518baa548b064814243af76a03499bf8f90a47060448"
+      },
+      "headings": [
+        "The Sins of Samaria and Jerusalem. ( b. c. 591.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 42,
+          "text": "The Sins of Samaria and Jerusalem. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.23.11-21:26:998693:11457",
+      "chapter": 23,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/23.json",
+      "source_blob": "9cf03322db588cf5543a3ba9777bfa43dd9e1c9a",
+      "source_record_sha256": "8b845ff7fcf06467d669366de46075ab8b2685b067cec7251238850c6762b4d2",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "586ec9bb64f8857f1b0257f1903901e8610c3d78",
+      "indexed_from": 11,
+      "indexed_to": 21,
+      "reader_sha256": "cd004bb2ef84fe462edbc23ad2d771d87be1ab661b4dde6d492aa10dfd35d40b",
+      "reader_length": 9143,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 49,
+        "end": 486,
+        "detected_from": 11,
+        "verse": 14,
+        "letters": 47,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.17021276595744683,
+        "drop": 0.8297872340425532,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "833747244d0aa54588052630ae23734d533cf1486dc5f0ee8c7b3c6d14a2a2aa"
+      },
+      "headings": [
+        "The Sins of Samaria and Jerusalem. ( b. c. 591.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 42,
+          "text": "The Sins of Samaria and Jerusalem. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.23.22-35:26:1010150:17494",
+      "chapter": 23,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/23.json",
+      "source_blob": "9cf03322db588cf5543a3ba9777bfa43dd9e1c9a",
+      "source_record_sha256": "e54d58a6d2f25944b99be90c22dc14781005199943f14be5a8ad4c6930044fda",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "586ec9bb64f8857f1b0257f1903901e8610c3d78",
+      "indexed_from": 22,
+      "indexed_to": 35,
+      "reader_sha256": "8add5161b1dfd80741047d69ec42e7eab836aba1d28fff75ae935260bc93c699",
+      "reader_length": 13613,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 43,
+        "end": 491,
+        "detected_from": 22,
+        "verse": 24,
+        "letters": 39,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.10256410256410253,
+        "drop": 0.8974358974358975,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ac192db48a62a6f2a547e45d92cda52b5163949567fbe2a9ac13a1766c2df65f"
+      },
+      "headings": [
+        "The Punishment of Jerusalem. ( b. c. 591.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 36,
+          "text": "The Punishment of Jerusalem. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.23.36-49:26:1027644:18400",
+      "chapter": 23,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/23.json",
+      "source_blob": "9cf03322db588cf5543a3ba9777bfa43dd9e1c9a",
+      "source_record_sha256": "81b3d86d129a619f285025ffabcac86826f6eff425d9fa89c4b58d3bd03f5306",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "586ec9bb64f8857f1b0257f1903901e8610c3d78",
+      "indexed_from": 36,
+      "indexed_to": 49,
+      "reader_sha256": "6cc550d0424c82594ea8553dc603a50c27329311efa5f534f73846f8845a7be3",
+      "reader_length": 14937,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 61,
+        "end": 2230,
+        "detected_from": 36,
+        "verse": 49,
+        "letters": 104,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16346153846153844,
+        "drop": 0.8365384615384616,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "17e447438b57ba397fe19ea854a7208a72bef8bb867cb91df4034b95d8c5839e"
+      },
+      "headings": [
+        "Israel and Judah Accused; Judgments Predicted. ( b. c. 591.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 54,
+          "text": "Israel and Judah Accused; Judgments Predicted. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.24.1-14:26:1047166:19878",
+      "chapter": 24,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/24.json",
+      "source_blob": "1526f2d4f9f0cf0f219ee45c2aedc0e08b53a1bc",
+      "source_record_sha256": "e508ae2a3877b4f3b090374b92464f56a720401017e1c1583047e49e7c75e941",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "58de392b7b51265bdfd337474196339feec5147e",
+      "indexed_from": 1,
+      "indexed_to": 14,
+      "reader_sha256": "8598eabc0b6f2eb8cf4ed5e61df03308489095c7105791dba91177bde499150a",
+      "reader_length": 15451,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 78,
+        "end": 2108,
+        "detected_from": 1,
+        "verse": 14,
+        "letters": 172,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18604651162790697,
+        "drop": 0.813953488372093,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "4570c0cfc9316d796d435a176d69029c1d8f02347220a0b22739c4e110293b27"
+      },
+      "headings": [
+        "The Parable of the Boiling Pot; The Explanation of the Parable. ( b. c. 590.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 71,
+          "text": "The Parable of the Boiling Pot; The Explanation of the Parable. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.24.15-27:26:1067044:21840",
+      "chapter": 24,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/24.json",
+      "source_blob": "1526f2d4f9f0cf0f219ee45c2aedc0e08b53a1bc",
+      "source_record_sha256": "32664f21e97a5fcbef9481dd35bbd2623818998d854ef1cb7b79a6d3ba1b893e",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "58de392b7b51265bdfd337474196339feec5147e",
+      "indexed_from": 15,
+      "indexed_to": 27,
+      "reader_sha256": "6799e51c96e38281c7b4cfdd514343a0361cfce7e4496d0512662261b4f02e98",
+      "reader_length": 17425,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 75,
+        "end": 1929,
+        "detected_from": 15,
+        "verse": 27,
+        "letters": 138,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14492753623188404,
+        "drop": 0.855072463768116,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e05f64728e73e0730a1cf03424dca41c0d635c981383ebdae388552f399db161"
+      },
+      "headings": [
+        "The Death of the Prophet's Wife; A Sign of Jerusalem's Ruin. ( b. c. 590.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 68,
+          "text": "The Death of the Prophet's Wife; A Sign of Jerusalem's Ruin. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.25.1-7:26:1090519:11409",
+      "chapter": 25,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/25.json",
+      "source_blob": "a4e8b43509d4143be92ef0958977f326dcefd205",
+      "source_record_sha256": "ca5d030ea567e65e6d5a8865e26392a269ea62ecd02ba186b701e120cf56a003",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "74e509152f5daad3c8880ae77149f8dfcc1f1d3f",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "74d034591454e6edef8294100a79d8ff6ab6ae8979470268045e5c869fac9399",
+      "reader_length": 9063,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 42,
+        "end": 1224,
+        "detected_from": 1,
+        "verse": 7,
+        "letters": 204,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.23039215686274506,
+        "drop": 0.7696078431372549,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "5c6fefce4e6b0caee3571a74e566e907398f23a36c192c10ab2ec378d271c1e5"
+      },
+      "headings": [
+        "Various Nations Threatened. ( b. c. 590.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "Various Nations Threatened. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.25.8-17:26:1101928:14331",
+      "chapter": 25,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/25.json",
+      "source_blob": "a4e8b43509d4143be92ef0958977f326dcefd205",
+      "source_record_sha256": "bd557c5de9c05ff75064944a894b74b670911568285f5bd484a11c784a557128",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "74e509152f5daad3c8880ae77149f8dfcc1f1d3f",
+      "indexed_from": 8,
+      "indexed_to": 17,
+      "reader_sha256": "6075dcc713ab1b4f4d1df54625588f70e9c6db66bcf4461251c7852d3372285d",
+      "reader_length": 11152,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 42,
+        "end": 1631,
+        "detected_from": 8,
+        "verse": 17,
+        "letters": 117,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1367521367521367,
+        "drop": 0.8632478632478633,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "cbe42ee721205531fc07a8ac7290f41ecb8b966e2bdb21c992cb6812b424a717"
+      },
+      "headings": [
+        "Various Nations Threatened. ( b. c. 590.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "Various Nations Threatened. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.26.1-14:26:1118184:14636",
+      "chapter": 26,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/26.json",
+      "source_blob": "77fc491d3805b23743c46e9437bdc787afc6dd54",
+      "source_record_sha256": "7e5e29c5b05ca26d0627f8562eeac553516503d25d32c3f76a839955906a9a07",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "26fa7560e83fb17a3f29752e09245fff33679fc2",
+      "indexed_from": 1,
+      "indexed_to": 14,
+      "reader_sha256": "5c3874c63c96f489ba0c117c56b7f4a0ffd5303853b4e5d63f896228bfe9d12f",
+      "reader_length": 11167,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 2336,
+        "detected_from": 1,
+        "verse": 14,
+        "letters": 126,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19047619047619047,
+        "drop": 0.8095238095238095,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c2fb07bee0b0e31c01748bf9a55245e803f8a9436236e694099a045236ebad08"
+      },
+      "headings": [
+        "The Burden of Tyre. ( b. c. 588.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "The Burden of Tyre. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.26.15-21:26:1132820:13334",
+      "chapter": 26,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/26.json",
+      "source_blob": "77fc491d3805b23743c46e9437bdc787afc6dd54",
+      "source_record_sha256": "6ebe04a2fd09853a1b99e2e225f214c31bda34dc93a8399999227db451bd7130",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "26fa7560e83fb17a3f29752e09245fff33679fc2",
+      "indexed_from": 15,
+      "indexed_to": 21,
+      "reader_sha256": "cbc2837f1e8f01dbb7876ee877f87300160f1b72ec6ab0a83916baa1b27b23fb",
+      "reader_length": 10457,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 1466,
+        "detected_from": 15,
+        "verse": 21,
+        "letters": 105,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1428571428571429,
+        "drop": 0.8571428571428571,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "66e95c6e8b601c5af9764f1e9e6f58a4019b185a9c0971b8d00442a771ca02ac"
+      },
+      "headings": [
+        "The Burden of Tyre. ( b. c. 588.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "The Burden of Tyre. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.27.1-25:26:1147312:26676",
+      "chapter": 27,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/27.json",
+      "source_blob": "397c63771bbdd2eab9e9cccef8d3d762b5e73187",
+      "source_record_sha256": "d1d4fa80bce39931109a7ed104498b5c7336895889041989569fc5936bb7d490",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "f07f9685d801ae3a8622d00042e87008e450d782",
+      "indexed_from": 1,
+      "indexed_to": 25,
+      "reader_sha256": "8457b52be7efc9c2b618163a72cef78c318ab6ff9a5624ec70e523ef6e43643b",
+      "reader_length": 20661,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 38,
+        "end": 3331,
+        "detected_from": 1,
+        "verse": 25,
+        "letters": 102,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20588235294117652,
+        "drop": 0.7941176470588235,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "fed793520c3f05bc6933c3dd2d189cd052b8d6fbbc546af5ccca1cc09c3cba89"
+      },
+      "headings": [
+        "The Prosperity of Tyre. ( b. c. 588.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 31,
+          "text": "The Prosperity of Tyre. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.27.26-36:26:1173988:8946",
+      "chapter": 27,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/27.json",
+      "source_blob": "397c63771bbdd2eab9e9cccef8d3d762b5e73187",
+      "source_record_sha256": "5a904ffb62c1383a9e70c106a743a3b8f1afe96d1004dda6043fb7a7640e7c93",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "f07f9685d801ae3a8622d00042e87008e450d782",
+      "indexed_from": 26,
+      "indexed_to": 36,
+      "reader_sha256": "e962670dca573d50efdfcd1b01c0d3feecbc634d25f8f6e563b8c5287345e9f5",
+      "reader_length": 6961,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 32,
+        "end": 1702,
+        "detected_from": 26,
+        "verse": 36,
+        "letters": 81,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16049382716049387,
+        "drop": 0.8395061728395061,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7ba21b7dbfb57e5b566b0fc5af267cee6c36bb37e4ac1d0c761f1520b1a2486b"
+      },
+      "headings": [
+        "The Fall of Tyre. ( b. c. 588.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 25,
+          "text": "The Fall of Tyre. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.28.1-10:26:1183913:15781",
+      "chapter": 28,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/28.json",
+      "source_blob": "26efb83fd103cfa121393cbb489315668880277e",
+      "source_record_sha256": "6eeda8f874873edfc279b7506e540d131a312bc2b9a641d7272d223c987788de",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "acdd29834f6a3ac6f7ad74fed80d07a9682da680",
+      "indexed_from": 1,
+      "indexed_to": 10,
+      "reader_sha256": "4957915c5e6239d9271c7429fc1989535f1aa79b00b300eb4bce0d29246def64",
+      "reader_length": 12166,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 42,
+        "end": 1357,
+        "detected_from": 1,
+        "verse": 10,
+        "letters": 90,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16666666666666663,
+        "drop": 0.8333333333333334,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f29d963963b9328c292362293f5078c29b329cf7a6834bb689946a080094dfa0"
+      },
+      "headings": [
+        "Fall of the Prince of Tyre. ( b. c. 588.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "Fall of the Prince of Tyre. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.28.11-19:26:1199694:15961",
+      "chapter": 28,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/28.json",
+      "source_blob": "26efb83fd103cfa121393cbb489315668880277e",
+      "source_record_sha256": "a664a1b3770c3c56927f89b33a180c144bab751ba34e9209fa6322fac5a9224d",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "acdd29834f6a3ac6f7ad74fed80d07a9682da680",
+      "indexed_from": 11,
+      "indexed_to": 19,
+      "reader_sha256": "81f7eccce702b41acb2f8bb03ce3bddfee19361e7fae67e470163375d462fa33",
+      "reader_length": 12732,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 42,
+        "end": 1733,
+        "detected_from": 11,
+        "verse": 19,
+        "letters": 100,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22999999999999998,
+        "drop": 0.77,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "9241a27779daeca8b48197257800262dca2aa4af206a5fe099dbcf7bbb17b029"
+      },
+      "headings": [
+        "Fall of the Prince of Tyre. ( b. c. 588.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "Fall of the Prince of Tyre. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.28.20-26:26:1215655:8663",
+      "chapter": 28,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/28.json",
+      "source_blob": "26efb83fd103cfa121393cbb489315668880277e",
+      "source_record_sha256": "46cd029fb9488a00a88508978ae54990bc7f09d6098c4c98abbc3068288a8a98",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "acdd29834f6a3ac6f7ad74fed80d07a9682da680",
+      "indexed_from": 20,
+      "indexed_to": 26,
+      "reader_sha256": "1ea27af14ded20922d081f6f1e29acbfc0f6338f46fd576dc369c89d74a9a09c",
+      "reader_length": 6789,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 33,
+        "end": 1298,
+        "detected_from": 20,
+        "verse": 26,
+        "letters": 202,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17821782178217827,
+        "drop": 0.8217821782178217,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "bda6b1aadd0f91c241a5c210ce0c084c2856e9eff1cccd51bfba4e91fdc9195f"
+      },
+      "headings": [
+        "The Fall of Zidon. ( b. c. 588.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 26,
+          "text": "The Fall of Zidon. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.29.1-7:26:1226279:10774",
+      "chapter": 29,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/29.json",
+      "source_blob": "b5d373650f3ade60e955c0e8b6aae9ee67d56793",
+      "source_record_sha256": "73c2ebf7cb832c5ffd7bb143d9ff9851d89e0ba31bc7e5cd7741b69706c4c4e2",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "f43b62a4c9aa453088d14d849f56e3bb9c0d7095",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "3abcc46f6570cb319d4afac294603552270ccf38e4114ffc4a3bbc2e2e6d9040",
+      "reader_length": 8547,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 53,
+        "end": 1289,
+        "detected_from": 1,
+        "verse": 7,
+        "letters": 138,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2028985507246377,
+        "drop": 0.7971014492753623,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "0de0008186d4d84f27eca5a5d5432ca0ff009210f6fb7ac19a4141996d461a87"
+      },
+      "headings": [
+        "Pride of Pharaoh; The Ruin of Pharaoh. ( b. c. 589.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 46,
+          "text": "Pride of Pharaoh; The Ruin of Pharaoh. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.29.8-16:26:1237053:7975",
+      "chapter": 29,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/29.json",
+      "source_blob": "b5d373650f3ade60e955c0e8b6aae9ee67d56793",
+      "source_record_sha256": "f9afd7376fad93fd5c32bb694b281c3927ed1e8fcd1cb9108f3473b04dba001f",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "f43b62a4c9aa453088d14d849f56e3bb9c0d7095",
+      "indexed_from": 8,
+      "indexed_to": 16,
+      "reader_sha256": "c43727e1de5d54fdb7f00cae6c96cab0f4f57479774ade18d7e1029cbfb7df6f",
+      "reader_length": 6001,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 45,
+        "end": 1576,
+        "detected_from": 8,
+        "verse": 16,
+        "letters": 147,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19727891156462585,
+        "drop": 0.8027210884353742,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "fee5ceb5701c9af6fa18f314dc2dd145496b9cf5f35c96d408ed2e289c1c0766"
+      },
+      "headings": [
+        "Fall and Restoration of Egypt. ( b. c. 589.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 38,
+          "text": "Fall and Restoration of Egypt. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.29.17-21:26:1245028:10312",
+      "chapter": 29,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/29.json",
+      "source_blob": "b5d373650f3ade60e955c0e8b6aae9ee67d56793",
+      "source_record_sha256": "a0c2300a804b15ac811837ac57e25533d4f7cc350763e619b73afcc756915b51",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "f43b62a4c9aa453088d14d849f56e3bb9c0d7095",
+      "indexed_from": 17,
+      "indexed_to": 21,
+      "reader_sha256": "687715ba1ec594c8df39d9875c8937180eaaaac86c4f8fafad4995d210b4d14e",
+      "reader_length": 8517,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 43,
+        "end": 986,
+        "detected_from": 17,
+        "verse": 21,
+        "letters": 136,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19117647058823528,
+        "drop": 0.8088235294117647,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "596884c23ac7440267c21418d8e5007feb0fd813a894f482bec74b0d13426207"
+      },
+      "headings": [
+        "A Promise to Nebuchadnezzar. ( b. c. 589.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 36,
+          "text": "A Promise to Nebuchadnezzar. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.30.1-19:26:1256338:16755",
+      "chapter": 30,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/30.json",
+      "source_blob": "9bfb251cddd7f73904341b6ca61c6ab24037b161",
+      "source_record_sha256": "46a52e5ebc45c9187ab026913ce28d87d6992372d4f94e3a108d31eba61a1fd2",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "6cf1c18090b4fe90c8798f9042d5a63716a0e4ba",
+      "indexed_from": 1,
+      "indexed_to": 19,
+      "reader_sha256": "6df182908b781946fc2ddc2333728a6e3aae85132855cb6effd0e9396dd6fe6e",
+      "reader_length": 12049,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 69,
+        "end": 2743,
+        "detected_from": 1,
+        "verse": 19,
+        "letters": 62,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.24193548387096775,
+        "drop": 0.7580645161290323,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c5a3b6e900e6bf0110542cfe5176337de062e70de90312d7489b836d109222fb"
+      },
+      "headings": [
+        "Prophecy against Egypt; Destruction of Egypt Foretold. ( b. c. 572.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 62,
+          "text": "Prophecy against Egypt; Destruction of Egypt Foretold. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.30.20-26:26:1273093:6912",
+      "chapter": 30,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/30.json",
+      "source_blob": "9bfb251cddd7f73904341b6ca61c6ab24037b161",
+      "source_record_sha256": "082c77f2a6e23a9a6f13f1c8c13f50379c506f9342e5fb4c732c6e9b3f561582",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "6cf1c18090b4fe90c8798f9042d5a63716a0e4ba",
+      "indexed_from": 20,
+      "indexed_to": 26,
+      "reader_sha256": "5ac5396e2f24630b466d355cec4300c8f32d4dae05cfc7bd15f9d7e1968839c6",
+      "reader_length": 5357,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 45,
+        "end": 1250,
+        "detected_from": 20,
+        "verse": 26,
+        "letters": 104,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22115384615384615,
+        "drop": 0.7788461538461539,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e0a4f59a2251d3d4448a86d0759e3d8e2ea8bcf8700b545e6f2914c28db1531b"
+      },
+      "headings": [
+        "Destruction of Egypt Foretold. ( b. c. 572.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 38,
+          "text": "Destruction of Egypt Foretold. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.31.1-9:26:1281849:13443",
+      "chapter": 31,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/31.json",
+      "source_blob": "92706f10c02be75bcd8a3f04410f35895ee66077",
+      "source_record_sha256": "dc5a81611ebe306c11cdb655f15a71ab99a4c7b1ca423eea8666ec5eea8c9c1e",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "8b9a43ac40b866d456aef8b68067a91df47e1ef8",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "a0c41f0073222d46d4dd59fb931d6e4f59f9d3448a1dbad06537411c6cbf7208",
+      "reader_length": 10187,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 47,
+        "end": 400,
+        "detected_from": 1,
+        "verse": 3,
+        "letters": 80,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.17500000000000004,
+        "drop": 0.825,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "0e29d08649b36d666112e7330be4c287a22d918118e294aff8d530cbee464676"
+      },
+      "headings": [
+        "The King of Assyria's Greatness. ( b. c. 588.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 40,
+          "text": "The King of Assyria's Greatness. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.31.10-18:26:1295292:15561",
+      "chapter": 31,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/31.json",
+      "source_blob": "92706f10c02be75bcd8a3f04410f35895ee66077",
+      "source_record_sha256": "eb79237ac57c32dec82d78d994515874270bb79a0dc440e073e88df919136c11",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "8b9a43ac40b866d456aef8b68067a91df47e1ef8",
+      "indexed_from": 10,
+      "indexed_to": 18,
+      "reader_sha256": "4cd4094776b9ae0eaafccf7140a4139011f7ee2f75a1371b32988daf3a498894",
+      "reader_length": 12149,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 67,
+        "end": 2182,
+        "detected_from": 10,
+        "verse": 18,
+        "letters": 247,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17813765182186236,
+        "drop": 0.8218623481781376,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "51493f941464be2e98f2c57c504c0735ef2bbdf98745f87aac101367ff74f85a"
+      },
+      "headings": [
+        "The King of Assyria's Downfall; The Fall of Assyria. ( b. c. 588.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 60,
+          "text": "The King of Assyria's Downfall; The Fall of Assyria. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.32.1-16:26:1313020:16893",
+      "chapter": 32,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/32.json",
+      "source_blob": "63ac7e602bdd13125515bd82bd96553de97c0ff5",
+      "source_record_sha256": "0d94a656bc52a432d237c4496e641045a081fad9ca400b2cc958543eb9f5da8f",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "feb3ae70c4f668a79c66e2b89447c8bf9cb379ec",
+      "indexed_from": 1,
+      "indexed_to": 16,
+      "reader_sha256": "4dfb57f76690c3fbe0bf508d92c6935ea351c5e9ad183ef1ff6606dab004e608",
+      "reader_length": 12937,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 58,
+        "end": 2644,
+        "detected_from": 1,
+        "verse": 16,
+        "letters": 154,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22077922077922074,
+        "drop": 0.7792207792207793,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "053a60452c067d82c01898bfbe1b25a8dea55970f448529ee0b2a33fd9b4da00"
+      },
+      "headings": [
+        "The Fall of Egypt; Lamentation for Pharaoh. ( b. c. 587.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 51,
+          "text": "The Fall of Egypt; Lamentation for Pharaoh. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.32.17-32:26:1329913:19660",
+      "chapter": 32,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/32.json",
+      "source_blob": "63ac7e602bdd13125515bd82bd96553de97c0ff5",
+      "source_record_sha256": "8373d9fcf37beab9e0058e0459d0ad8fdb9df5ffae7d628f6d04227eb01afd93",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "feb3ae70c4f668a79c66e2b89447c8bf9cb379ec",
+      "indexed_from": 17,
+      "indexed_to": 32,
+      "reader_sha256": "0d01bc5bffcc17634a8dd6cdc08ee5e53913a4f5f9fc6980269b69e0a5e7a4f3",
+      "reader_length": 15580,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 64,
+        "end": 3112,
+        "detected_from": 17,
+        "verse": 32,
+        "letters": 162,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20370370370370372,
+        "drop": 0.7962962962962963,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "5327ef43c992912da2e9a782a98c48d940691787e4013254c82fded58bde0dc0"
+      },
+      "headings": [
+        "The Fall of Egypt; Egypt's Destruction Completed. ( b. c. 587.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 57,
+          "text": "The Fall of Egypt; Egypt's Destruction Completed. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.33.1-9:26:1351259:12455",
+      "chapter": 33,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/33.json",
+      "source_blob": "8ccdf5d52ce0864a935745b37928e483e012703d",
+      "source_record_sha256": "3e580a6c5e6ba21a13e27cc090c9aade521cfa318b69d7305545977c2457211f",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "7018b916c1073f2aa644b5dad034533c6184c7c7",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "dbc26728e0799933313355cea5ca821084919a472cfb33b048430d80a1d3cc01",
+      "reader_length": 10089,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 71,
+        "end": 1458,
+        "detected_from": 1,
+        "verse": 9,
+        "letters": 124,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19354838709677424,
+        "drop": 0.8064516129032258,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "af04f0e3f01e64fc5966d3182233a4d5c36296a8696b2afa07b492460ff8df66"
+      },
+      "headings": [
+        "The Watchman's Office; The Prophet a Watchman to Israel. ( b. c. 587.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 64,
+          "text": "The Watchman's Office; The Prophet a Watchman to Israel. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.33.10-20:26:1363714:19443",
+      "chapter": 33,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/33.json",
+      "source_blob": "8ccdf5d52ce0864a935745b37928e483e012703d",
+      "source_record_sha256": "88796ee014f7f87b43bc4473509d3b1bac9a02c8bd9189cc5911499a9cc11584",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "7018b916c1073f2aa644b5dad034533c6184c7c7",
+      "indexed_from": 10,
+      "indexed_to": 20,
+      "reader_sha256": "7ed74da514ea823c155e0b2477005bc35580a45a146a54c29d69297fb68285d5",
+      "reader_length": 16036,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 49,
+        "end": 1933,
+        "detected_from": 10,
+        "verse": 20,
+        "letters": 82,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20731707317073167,
+        "drop": 0.7926829268292683,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ad2d704930d2653896642b153dad3ca1541db78bc06fee61c6ff706013f31174"
+      },
+      "headings": [
+        "The Cavils of the People Answered. ( b. c. 587.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 42,
+          "text": "The Cavils of the People Answered. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.33.21-29:26:1383157:16502",
+      "chapter": 33,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/33.json",
+      "source_blob": "8ccdf5d52ce0864a935745b37928e483e012703d",
+      "source_record_sha256": "a3141f169112a96391509e4bb2bc877b03f9dfa3aabb06b39e210f1ed2e402e5",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "7018b916c1073f2aa644b5dad034533c6184c7c7",
+      "indexed_from": 21,
+      "indexed_to": 29,
+      "reader_sha256": "6e638fd12fa6d6e76db2707374c57166946fd16f397b8dbbe53ae90670a60ad5",
+      "reader_length": 13158,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 73,
+        "end": 1577,
+        "detected_from": 21,
+        "verse": 29,
+        "letters": 114,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22807017543859653,
+        "drop": 0.7719298245614035,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "1059221ad903f2e43d94d7b426538d35fe38d2082b601c7a24c9c47a1adf54b1"
+      },
+      "headings": [
+        "Message to Inhabitants of Judah; Rebuke to the Proud Jews. ( b. c. 587.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 66,
+          "text": "Message to Inhabitants of Judah; Rebuke to the Proud Jews. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.33.30-33:26:1399659:12357",
+      "chapter": 33,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/33.json",
+      "source_blob": "8ccdf5d52ce0864a935745b37928e483e012703d",
+      "source_record_sha256": "3bb970b59b894a704c851cc0b5d1d4fb2233446fb725b8bb6c6befb436f30592",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "7018b916c1073f2aa644b5dad034533c6184c7c7",
+      "indexed_from": 30,
+      "indexed_to": 33,
+      "reader_sha256": "3ec13ce6d0719a7f7516b45869e82d4cfac94e299e7387d79dfbe34aabcf1f1f",
+      "reader_length": 10294,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 818,
+        "detected_from": 30,
+        "verse": 33,
+        "letters": 81,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1728395061728395,
+        "drop": 0.8271604938271605,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "61461431a046345796eca32212b05bd90fe6a0d651ccee31349175f983d866f4"
+      },
+      "headings": [
+        "Hypocritical Professions. ( b. c. 587.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "Hypocritical Professions. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.34.1-6:26:1413666:9021",
+      "chapter": 34,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/34.json",
+      "source_blob": "bad870857d51288e4b3085704f612b434e44268d",
+      "source_record_sha256": "77f1f46bb29e7f058073c5a7ff4326ba260f01ffb5b50cd3c2aeec851b8fc134",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "de06cbf097c5ca30cd7ed84e20037d7d6ab30906",
+      "indexed_from": 1,
+      "indexed_to": 6,
+      "reader_sha256": "29d004e6409a457767e839afb8dcfddaa28c5ba1b6e9ebe9cde2b7f79c27610e",
+      "reader_length": 7222,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 38,
+        "end": 1017,
+        "detected_from": 1,
+        "verse": 6,
+        "letters": 134,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19402985074626866,
+        "drop": 0.8059701492537313,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "112fc1d0d02f2bde4dafc46849e89a889b975a71fb6cdbd417102f0d692d5243"
+      },
+      "headings": [
+        "The Shepherds Reproved. ( b. c. 587.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 31,
+          "text": "The Shepherds Reproved. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.34.7-16:26:1422687:12163",
+      "chapter": 34,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/34.json",
+      "source_blob": "bad870857d51288e4b3085704f612b434e44268d",
+      "source_record_sha256": "db86bfe9cc2c2ce4d136a48e5f859561f3c2001ba0bd4d2162c1d7d46b57591e",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "de06cbf097c5ca30cd7ed84e20037d7d6ab30906",
+      "indexed_from": 7,
+      "indexed_to": 16,
+      "reader_sha256": "e7e62171b3430b09ccc11a3b5e89f64e8ece897e93cc3c93f6bbbe92854d98b2",
+      "reader_length": 9336,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 38,
+        "end": 1770,
+        "detected_from": 7,
+        "verse": 16,
+        "letters": 182,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17582417582417587,
+        "drop": 0.8241758241758241,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "502c5e7495b23172afd24e85f1d491b48b1defb0266ec071f5ce0642117563a0"
+      },
+      "headings": [
+        "The Shepherds Reproved. ( b. c. 587.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 31,
+          "text": "The Shepherds Reproved. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.34.17-31:26:1434850:20801",
+      "chapter": 34,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/34.json",
+      "source_blob": "bad870857d51288e4b3085704f612b434e44268d",
+      "source_record_sha256": "9d526e11762b25416befee86ffb2ffefa7b0b1b52ac5d08b38db96862a735189",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "de06cbf097c5ca30cd7ed84e20037d7d6ab30906",
+      "indexed_from": 17,
+      "indexed_to": 31,
+      "reader_sha256": "67b858f4a34838299f349b82165efdfa026ffe895d63de9aca262f9d6d80e6a7",
+      "reader_length": 15820,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 72,
+        "end": 2373,
+        "detected_from": 17,
+        "verse": 31,
+        "letters": 65,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1384615384615384,
+        "drop": 0.8615384615384616,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "4e2e6009a202ae29a58ddd33674696747d22821aaa9733a4800550430565065d"
+      },
+      "headings": [
+        "God's Care of His Flock; Prediction of Messiah's Kingdom. ( b. c. 587.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 65,
+          "text": "God's Care of His Flock; Prediction of Messiah's Kingdom. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.35.1-9:26:1457398:9068",
+      "chapter": 35,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/35.json",
+      "source_blob": "f744946544f67ba16c8c8130c856e4a4e5762171",
+      "source_record_sha256": "2d9fcb076e9f379194328415ab19f0ea20d5467e2b3a9f77d47036f7f1b5e222",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "296ca320a097ed8d9d55bcdd67b4f278b28a9c91",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "baa2aa5c3fec488dd493eae9ea9f6667e843b6d0d6dc444c81f875120d908d32",
+      "reader_length": 6937,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 32,
+        "end": 1167,
+        "detected_from": 1,
+        "verse": 9,
+        "letters": 87,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1954022988505747,
+        "drop": 0.8045977011494253,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "065903349ab2ac7baf6847544009f4a28e84b18c46a88173458a7b6a32f4bc8f"
+      },
+      "headings": [
+        "The Fall of Edom. ( b. c. 587.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 25,
+          "text": "The Fall of Edom. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.35.10-15:26:1466466:11161",
+      "chapter": 35,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/35.json",
+      "source_blob": "f744946544f67ba16c8c8130c856e4a4e5762171",
+      "source_record_sha256": "fbe172f3efb8f3df7ada909459e8c7985fa614d1f77c375e194b6162880446e1",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "296ca320a097ed8d9d55bcdd67b4f278b28a9c91",
+      "indexed_from": 10,
+      "indexed_to": 15,
+      "reader_sha256": "0966c7d5ce645767f2017d945f2bbf836fb5451c6cbb232eefc9f4f3066a9225",
+      "reader_length": 8748,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 32,
+        "end": 1033,
+        "detected_from": 10,
+        "verse": 15,
+        "letters": 171,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21052631578947367,
+        "drop": 0.7894736842105263,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "65b05ed21caab1d33ae72cbf45291022d7c73cbee482dbf9ccc57a1ae7b400db"
+      },
+      "headings": [
+        "The Fall of Edom. ( b. c. 587.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 25,
+          "text": "The Fall of Edom. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.36.1-15:26:1479183:19577",
+      "chapter": 36,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/36.json",
+      "source_blob": "0783da2f3e2cc1e71f88741e0a55529346ee1552",
+      "source_record_sha256": "c17350173dd80dfc8dca1a58f8e0c719d4d1b6aab8381f56035a1dbf9f69e985",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "ed89c06edb1614ebdf1e35c9dfd157d653a509da",
+      "indexed_from": 1,
+      "indexed_to": 15,
+      "reader_sha256": "e763095dd4663487ac7d66c4508e12e96428fb5a7e67316c845d78b9f354935d",
+      "reader_length": 15212,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 43,
+        "end": 2770,
+        "detected_from": 1,
+        "verse": 15,
+        "letters": 167,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.23353293413173648,
+        "drop": 0.7664670658682635,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "0eaf4cf5ac07e3a04b5edccf3b143fd9eac0bac4e6fa6052facc54e05ff18039"
+      },
+      "headings": [
+        "God's Compassion for Israel. ( b. c. 587.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 36,
+          "text": "God's Compassion for Israel. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.36.16-24:26:1498760:10867",
+      "chapter": 36,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/36.json",
+      "source_blob": "0783da2f3e2cc1e71f88741e0a55529346ee1552",
+      "source_record_sha256": "9d89af446e2a60290e7522c2f5cffe3fc36d9991b0bd70cd738d95601c39fe8e",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "ed89c06edb1614ebdf1e35c9dfd157d653a509da",
+      "indexed_from": 16,
+      "indexed_to": 24,
+      "reader_sha256": "3f268c985d64af2005c501dd4fa7f41cc7df371a063966c633df9baf46539da9",
+      "reader_length": 8693,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 43,
+        "end": 1451,
+        "detected_from": 16,
+        "verse": 24,
+        "letters": 93,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15053763440860213,
+        "drop": 0.8494623655913979,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ab293aa57dae2728dac3a2f18bb97171473cc6c8a145e18660a52e9ced4551a8"
+      },
+      "headings": [
+        "God's Compassion for Israel. ( b. c. 587.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 36,
+          "text": "God's Compassion for Israel. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.36.25-38:26:1509627:21329",
+      "chapter": 36,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/36.json",
+      "source_blob": "0783da2f3e2cc1e71f88741e0a55529346ee1552",
+      "source_record_sha256": "cc9d2df0293c452ed4d76a5109254b0d1efabc460c9b7eb067abb09ec0083aea",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "ed89c06edb1614ebdf1e35c9dfd157d653a509da",
+      "indexed_from": 25,
+      "indexed_to": 38,
+      "reader_sha256": "d1159c36aee530e7ec4ed05387a75b90cf091b1323120ef19b297f181aa5e8e7",
+      "reader_length": 17358,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 115,
+        "end": 409,
+        "detected_from": 25,
+        "verse": 26,
+        "letters": 114,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.24561403508771928,
+        "drop": 0.7543859649122807,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "109acd36cdfda342898d69f364df9babe30ecb99251ebc4d10814a39864ee281"
+      },
+      "headings": [
+        "The Promise of a New Heart; The Promise of Sanctifying Grace; Promised Blessings Must Be Prayed for. ( b. c. 587.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 108,
+          "text": "The Promise of a New Heart; The Promise of Sanctifying Grace; Promised Blessings Must Be Prayed for. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.37.1-14:26:1533157:19458",
+      "chapter": 37,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/37.json",
+      "source_blob": "0c8ba558f19b4a8bc54ae941e7462a7feeba00c8",
+      "source_record_sha256": "275b1ddbdc61efb908bd5c61cf32f46402c4e9518d60abc627323e392bbc5565",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "c06833905d799372cf7560f0cb3fb643ab883a6c",
+      "indexed_from": 1,
+      "indexed_to": 14,
+      "reader_sha256": "a9e73c84fc9f5190ca3a706faa3355dc78f05177163bd98541cd28714fd60894",
+      "reader_length": 14799,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 43,
+        "end": 2118,
+        "detected_from": 1,
+        "verse": 14,
+        "letters": 133,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18045112781954886,
+        "drop": 0.8195488721804511,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "2b661c3464073576da5196165d5c8a8fb292f4418fcb9722089a47ed4dde1e05"
+      },
+      "headings": [
+        "The Vision of the Dry Bones. ( b. c. 586.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 36,
+          "text": "The Vision of the Dry Bones. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.37.15-28:26:1552615:18568",
+      "chapter": 37,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/37.json",
+      "source_blob": "0c8ba558f19b4a8bc54ae941e7462a7feeba00c8",
+      "source_record_sha256": "207ba0b88e3d0199df99b99459f3e1b64243a5de79ce6a4bc2cff57b56b7803a",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "c06833905d799372cf7560f0cb3fb643ab883a6c",
+      "indexed_from": 15,
+      "indexed_to": 28,
+      "reader_sha256": "c66856b20d20d9f5d79edeedb0b6fc79b8fcee50d95cc49206ac0c50a49264aa",
+      "reader_length": 15060,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 33,
+        "end": 2486,
+        "detected_from": 15,
+        "verse": 28,
+        "letters": 99,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.202020202020202,
+        "drop": 0.797979797979798,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "252bb6c3a7961e308deb78491c529845fa5a2b156cd4708cd0c95bfed33e7c73"
+      },
+      "headings": [
+        "Cheering Promises. ( b. c. 586.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 26,
+          "text": "Cheering Promises. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.38.1-13:26:1574206:13211",
+      "chapter": 38,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/38.json",
+      "source_blob": "6ecd9fc2c529b1b2c2fbeea677e2cdb643d413a2",
+      "source_record_sha256": "7778d5001c9c57a5399c8c61ab433920e5220f8e0e36dce10dc47296483e965f",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "3707ed34b78d33fbb238eb22a2b460e72a1dd750",
+      "indexed_from": 1,
+      "indexed_to": 13,
+      "reader_sha256": "d8e67c37752715ced32886cee697b07f015be7acd8952c036f1364caa6289bfd",
+      "reader_length": 10463,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 45,
+        "end": 2214,
+        "detected_from": 1,
+        "verse": 13,
+        "letters": 206,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17961165048543692,
+        "drop": 0.8203883495145631,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "343be61de31f1c9f251a1a0c7ebe2a40606a46f588c3b0d28f8d42c13ad1429c"
+      },
+      "headings": [
+        "The Judgment of Gog and Magog. ( b. c. 585.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 38,
+          "text": "The Judgment of Gog and Magog. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.38.14-23:26:1587417:14412",
+      "chapter": 38,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/38.json",
+      "source_blob": "6ecd9fc2c529b1b2c2fbeea677e2cdb643d413a2",
+      "source_record_sha256": "d076ecfa146bcf1d482fd627baea3bafbc3ed0d24da016105989c2b9ed454607",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "3707ed34b78d33fbb238eb22a2b460e72a1dd750",
+      "indexed_from": 14,
+      "indexed_to": 23,
+      "reader_sha256": "7fa413c6fca4acb5e5e973f84997b021f184714c97113edb803cafe4f54d85a5",
+      "reader_length": 11127,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 45,
+        "end": 1935,
+        "detected_from": 14,
+        "verse": 23,
+        "letters": 106,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14150943396226412,
+        "drop": 0.8584905660377359,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f20dfee4b84c020a33c2ed72d4d6918278f5d553f01489105e9bc6441b3913e3"
+      },
+      "headings": [
+        "The Judgment of Gog and Magog. ( b. c. 585.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 38,
+          "text": "The Judgment of Gog and Magog. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.39.1-7:26:1603114:7900",
+      "chapter": 39,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/39.json",
+      "source_blob": "868903b4519fad449df36711c5081db5ee527206",
+      "source_record_sha256": "bef32e1e90b0dd605372759945348542b882437111ed3dfb90ac9006e2252af1",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "f89931ba46d763ca968ebd52e341fc10974352ec",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "7ecda29adb1464f5c77d57ff25b52dd4f8aad3010ee64285462fcf1f43c0b057",
+      "reader_length": 6012,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 45,
+        "end": 1098,
+        "detected_from": 1,
+        "verse": 7,
+        "letters": 148,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18243243243243246,
+        "drop": 0.8175675675675675,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f77d9a5b2c0d1e6c94623ae2a85e04e94b32b8888ff75dd7dc8a671dfa23b73a"
+      },
+      "headings": [
+        "The Judgment of Gog and Magog. ( b. c. 585.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 38,
+          "text": "The Judgment of Gog and Magog. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.39.8-22:26:1611014:21362",
+      "chapter": 39,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/39.json",
+      "source_blob": "868903b4519fad449df36711c5081db5ee527206",
+      "source_record_sha256": "66bba98014131dc42861e4d72541914c7f8cfef39378e9b43edf86390c824da8",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "f89931ba46d763ca968ebd52e341fc10974352ec",
+      "indexed_from": 8,
+      "indexed_to": 22,
+      "reader_sha256": "23afbd595f5605fd9e909abca90a37233eeb3fff5d45d9d26cb146fd9de0eea2",
+      "reader_length": 17248,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 35,
+        "end": 2621,
+        "detected_from": 8,
+        "verse": 22,
+        "letters": 70,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17142857142857137,
+        "drop": 0.8285714285714286,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "bb33489127d0e8e0ecca1509c75309bb1a941623dd7c87737c00c3cbb2a07c2f"
+      },
+      "headings": [
+        "The Judgment of Gog. ( b. c. 585.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "The Judgment of Gog. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.39.23-29:26:1632376:9121",
+      "chapter": 39,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/39.json",
+      "source_blob": "868903b4519fad449df36711c5081db5ee527206",
+      "source_record_sha256": "89de080cf610389f6210e87d2322e9e765e5fb08e779ef7b1c874fb4a46a30da",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "f89931ba46d763ca968ebd52e341fc10974352ec",
+      "indexed_from": 23,
+      "indexed_to": 29,
+      "reader_sha256": "0ecb3755ac0f74bb23097d37b9cb4cb362f4e33480a4f5e42a17ba28251c3cf6",
+      "reader_length": 7377,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 1236,
+        "detected_from": 23,
+        "verse": 29,
+        "letters": 97,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19587628865979378,
+        "drop": 0.8041237113402062,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "81a37f6df2697e2bef2d14e3826dbed31529032f947213d5d1ff27cee53550e6"
+      },
+      "headings": [
+        "Mercy Promised to Israel. ( b. c. 585.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "Mercy Promised to Israel. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.40.1-4:26:1647753:7185",
+      "chapter": 40,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/40.json",
+      "source_blob": "12e59da09b38b41bcab91a3cf216b18a51510fd3",
+      "source_record_sha256": "7f3f9e345103c45a1eb2a0c0c957086bc595556b7dfde5217e0ab38adb2461cb",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "099fb675fbf635f9c0f23adf4a4c8b4c7dd96c54",
+      "indexed_from": 1,
+      "indexed_to": 4,
+      "reader_sha256": "145a6f9ffc0c4d32165851914aea7c55284b35a8eba1c1745dfacbbdf77fa94b",
+      "reader_length": 5676,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 898,
+        "detected_from": 1,
+        "verse": 4,
+        "letters": 208,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21634615384615385,
+        "drop": 0.7836538461538461,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a01e256f43c0446a0fc9ec9fe44f8fe59dc4ab3ae31b66aee91b9d383283b9e0"
+      },
+      "headings": [
+        "The Vision of the Temple. ( b. c. 574.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "The Vision of the Temple. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.40.5-26:26:1654938:16082",
+      "chapter": 40,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/40.json",
+      "source_blob": "12e59da09b38b41bcab91a3cf216b18a51510fd3",
+      "source_record_sha256": "a37ee5f3cb6bad4a210fab3da3ec86b126110bd2ecf5eb571059e95a0de30665",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "099fb675fbf635f9c0f23adf4a4c8b4c7dd96c54",
+      "indexed_from": 5,
+      "indexed_to": 26,
+      "reader_sha256": "801e104c52bd7373ed87abc21d9286d35f06e36f1220d82b97831341cb004ada",
+      "reader_length": 12424,
+      "status": "FUZZY_REVIEW_ONLY",
+      "range": {
+        "start": 33,
+        "end": 271,
+        "detected_from": 5,
+        "verse": 5,
+        "letters": 178,
+        "full_verse": true,
+        "score": 0.9943820224719101,
+        "after": 0.2359550561797753,
+        "drop": 0.7584269662921348,
+        "prefix": 0.9887640449438202,
+        "reconstruction_ok": true,
+        "slice_sha256": "313bcbbdcdcf61d464e1f25090274fdcdc70b940bc773b2a330f8ae3b76d5e1c"
+      },
+      "headings": [
+        "The Vision of the Temple. ( b. c. 574.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "The Vision of the Temple. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.40.27-38:26:1671020:4860",
+      "chapter": 40,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/40.json",
+      "source_blob": "12e59da09b38b41bcab91a3cf216b18a51510fd3",
+      "source_record_sha256": "1e41e96ad7b678b2fe6c8610d7968867e037d2dc817f196a7b4285e215c34dc1",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "099fb675fbf635f9c0f23adf4a4c8b4c7dd96c54",
+      "indexed_from": 27,
+      "indexed_to": 38,
+      "reader_sha256": "95dc6c70437abf615286848063da8c7d7cc31b5e0e47cec33e95952349f72c2a",
+      "reader_length": 3543,
+      "status": "FUZZY_REVIEW_ONLY",
+      "range": {
+        "start": 33,
+        "end": 1835,
+        "detected_from": 27,
+        "verse": 38,
+        "letters": 89,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2696629213483146,
+        "drop": 0.7303370786516854,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "4d8585fc868c8b4cb22783ccddf9fd69cc8862af8cd162db61c0cc66eb4d1276"
+      },
+      "headings": [
+        "The Vision of the Temple. ( b. c. 574.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "The Vision of the Temple. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.40.39-49:26:1675880:8301",
+      "chapter": 40,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/40.json",
+      "source_blob": "12e59da09b38b41bcab91a3cf216b18a51510fd3",
+      "source_record_sha256": "8e4dc4022a461224d7ed7153087798792d0e1755522edbb16c1322d0fd19777d",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "099fb675fbf635f9c0f23adf4a4c8b4c7dd96c54",
+      "indexed_from": 39,
+      "indexed_to": 49,
+      "reader_sha256": "c89e4c5826f808751772f259baa7a6a3b3d93062c9bc2902e5cff159e7940263",
+      "reader_length": 6080,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 606,
+        "detected_from": 39,
+        "verse": 42,
+        "letters": 62,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.14516129032258063,
+        "drop": 0.8548387096774194,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c30a1879b073ff309686f3c779462f99903ea75c2f9ccfd4f78a387652a6f500"
+      },
+      "headings": [
+        "The Vision of the Temple. ( b. c. 574.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "The Vision of the Temple. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.41.1-11:26:1686545:6559",
+      "chapter": 41,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/41.json",
+      "source_blob": "9de50c31dedd2b27353798f14d46787da9c9b6b3",
+      "source_record_sha256": "ac5f184ceb9782a742f25c8b507e0306e58e6bc2eb175fc39d4a4405bdc2d709",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "8d0059db6438d8d0723cfb759995cf8d70c5aa59",
+      "indexed_from": 1,
+      "indexed_to": 11,
+      "reader_sha256": "627d6d77404b4291ed5a181413a89f75b2cd733213c701577ceba18d345382b9",
+      "reader_length": 4846,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 1997,
+        "detected_from": 1,
+        "verse": 11,
+        "letters": 163,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2024539877300614,
+        "drop": 0.7975460122699386,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "21c41ccc8c10e975204414d2b25101276a19a66fda542b2b1a624c14a0bc6d28"
+      },
+      "headings": [
+        "The Vision of the Temple. ( b. c. 574.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "The Vision of the Temple. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.41.12-26:26:1693104:7678",
+      "chapter": 41,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/41.json",
+      "source_blob": "9de50c31dedd2b27353798f14d46787da9c9b6b3",
+      "source_record_sha256": "3035e056e88b2fc20dc41a88e75234ea675f7de3fd941b88a4925a83464a529a",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "8d0059db6438d8d0723cfb759995cf8d70c5aa59",
+      "indexed_from": 12,
+      "indexed_to": 26,
+      "reader_sha256": "d8c18ccc39db02b340e745174bc499fef4e84c249404546b1cc21bf8fa94966d",
+      "reader_length": 5548,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 280,
+        "detected_from": 12,
+        "verse": 13,
+        "letters": 21,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.09523809523809523,
+        "drop": 0.9047619047619048,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7c1ccd6ac0fc269a86d55bdf2accdc445549e9aeafe6a5d5ee9e226e5b6505bc"
+      },
+      "headings": [
+        "The Vision of the Temple. ( b. c. 574.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "The Vision of the Temple. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.42.1-14:26:1701644:9242",
+      "chapter": 42,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/42.json",
+      "source_blob": "9745861990511f5b5f24eb3ecee58e916936bcf7",
+      "source_record_sha256": "18a446c474677bf79f5e39c27662b22e7fd692f82ccf3f0c9d4af5820882692b",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "b7b259e8d48f1b2ae60f66e327db6bc6767eea90",
+      "indexed_from": 1,
+      "indexed_to": 14,
+      "reader_sha256": "bb8fbe092583cd0cd3110deb748ac410c68f937abd91db619b59691e14fe57a0",
+      "reader_length": 6994,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 243,
+        "detected_from": 1,
+        "verse": 1,
+        "letters": 161,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.26086956521739135,
+        "drop": 0.7391304347826086,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7ab6c483dc1f94e2d30e73e9a31631f81be96101c415cb97e067619a208c9a51"
+      },
+      "headings": [
+        "The Vision of the Temple. ( b. c. 574.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "The Vision of the Temple. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.42.15-20:26:1710886:3141",
+      "chapter": 42,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/42.json",
+      "source_blob": "9745861990511f5b5f24eb3ecee58e916936bcf7",
+      "source_record_sha256": "9ac0bac030c048c5853490a23a757b61abab36313f1a51b78b83112dc6983145",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "b7b259e8d48f1b2ae60f66e327db6bc6767eea90",
+      "indexed_from": 15,
+      "indexed_to": 20,
+      "reader_sha256": "5f7c605406b25e5b04e63780cb1323c8deddeae80844ac41201a4000f008bd40",
+      "reader_length": 2399,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 748,
+        "detected_from": 15,
+        "verse": 20,
+        "letters": 139,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20143884892086328,
+        "drop": 0.7985611510791367,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "63520ab9b0be6fffc02773d9db2f4fd8203a19722441f01da426cd443452005e"
+      },
+      "headings": [
+        "The Vision of the Temple. ( b. c. 574.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "The Vision of the Temple. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.43.1-6:26:1715310:8404",
+      "chapter": 43,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/43.json",
+      "source_blob": "5a7df7cdb192a2b63e3ea7ff4d1411acf625cad2",
+      "source_record_sha256": "df2f8aeba86dfb58669c3900029492732859b2d6e04971ab0ad304d72127bda6",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "eceb91a508af0655504dc89784374cd8aa6e6f43",
+      "indexed_from": 1,
+      "indexed_to": 6,
+      "reader_sha256": "eb31cfc236f68737a7965ade9b1d543e3b40f4cc5a2bccf3f2fffdac8bff1b36",
+      "reader_length": 6065,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 820,
+        "detected_from": 1,
+        "verse": 6,
+        "letters": 57,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17543859649122806,
+        "drop": 0.8245614035087719,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c0d536106a17a3c373d08cd3cf1ac8c210a4e598486d3426af78ee67558b5410"
+      },
+      "headings": [
+        "The Vision of the Temple. ( b. c. 574.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "The Vision of the Temple. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.43.7-12:26:1723714:10986",
+      "chapter": 43,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/43.json",
+      "source_blob": "5a7df7cdb192a2b63e3ea7ff4d1411acf625cad2",
+      "source_record_sha256": "0c1650fca9660a8365696e9892acd796a3964806293f44ca63e3e21c077ba1f9",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "eceb91a508af0655504dc89784374cd8aa6e6f43",
+      "indexed_from": 7,
+      "indexed_to": 12,
+      "reader_sha256": "89a36d02dd7ca09ad3ca62528ccf519703dac8b46e30dd2566657bf696d0023a",
+      "reader_length": 8833,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 1446,
+        "detected_from": 7,
+        "verse": 12,
+        "letters": 118,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1694915254237288,
+        "drop": 0.8305084745762712,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f70e37ad608d12ea2746da21307eb8a303c95caa8dc7fbd3aa302723ddbacc71"
+      },
+      "headings": [
+        "The Vision of the Temple. ( b. c. 574.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "The Vision of the Temple. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.43.13-27:26:1734700:9907",
+      "chapter": 43,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/43.json",
+      "source_blob": "5a7df7cdb192a2b63e3ea7ff4d1411acf625cad2",
+      "source_record_sha256": "a313e31500ba66723e9ee89cdea716a563a933a337ac465365fa3073c85d93f5",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "eceb91a508af0655504dc89784374cd8aa6e6f43",
+      "indexed_from": 13,
+      "indexed_to": 27,
+      "reader_sha256": "a7c71abecf23fb55e0b485acd6c9be3895fc292042858ffe3da8c01d94694123",
+      "reader_length": 7104,
+      "status": "FUZZY_REVIEW_ONLY",
+      "range": {
+        "start": 33,
+        "end": 2604,
+        "detected_from": 13,
+        "verse": 27,
+        "letters": 169,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20118343195266275,
+        "drop": 0.7988165680473372,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b7afda9a2bdfe3fe8549585a31235f70738c6b5f0575f9a17743805d691a1198"
+      },
+      "headings": [
+        "The Vision of the Temple. ( b. c. 574.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "The Vision of the Temple. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.44.1-3:26:1745525:3538",
+      "chapter": 44,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/44.json",
+      "source_blob": "1ade13b6032d7b8b03fe307ecdff6ae8388c475e",
+      "source_record_sha256": "b29a7b38d8311cb2cbe46240bb3610f7284bb7c4759e37ace100e5fcf42787c2",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "59993abaf8292743c0d0a1f117b624dd81ad6166",
+      "indexed_from": 1,
+      "indexed_to": 3,
+      "reader_sha256": "b4615992c4139ba0cb7ec36a07d5a0cdbf47e2f03013cc82c36790c9a9f43a9a",
+      "reader_length": 2826,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 46,
+        "end": 545,
+        "detected_from": 1,
+        "verse": 3,
+        "letters": 132,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21969696969696972,
+        "drop": 0.7803030303030303,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e23df112cd6b741601884ffb2c50aa343e21af47ec04532360b7968ce2ffde70"
+      },
+      "headings": [
+        "Message of the House of Israel. ( b. c. 574.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 39,
+          "text": "Message of the House of Israel. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.44.4-9:26:1749063:9441",
+      "chapter": 44,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/44.json",
+      "source_blob": "1ade13b6032d7b8b03fe307ecdff6ae8388c475e",
+      "source_record_sha256": "457e5fe926bb8eeb824ccc100558e508523e69e14188227090c2fd89ec4e7a86",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "59993abaf8292743c0d0a1f117b624dd81ad6166",
+      "indexed_from": 4,
+      "indexed_to": 9,
+      "reader_sha256": "a29250f83a04c50a0201002682016809b2df89a522356bb09c568dd6e76692a4",
+      "reader_length": 7387,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 1244,
+        "detected_from": 4,
+        "verse": 9,
+        "letters": 140,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1785714285714286,
+        "drop": 0.8214285714285714,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "a868a5371961bc79ebc5121fdd45cf839c03b20e4c189ac9d7a582d441402bcb"
+      },
+      "headings": [
+        "Idolatry of the Levites. ( b. c. 574.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "Idolatry of the Levites. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.44.10-16:26:1758504:6602",
+      "chapter": 44,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/44.json",
+      "source_blob": "1ade13b6032d7b8b03fe307ecdff6ae8388c475e",
+      "source_record_sha256": "e466522732b4eab739a393cb5d7158087323c76dfbd8a761631474c270f69c52",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "59993abaf8292743c0d0a1f117b624dd81ad6166",
+      "indexed_from": 10,
+      "indexed_to": 16,
+      "reader_sha256": "24131db49e707c44d1cf882202f37f7ed17017d7bc5543b2302d33d88fa4a2ad",
+      "reader_length": 5217,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 43,
+        "end": 1432,
+        "detected_from": 10,
+        "verse": 16,
+        "letters": 98,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2142857142857143,
+        "drop": 0.7857142857142857,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7a19e00471f6d6ad0c79850b1dfe4a8bb3206c5350b1eebe1919a462bdd74ed7"
+      },
+      "headings": [
+        "Idolatrous Priests Degraded. ( b. c. 574.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 36,
+          "text": "Idolatrous Priests Degraded. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.44.17-31:26:1765106:15514",
+      "chapter": 44,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/44.json",
+      "source_blob": "1ade13b6032d7b8b03fe307ecdff6ae8388c475e",
+      "source_record_sha256": "cf303ef69906fd039c71747e8773d4c9d3df89145df330659573a50e5a0b1a35",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "59993abaf8292743c0d0a1f117b624dd81ad6166",
+      "indexed_from": 17,
+      "indexed_to": 31,
+      "reader_sha256": "46561e492b1ec0056e5c5d4cdc26581ca9aa2a7971d18b604418112377f23d36",
+      "reader_length": 11899,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 49,
+        "end": 2509,
+        "detected_from": 17,
+        "verse": 31,
+        "letters": 77,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.24675324675324672,
+        "drop": 0.7532467532467533,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "67f324bd00625e26186e541a4b25f6f993aac3deb52caea7ec7b486726c7b240"
+      },
+      "headings": [
+        "Directions Concerning the Priests. ( b. c. 574.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 42,
+          "text": "Directions Concerning the Priests. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.45.1-8:26:1782007:8334",
+      "chapter": 45,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/45.json",
+      "source_blob": "ce3e7a5689a34ac16d788ce317360e44945cf1e3",
+      "source_record_sha256": "46bc4d2cefc3fc490aef0f98ae5148cf09ccb338f63add757a9c81ca19b2071b",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "3efabb5c354d30b7cec198d339fbe4cb856a2206",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "bc3222585922f9983bb46b5bd461ed4096cee7a88b74a38252b283917647af02",
+      "reader_length": 6783,
+      "status": "FUZZY_REVIEW_ONLY",
+      "range": {
+        "start": 38,
+        "end": 1872,
+        "detected_from": 1,
+        "verse": 8,
+        "letters": 147,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18367346938775508,
+        "drop": 0.8163265306122449,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "9f855e3af14e00cfc3ba4732ced5f6c25c0cf367c99b6744f6628f9a4c0e349e"
+      },
+      "headings": [
+        "The Division of the Holy Land. ( b. c. 574.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 38,
+          "text": "The Division of the Holy Land. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.45.9-12:26:1790341:5411",
+      "chapter": 45,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/45.json",
+      "source_blob": "ce3e7a5689a34ac16d788ce317360e44945cf1e3",
+      "source_record_sha256": "01f070582757b6de880846a6135796939e8f95c63a44abe1f1383461827c1ab9",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "3efabb5c354d30b7cec198d339fbe4cb856a2206",
+      "indexed_from": 9,
+      "indexed_to": 12,
+      "reader_sha256": "c37e0aefd546bf8c0952827cdfe1a3a9c76c12009f4d008dbf45b4c17b492b18",
+      "reader_length": 4124,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 32,
+        "end": 387,
+        "detected_from": 9,
+        "verse": 11,
+        "letters": 73,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.273972602739726,
+        "drop": 0.726027397260274,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f29c8a89314aaff9419f2e40840a867e9bba34598a725c9fe7e547b8deaea8a0"
+      },
+      "headings": [
+        "Rules of Justice. ( b. c. 574.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 25,
+          "text": "Rules of Justice. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.45.13-25:26:1795752:14131",
+      "chapter": 45,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/45.json",
+      "source_blob": "ce3e7a5689a34ac16d788ce317360e44945cf1e3",
+      "source_record_sha256": "d736c7393cb8a08fc2f8e291f01494db76433e3020c873ccd6035263230344f5",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "3efabb5c354d30b7cec198d339fbe4cb856a2206",
+      "indexed_from": 13,
+      "indexed_to": 25,
+      "reader_sha256": "3ebd6623b9779fe2a9f9b728cc17ca9024a31ee38917c490bad10d84d32cf42a",
+      "reader_length": 10894,
+      "status": "FUZZY_REVIEW_ONLY",
+      "range": {
+        "start": 27,
+        "end": 2344,
+        "detected_from": 13,
+        "verse": 25,
+        "letters": 185,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18918918918918914,
+        "drop": 0.8108108108108109,
+        "prefix": 0.9594594594594594,
+        "reconstruction_ok": true,
+        "slice_sha256": "e2db582efae672f20be8d046d50b069b9861fb3a65f66456719dec358f5c9eed"
+      },
+      "headings": [
+        "Oblations Enjoined. ( b. c. 574.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "Oblations Enjoined. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.46.1-15:26:1810526:14093",
+      "chapter": 46,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/46.json",
+      "source_blob": "09b40079bbd565542a669a3f8a94ad06ac4452c1",
+      "source_record_sha256": "68738d0da208d68a11b82d6c12faa5687a40ce570105628628bf3c406d89d829",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "80610dee8a35715c62435f81e9f0d0a5fc4b3852",
+      "indexed_from": 1,
+      "indexed_to": 15,
+      "reader_sha256": "452698be5dffacd9a37e5f6430e83c74f054c9bfe3eacc61883424bdef91f7aa",
+      "reader_length": 10763,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 41,
+        "end": 1279,
+        "detected_from": 1,
+        "verse": 7,
+        "letters": 116,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.1637931034482759,
+        "drop": 0.8362068965517241,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "fd5ab8d859085e68f203fa0ca1dc068ea8ab2cf68f1c591c5a5683ed7fc57fc7"
+      },
+      "headings": [
+        "Rules Relating to Worship. ( b. c. 574.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 34,
+          "text": "Rules Relating to Worship. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.46.16-18:26:1824619:3491",
+      "chapter": 46,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/46.json",
+      "source_blob": "09b40079bbd565542a669a3f8a94ad06ac4452c1",
+      "source_record_sha256": "57b7e3d91b6661a80d367e37cfc4228a03ef9ad15d99e8758ad40eedf130afff",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "80610dee8a35715c62435f81e9f0d0a5fc4b3852",
+      "indexed_from": 16,
+      "indexed_to": 18,
+      "reader_sha256": "fbfe4da9e530358a01451bba54bace0925be9c818b48b94611d5bee35a36e10f",
+      "reader_length": 2792,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 56,
+        "end": 670,
+        "detected_from": 16,
+        "verse": 18,
+        "letters": 200,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21999999999999997,
+        "drop": 0.78,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "d700de5977b9d7ca4e9ede5d8492dacdcc7c12531b6faa0161605c2cb12841ec"
+      },
+      "headings": [
+        "Laws Concerning the Prince's Inheritance. ( b. c. 574.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 49,
+          "text": "Laws Concerning the Prince's Inheritance. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.46.19-24:26:1828110:3744",
+      "chapter": 46,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/46.json",
+      "source_blob": "09b40079bbd565542a669a3f8a94ad06ac4452c1",
+      "source_record_sha256": "00e90329915753743fc68c05a96c061e1760de98f7228dffd2fd336b69999953",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "80610dee8a35715c62435f81e9f0d0a5fc4b3852",
+      "indexed_from": 19,
+      "indexed_to": 24,
+      "reader_sha256": "53095120d261fc3e315ac90987efe6855aab112aa129786aaa3f2141d1827770",
+      "reader_length": 2800,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 42,
+        "end": 1065,
+        "detected_from": 19,
+        "verse": 24,
+        "letters": 106,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19811320754716977,
+        "drop": 0.8018867924528302,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "207a2e0798a023fcbb7d2ce4e47d29769b4f086ccfae71242838661a2fc9d5d5"
+      },
+      "headings": [
+        "Buildings about the Temple. ( b. c. 574.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 35,
+          "text": "Buildings about the Temple. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.47.1-12:26:1832483:23337",
+      "chapter": 47,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/47.json",
+      "source_blob": "567bcfcace09d4e43bf2842ff49c02322985380d",
+      "source_record_sha256": "f5c01120d6edaad927cbe09b63cdec824f99abb6f4aa7c57dace88d860e9bb42",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "9ffb41471504e45d8fe613fb46263a93b56089c6",
+      "indexed_from": 1,
+      "indexed_to": 12,
+      "reader_sha256": "bb18ccabb8fcee3287f7a29e0cd01a7b13460c9a1e9918c9f6d81e63dd40475f",
+      "reader_length": 17883,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 45,
+        "end": 2489,
+        "detected_from": 1,
+        "verse": 12,
+        "letters": 286,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20629370629370625,
+        "drop": 0.7937062937062938,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7c95a735e3a71f5d201fc6e2f4d5f75299b7b789d33051a47f5473d1f3163863"
+      },
+      "headings": [
+        "The Vision of the Holy Waters. ( b. c. 574.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 38,
+          "text": "The Vision of the Holy Waters. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.47.13-23:26:1855820:7358",
+      "chapter": 47,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/47.json",
+      "source_blob": "567bcfcace09d4e43bf2842ff49c02322985380d",
+      "source_record_sha256": "6570f5f197f2105e118c415403c664675599dff7436f0f5cae2a8e8673c15ce1",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "9ffb41471504e45d8fe613fb46263a93b56089c6",
+      "indexed_from": 13,
+      "indexed_to": 23,
+      "reader_sha256": "dac107212749edb45ab77e037bb19baae4be5944cd4ca280143a4bd2766d6c0c",
+      "reader_length": 5542,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 49,
+        "end": 1802,
+        "detected_from": 13,
+        "verse": 23,
+        "letters": 104,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21153846153846156,
+        "drop": 0.7884615384615384,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "5d4310d9cddf6c9774e7e8395871f90104aabbee17118cdae05a526184a47027"
+      },
+      "headings": [
+        "The Borders of the Land Appointed. ( b. c. 574.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 42,
+          "text": "The Borders of the Land Appointed. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.48.1-30:26:1864389:18431",
+      "chapter": 48,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/48.json",
+      "source_blob": "1b93ef4c4bf33413d9e2783f9848a2ea99341a84",
+      "source_record_sha256": "e8383d7f36670b52d563d40609ff4421f92db47feff15a2decf9416f7cee979d",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "535ea5bf75f8a5e04c1fe0d8d6ab39e878f3d1a2",
+      "indexed_from": 1,
+      "indexed_to": 30,
+      "reader_sha256": "9e56b6ce1e0e3b6425bea8b5dcc7b76765e9506e5f88f4862db7aee392e3567d",
+      "reader_length": 15056,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 40,
+        "end": 4966,
+        "detected_from": 1,
+        "verse": 30,
+        "letters": 80,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.275,
+        "drop": 0.725,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e3be9fedd370bf063c687dbf1d665fd2a664db3d2eb02a56740c06dd98386b6b"
+      },
+      "headings": [
+        "The Division of the Land. ( b. c. 574.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "The Division of the Land. ( b. c."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:EZK.48.31-35:26:1882820:8669",
+      "chapter": 48,
+      "source_path": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/48.json",
+      "source_blob": "1b93ef4c4bf33413d9e2783f9848a2ea99341a84",
+      "source_record_sha256": "45f7611f8606a6dc88828d1881a3083e35f02b75acecfe99a204ad091b8f5351",
+      "projection_blob": "0cd484a1a638bcb6e484d05b5fb9dabc08e9556f",
+      "reference_blob": "535ea5bf75f8a5e04c1fe0d8d6ab39e878f3d1a2",
+      "indexed_from": 31,
+      "indexed_to": 35,
+      "reader_sha256": "bce999b655d872e1e6f17c5257a87be2a730b6ca6c4ba044e3e0fdcca97bdb80",
+      "reader_length": 6726,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 36,
+        "end": 728,
+        "detected_from": 31,
+        "verse": 35,
+        "letters": 90,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.16666666666666663,
+        "drop": 0.8333333333333334,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "9f16dfa13d1769e246955cd36007d4f9d5945e3f797dba9663569fc408c5c4d0"
+      },
+      "headings": [
+        "The Plan of the City. ( b. c. 574.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "The Plan of the City. ( b. c."
+        }
+      ]
+    }
+  ]
+}

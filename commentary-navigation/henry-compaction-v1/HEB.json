@@ -1,0 +1,1264 @@
+{
+  "schema_version": "1.0.0",
+  "book": "HEB",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "reference_commit": "bba00aeebafa96b9c02d2c8ddeb92c231ddec8e4",
+  "algorithm": "v2.7",
+  "offsets": "UTF-16, end exclusive, trimmed projected reader text",
+  "rows": [
+    {
+      "id": "sword:mhc:HEB.1.1-3:19:226:15236",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-hebrews-2026-11-14/authors/matthew-henry/HEB/1.json",
+      "source_blob": "24a8aa21ce3cc94f08c1f162cba3ee6d6ec4da01",
+      "source_record_sha256": "2db0bce261c4b748399abee17f4d99e62cff1250a80ed7968cd6e9bb129e7c4e",
+      "projection_blob": "b68790d2d9e5aa7736937e402f6456e3265375f9",
+      "reference_blob": "aca1baff117a0059b45f5afb87311ed18d7b1aa9",
+      "indexed_from": 1,
+      "indexed_to": 3,
+      "reader_sha256": "082e894d036018f667fc1ac2cd3cee9ad89ee83b7c584869ecd95984324eaa9d",
+      "reader_length": 9051,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 66,
+        "end": 516,
+        "detected_from": 1,
+        "verse": 3,
+        "letters": 170,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1823529411764706,
+        "drop": 0.8176470588235294,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "731d358ec7fc23d51409c23d3c5a97cc9ef621ad787fa518c22110aa0706fbdd"
+      },
+      "headings": [
+        "Law and Gospel Compared; Dignity and Glory of Christ. ( a. d. 62.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 60,
+          "text": "Law and Gospel Compared; Dignity and Glory of Christ. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HEB.1.4-14:19:15462:23301",
+      "chapter": 1,
+      "source_path": "api/v3/snapshots/structured-hebrews-2026-11-14/authors/matthew-henry/HEB/1.json",
+      "source_blob": "24a8aa21ce3cc94f08c1f162cba3ee6d6ec4da01",
+      "source_record_sha256": "91c11d128b1ad938da2c1ec20841b72e4bff6b08adc18ac91b2eace098f985ea",
+      "projection_blob": "b68790d2d9e5aa7736937e402f6456e3265375f9",
+      "reference_blob": "aca1baff117a0059b45f5afb87311ed18d7b1aa9",
+      "indexed_from": 4,
+      "indexed_to": 14,
+      "reader_sha256": "09cc78ff8f77f08c9ab29e7411477a9ab495dcd76e8908093e4b00fd98efdbfd",
+      "reader_length": 19763,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 35,
+        "end": 1360,
+        "detected_from": 4,
+        "verse": 14,
+        "letters": 83,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20481927710843373,
+        "drop": 0.7951807228915663,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e099d9432eb7149c6417afb61d75710a8a53c033debb48b5a22b1bc2e66563e1"
+      },
+      "headings": [
+        "The Dignity of Christ. ( a. d. 62.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "The Dignity of Christ. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HEB.2.1-4:19:39666:12973",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-hebrews-2026-11-14/authors/matthew-henry/HEB/2.json",
+      "source_blob": "909be49a0c76ca03a715d4271ea242d4162bf2a5",
+      "source_record_sha256": "8f0122d6ded617a82b5f1d0cd888cda1b390760d5cfcc1ebaab8e58e66eb0999",
+      "projection_blob": "b68790d2d9e5aa7736937e402f6456e3265375f9",
+      "reference_blob": "9ade88b1b233afa91560959fcd39229ce2f02ab3",
+      "indexed_from": 1,
+      "indexed_to": 4,
+      "reader_sha256": "7d44abf7570d0fc56a7168fa7c9713e3b043f72b8069027e8636e8e6b42e32ef",
+      "reader_length": 11329,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 35,
+        "end": 592,
+        "detected_from": 1,
+        "verse": 4,
+        "letters": 112,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1696428571428571,
+        "drop": 0.8303571428571429,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "3da2cf5473f1365019330c84b70838896ac8d0a78ae7a64f4d3036d9866ae01a"
+      },
+      "headings": [
+        "The Danger of Neglect. ( a. d. 62.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 29,
+          "text": "The Danger of Neglect. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HEB.2.5-9:19:52639:6934",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-hebrews-2026-11-14/authors/matthew-henry/HEB/2.json",
+      "source_blob": "909be49a0c76ca03a715d4271ea242d4162bf2a5",
+      "source_record_sha256": "bbe95f0ddb730582ade83e637dd110bf0f214f1fc617080ee675e4961caa504a",
+      "projection_blob": "b68790d2d9e5aa7736937e402f6456e3265375f9",
+      "reference_blob": "9ade88b1b233afa91560959fcd39229ce2f02ab3",
+      "indexed_from": 5,
+      "indexed_to": 9,
+      "reader_sha256": "b0d99af9aab01a2bbbe51d78a15ccf2719aeadd46603a29cb63e50b8bade90b1",
+      "reader_length": 6046,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 43,
+        "end": 786,
+        "detected_from": 5,
+        "verse": 9,
+        "letters": 143,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18181818181818177,
+        "drop": 0.8181818181818182,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "97d603d645dbf02874d6c4ec862e47502d1c383ffa17576cbf87a01240f4ff3f"
+      },
+      "headings": [
+        "Design of Christ's Sufferings. ( a. d. 62.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 37,
+          "text": "Design of Christ's Sufferings. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HEB.2.10-13:19:59573:10199",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-hebrews-2026-11-14/authors/matthew-henry/HEB/2.json",
+      "source_blob": "909be49a0c76ca03a715d4271ea242d4162bf2a5",
+      "source_record_sha256": "afb58ba2c29c96385e42b015bfeb5e877fc637f7e62d9e1b12f3cb41ad0ae1df",
+      "projection_blob": "b68790d2d9e5aa7736937e402f6456e3265375f9",
+      "reference_blob": "9ade88b1b233afa91560959fcd39229ce2f02ab3",
+      "indexed_from": 10,
+      "indexed_to": 13,
+      "reader_sha256": "d8597ca32fb2d9ac7280d55acabd31f70dc0cbc2a45bfef59e92767c7f9def0c",
+      "reader_length": 8400,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 43,
+        "end": 565,
+        "detected_from": 10,
+        "verse": 13,
+        "letters": 76,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14473684210526316,
+        "drop": 0.8552631578947368,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "374847782c157267109a39a86db8d2cc9575332e698bbcfaa669682551033ecc"
+      },
+      "headings": [
+        "Design of Christ's Sufferings. ( a. d. 62.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 37,
+          "text": "Design of Christ's Sufferings. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HEB.2.14-18:19:69772:8679",
+      "chapter": 2,
+      "source_path": "api/v3/snapshots/structured-hebrews-2026-11-14/authors/matthew-henry/HEB/2.json",
+      "source_blob": "909be49a0c76ca03a715d4271ea242d4162bf2a5",
+      "source_record_sha256": "486e17722fe1f0635f74f71c0dee320b48729cb8f5b6b9fb28a20986fd2900df",
+      "projection_blob": "b68790d2d9e5aa7736937e402f6456e3265375f9",
+      "reference_blob": "9ade88b1b233afa91560959fcd39229ce2f02ab3",
+      "indexed_from": 14,
+      "indexed_to": 18,
+      "reader_sha256": "a16fc3513022ad7924496738972d99173b27af37c9953e52fb796a08a6cd105a",
+      "reader_length": 7294,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 34,
+        "end": 733,
+        "detected_from": 14,
+        "verse": 18,
+        "letters": 77,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19480519480519476,
+        "drop": 0.8051948051948052,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "065e8cb00740f613fc580c6b8cefd535f76cc920957c3f4776ef6f5c408fc181"
+      },
+      "headings": [
+        "Christ's Incarnation. ( a. d. 62.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "Christ's Incarnation. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HEB.3.1-6:19:79066:10450",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-hebrews-2026-11-14/authors/matthew-henry/HEB/3.json",
+      "source_blob": "5b410cafabe0396df7e238e88c672558f700bbeb",
+      "source_record_sha256": "301e2f80ad9e5959b7ddad48bebcd4ac0a2383dc9bd201d5bf63a076f83357cf",
+      "projection_blob": "b68790d2d9e5aa7736937e402f6456e3265375f9",
+      "reference_blob": "dc7c1b089480c5b631511ddf099fbb125ddbb099",
+      "indexed_from": 1,
+      "indexed_to": 6,
+      "reader_sha256": "39357975d311df5df62fa1694de5e9e83fb60fe4feecfe480db5479c7c87c9fe",
+      "reader_length": 9145,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 37,
+        "end": 743,
+        "detected_from": 1,
+        "verse": 6,
+        "letters": 108,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.2222222222222222,
+        "drop": 0.7777777777777778,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e7def429c00fd5b0d660c3fed3ce8bf3a94e8cc6c71538dce5e76469c9ac3447"
+      },
+      "headings": [
+        "Attention Due to Christ. ( a. d. 62.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 31,
+          "text": "Attention Due to Christ. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HEB.3.7-19:19:89516:14360",
+      "chapter": 3,
+      "source_path": "api/v3/snapshots/structured-hebrews-2026-11-14/authors/matthew-henry/HEB/3.json",
+      "source_blob": "5b410cafabe0396df7e238e88c672558f700bbeb",
+      "source_record_sha256": "64f9e280102fa87eeac27c00b4f5f56502ff07e420b5d3d2a8c8307a8634f4f2",
+      "projection_blob": "b68790d2d9e5aa7736937e402f6456e3265375f9",
+      "reference_blob": "dc7c1b089480c5b631511ddf099fbb125ddbb099",
+      "indexed_from": 7,
+      "indexed_to": 19,
+      "reader_sha256": "61ccb28dd168be21455d0434ba3807a7c85fdf7ceb1588b12718655ba8b3387e",
+      "reader_length": 11739,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 1286,
+        "detected_from": 7,
+        "verse": 19,
+        "letters": 47,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17021276595744683,
+        "drop": 0.8297872340425532,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "16855ce3461bd5da55fd51e5bb676720760b464bb95b0fef4094d11b84d0f6fb"
+      },
+      "headings": [
+        "Cautions against Apostasy. ( a. d. 62.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "Cautions against Apostasy. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HEB.4.1-10:19:104811:11641",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-hebrews-2026-11-14/authors/matthew-henry/HEB/4.json",
+      "source_blob": "aa933a2c485a8430dd347c14439224987c6cc5e4",
+      "source_record_sha256": "cb18ee6f0849ae03430950846186709937bdaea9dd4d8e7f47d2c1e8edee38f5",
+      "projection_blob": "b68790d2d9e5aa7736937e402f6456e3265375f9",
+      "reference_blob": "616b4ce74d45492a5272be76807211c12decea30",
+      "indexed_from": 1,
+      "indexed_to": 10,
+      "reader_sha256": "c6fa1d8f8c3542133a166aabf5f9202d40f98ecb6d154fa6aa41161dd677a99c",
+      "reader_length": 10216,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 58,
+        "end": 1253,
+        "detected_from": 1,
+        "verse": 10,
+        "letters": 75,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.22666666666666668,
+        "drop": 0.7733333333333333,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "895538d34b4873bb96e79a4ffb68a9d6836df3ea001fce08746df92bdca574c7"
+      },
+      "headings": [
+        "Gospel Privileges; Cautions against Apostasy. ( a. d. 62.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 52,
+          "text": "Gospel Privileges; Cautions against Apostasy. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HEB.4.11-16:19:116452:16775",
+      "chapter": 4,
+      "source_path": "api/v3/snapshots/structured-hebrews-2026-11-14/authors/matthew-henry/HEB/4.json",
+      "source_blob": "aa933a2c485a8430dd347c14439224987c6cc5e4",
+      "source_record_sha256": "9f9af686e7306789129f25469867110001457c64ef21479e999b0626cb5e9851",
+      "projection_blob": "b68790d2d9e5aa7736937e402f6456e3265375f9",
+      "reference_blob": "616b4ce74d45492a5272be76807211c12decea30",
+      "indexed_from": 11,
+      "indexed_to": 16,
+      "reader_sha256": "de70fb1ed798f2412074d7cc3f5210eeb35e359c0c6a3a7f0d6361cf18376892",
+      "reader_length": 14288,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 59,
+        "end": 685,
+        "detected_from": 11,
+        "verse": 14,
+        "letters": 104,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.20192307692307687,
+        "drop": 0.7980769230769231,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "bb257196f7bbba5d0e4b769767024bc12127549ae19fb3171a338a9a586f42af"
+      },
+      "headings": [
+        "Serious Exhortation; The Priesthood of Christ. ( a. d. 62.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 53,
+          "text": "Serious Exhortation; The Priesthood of Christ. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HEB.5.1-9:19:134372:15993",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-hebrews-2026-11-14/authors/matthew-henry/HEB/5.json",
+      "source_blob": "cd7998f348a4133c1e0a9e31d5519a30f4ed59e0",
+      "source_record_sha256": "b967d76d1f8b043f9bf3b3473ebcd7555931d891cdffbd339bd6e3b16a5f29b0",
+      "projection_blob": "b68790d2d9e5aa7736937e402f6456e3265375f9",
+      "reference_blob": "4b7f33b1a90da6230924c6d655aa9254bc9f3353",
+      "indexed_from": 1,
+      "indexed_to": 9,
+      "reader_sha256": "2313010c1d266bd9d5ea568b3cc199abe3b5a2ce26549408d87a5dc476ab96b1",
+      "reader_length": 13142,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 38,
+        "end": 553,
+        "detected_from": 1,
+        "verse": 5,
+        "letters": 40,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.09999999999999998,
+        "drop": 0.9,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "661bdeeda1fff0c217e2538111b89ca118d2716ef6eed4834c9801cee3a6fbe9"
+      },
+      "headings": [
+        "The Priesthood of Christ. ( a. d. 62.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "The Priesthood of Christ. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HEB.5.10-14:19:150365:7631",
+      "chapter": 5,
+      "source_path": "api/v3/snapshots/structured-hebrews-2026-11-14/authors/matthew-henry/HEB/5.json",
+      "source_blob": "cd7998f348a4133c1e0a9e31d5519a30f4ed59e0",
+      "source_record_sha256": "203ac1ce3581f94882d0bfc6c38a1019744e362ed29f65c7f5d9909a7fc9f161",
+      "projection_blob": "b68790d2d9e5aa7736937e402f6456e3265375f9",
+      "reference_blob": "4b7f33b1a90da6230924c6d655aa9254bc9f3353",
+      "indexed_from": 10,
+      "indexed_to": 14,
+      "reader_sha256": "7b214ec6c1ae2c4425ed12e55fc3c776101d36bad2477bb59eb87c4137b10c66",
+      "reader_length": 6379,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 101,
+        "end": 645,
+        "detected_from": 11,
+        "verse": 14,
+        "letters": 117,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17948717948717952,
+        "drop": 0.8205128205128205,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ec288d6e485c85090b41c70f96b3c14bbf09487a953fe738c7dda7bab77000d3"
+      },
+      "headings": [
+        "The Priesthood of Christ. ( a. d. 62.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "The Priesthood of Christ. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HEB.6.1-8:19:158792:15285",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-hebrews-2026-11-14/authors/matthew-henry/HEB/6.json",
+      "source_blob": "860bca636567c8b3f49ab09ffc5f3040753158c9",
+      "source_record_sha256": "81d4625132cb47ab603933f1d64c75bcae3a7ec0e53bc5180d18a5a1d2ea9d0e",
+      "projection_blob": "b68790d2d9e5aa7736937e402f6456e3265375f9",
+      "reference_blob": "47f2d0b2775e10170874d8a4a795f5bdd3949a7a",
+      "indexed_from": 1,
+      "indexed_to": 8,
+      "reader_sha256": "e00df322bfd794023f8bc8eda99937ed442e40569c12758035879fc670109097",
+      "reader_length": 13427,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 55,
+        "end": 1025,
+        "detected_from": 1,
+        "verse": 8,
+        "letters": 84,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.15476190476190477,
+        "drop": 0.8452380952380952,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "d1c40b52fc83f43998df22348a7cb4725c9119e8b8093e54a423030b79e6af23"
+      },
+      "headings": [
+        "Advancement in Holiness; First Principles. ( a. d. 62.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 49,
+          "text": "Advancement in Holiness; First Principles. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HEB.6.9-20:19:174077:13958",
+      "chapter": 6,
+      "source_path": "api/v3/snapshots/structured-hebrews-2026-11-14/authors/matthew-henry/HEB/6.json",
+      "source_blob": "860bca636567c8b3f49ab09ffc5f3040753158c9",
+      "source_record_sha256": "b1a70da9e7e0bb76d05cb48c95c0c6cc8e1bc6fcea0d275c958ea5b3d69befcd",
+      "projection_blob": "b68790d2d9e5aa7736937e402f6456e3265375f9",
+      "reference_blob": "47f2d0b2775e10170874d8a4a795f5bdd3949a7a",
+      "indexed_from": 9,
+      "indexed_to": 20,
+      "reader_sha256": "291e2957f5e2c8f29300e0c4253c8eced636bb92b8e3934388270ad8b76604fa",
+      "reader_length": 12188,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 68,
+        "end": 265,
+        "detected_from": 9,
+        "verse": 10,
+        "letters": 64,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.09375,
+        "drop": 0.90625,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "22221eeca80eff5bb7e95ceb2b4ccb70e9acd727bcb05e18a41481ffa9a051ef"
+      },
+      "headings": [
+        "Cautions against Apostasy; The Divine Promise and Oath. ( a. d. 62.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 62,
+          "text": "Cautions against Apostasy; The Divine Promise and Oath. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HEB.7.1-10:19:189479:10456",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-hebrews-2026-11-14/authors/matthew-henry/HEB/7.json",
+      "source_blob": "59fc5dd7c2d75051539717d2c6ae655959d74583",
+      "source_record_sha256": "cbc4ee6acaaddec34e1a04446e659ee3a303e70053f9d41d9e25d14753189802",
+      "projection_blob": "b68790d2d9e5aa7736937e402f6456e3265375f9",
+      "reference_blob": "2067f0ee02e3d69429436fbc0c78bcadc55f2c0a",
+      "indexed_from": 1,
+      "indexed_to": 10,
+      "reader_sha256": "d79df72a2d67e50a3cb23f2f50227c24c30b17a99f0ce264b9f3a8624db2604b",
+      "reader_length": 8761,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 38,
+        "end": 1197,
+        "detected_from": 1,
+        "verse": 9,
+        "letters": 40,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.25,
+        "drop": 0.75,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "106b6e3908415b5d8cdfcf4f614a7192d798bbfb60a8b2ad3c5527f3cbc89ca8"
+      },
+      "headings": [
+        "Melchisedec's Priesthood. ( a. d. 62.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "Melchisedec's Priesthood. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HEB.7.11-28:19:199935:18171",
+      "chapter": 7,
+      "source_path": "api/v3/snapshots/structured-hebrews-2026-11-14/authors/matthew-henry/HEB/7.json",
+      "source_blob": "59fc5dd7c2d75051539717d2c6ae655959d74583",
+      "source_record_sha256": "02d2bcb065e42973210d178c3595e65bfd117135aca2203aa7faacc72f96b611",
+      "projection_blob": "b68790d2d9e5aa7736937e402f6456e3265375f9",
+      "reference_blob": "2067f0ee02e3d69429436fbc0c78bcadc55f2c0a",
+      "indexed_from": 11,
+      "indexed_to": 28,
+      "reader_sha256": "e17d077e624d0d7dee7f4671f524d35e302f075100827f36e77559c0f01eff6e",
+      "reader_length": 15827,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 45,
+        "end": 1758,
+        "detected_from": 11,
+        "verse": 25,
+        "letters": 108,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18518518518518523,
+        "drop": 0.8148148148148148,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c9cd5353cbefcfc34742faa5b483a94853f1d6ed1a164f763cb12685d83b3133"
+      },
+      "headings": [
+        "Melchisedec and Christ Compared. ( a. d. 62.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 39,
+          "text": "Melchisedec and Christ Compared. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HEB.8.1-5:19:218850:6412",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-hebrews-2026-11-14/authors/matthew-henry/HEB/8.json",
+      "source_blob": "1d845a4317c5caf5dd2f444945c0a85195490441",
+      "source_record_sha256": "201ef1ea5d1ce1ed1f74459c31374e6410bf1b8645480a2121be2cd06600f641",
+      "projection_blob": "b68790d2d9e5aa7736937e402f6456e3265375f9",
+      "reference_blob": "57c4eb4d836247f4342c029a12fbfeb4381db1c2",
+      "indexed_from": 1,
+      "indexed_to": 5,
+      "reader_sha256": "327aececf8ff27dfd7e55619d2351b206238ed97b4914664b7fd46dd0464f218",
+      "reader_length": 5625,
+      "status": "FUZZY_REVIEW_ONLY",
+      "range": {
+        "start": 32,
+        "end": 555,
+        "detected_from": 1,
+        "verse": 4,
+        "letters": 94,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17021276595744683,
+        "drop": 0.8297872340425532,
+        "prefix": 0.995,
+        "reconstruction_ok": true,
+        "slice_sha256": "457375f8c05355dbb4a374c2a0962aac7d12873ffd683936a220f184ff706f29"
+      },
+      "headings": [
+        "The Priesthood of Christ. ( a. d. 62.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "The Priesthood of Christ. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HEB.8.6-13:19:225262:11425",
+      "chapter": 8,
+      "source_path": "api/v3/snapshots/structured-hebrews-2026-11-14/authors/matthew-henry/HEB/8.json",
+      "source_blob": "1d845a4317c5caf5dd2f444945c0a85195490441",
+      "source_record_sha256": "03bda7df88b225b148f1a47ed3c65da64d3c7534a35c92e7bfd742185196c1f5",
+      "projection_blob": "b68790d2d9e5aa7736937e402f6456e3265375f9",
+      "reference_blob": "57c4eb4d836247f4342c029a12fbfeb4381db1c2",
+      "indexed_from": 6,
+      "indexed_to": 13,
+      "reader_sha256": "3437a5328e6712833e0ce7332f834c299e720c7af2cd4fdaa475731bd28547b3",
+      "reader_length": 9719,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 38,
+        "end": 1323,
+        "detected_from": 6,
+        "verse": 13,
+        "letters": 97,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19587628865979378,
+        "drop": 0.8041237113402062,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "0f4fea45548f43612d01caf89ebfcad0c12853ed8b2af81d479e2b52dd79a886"
+      },
+      "headings": [
+        "The Old and New Covenant. ( a. d. 62.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "The Old and New Covenant. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HEB.9.1-7:19:237709:13012",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-hebrews-2026-11-14/authors/matthew-henry/HEB/9.json",
+      "source_blob": "95982c12ebaaf0236bce0295dbe82b89ba5e543c",
+      "source_record_sha256": "40c33e1f7a2d836f31c71edb80dbd8fc14e5728265dfc8861d9cedd82f6ac2b0",
+      "projection_blob": "b68790d2d9e5aa7736937e402f6456e3265375f9",
+      "reference_blob": "bd786186d20886198dd992c83ff1ca3f837979f0",
+      "indexed_from": 1,
+      "indexed_to": 7,
+      "reader_sha256": "129c3374e530e1d120e7b2476a2f08280f64bf425919cc3ccf2fac7a62bd47e5",
+      "reader_length": 11552,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 45,
+        "end": 239,
+        "detected_from": 1,
+        "verse": 2,
+        "letters": 75,
+        "full_verse": false,
+        "score": 1,
+        "after": 0.2533333333333333,
+        "drop": 0.7466666666666667,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "630e3859f40d1eb21e8292bc300e1f229bad533c607c288a65e98b927898ab10"
+      },
+      "headings": [
+        "The Furniture of the Tabernacle. ( a. d. 62.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 39,
+          "text": "The Furniture of the Tabernacle. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HEB.9.8-14:19:250721:11785",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-hebrews-2026-11-14/authors/matthew-henry/HEB/9.json",
+      "source_blob": "95982c12ebaaf0236bce0295dbe82b89ba5e543c",
+      "source_record_sha256": "35288e8bef20beb5fa0046fe257eb32b565407332515c1d63a8e8a7777d7dc48",
+      "projection_blob": "b68790d2d9e5aa7736937e402f6456e3265375f9",
+      "reference_blob": "bd786186d20886198dd992c83ff1ca3f837979f0",
+      "indexed_from": 8,
+      "indexed_to": 14,
+      "reader_sha256": "f9877b2b560fdb55ac2ed0f6f21702f72f5535312a5bc14fa746bc922223de0e",
+      "reader_length": 10151,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 38,
+        "end": 499,
+        "detected_from": 8,
+        "verse": 10,
+        "letters": 104,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1923076923076923,
+        "drop": 0.8076923076923077,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "e53bc4fec7194437607342ca465b53f9666ca68ccbca0027e92bfed8a516617c"
+      },
+      "headings": [
+        "The Priesthood of Christ. ( a. d. 62.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "The Priesthood of Christ. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HEB.9.15-22:19:262506:6595",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-hebrews-2026-11-14/authors/matthew-henry/HEB/9.json",
+      "source_blob": "95982c12ebaaf0236bce0295dbe82b89ba5e543c",
+      "source_record_sha256": "47f963159ed7207631aa6ec37972cbcbcc16b453f37b0dcd5fe1f2c2b7b31769",
+      "projection_blob": "b68790d2d9e5aa7736937e402f6456e3265375f9",
+      "reference_blob": "bd786186d20886198dd992c83ff1ca3f837979f0",
+      "indexed_from": 15,
+      "indexed_to": 22,
+      "reader_sha256": "4866776544048e45c26510f0d33e2b70d50ab6d87ae27377196f18621bdfe499",
+      "reader_length": 5823,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 38,
+        "end": 1044,
+        "detected_from": 15,
+        "verse": 22,
+        "letters": 82,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.14634146341463417,
+        "drop": 0.8536585365853658,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "b6ce6b44cba68ebc7fc0b5453e0396deeca63929c9b5f3e0571912c6bcf76597"
+      },
+      "headings": [
+        "The Priesthood of Christ. ( a. d. 62.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "The Priesthood of Christ. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HEB.9.23-28:19:269101:8444",
+      "chapter": 9,
+      "source_path": "api/v3/snapshots/structured-hebrews-2026-11-14/authors/matthew-henry/HEB/9.json",
+      "source_blob": "95982c12ebaaf0236bce0295dbe82b89ba5e543c",
+      "source_record_sha256": "95b66e9b8924bcc538f687c49c9643ddce3807e181d1835a6a58539c378c36e0",
+      "projection_blob": "b68790d2d9e5aa7736937e402f6456e3265375f9",
+      "reference_blob": "bd786186d20886198dd992c83ff1ca3f837979f0",
+      "indexed_from": 23,
+      "indexed_to": 28,
+      "reader_sha256": "d693585b39dbe6803c5bd0c493133e6b918abbd4cc247adec282cb5c7ef62f18",
+      "reader_length": 7461,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 67,
+        "end": 938,
+        "detected_from": 23,
+        "verse": 28,
+        "letters": 115,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21739130434782605,
+        "drop": 0.782608695652174,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "ebe1dafc57dc4560d153616c091549693ee33d607e6b07635ded7efb5739589d"
+      },
+      "headings": [
+        "The Priesthood of Christ; The Second Coming of Christ. ( a. d. 62.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 61,
+          "text": "The Priesthood of Christ; The Second Coming of Christ. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HEB.10.1-6:19:278449:5389",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-hebrews-2026-11-14/authors/matthew-henry/HEB/10.json",
+      "source_blob": "49143dca508ed6b4857913081939cb73ddc1b0c0",
+      "source_record_sha256": "d88d838103448e4b236090032521852a382c907244184ee6dc899d708e948f28",
+      "projection_blob": "b68790d2d9e5aa7736937e402f6456e3265375f9",
+      "reference_blob": "c74753d3715d4d2dc67b62ec6f418679bceac219",
+      "indexed_from": 1,
+      "indexed_to": 6,
+      "reader_sha256": "02d176a9dbe9dcf0f0d1ed9336110df98751c965e884117208900f3ec0ec2edb",
+      "reader_length": 4437,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 38,
+        "end": 743,
+        "detected_from": 1,
+        "verse": 6,
+        "letters": 56,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.125,
+        "drop": 0.875,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "f9bb4938beb86c46a1cb5bc7bd01777bbec85aa3ce9f5f42597fb22fec9f654c"
+      },
+      "headings": [
+        "The Priesthood of Christ. ( a. d. 62.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "The Priesthood of Christ. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HEB.10.7-18:19:283838:11023",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-hebrews-2026-11-14/authors/matthew-henry/HEB/10.json",
+      "source_blob": "49143dca508ed6b4857913081939cb73ddc1b0c0",
+      "source_record_sha256": "abf79030c1fd0d54471f72b8cd8f8f0087768dda953f1bdb4b4d9650dd9497c4",
+      "projection_blob": "b68790d2d9e5aa7736937e402f6456e3265375f9",
+      "reference_blob": "c74753d3715d4d2dc67b62ec6f418679bceac219",
+      "indexed_from": 7,
+      "indexed_to": 18,
+      "reader_sha256": "999e8a045769ffe559aa6e4ba19f38b39dc287518b51c732d150573e959868ba",
+      "reader_length": 9202,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 38,
+        "end": 1265,
+        "detected_from": 7,
+        "verse": 18,
+        "letters": 53,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.18867924528301883,
+        "drop": 0.8113207547169812,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "7304cd07f8e8f89d40c427043b1c1cd6ad54aff2c964aa4cab8bd4c7f20bdda1"
+      },
+      "headings": [
+        "The Priesthood of Christ. ( a. d. 62.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "The Priesthood of Christ. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HEB.10.19-39:19:294861:31884",
+      "chapter": 10,
+      "source_path": "api/v3/snapshots/structured-hebrews-2026-11-14/authors/matthew-henry/HEB/10.json",
+      "source_blob": "49143dca508ed6b4857913081939cb73ddc1b0c0",
+      "source_record_sha256": "d19acf57466fd4ecbbf97b68ba0a0fd236047c8d180a15a8a4999e5fb7787f35",
+      "projection_blob": "b68790d2d9e5aa7736937e402f6456e3265375f9",
+      "reference_blob": "c74753d3715d4d2dc67b62ec6f418679bceac219",
+      "indexed_from": 19,
+      "indexed_to": 39,
+      "reader_sha256": "80e92f45a7f28b7c092f10ef1425242eeab12848279a1da9e5111bac23e7654d",
+      "reader_length": 28310,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 85,
+        "end": 280,
+        "detected_from": 19,
+        "verse": 20,
+        "letters": 78,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.21794871794871795,
+        "drop": 0.782051282051282,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "c7dd93448df81a146a4d0a2e85b6979d29f5dd7b12186175169d18d02ea8af9c"
+      },
+      "headings": [
+        "The Consecrated Way; Cautions against Apostasy; Perseverance Inculcated. ( a. d. 62.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 79,
+          "text": "The Consecrated Way; Cautions against Apostasy; Perseverance Inculcated. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HEB.11.1-3:19:327736:5763",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-hebrews-2026-11-14/authors/matthew-henry/HEB/11.json",
+      "source_blob": "9b63202938e3bf1d6a736eb803c66f1b7524145b",
+      "source_record_sha256": "3df73f43684c0f212365a918f9da80fc8a166c7b445ea7f9a1ee0a0d8b1ad0a8",
+      "projection_blob": "b68790d2d9e5aa7736937e402f6456e3265375f9",
+      "reference_blob": "977f4dafe60d6e296974a78218daeb5eb077572d",
+      "indexed_from": 1,
+      "indexed_to": 3,
+      "reader_sha256": "1e802758c3c6803e52801d8a267160ac21eeab670612574eaa31ef3a4764ceb5",
+      "reader_length": 4956,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 33,
+        "end": 311,
+        "detected_from": 1,
+        "verse": 3,
+        "letters": 117,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19658119658119655,
+        "drop": 0.8034188034188035,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "4c7df9d70a1420c444459a544ebf370488c4fb9740baca5991f7522017aa50d0"
+      },
+      "headings": [
+        "The Nature of Faith. ( a. d. 62.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 27,
+          "text": "The Nature of Faith. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HEB.11.4-31:19:333499:71675",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-hebrews-2026-11-14/authors/matthew-henry/HEB/11.json",
+      "source_blob": "9b63202938e3bf1d6a736eb803c66f1b7524145b",
+      "source_record_sha256": "77df2b89b40e8e6455ca2f404972d17972f9f465a51d195c261f671666312b4d",
+      "projection_blob": "b68790d2d9e5aa7736937e402f6456e3265375f9",
+      "reference_blob": "977f4dafe60d6e296974a78218daeb5eb077572d",
+      "indexed_from": 4,
+      "indexed_to": 31,
+      "reader_sha256": "d0f893e8f2ebf0341694d80224b8126b1c28b210344c81a937ab9959957a6bb8",
+      "reader_length": 62145,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 32,
+        "end": 3795,
+        "detected_from": 4,
+        "verse": 31,
+        "letters": 90,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1777777777777778,
+        "drop": 0.8222222222222222,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "8ffabaf4159458abe5b503e8dca73427b08471987ae4a4a8fcbcb941d534cfa0"
+      },
+      "headings": [
+        "Exemplars of Faith. ( a. d. 62.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 26,
+          "text": "Exemplars of Faith. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HEB.11.32-40:19:405174:21978",
+      "chapter": 11,
+      "source_path": "api/v3/snapshots/structured-hebrews-2026-11-14/authors/matthew-henry/HEB/11.json",
+      "source_blob": "9b63202938e3bf1d6a736eb803c66f1b7524145b",
+      "source_record_sha256": "8aede2c19c56e0f725be08f029415b6ef40c3441955d5ec4aaef532f11d4d07c",
+      "projection_blob": "b68790d2d9e5aa7736937e402f6456e3265375f9",
+      "reference_blob": "977f4dafe60d6e296974a78218daeb5eb077572d",
+      "indexed_from": 32,
+      "indexed_to": 40,
+      "reader_sha256": "ba829c9e183d8e3568ad26b869d4e17d271b8b17903afc0ee786653945a4f3fa",
+      "reader_length": 18125,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 32,
+        "end": 1206,
+        "detected_from": 32,
+        "verse": 40,
+        "letters": 76,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1578947368421053,
+        "drop": 0.8421052631578947,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "1dd86f9e962dc2f9d427d576f035f182109d2c5da8458cdc0701529453bcb864"
+      },
+      "headings": [
+        "Exemplars of Faith. ( a. d. 62.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 26,
+          "text": "Exemplars of Faith. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HEB.12.1-3:19:428057:9001",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-hebrews-2026-11-14/authors/matthew-henry/HEB/12.json",
+      "source_blob": "78c51595eb2cea1916a842d1c4d51aa55a7a3215",
+      "source_record_sha256": "af4852db10574c56d5333ad3526015a8bbd09e33e7da316fb6190bd541047bed",
+      "projection_blob": "b68790d2d9e5aa7736937e402f6456e3265375f9",
+      "reference_blob": "2599c76aaecd5cf38a3bcf79152dc6742c70f180",
+      "indexed_from": 1,
+      "indexed_to": 3,
+      "reader_sha256": "c0aa2cf8dfb659f242c9b635e7bba51f480bc4cfa539663bf09931a292989afa",
+      "reader_length": 7274,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 39,
+        "end": 574,
+        "detected_from": 1,
+        "verse": 3,
+        "letters": 99,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.19191919191919193,
+        "drop": 0.8080808080808081,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "13f62de226f8c6238c3ef3502ba3c7df6847531b45c270ebc53bf8fb59befd47"
+      },
+      "headings": [
+        "Christ the Great Exemplar. ( a. d. 62.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "Christ the Great Exemplar. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HEB.12.4-17:19:437058:22561",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-hebrews-2026-11-14/authors/matthew-henry/HEB/12.json",
+      "source_blob": "78c51595eb2cea1916a842d1c4d51aa55a7a3215",
+      "source_record_sha256": "e0418bdc7c0f12a7c6d4bc28d3622eb1116b027ad4cd2238e3fd29c97d99f4e6",
+      "projection_blob": "b68790d2d9e5aa7736937e402f6456e3265375f9",
+      "reference_blob": "2599c76aaecd5cf38a3bcf79152dc6742c70f180",
+      "indexed_from": 4,
+      "indexed_to": 17,
+      "reader_sha256": "bbda709dc75e10226d5ae13570d3dd4af6aa2cd4712f79bbc73cfdb9bd7b5dc5",
+      "reader_length": 19412,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 91,
+        "end": 1826,
+        "detected_from": 4,
+        "verse": 17,
+        "letters": 136,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.17647058823529416,
+        "drop": 0.8235294117647058,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "beba384e6f3bda69a3b24b1e1c1883f8d378f3fc5850478b408ab6c3a05acfa9"
+      },
+      "headings": [
+        "The Benefit of Afflictions; The Use of Afflictions; Cautions against Apostasy. ( a. d. 62.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 85,
+          "text": "The Benefit of Afflictions; The Use of Afflictions; Cautions against Apostasy. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HEB.12.18-29:19:459619:16195",
+      "chapter": 12,
+      "source_path": "api/v3/snapshots/structured-hebrews-2026-11-14/authors/matthew-henry/HEB/12.json",
+      "source_blob": "78c51595eb2cea1916a842d1c4d51aa55a7a3215",
+      "source_record_sha256": "f11edd80cf8c8defe3014ea266adaa2ce3c3bc6fc83a96200467882af6a9d254",
+      "projection_blob": "b68790d2d9e5aa7736937e402f6456e3265375f9",
+      "reference_blob": "2599c76aaecd5cf38a3bcf79152dc6742c70f180",
+      "indexed_from": 18,
+      "indexed_to": 29,
+      "reader_sha256": "ee1b63e65cdbdb07a1538983c3edba9781ab79ecb52385a2e3910f440cf7073b",
+      "reader_length": 14259,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 45,
+        "end": 1657,
+        "detected_from": 18,
+        "verse": 29,
+        "letters": 25,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.12,
+        "drop": 0.88,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "cffa84ea5a38e8eef7fee57aee04ee0f9af2fc8135abf1a39f9d8df7fd607643"
+      },
+      "headings": [
+        "Nature of the Christian Economy. ( a. d. 62.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 39,
+          "text": "Nature of the Christian Economy. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HEB.13.1-17:19:476569:26620",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-hebrews-2026-11-14/authors/matthew-henry/HEB/13.json",
+      "source_blob": "ac38ad200a612a698bbf073c26edb51c1616e6f6",
+      "source_record_sha256": "c115bd19b1b39e4b05cb15798dba6c1a26eba3c2d4dfb29134ef1807ec2a3f5e",
+      "projection_blob": "b68790d2d9e5aa7736937e402f6456e3265375f9",
+      "reference_blob": "7791d6bd3326d018f16f61d03854aaa912e904cb",
+      "indexed_from": 1,
+      "indexed_to": 17,
+      "reader_sha256": "f1cd8ca136ce7a2e9899539fb169925ec76eb184bceb43842e9862c95b1ba199",
+      "reader_length": 21650,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 28,
+        "end": 1956,
+        "detected_from": 1,
+        "verse": 17,
+        "letters": 162,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.154320987654321,
+        "drop": 0.845679012345679,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "38558684a4538cce3939f1bac408fc236ca75114b527ac2d29d6a5e026ba3dc4"
+      },
+      "headings": [
+        "Various Duties. ( a. d. 62.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 22,
+          "text": "Various Duties. (a. d."
+        }
+      ]
+    },
+    {
+      "id": "sword:mhc:HEB.13.18-25:19:503189:9722",
+      "chapter": 13,
+      "source_path": "api/v3/snapshots/structured-hebrews-2026-11-14/authors/matthew-henry/HEB/13.json",
+      "source_blob": "ac38ad200a612a698bbf073c26edb51c1616e6f6",
+      "source_record_sha256": "c47b397c0a81b20fe77f50a57deae54ea6693f1c1aaa210b7dd672dc8e9b1e5c",
+      "projection_blob": "b68790d2d9e5aa7736937e402f6456e3265375f9",
+      "reference_blob": "7791d6bd3326d018f16f61d03854aaa912e904cb",
+      "indexed_from": 18,
+      "indexed_to": 25,
+      "reader_sha256": "1723196f9667f9d7ec851b331e80a99ad322da278cc629810e92f4cdf57424c3",
+      "reader_length": 7717,
+      "status": "REVIEW_ONLY",
+      "range": {
+        "start": 24,
+        "end": 878,
+        "detected_from": 18,
+        "verse": 25,
+        "letters": 21,
+        "full_verse": true,
+        "score": 1,
+        "after": 0.1428571428571429,
+        "drop": 0.8571428571428571,
+        "prefix": 1,
+        "reconstruction_ok": true,
+        "slice_sha256": "38283df02aed634b0431b0e450fe3b11389379ea99fb00d0d8ef9cf957817b6e"
+      },
+      "headings": [
+        "Conclusion. ( a. d. 62.)"
+      ],
+      "heading_spans": [
+        {
+          "start": 0,
+          "end": 18,
+          "text": "Conclusion. (a. d."
+        }
+      ]
+    }
+  ]
+}
