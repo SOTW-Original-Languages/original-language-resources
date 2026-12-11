@@ -1,4 +1,4 @@
-name: Henry fine threshold sweep 20–30
+name: Henry 373-record threshold benchmark
 on:
   workflow_dispatch:
 permissions:
@@ -8,7 +8,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   pilot:
-    if: github.ref == 'refs/heads/commentary-scripture-compaction-curve-v3'
+    if: github.ref == 'refs/heads/commentary-scripture-compaction-curve-v4'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -52,8 +52,8 @@ jobs:
           persist-credentials: false
           fetch-depth: 1
           sparse-checkout: data/kjv1769
-      - name: Verify all checksums and emit 50 source boundary samples
+      - name: Verify all checksums and emit 373 frozen source boundary samples
         run: |
           set -euo pipefail
-          node --check commentary-navigation/scripture-compaction-v2-0/run-curve-fine.mjs
-          node commentary-navigation/scripture-compaction-v2-0/run-curve-fine.mjs _pilot_inputs/historical _pilot_inputs/kjv commentary-navigation/henry-compaction-v1
+          node --check commentary-navigation/scripture-compaction-v2-0/run-curve-benchmark.mjs
+          node commentary-navigation/scripture-compaction-v2-0/run-curve-benchmark.mjs _pilot_inputs/historical _pilot_inputs/kjv commentary-navigation/henry-compaction-v1
