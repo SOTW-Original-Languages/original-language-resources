@@ -1,4 +1,4 @@
-name: Matthew Henry Scripture Compaction 50-Record Sample Audit
+name: Henry 51-60-70 transition curve sample comparison
 on:
   workflow_dispatch:
 permissions:
@@ -8,7 +8,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   pilot:
-    if: github.ref == 'refs/heads/commentary-scripture-compaction-audit-v1'
+    if: github.ref == 'refs/heads/commentary-scripture-compaction-curve-v1'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -55,5 +55,5 @@ jobs:
       - name: Verify all checksums and emit 50 source boundary samples
         run: |
           set -euo pipefail
-          node --check commentary-navigation/scripture-compaction-v2-0/run-audit.mjs
-          node commentary-navigation/scripture-compaction-v2-0/run-audit.mjs _pilot_inputs/historical _pilot_inputs/kjv commentary-navigation/henry-compaction-v1
+          node --check commentary-navigation/scripture-compaction-v2-0/run-curve-audit.mjs
+          node commentary-navigation/scripture-compaction-v2-0/run-curve-audit.mjs _pilot_inputs/historical _pilot_inputs/kjv commentary-navigation/henry-compaction-v1
