@@ -1,4 +1,4 @@
-name: Henry low-threshold curve and sentence boundary sweep
+name: Henry fine threshold sweep 20–30
 on:
   workflow_dispatch:
 permissions:
@@ -8,7 +8,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   pilot:
-    if: github.ref == 'refs/heads/commentary-scripture-compaction-curve-v2'
+    if: github.ref == 'refs/heads/commentary-scripture-compaction-curve-v3'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -55,5 +55,5 @@ jobs:
       - name: Verify all checksums and emit 50 source boundary samples
         run: |
           set -euo pipefail
-          node --check commentary-navigation/scripture-compaction-v2-0/run-curve-sweep.mjs
-          node commentary-navigation/scripture-compaction-v2-0/run-curve-sweep.mjs _pilot_inputs/historical _pilot_inputs/kjv commentary-navigation/henry-compaction-v1
+          node --check commentary-navigation/scripture-compaction-v2-0/run-curve-fine.mjs
+          node commentary-navigation/scripture-compaction-v2-0/run-curve-fine.mjs _pilot_inputs/historical _pilot_inputs/kjv commentary-navigation/henry-compaction-v1
