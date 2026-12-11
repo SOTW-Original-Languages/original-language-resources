@@ -13,14 +13,29 @@ function detect(e,row){
  const masked=osis.replace(/<(reference|title)\b[^>]*>[\s\S]*?<\/\1>/gi,m=>' '.repeat(m.length)).replace(/<hi\b[^>]*type="super"[^>]*>[\s\S]*?<\/hi>/gi,m=>' '.repeat(m.length));
  const q=row?.range;
  const locked=!!(q&&row.reader_sha256===sha(plain)&&row.source_record_sha256===e.source_record_sha256&&Number.isInteger(q.start)&&Number.isInteger(q.end)&&q.start>=0&&q.end>q.start&&q.end<=plain.length&&sha(plain.slice(q.start,q.end))===q.slice_sha256);
- const re=/(?:^|[.!?;:,]\s+|<div\b[^>]*sID="[^"]+"[^>]*>\s*)([IVXLCDM]+\.|\d{1,2}\.|\(\d{1,2}\.?\)|\[\d{1,2}\.?\])\s+(?=(?:<[^>]+>\s*)*[A-Z])/g;
+ // Scan independently of preceding punctuation, then classify the boundary.
+ const re=/(?<![\w(.\[])([IVXLCDM]+\.|\d{1,2}\.|\(\d{1,2}\.?\)|\[\d{1,2}\.?\])(?=\s|<)/g;
+ const normalize=s=>s.normalize('NFKD').replace(/[^\p{L}\p{N}]/gu,'').toLowerCase();
  const candidates=[];let cursor=locked?q.end:0;
  for(const m of masked.matchAll(re)){
- const marker=m[1],offset=m.index+m[0].lastIndexOf(marker);
- const excerpt=osis.slice(offset).replace(/<[^>]+>/g,'').replace(/\s+/g,' ').trim().slice(0,65);
- const matches=[];for(let p=plain.indexOf(marker,cursor);p>=0;p=plain.indexOf(marker,p+marker.length)){if(plain.slice(p).replace(/\s+/g,' ').startsWith(excerpt))matches.push(p);}
- const mapped=matches.length===1?matches[0]:null;if(mapped!==null)cursor=mapped+marker.length;
- candidates.push({marker,kind:/^[IVXLCDM]/.test(marker)?'roman':/^\d/.test(marker)?'arabic':'nested',osis_offset:offset,reader_offset:mapped,excerpt,status:locked&&mapped!==null?'REVIEW_ONLY':'UNRESOLVED'});
+ const marker=m[1],offset=m.index;
+ // Reject markers inside XML tags, and require a plausible prose opening.
+ if(masked.lastIndexOf('<',offset)>masked.lastIndexOf('>',offset))continue;
+ const after=osis.slice(offset+marker.length).replace(/<[^>]+>/g,'').trimStart();
+ if(!/^[A-Z]/.test(after))continue;
+ const before=osis.slice(0,offset).replace(/<[^>]+>/g,'').trimEnd();
+ const paragraph=/<div\b[^>]*sID="[^"]+"[^>]*>\s*(?:<[^>]+>\s*)*$/.test(osis.slice(0,offset));
+ const boundary=paragraph?'paragraph':/[.!?;:,—–]$/.test(before)?'punctuation':'inline';
+ const excerpt=osis.slice(offset).replace(/<[^>]+>/g,'').replace(/\s+/g,' ').trim().slice(0,100);
+ const anchor=normalize(after).slice(0,40);
+ const matches=[];
+ for(let p=plain.indexOf(marker,cursor);p>=0;p=plain.indexOf(marker,p+marker.length)){
+ if(p>0&&/[\w(.\[]/.test(plain[p-1]))continue;
+ if(anchor.length>=15&&normalize(plain.slice(p+marker.length,p+marker.length+250)).startsWith(anchor))matches.push(p);
+ }
+ const mapped=matches.length===1?matches[0]:null;
+ if(mapped!==null)cursor=mapped+marker.length;
+ candidates.push({marker,kind:/^[IVXLCDM]/.test(marker)?'roman':/^\d/.test(marker)?'arabic':marker.startsWith('(')?'parenthesized':'bracketed',boundary,osis_offset:offset,reader_offset:mapped,excerpt,status:locked&&mapped!==null?'REVIEW_ONLY':'UNRESOLVED',mapping_matches:matches.length});
  }
  return {entry_id:e.entry_id,source_record_sha256:e.source_record_sha256,reader_sha256:sha(plain),osis_sha256:sha(osis),scripture_boundary_verified:locked,candidates};
 }
