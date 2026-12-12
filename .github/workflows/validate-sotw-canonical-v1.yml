@@ -1,11 +1,11 @@
-name: Henry internal outline pilot v2
+name: Henry internal outline pilot v3
 on:
   workflow_dispatch:
 permissions:
   contents: read
 jobs:
   pilot:
-    if: github.ref == 'refs/heads/henry-outline-pilot-v2'
+    if: github.ref == 'refs/heads/henry-outline-pilot-v3'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -28,6 +28,6 @@ jobs:
           node commentary-navigation/henry-outline-pilot/run.mjs
       - uses: actions/upload-artifact@v4
         with:
-          name: henry-outline-pilot-v2-results
+          name: henry-outline-pilot-v3-results
           path: outline-pilot-output/results.json
           if-no-files-found: error
